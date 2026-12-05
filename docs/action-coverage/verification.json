@@ -1,0 +1,21 @@
+{
+  "scope": "Data integrity and evidence traces only; no visual or gameplay confirmation.",
+  "sports": {
+    "basketball": {
+      "families": 35,
+      "supportedFamilies": 26,
+      "componentOnlyFamilies": 8,
+      "noMatchingEvidence": 1,
+      "allReferencesAndEvidenceChecked": true
+    },
+    "football": {
+      "families": 28,
+      "supportedFamilies": 16,
+      "componentOnlyFamilies": 10,
+      "noMatchingEvidence": 2,
+      "allReferencesAndEvidenceChecked": true
+    }
+  },
+  "checkedShortlistReferences": 369,
+  "passed": true
+}

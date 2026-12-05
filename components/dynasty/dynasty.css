@@ -1,0 +1,22 @@
+/* Game styles in cascade order. Tokens first; areas follow. */
+@import './styles/tokens.css';
+@import './styles/membership.css';
+@import './styles/base.css';
+@import './styles/controls.css';
+@import './styles/recruiting.css';
+@import './styles/planning.css';
+@import './styles/conferences.css';
+@import './styles/shell-mobile.css';
+@import './styles/neutral-chrome.css';
+@import './styles/college-season.css';
+@import './styles/dense-tables.css';
+@import './styles/team-builder.css';
+@import './styles/heritage.css';
+@import './styles/pedigree.css';
+@import './styles/tabs.css';
+@import './styles/game-skin.css';
+@import './styles/page-frame.css';
+@import './styles/overlay.css';
+@import './styles/depth.css';
+@import './styles/player-profile.css';
+@import './styles/console-menu.css';

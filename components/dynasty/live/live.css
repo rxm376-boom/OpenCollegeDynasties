@@ -1,0 +1,522 @@
+/* The live football game (live-football.tsx): the field fills the screen and the HUD sits over
+   it. The HUD is drawn for a dark field with white display type on shaded plates, the
+   person's school color for what is theirs. Panels that ask for a choice (calls, the toss,
+   halftime) are system cards on the system surfaces. */
+
+.live-stage {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-overlay);
+  overflow: hidden;
+  background: var(--shade);
+  color: var(--text-on-color);
+  font-family: var(--font-display);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.live-canvas {
+  --whip: 0;
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* a fast whip pan smears the frame for a moment */
+  filter: blur(calc(var(--whip) * 3px));
+}
+.live-wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+/* ---- receiver icons and edge markers */
+.receiver-icons,
+.edge-markers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.receiver-icon {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 var(--space-2);
+  transform: translate(-50%, -130%);
+  border-radius: var(--radius-pill);
+  background: var(--school-primary);
+  color: var(--text-on-color);
+  box-shadow: 0 0 0 2px var(--text-on-color);
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  line-height: 1;
+}
+.receiver-icon.at-edge {
+  transform: translate(-50%, -50%);
+  opacity: 0.85;
+}
+.receiver-icon {
+  border: 0;
+  pointer-events: auto;
+  touch-action: none;
+}
+/* a drag off the icon leads the throw: a mark where the lead points */
+.receiver-lead {
+  --lead-x: 0px;
+  --lead-y: 0px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--space-4);
+  height: var(--space-4);
+  box-shadow: 0 0 0 2px var(--text-on-color);
+  border-radius: var(--radius-pill);
+  background: var(--school-primary);
+  transform: translate(calc(-50% + var(--lead-x)), calc(-50% + var(--lead-y)));
+  pointer-events: none;
+}
+/* on touch each icon is a 44pt button */
+.receiver-icon.is-touch {
+  min-width: var(--target);
+  height: var(--target);
+}
+.edge-marker {
+  --turn: 0rad;
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  transform: translate(-50%, -50%) rotate(var(--turn));
+  clip-path: polygon(100% 50%, 0 0, 28% 50%, 0 100%);
+  background: var(--text-on-color);
+}
+.edge-marker.is-mine {
+  background: var(--school-primary);
+}
+.edge-marker.is-threat {
+  background: var(--negative);
+}
+.edge-marker.is-near {
+  background: var(--trophy);
+}
+.edge-marker.is-flash {
+  animation: live-flash var(--motion-fast) steps(2) infinite;
+}
+@keyframes live-flash {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+/* ---- the kick gauge: the arc fills with the kick, the band takes the needle */
+.kick-gauge {
+  position: absolute;
+  bottom: var(--space-6);
+  left: 50%;
+  width: 180px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.kick-gauge svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.gauge-arc,
+.gauge-fill {
+  fill: none;
+  stroke-width: 14;
+  stroke-linecap: round;
+}
+.gauge-arc {
+  stroke: color-mix(in srgb, var(--shade) 70%, transparent);
+}
+.gauge-fill {
+  stroke: var(--school-primary);
+}
+.gauge-mark {
+  stroke: var(--text-on-color);
+  stroke-width: 3;
+}
+.gauge-band-red {
+  fill: var(--negative);
+}
+.gauge-band-good {
+  fill: var(--text-on-color);
+}
+.gauge-band-perfect {
+  fill: var(--trophy);
+}
+.gauge-needle {
+  stroke: var(--shade);
+  stroke-width: 4;
+}
+.kick-gauge.is-pressure svg {
+  animation: live-tremble var(--motion-fast) linear infinite;
+}
+@keyframes live-tremble {
+  25% {
+    transform: translate(1px, -1px);
+  }
+  75% {
+    transform: translate(-1px, 1px);
+  }
+}
+.gauge-grade {
+  position: absolute;
+  top: 34%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--text-title);
+  text-transform: uppercase;
+  text-shadow: var(--ink-halo);
+  animation: live-pop var(--motion-base) var(--ease-spring);
+}
+.gauge-grade.is-perfect {
+  color: var(--trophy);
+}
+.gauge-grade.is-hook,
+.gauge-grade.is-slice,
+.gauge-grade.is-short {
+  color: var(--negative);
+}
+@keyframes live-pop {
+  from {
+    transform: translateX(-50%) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* ---- the broadcast's pieces: player card, drive summary, shot titles */
+.live-card {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-6);
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  max-width: min(520px, calc(100% - 2 * var(--space-4)));
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    100deg,
+    var(--school-primary),
+    color-mix(in srgb, var(--school-primary) 55%, var(--shade))
+  );
+  color: var(--text-on-color);
+  animation: live-slide var(--motion-slow) var(--ease-out);
+}
+.drive-card {
+  left: auto;
+  right: var(--space-4);
+}
+.live-card-number {
+  font-size: var(--text-display);
+  line-height: 1;
+}
+.live-card-name {
+  display: grid;
+  min-width: 0;
+}
+.live-card-name b {
+  overflow: hidden;
+  font-size: var(--text-heading);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.live-card-name small {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+}
+.live-card-line {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+.live-card-line span {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+.live-card-line small {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.live-card-line b {
+  font-size: var(--text-heading);
+  font-variant-numeric: tabular-nums;
+}
+@keyframes live-slide {
+  from {
+    transform: translateY(var(--space-4));
+    opacity: 0;
+  }
+}
+.shot-title {
+  position: absolute;
+  left: 50%;
+  bottom: 14%;
+  width: max-content;
+  max-width: calc(100% - 2 * var(--space-4));
+  transform: translateX(-50%);
+  text-align: center;
+  text-shadow: var(--ink-halo);
+  animation: live-rise var(--motion-slow) var(--ease-out);
+}
+.shot-title small {
+  display: block;
+  font-size: var(--text-small);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.shot-title > div {
+  font-size: var(--text-display);
+  line-height: 1.1;
+}
+.shot-score {
+  white-space: pre;
+}
+@keyframes live-rise {
+  from {
+    transform: translate(-50%, var(--space-4));
+    opacity: 0;
+  }
+}
+
+/* ---- panels that ask for a choice */
+.live-panel {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  left: var(--space-4);
+  max-width: 960px;
+  max-height: 72%;
+  margin-inline: auto;
+  overflow: auto;
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--elev-3);
+  color: var(--text);
+  font-family: var(--font-ui);
+  touch-action: auto;
+  user-select: auto;
+  -webkit-user-select: auto;
+}
+.live-panel h2 {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+}
+.live-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+.live-call {
+  display: flex;
+  flex-direction: column;
+  right: var(--live-right);
+  bottom: var(--live-bottom);
+  left: var(--live-left);
+  max-width: 880px;
+  max-height: calc(100% - var(--live-bottom) - var(--live-top) - var(--space-14));
+  overflow: hidden;
+  padding: 0;
+  border-top: var(--space-half) solid var(--trophy);
+}
+.live-call-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-raised);
+}
+.live-call-heading h2 {
+  margin: 0;
+  line-height: 1;
+  text-transform: uppercase;
+}
+@media (pointer: coarse) {
+  .live-call {
+    max-width: 720px;
+  }
+}
+.live-toss {
+  right: var(--live-right);
+  bottom: var(--live-bottom);
+  left: var(--live-left);
+  display: grid;
+  gap: var(--space-3);
+  max-width: 680px;
+  border-color: var(--border-control);
+  border-top: var(--space-half) solid var(--trophy);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(115deg, var(--surface-raised), var(--bg) 68%);
+  font-family: var(--font-display);
+}
+.live-toss h2 {
+  margin: 0;
+  font: italic 800 var(--text-headline) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.live-toss-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: var(--space-2);
+}
+.dynasty-app .live-toss-choices button {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: var(--space-1);
+  text-align: start;
+  white-space: normal;
+}
+.live-toss-choices small {
+  font: 600 var(--text-small) / 1.2 var(--font-display);
+  color: var(--text-muted);
+  text-transform: none;
+  white-space: nowrap;
+}
+.dynasty-app .live-toss-choices .primary {
+  background: linear-gradient(115deg, var(--trophy), var(--star));
+  color: var(--shade);
+}
+.live-flag {
+  max-width: 640px;
+}
+.live-half {
+  top: var(--space-14);
+  bottom: auto;
+  max-width: 640px;
+}
+.live-half .live-card {
+  position: static;
+  max-width: none;
+  margin-top: var(--space-3);
+}
+.live-pause {
+  display: grid;
+  gap: var(--space-3);
+}
+
+/* the pre-snap menu: numbered rows, the highlighted one picked by confirm */
+.live-menu {
+  right: auto;
+  width: min(380px, calc(100% - 2 * var(--space-4)));
+  margin: 0;
+}
+.live-menu button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--control-height);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  text-align: left;
+}
+.live-menu button.is-on,
+.live-menu button:hover {
+  background: var(--surface-sunken);
+}
+.live-menu button b {
+  min-width: var(--space-5);
+  color: var(--text-muted);
+}
+
+/* ---- replays */
+.live-replay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.replay-tag {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-4);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--school-primary);
+  font-size: var(--text-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.replay-controls {
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  display: grid;
+  gap: var(--space-3);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--space-4));
+  padding: var(--space-3) var(--space-4);
+  transform: translateX(-50%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--elev-3);
+  color: var(--text);
+  font-family: var(--font-ui);
+  pointer-events: auto;
+}
+.replay-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* ---- the phone's pad */
+.touch-pad {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .edge-marker.is-flash,
+  .kick-gauge.is-pressure svg,
+  .gauge-grade,
+  .live-card,
+  .shot-title {
+    animation: none;
+  }
+  .live-canvas {
+    filter: none;
+  }
+}
+
+/* ---- online: the wait on the other person */
+.live-wait-on {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+}
+.live-wait-on span {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+}
+.live-away {
+  top: var(--space-14);
+  bottom: auto;
+  max-width: 560px;
+}

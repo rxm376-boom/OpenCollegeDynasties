@@ -1,0 +1,773 @@
+{
+  "method": "Review of six sampled poses per clip on the matching player rig. Key football motions and the high reach sequence were also sampled from another angle. Candidate roles describe visible motion and possible uses. Timing and gameplay contact remain to be checked against the engine.",
+  "sampledCount": 215,
+  "sampledGroups": {
+    "basketball-defense.block": [
+      "basketball/scenes/player/2yZsv7",
+      "basketball/scenes/player/24bF6T",
+      "basketball/scenes/player/3T5Yr0",
+      "basketball/scenes/player/ALdsg",
+      "basketball/dunking/player/Uq6tf",
+      "basketball/scenes/player/PhTIV"
+    ],
+    "basketball-rebound.general": [
+      "basketball/jumping/player/19tnGf",
+      "basketball/jumping/player/35lSSz",
+      "basketball/jumping/player/11U0jt",
+      "basketball/jumping/player/3WdGhl",
+      "basketball/jumping/player/1E0Dcj",
+      "basketball/jumping/player/3Q1Ls8"
+    ],
+    "basketball-defense.steal": [
+      "basketball/steals/player/17ghQT",
+      "basketball/steals/player/3O2Y1o",
+      "basketball/steals/player/4N1xkH",
+      "basketball/steals/player/18dt4U",
+      "basketball/steals/player/18qVr2",
+      "basketball/steals/player/B1x3o"
+    ],
+    "basketball-shot.layup": [
+      "basketball/shooting/player/1etmTg",
+      "basketball/shooting/player/3mXJSb",
+      "basketball/shooting/player/1Yzdd9",
+      "basketball/shooting/player/3cWHzc",
+      "basketball/shooting/player/4W6INs"
+    ],
+    "basketball-finish.dunk": [
+      "basketball/dunking/player/zubCA",
+      "basketball/dunking/player/Vwh69",
+      "basketball/dunking/player/1lRcgE",
+      "basketball/dunking/player/1lRcqF",
+      "basketball/dunking/player/4fO8h",
+      "basketball/dunking/player/434p92"
+    ],
+    "basketball-reaction.contact": [
+      "basketball/collisions/player/4JMWOC",
+      "basketball/collisions/player/2iujhS",
+      "basketball/collisions/player/1EwMnX",
+      "basketball/collisions/player/2iujhR",
+      "basketball/collisions/player/xrRDn",
+      "basketball/scenes/player/4B11ZE"
+    ],
+    "basketball-pass.overhead": [
+      "basketball/passing/player/1AIbhB",
+      "basketball/passing/player/1hJ18B",
+      "basketball/passing/player/1Kqnq4",
+      "basketball/passing/player/vODjO",
+      "basketball/passing/player/2JvEV5",
+      "basketball/passing/player/3aS09q"
+    ],
+    "basketball-dribble.crossover": [
+      "basketball/cutting/player/1JEpPr",
+      "basketball/scenes/player/1XSgll",
+      "basketball/cutting/player/4BWFms",
+      "basketball/cutting/player/1JCbop",
+      "basketball/locomotion/player/4FvKVL",
+      "basketball/scenes/player/XQLq2"
+    ],
+    "basketball-pass.bounce": [
+      "basketball/passing/player/1A1Zob",
+      "basketball/passing/player/2abYNg",
+      "basketball/passing/player/2aF47g",
+      "basketball/passing/player/QDrZG",
+      "basketball/passing/player/4Y6215",
+      "basketball/passing/player/bPXGW"
+    ],
+    "basketball-shot.set": [
+      "basketball/shooting/player/1jqGSC",
+      "basketball/shooting/player/18tJfX",
+      "basketball/shooting/player/2AMxuc",
+      "basketball/shooting/player/1XxJlt",
+      "basketball/shooting/player/2dBDjL",
+      "basketball/shooting/player/2dRBbq"
+    ],
+    "basketball-rebound-join": [
+      "basketball/jumping/player/35lSSz",
+      "basketball/jumping/player/27QKc0",
+      "basketball/jumping/player/3wQJjx",
+      "basketball/jumping/player/3Ejxby",
+      "basketball/jumping/player/9idCe",
+      "basketball/jumping/player/1ia0zH"
+    ],
+    "basketball-block-join": [
+      "basketball/steals/player/18qVr2",
+      "basketball/scenes/player/2dwpqd",
+      "basketball/scenes/player/PhTIV",
+      "basketball/scenes/player/1IFBlA",
+      "basketball/scenes/player/1sKE3l",
+      "basketball/scenes/player/3N49rl"
+    ],
+    "basketball-overhead-join": [
+      "basketball/passing/player/1SfbY7",
+      "basketball/passing/player/38oZJi",
+      "basketball/passing/player/3fqMK4",
+      "basketball/passing/player/3v4xUH",
+      "basketball/passing/player/4VIjD1",
+      "basketball/passing/player/Io7R3"
+    ],
+    "basketball-finish-join": [
+      "basketball/dunking/player/4fO8h",
+      "basketball/dunking/player/4fO8i",
+      "basketball/dunking/player/1PLa25",
+      "basketball/dunking/player/4VuOxh",
+      "basketball/dunking/player/1S7fcE",
+      "basketball/dunking-alternate/player/2ZfpTV"
+    ],
+    "basketball-layup-join": [
+      "basketball/shooting/player/3mXJSb",
+      "basketball/shooting/player/3mXJSa",
+      "basketball/shooting/player/4eAp8q",
+      "basketball/shooting/player/4eAp8p",
+      "basketball/shooting/player/2uQ3IG",
+      "basketball/shooting/player/2PRejv"
+    ],
+    "basketball-high-reach-recovery": [
+      "basketball/jumping/player/27QKc0",
+      "basketball/jumping/player/27QKc1",
+      "basketball/jumping/player/2b8Oym",
+      "basketball/jumping/player/1UKiPo",
+      "basketball/jumping/player/1jJ5uM",
+      "basketball/jumping/player/19tnGf"
+    ],
+    "basketball-rim-finish-entry": [
+      "basketball/dunking/player/4fO8h",
+      "basketball/dunking/player/2ZXx6s",
+      "basketball/dunking/player/10x91X",
+      "basketball/dunking/player/2uxyTR",
+      "basketball/dunking/player/1PIDki",
+      "basketball/dunking/player/1lRcg0"
+    ],
+    "basketball-rim-finish-exit": [
+      "basketball/dunking/player/4fO8i",
+      "basketball/dunking/player/4fO8j",
+      "basketball/dunking/player/1PLa26",
+      "basketball/dunking/player/n7SQS",
+      "basketball/dunking/player/3tWQLG",
+      "basketball/dunking/player/3nRrz7"
+    ],
+    "basketball-air-shot-entry": [
+      "basketball/shooting/player/3mXJSb",
+      "basketball/shooting/player/3mXJSa",
+      "basketball/shooting/player/1mhi1B",
+      "basketball/shooting/player/4eAp8p",
+      "basketball/shooting/player/ZCRTS",
+      "basketball/shooting/player/ZCRTT"
+    ],
+    "basketball-air-shot-exit": [
+      "basketball/shooting/player/3mXJSb",
+      "basketball/shooting/player/3mXJSa",
+      "basketball/shooting/player/4eAp8q",
+      "basketball/shooting/player/2uQ3IG",
+      "basketball/shooting/player/4eAp8p",
+      "basketball/shooting/player/2PRejv"
+    ],
+    "basketball-contest-entry": [
+      "basketball/scenes/player/ALdsg",
+      "basketball/jumping/player/1CLE3c",
+      "basketball/jumping/player/L4SZI",
+      "basketball/jumping/player/25m90W",
+      "basketball/jumping/player/rM8N9",
+      "basketball/jumping/player/35lSSz"
+    ],
+    "basketball-ground-recovery": [
+      "basketball/collisions/player/1EwMnX",
+      "basketball/collisions/player/xrRDm",
+      "basketball/collisions/player/4JMWOB",
+      "basketball/collisions/player/2z6X7Z",
+      "basketball/collisions/player/2iujhR",
+      "basketball/collisions/player/3v1zIU"
+    ],
+    "final-high-reach": [
+      "basketball/jumping/player/27QKc2",
+      "basketball/jumping/player/35lSSz",
+      "basketball/jumping/player/27QKc0",
+      "basketball/jumping/player/27QKc1"
+    ],
+    "basketball-screen-leads": [
+      "basketball/cutting/player/2c99Yh",
+      "basketball/cutting/player/1mzhRE",
+      "basketball/locomotion/player/RZTD5",
+      "basketball/locomotion/player/47qtux",
+      "basketball/locomotion/player/iEF79",
+      "basketball/cutting/player/3mZiqI"
+    ],
+    "basketball-full-rebound-or-receive.high-pull-down-0": [
+      "basketball/passing/player/3b5sP4",
+      "basketball/passing/player/3u811n",
+      "basketball/passing/player/220Ad6",
+      "basketball/common/player/UjYKB"
+    ],
+    "basketball-full-dribble.alternating-low-hands-0": [
+      "basketball/locomotion/player/1kh5Fd",
+      "basketball/locomotion/player/1HtMrj",
+      "basketball/locomotion/player/1kwIlq",
+      "basketball/scenes/player/37FF1O",
+      "basketball/scenes/player/ay19S",
+      "basketball/locomotion/player/uHwn4"
+    ],
+    "basketball-full-dribble.alternating-low-hands-6": [
+      "basketball/locomotion/player/29gmH9",
+      "basketball/locomotion/player/2LdazH",
+      "basketball/locomotion/player/2LdcUm",
+      "basketball/locomotion/player/1LQT18",
+      "basketball/locomotion/player/1vQZQD",
+      "basketball/scenes/player/oM2VL"
+    ],
+    "basketball-full-dribble.alternating-low-hands-12": [
+      "basketball/locomotion/player/OLNQi",
+      "basketball/scenes/player/6FA1F"
+    ],
+    "basketball-full-bounce-pass.downward-extension-0": [
+      "basketball/passing/player/2ZSC1P",
+      "basketball/passing/player/342Je8",
+      "basketball/passing/player/4TOqbW",
+      "basketball/passing/player/4Y6235",
+      "basketball/passing/player/1PJxE9",
+      "basketball/passing/player/4ZRPFr"
+    ],
+    "basketball-full-bounce-pass.downward-extension-6": ["basketball/passing/player/2zAZAJ"],
+    "basketball-full-set-shot.planted-lift-0": [
+      "basketball/shooting/player/smq7o",
+      "basketball/shooting/player/34DyxN",
+      "basketball/shooting/player/4Zrjbn",
+      "basketball/shooting/player/1sozT8",
+      "basketball/shooting/player/3FpYQR",
+      "basketball/shooting/player/2KTgD7"
+    ],
+    "basketball-full-set-shot.planted-lift-6": [
+      "basketball/shooting/player/1Hm5cQ",
+      "basketball/shooting/player/wIlzT",
+      "basketball/shooting/player/3RvYQU",
+      "basketball/shooting/player/qnpRL",
+      "basketball/shooting/player/2ltw6F",
+      "basketball/shooting/player/23SLlN"
+    ],
+    "basketball-set-chain": [
+      "basketball/shooting/player/smq7o",
+      "basketball/shooting/player/3x5pwT",
+      "basketball/shooting/player/2dRvcL",
+      "basketball/shooting/player/34DyxN",
+      "basketball/shooting/player/1LgZo0",
+      "basketball/shooting/player/3p8oyN"
+    ],
+    "basketball-receive-chain": [
+      "basketball/passing/player/2zLT4B",
+      "basketball/passing/player/3b5sP4",
+      "basketball/passing/player/7oG22",
+      "basketball/passing/player/3u811n",
+      "basketball/passing/player/WBzoP",
+      "basketball/passing/player/220Ad6"
+    ],
+    "basketball-bounce-chain": [
+      "basketball/passing/player/4ZRPFr",
+      "basketball/passing/player/14kH6M"
+    ],
+    "basketball-ball-cues": [
+      "basketball/cutting/player/2AmLey",
+      "basketball/cutting/player/4Irzoh"
+    ],
+    "basketball-gap-scan-0": [
+      "basketball/scenes/player/7ZiNu",
+      "basketball/scenes/player/7ZiOP",
+      "basketball/passing/player/2zAZAJ",
+      "basketball/scenes/player/hpHA7",
+      "basketball/passing/player/4Y6235",
+      "basketball/passing/player/Io7R3"
+    ],
+    "basketball-gap-scan-6": [
+      "basketball/passing/player/1PGoL2",
+      "basketball/passing/player/1PJxE9",
+      "basketball/scenes/player/2tEyMB",
+      "basketball/scenes/player/2Shpej",
+      "basketball/passing/player/4TgmYJ",
+      "basketball/scenes/player/29rZ1t"
+    ],
+    "basketball-gap-scan-12": [
+      "basketball/scenes/player/2tn0EZ",
+      "basketball/passing/player/4TgmVt",
+      "basketball/scenes/player/2CiA7s",
+      "basketball/scenes/player/2ddiK",
+      "basketball/scenes/player/16nVJj",
+      "basketball/scenes/player/1ZfTC"
+    ],
+    "basketball-gap-join-0": [
+      "basketball/passing/player/1PGoL2",
+      "basketball/passing/player/1RPxmD",
+      "basketball/passing/player/4TgmVt",
+      "basketball/passing/player/2t69JQ"
+    ],
+    "basketball-gap-join-4": [
+      "basketball/passing/player/4TgmYJ",
+      "basketball/passing/player/2t6AWQ",
+      "basketball/passing/player/US2cm",
+      "basketball/passing/player/1A1Zob"
+    ],
+    "basketball-natural-backpedal": [
+      "basketball/locomotion/player/2Q6He2",
+      "basketball/locomotion/player/23Lx3a",
+      "basketball/locomotion/player/2KkuOg",
+      "basketball/locomotion/player/129tYI",
+      "basketball/locomotion/player/2TFRqT",
+      "basketball/locomotion/player/1gBwrY"
+    ],
+    "basketball-natural-behind-back": [
+      "basketball/scenes/player/43mKsu",
+      "basketball/locomotion/player/4FvKVL",
+      "basketball/scenes/player/49qqp3",
+      "basketball/passing/player/2ou1SH",
+      "basketball/scenes/player/2yZsv7",
+      "basketball/passing/player/1ugvWN"
+    ],
+    "basketball-natural-between-legs": [
+      "basketball/scenes/player/XCQd",
+      "basketball/scenes/player/1Z15fK",
+      "basketball/scenes/player/3E1q58",
+      "basketball/scenes/player/43mKsu",
+      "basketball/scenes/player/4ACzwd",
+      "basketball/locomotion/player/1GPCBU"
+    ],
+    "screen-contact-fit-2": [
+      "basketball/cutting/player/1mzhRE",
+      "basketball/cutting/player/1JCbop"
+    ],
+    "box-out-fit-0": ["basketball/cutting/player/2c99Yh", "basketball/cutting/player/1JCbop"],
+    "charge-fit-upright-exit-1": [
+      "basketball/collisions/player/3GLllY",
+      "basketball/locomotion/player/129tYI"
+    ],
+    "waist-handoff-fit-0": ["basketball/passing/player/2p3wS3", "basketball/passing/player/3u811n"],
+    "charge-upright-driver": [
+      "basketball/collisions/player/3GLllY",
+      "basketball/locomotion/player/129tYI"
+    ],
+    "stationary-free-throw-fit": [
+      "basketball/shooting/player/34DyxN",
+      "basketball/shooting/player/1LgZo0"
+    ],
+    "one-hand-layup-fit": [
+      "basketball/shooting/player/2t2Q4V",
+      "basketball/shooting/player/4KKXVh"
+    ],
+    "one-hand-dunk-fit": [
+      "basketball/dunking-alternate/player/4He3rz",
+      "basketball/dunking-alternate/player/4He3s0"
+    ],
+    "two-hand-dunk-fit": [
+      "basketball/dunking-alternate/player/435atW",
+      "basketball/dunking-alternate/player/435atX"
+    ],
+    "peak-dunk-extra": [
+      "basketball/dunking-alternate/player/4He3rz",
+      "basketball/dunking-alternate/player/4He3s0",
+      "basketball/dunking-alternate/player/4He3s1",
+      "basketball/dunking-alternate/player/435atW",
+      "basketball/dunking-alternate/player/435atX",
+      "basketball/dunking-alternate/player/435atY"
+    ],
+    "peak-dunk-layup": [
+      "basketball/shooting/player/2t2Q4U",
+      "basketball/shooting/player/2t2Q4V",
+      "basketball/shooting/player/4KKXVh",
+      "basketball/shooting/player/1yOKlg",
+      "basketball/shooting/player/FWCJx",
+      "basketball/shooting/player/FWCJy"
+    ],
+    "motion-crossover-0": ["basketball/cutting/player/20sjuA"],
+    "motion-crossover-1": ["basketball/scenes/player/1g6gsv"],
+    "motion-between-legs-0": ["basketball/scenes/player/3PJfxC"],
+    "motion-between-legs-1": ["basketball/locomotion/player/4Lh2dk"],
+    "motion-behind-back-0": ["basketball/locomotion/player/1KX318"]
+  },
+  "clips": {
+    "basketball/scenes/player/2yZsv7": {
+      "observed": "Raised arms diverge into a single-arm overhead reach, then the body folds into a low landing.",
+      "possibleUses": ["contest.high-reach-recovery"],
+      "needs": "Find compatible takeoff and confirm usable block window."
+    },
+    "basketball/scenes/player/24bF6T": {
+      "observed": "One hand remains extended above the head as the other drops, then recovery steps return to upright.",
+      "possibleUses": ["contest.high-reach-recovery"],
+      "needs": "Check contact position and landing."
+    },
+    "basketball/scenes/player/ALdsg": {
+      "observed": "Airborne right-arm extension progresses to a hands-down landing and moving stance.",
+      "possibleUses": ["contest.high-reach-recovery"],
+      "needs": "Find a closer takeoff join or blend from an appropriate airborne pose."
+    },
+    "basketball/jumping/player/35lSSz": {
+      "observed": "Crouch and arm swing with two hands rising sharply into takeoff.",
+      "possibleUses": ["rebound.takeoff", "contest.takeoff"],
+      "needs": "Check launch and blend from the approaching stance."
+    },
+    "basketball/jumping/player/27QKc0": {
+      "observed": "Starts with both hands raised and extends one arm higher while airborne.",
+      "possibleUses": ["rebound.high-reach", "contest.high-reach"],
+      "needs": "Check candidate secure or tip windows."
+    },
+    "basketball/jumping/player/27QKc1": {
+      "observed": "Continues the reach, raises one knee and brings both hands back overhead.",
+      "possibleUses": ["rebound.high-reach"],
+      "needs": "Check hand positions around ball control."
+    },
+    "basketball/jumping/player/27QKc2": {
+      "observed": "Lowers the elevated hands through landing and exits into steps.",
+      "possibleUses": ["rebound.landing"],
+      "needs": "Check ground and carry continuity."
+    },
+    "basketball/jumping/player/3wQJjx": {
+      "observed": "Both hands reach upward then converge while the body descends with an extended leg.",
+      "possibleUses": ["rebound.two-hand-reach"],
+      "needs": "Check both-hand grip and the approach."
+    },
+    "basketball/jumping/player/19tnGf": {
+      "observed": "Airborne one-hand overhead reach with limited arm change.",
+      "possibleUses": ["rebound.tip-reach"],
+      "needs": "Match takeoff and recovery."
+    },
+    "basketball/jumping/player/1UKiPo": {
+      "observed": "Lowers overhead hands together and ends crouched with them closer to the face and torso.",
+      "possibleUses": ["rebound.pull-down"],
+      "needs": "Confirm control path and ground contact."
+    },
+    "basketball/steals/player/3O2Y1o": {
+      "observed": "One arm reaches forward from a low stance and retracts, returning to a balanced crouch.",
+      "possibleUses": ["steal.reach-and-recover"],
+      "needs": "Check reach height and timing."
+    },
+    "basketball/steals/player/18dt4U": {
+      "observed": "Long lateral stance and extended one-arm lunge.",
+      "possibleUses": ["steal.lateral-reach"],
+      "needs": "Find a matching exit and check the reach envelope."
+    },
+    "basketball/steals/player/B1x3o": {
+      "observed": "Low forward hand with bent running steps, then the arm retracts as movement continues.",
+      "possibleUses": ["steal.low-reach"],
+      "needs": "Check if the reachable height fits the dribble."
+    },
+    "basketball/steals/player/18qVr2": {
+      "observed": "Crouch into a jump with arms lifting and spreading apart.",
+      "possibleUses": ["contest.two-hand-takeoff"],
+      "needs": "Find an airborne phase with matching hand positions."
+    },
+    "basketball/scenes/player/4B11ZE": {
+      "observed": "Brief ready steps lead to a jump and overhead one-arm reach, then a bent landing and recovery.",
+      "possibleUses": ["contest.jump-and-recover"],
+      "needs": "Check the full clip's reach window before binding."
+    },
+    "basketball/jumping/player/1CLE3c": {
+      "observed": "Short crouch to two-hand lift.",
+      "possibleUses": ["contest.quick-takeoff"],
+      "needs": "Check follow-on pose; the measured connection to ALdsg needs a blend."
+    },
+    "basketball/passing/player/38oZJi": {
+      "observed": "Begins in a high asymmetric arm pose and drives the arms forward and down, ending in a settled stance.",
+      "possibleUses": ["pass.overhead-extension-recovery"],
+      "needs": "Confirm planned ball release and hand dominance."
+    },
+    "basketball/passing/player/3fqMK4": {
+      "observed": "Both hands start raised, extend forward and lower as the knees settle.",
+      "possibleUses": ["pass.overhead-extension-recovery"],
+      "needs": "Check entry; already-raised hands need an appropriate preparation."
+    },
+    "basketball/passing/player/2JvEV5": {
+      "observed": "Raised forward hands pull back toward the chest while the player steps and prepares to move.",
+      "possibleUses": ["receive.high-absorption"],
+      "needs": "Check catch timing and ball alignment."
+    },
+    "basketball/passing/player/QDrZG": {
+      "observed": "Both hands retract from extended position toward the torso during approach steps.",
+      "possibleUses": ["receive.moving-absorption"],
+      "needs": "Check which moving reach ends close enough to join."
+    },
+    "basketball/passing/player/2aF47g": {
+      "observed": "Brief moving stride as both arms extend together from a raised ready pose.",
+      "possibleUses": ["pass.moving-two-hand-extension"],
+      "needs": "Find a release window and plausible follow-through."
+    },
+    "basketball/shooting/player/2AMxuc": {
+      "observed": "Hands lift from crouch to a set point near the head.",
+      "possibleUses": ["shot.compact-preparation"],
+      "needs": "Join to a suitable release and landing."
+    },
+    "basketball/shooting/player/3mXJSa": {
+      "observed": "Very short two-hand-up pose with one leg raised.",
+      "possibleUses": ["shot.airborne-connector"],
+      "needs": "Use only ahead of a compatible airborne extension."
+    },
+    "basketball/shooting/player/3mXJSb": {
+      "observed": "Arms remain raised and wrists turn over while one leg extends and the torso leans.",
+      "possibleUses": ["shot.airborne-extension"],
+      "needs": "Find a closer landing; a generic one-hand layup label is too specific."
+    },
+    "basketball/shooting/player/3cWHzc": {
+      "observed": "One arm stays raised while the other lowers as the body descends.",
+      "possibleUses": ["shot.one-arm-follow-through"],
+      "needs": "Find a release and landing with compatible reach."
+    },
+    "basketball/dunking/player/2ZXx6s": {
+      "observed": "Approaching steps feed a raised-knee takeoff with hands coming up.",
+      "possibleUses": ["rim-finish.approach-takeoff"],
+      "needs": "Check plant foot and jump trajectory."
+    },
+    "basketball/dunking/player/4fO8h": {
+      "observed": "Raised-knee airborne lift extends the right arm above the head.",
+      "possibleUses": ["rim-finish.one-hand-lift"],
+      "needs": "Confirm approach and ball position at lift."
+    },
+    "basketball/dunking/player/4fO8i": {
+      "observed": "Right arm stays high while body settles beneath it.",
+      "possibleUses": ["rim-finish.one-hand-extension"],
+      "needs": "Check ball and rim clearance."
+    },
+    "basketball/dunking/player/4fO8j": {
+      "observed": "The raised arm comes forward and down while the knees flex into landing.",
+      "possibleUses": ["rim-finish.landing"],
+      "needs": "Check root lift and final foot placement."
+    },
+    "basketball/dunking/player/Vwh69": {
+      "observed": "Both arms remain overhead during airborne motion and knees draw in before extension.",
+      "possibleUses": ["rim-finish.two-hand-reach"],
+      "needs": "Find preceding takeoff and verify rim contact."
+    },
+    "basketball/dunking/player/434p92": {
+      "observed": "Raised hands transition downward as the knees tuck and the body turns.",
+      "possibleUses": ["rim-finish.two-hand-exit"],
+      "needs": "Check release from rim and landing."
+    },
+    "basketball/collisions/player/1EwMnX": {
+      "observed": "Low upright stance tips backward into a hands-braced fall.",
+      "possibleUses": ["contact.backward-fall"],
+      "needs": "Use as a reaction variant; the opposing role remains separate."
+    },
+    "basketball/collisions/player/xrRDm": {
+      "observed": "Continues from a hands-braced floor pose into a back roll with knees raised.",
+      "possibleUses": ["contact.backward-roll"],
+      "needs": "Check ground contact and blend to recovery."
+    },
+    "basketball/collisions/player/xrRDn": {
+      "observed": "Rocks forward from lying on the back, braces and rises to ready.",
+      "possibleUses": ["contact.get-up"],
+      "needs": "Check end stance and interruption rules."
+    },
+    "basketball/collisions/player/4JMWOB": {
+      "observed": "Arms and legs open farther during a longer back roll from a seated start.",
+      "possibleUses": ["contact.backward-roll"],
+      "needs": "Match a recovery, if this variant is selected."
+    },
+    "basketball/collisions/player/4JMWOC": {
+      "observed": "Rolls from a raised-knee back pose through a planted squat and returns to ready.",
+      "possibleUses": ["contact.get-up"],
+      "needs": "Check transition duration and foot placement."
+    },
+    "basketball/collisions/player/2z6X7Z": {
+      "observed": "Rises from a seated position with a hand bracing the floor.",
+      "possibleUses": ["contact.seated-get-up"],
+      "needs": "Compare with roll-first recovery variants."
+    },
+    "basketball/cutting/player/1JCbop": {
+      "observed": "Alternates a low lateral stance with wide steps and a sideward arm sweep.",
+      "possibleUses": ["locomotion.lateral-cut", "dribble.crossover-footwork"],
+      "needs": "Check hand change and bounce; only the footwork is identified."
+    },
+    "basketball/scenes/player/XQLq2": {
+      "observed": "Wide low steps gather back toward a centered stance, then step out again.",
+      "possibleUses": ["locomotion.change-direction", "dribble.crossover-footwork"],
+      "needs": "Confirm any ball-handling use separately."
+    },
+    "basketball/cutting/player/2c99Yh": {
+      "observed": "Bent knees and elbows held near the hips in a planted stance.",
+      "possibleUses": ["screen.braced-stance", "stance.ready"],
+      "needs": "Pair alignment and exit remain to be checked."
+    },
+    "basketball/cutting/player/1mzhRE": {
+      "observed": "Wide planted stance with hands kept low and together and slight body shifts.",
+      "possibleUses": ["screen.planted-stance"],
+      "needs": "Check approach, contact and exit against the other player."
+    },
+    "basketball/cutting/player/3mZiqI": {
+      "observed": "Planted, lightly crouched stance with forearms in front.",
+      "possibleUses": ["stance.ready", "box-out.braced-stance"],
+      "needs": "Check relative facing and contact with an opponent."
+    },
+    "basketball/shooting/player/34DyxN": {
+      "observed": "Mostly stationary crouch and lift develop into an upright one-hand extension. The end still holds the release-shaped pose.",
+      "possibleUses": ["shot.stationary-lift-and-extension"],
+      "needs": "Check launch height and find an exit with compatible foot placement."
+    },
+    "basketball/shooting/player/smq7o": {
+      "observed": "From a shallow crouch, both hands rise from the waist to the face. The clip ends before a full extension.",
+      "possibleUses": ["shot.stationary-lift", "shot.preparation"],
+      "needs": "Find a matching extension, with the option to redirect or cancel during the lift."
+    },
+    "basketball/shooting/player/3RvYQU": {
+      "observed": "Starts bent with hands already forward, then quickly raises the shooting arm overhead as the body rises.",
+      "possibleUses": ["shot.quick-extension"],
+      "needs": "Check takeoff and landing continuity."
+    },
+    "basketball/shooting/player/1Hm5cQ": {
+      "observed": "Steps and lifts both hands from chest to forehead before the extension.",
+      "possibleUses": ["shot.stepping-lift"],
+      "needs": "Select an exit with the same leg lead."
+    },
+    "basketball/passing/player/4Y6235": {
+      "observed": "Steps through and bends forward with the right hand extended toward a low point.",
+      "possibleUses": ["pass-or-receive.downward-reach"],
+      "needs": "Test ball path and hand contact before treating it as a pass release."
+    },
+    "basketball/passing/player/1PJxE9": {
+      "observed": "Wide stance and both hands descend as the feet step out and the torso leans forward.",
+      "possibleUses": ["receive.low-reach", "pass-or-receive.downward-reach"],
+      "needs": "Check whether a low ball enters or leaves the hands."
+    },
+    "basketball/passing/player/4ZRPFr": {
+      "observed": "Staggered stance and two-hand extension forward and down. The close next phase gathers the hands toward the chest.",
+      "possibleUses": ["receive.low-step-entry"],
+      "needs": "Check arrival height and place the ball ahead of the lead foot."
+    },
+    "basketball/locomotion/player/1kh5Fd": {
+      "observed": "Low plant, torso drop and direction change accompany a low arm sweep.",
+      "possibleUses": ["dribble.crossover-candidate", "locomotion.lateral-cut"],
+      "needs": "Find the ball bounce and receiving palm together in a live preview."
+    },
+    "basketball/locomotion/player/1HtMrj": {
+      "observed": "Lead arm crosses during a low plant and the opposite arm moves low before the turn exit.",
+      "possibleUses": ["dribble.crossover-candidate", "locomotion.lateral-cut"],
+      "needs": "Check transfer hand and direction with a ball track."
+    },
+    "basketball/locomotion/player/2LdazH": {
+      "observed": "Wide low cut with alternating low hands and a forward running exit.",
+      "possibleUses": ["dribble.crossover-candidate", "locomotion.lateral-cut"],
+      "needs": "Check bounce contact and which hand takes possession."
+    },
+    "basketball/passing/player/3b5sP4": {
+      "observed": "Starts with one hand high, gathers both hands in front of the face and sinks into a balanced crouch.",
+      "possibleUses": ["receive.high-to-crouch", "rebound.gather-exit"],
+      "needs": "Pair with a preceding high reach and fit the ball height."
+    },
+    "basketball/passing/player/3u811n": {
+      "observed": "Two hands descend from a high reach into a controlled step forward.",
+      "possibleUses": ["receive.high-to-step"],
+      "needs": "Starts with hands already raised, so look for a matching entry."
+    },
+    "basketball/passing/player/220Ad6": {
+      "observed": "Both hands pull down from overhead as the feet continue a running stride.",
+      "possibleUses": ["receive.high-on-move-exit"],
+      "needs": "Match foot lead and ball speed to the preceding catch."
+    },
+    "basketball/common/player/UjYKB": {
+      "observed": "A short standing lift brings both hands up to the face and then down near the chest.",
+      "possibleUses": ["receive.stationary-absorb-candidate"],
+      "needs": "Check whether the ball can be presented between the hands without reaching through the face."
+    },
+    "basketball/passing/player/14kH6M": {
+      "observed": "Continues from the low two-hand reach into an inward gather while returning to a wide stance.",
+      "possibleUses": ["receive.low-step-gather"],
+      "needs": "Check whether the exit returns to a ready or pivot stance."
+    },
+    "basketball/passing/player/2zLT4B": {
+      "observed": "Raises both arms from ready stance into an upward reach with one hand left high at the end.",
+      "possibleUses": ["receive.high-reach-entry", "rebound.high-reach"],
+      "needs": "Use the matched gather exit after the selected touch."
+    },
+    "basketball/passing/player/7oG22": {
+      "observed": "Running entry rises into a high two-hand target with more turn toward the ball.",
+      "possibleUses": ["receive.high-on-move-entry"],
+      "needs": "Check ball entry angle and tune movement through the hand contact."
+    },
+    "basketball/passing/player/WBzoP": {
+      "observed": "Raises both hands toward a high receive while maintaining a forward stride.",
+      "possibleUses": ["receive.high-on-move-entry"],
+      "needs": "Apply the matching forward run continuation."
+    },
+    "basketball/shooting/player/2dRvcL": {
+      "observed": "A mostly stationary ready routine ends in a shooting crouch. Its end matches the start of 34DyxN.",
+      "possibleUses": ["shot.stationary-setup", "shot.free-throw-routine-candidate"],
+      "needs": "Use the long routine only when the game can wait for the release."
+    },
+    "basketball/shooting/player/1LgZo0": {
+      "observed": "Continues the extended shooting arm, lowers the arms and steps out.",
+      "possibleUses": ["shot.stationary-recovery"],
+      "needs": "Check toe contact through the first step out."
+    },
+    "basketball/shooting/player/3x5pwT": {
+      "observed": "Very short rise with both hands held near the forehead, continuing the preceding lift gesture.",
+      "possibleUses": ["shot.lift-continuation"],
+      "needs": "Requires a later extension or interrupt."
+    },
+    "basketball/shooting/player/3p8oyN": {
+      "observed": "Extends a single arm overhead while the opposite hand drops.",
+      "possibleUses": ["shot.airborne-follow-through"],
+      "needs": "Check the landing exit for this variant."
+    },
+    "basketball/cutting/player/2AmLey": {
+      "observed": "Repeated low right-hand reach and gather through small lateral cuts. The clip includes explicit bounce metadata.",
+      "possibleUses": ["dribble.right-side-control", "dribble.change-direction"],
+      "needs": "Place the ball at the hand and floor at matching samples. Use the low footwork as a lead for crossover testing."
+    },
+    "basketball/cutting/player/4Irzoh": {
+      "observed": "Alternates low hands through a shallower, mostly upright movement with explicit bounce metadata.",
+      "possibleUses": ["dribble.upright-change-direction", "dribble.crossover-candidate"],
+      "needs": "Check whether this is a transfer or alternating arm motion with the ball retained on one side."
+    },
+    "basketball/passing/player/4TgmVt": {
+      "observed": "The hands close near the chest during running steps, then extend sharply forward and down just before separating. A one-bounce flight was previewed at the .450-second sample.",
+      "possibleUses": ["pass.bounce.release", "pass.moving-two-hand-extension"],
+      "needs": "Continue to 2t69JQ. Use ball velocity and floor contact appropriate to the target distance."
+    },
+    "basketball/passing/player/2t69JQ": {
+      "observed": "The extended hands lower and separate into continued running. The start pose joins the end of 4TgmVt.",
+      "possibleUses": ["pass.bounce.follow-through", "pass.running-recovery"],
+      "needs": "Place this continuation at the end of the preceding motion."
+    },
+    "basketball/passing/player/1PGoL2": {
+      "observed": "Steps out of a close two-hand hold into a lower forward extension. The hands separate into the follow-through.",
+      "possibleUses": ["pass.bounce.stepping-release-variant", "pass.moving-two-hand-extension"],
+      "needs": "The matched 1RPxmD continuation lowers the hands. Refit the launch sample and ball arc for this variant."
+    },
+    "basketball/passing/player/1RPxmD": {
+      "observed": "Both arms extend from a staggered stance before coming down and returning to neutral steps.",
+      "possibleUses": ["pass.bounce.follow-through-variant", "pass.stepping-recovery"],
+      "needs": "Use the matching 1PGoL2 boundary."
+    },
+    "basketball/passing/player/4TgmYJ": {
+      "observed": "Moving entry draws the hands together and then extends forward and downward just before the end.",
+      "possibleUses": ["pass.bounce.running-release-variant", "pass.moving-two-hand-extension"],
+      "needs": "The matched follow-through is 2t6AWQ. Refit the trajectory for this release sample."
+    },
+    "basketball/passing/player/2t6AWQ": {
+      "observed": "Hands continue forward and down from the preceding release pose before a running exit.",
+      "possibleUses": ["pass.bounce.follow-through-variant", "pass.running-recovery"],
+      "needs": "Use the matching 4TgmYJ boundary."
+    },
+    "basketball/shooting/player/2t2Q4V": {
+      "observed": "Moving entry lifts the right hand while the other arm lowers. The fitted ball leaves the high grip upward before reaching the rim.",
+      "possibleUses": ["finish.layup.right", "shot.airborne-extension"],
+      "needs": "Fit release geometry, approach and landing spacing at game scale."
+    },
+    "basketball/cutting/player/20sjuA": {
+      "observed": "A grounded cut carries the body forward while the low grip changes sides in front.",
+      "possibleUses": ["dribble.crossover.fitted-transfer"],
+      "needs": "The fitted ball uses the sampled landing and grip times. Confirm palm alignment and clearance at gameplay pace."
+    },
+    "basketball/scenes/player/1g6gsv": {
+      "observed": "Lower crouch and broad transfer in front of the lead ankle.",
+      "possibleUses": ["dribble.crossover.fitted-transfer"],
+      "needs": "The fitted ball uses the sampled landing and grip times. Confirm palm alignment and clearance at gameplay pace."
+    },
+    "basketball/scenes/player/3PJfxC": {
+      "observed": "Staggered moving stance opens a path between the legs, with the ball entering the opposite hand after the bounce.",
+      "possibleUses": ["dribble.between-legs.fitted-transfer"],
+      "needs": "The fitted ball uses the sampled landing and grip times. Confirm palm alignment and clearance at gameplay pace."
+    },
+    "basketball/locomotion/player/4Lh2dk": {
+      "observed": "Sideways plant and gather allow another low transfer into forward movement.",
+      "possibleUses": ["dribble.between-legs.fitted-transfer"],
+      "needs": "The fitted ball uses the sampled landing and grip times. Confirm palm alignment and clearance at gameplay pace."
+    },
+    "basketball/locomotion/player/1KX318": {
+      "observed": "One hand extends behind the hip, with the opposite hand meeting the rising ball behind the player.",
+      "possibleUses": ["dribble.behind-back.fitted-transfer"],
+      "needs": "The fitted ball uses the sampled landing and grip times. Confirm palm alignment and clearance at gameplay pace."
+    }
+  }
+}

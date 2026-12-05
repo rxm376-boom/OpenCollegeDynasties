@@ -1,0 +1,208 @@
+/*
+ * Player cards (player-profile.tsx): a charcoal hero plate lit in the school's color, with two
+ * slanted stripes in it at the right end. The player stands in it cut out, feet on the plate's
+ * bottom edge and his head clear above its top, beside his name, then the big numbers, then one
+ * strip of facts under it.
+ */
+.profile-card {
+  margin-bottom: var(--section-gap);
+  border-radius: var(--radius-lg);
+}
+.profile-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) auto;
+  grid-template-areas: 'face main marks';
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6) var(--space-5) var(--space-4);
+  border-radius: var(--radius-sm);
+  background:
+    linear-gradient(
+      105deg,
+      transparent 0 86%,
+      var(--school-primary, var(--surface-strong)) 86% 89%,
+      transparent 89% 91%,
+      var(--school-primary, var(--surface-strong)) 91% 92%,
+      transparent 92%
+    ),
+    radial-gradient(
+      90% 140% at 12% 100%,
+      color-mix(in srgb, var(--school-primary, var(--brand-ink)) 50%, transparent),
+      transparent 70%
+    ),
+    linear-gradient(180deg, color-mix(in srgb, var(--glare) 8%, var(--brand-ink)), var(--shade));
+  color: var(--glare);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--glare) 10%, transparent),
+    var(--elev-2);
+  isolation: isolate;
+}
+.profile-hero.no-face {
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'main marks';
+}
+/* room above the plate for the player's head */
+.profile-hero:not(.no-face) {
+  margin-top: var(--space-10);
+}
+.profile-hero-face {
+  grid-area: face;
+  align-self: end;
+  /* the player stands on the plate's bottom edge and his head rises clear of its top */
+  margin: calc(-1 * var(--space-14)) 0 calc(-1 * var(--space-5)) calc(-1 * var(--space-4));
+}
+.profile-hero-face :is(svg, .asset-portrait) {
+  display: block;
+  width: 220px;
+  height: 220px;
+  filter: drop-shadow(0 10px 14px color-mix(in srgb, var(--shade) 55%, transparent));
+}
+.profile-hero-main {
+  grid-area: main;
+  min-width: 0;
+}
+.profile-hero p,
+.profile-hero small {
+  color: inherit;
+}
+.profile-hero-eyebrow {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.profile-hero h3 {
+  margin: 0;
+  font: 700 var(--text-display) / 0.95 var(--font-display);
+  text-transform: uppercase;
+  text-shadow: 0 3px 10px color-mix(in srgb, var(--shade) 50%, transparent);
+  overflow-wrap: break-word;
+}
+.profile-hero-meta {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-small);
+}
+.profile-hero-marks {
+  grid-area: marks;
+  display: flex;
+  gap: var(--space-3);
+}
+.profile-mark {
+  display: grid;
+  grid-template-rows: auto auto;
+  justify-items: center;
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 56px;
+}
+/* the label is wider than its grade chip: it sits clear under the chip on its own plate, so the
+   hero's stripe never runs through it */
+.profile-mark > small {
+  padding: var(--space-half) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--shade) 55%, transparent);
+  color: var(--glare);
+  line-height: 1.2;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dynasty-app .rating.rating-large {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  font: 700 var(--text-title) var(--font-display);
+}
+.profile-mark-number {
+  display: grid;
+  place-items: center;
+  min-width: 56px;
+  height: 56px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    180deg,
+    var(--glare),
+    color-mix(in srgb, var(--shade) 12%, var(--glare))
+  );
+  color: var(--shade);
+  box-shadow: var(--elev-1);
+  font: 700 var(--text-title) var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.profile-card {
+  container-type: inline-size;
+}
+.dynasty-app .profile-card > .readout-box {
+  margin: 0;
+  padding: var(--space-2) var(--space-5) var(--space-3);
+}
+/* a card with its own buttons: the facts, then the buttons at the right end of the strip */
+.profile-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  padding: var(--space-2) var(--space-5) var(--space-4);
+}
+.dynasty-app .profile-strip > .readout-box {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
+.profile-actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+/* a narrow card (a phone, a detail panel) stacks its hero */
+@container (max-width: 560px) {
+  .profile-hero {
+    grid-template-columns: 120px minmax(0, 1fr);
+    grid-template-areas: 'face main' 'face marks';
+    row-gap: var(--space-3);
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+  /* on a narrow card the plate is taller than the player: he stands inside it */
+  .profile-hero:not(.no-face) {
+    margin-top: 0;
+  }
+  .profile-hero-face {
+    margin: 0 0 calc(-1 * var(--space-4)) calc(-1 * var(--space-3));
+  }
+  .profile-hero-face :is(svg, .asset-portrait) {
+    width: 140px;
+    height: 140px;
+  }
+  .profile-hero h3 {
+    font-size: var(--text-headline);
+  }
+  .profile-hero.no-face {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'main' 'marks';
+  }
+  .profile-hero-marks {
+    align-self: start;
+  }
+  /* facts read as one aligned column: every value starts at the same edge */
+  .dynasty-app .profile-strip > .readout-box {
+    width: 100%;
+  }
+  .dynasty-app .profile-strip > .readout-box dt {
+  }
+  .profile-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+/* inside a detail panel the card is the panel's own content, not a card within a card */
+.list-detail-panel .profile-card {
+  border-radius: var(--radius-md);
+}

@@ -1,0 +1,6830 @@
+{
+  "method": "Neighboring variants with two aligned timing cues. Inspect both performers and align their roots before treating an entry as a contact pair.",
+  "pairLeads": [
+    {
+      "clips": [
+        "football/body-06/player/sequence_0000_variant_02",
+        "football/body-06/player/sequence_0001_variant_02"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.333333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0004_variant_13",
+        "football/body-06/player/sequence_0005_variant_13"
+      ],
+      "movement": [
+        "Running steps",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0006_variant_01",
+        "football/body-06/player/sequence_0007_variant_01"
+      ],
+      "movement": [
+        "Stepping with raised knees",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.2
+        ],
+        [
+          0.133333,
+          0.2
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0008_variant_12",
+        "football/body-06/player/sequence_0009_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.110417,
+          0.055208
+        ],
+        [
+          0.938542,
+          0.938542
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0010_variant_12",
+        "football/body-06/player/sequence_0011_variant_12"
+      ],
+      "movement": [
+        "Tumble onto back",
+        "Lower to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0012_variant_12",
+        "football/body-06/player/sequence_0013_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.4,
+          0.4
+        ],
+        [
+          1.466667,
+          1.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0014_variant_12",
+        "football/body-06/player/sequence_0015_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0016_variant_06",
+        "football/body-06/player/sequence_0017_variant_06"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0018_variant_14",
+        "football/body-06/player/sequence_0019_variant_14"
+      ],
+      "movement": [
+        "Bend forward and rise",
+        "Forward tumble to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.8,
+          0.733333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0020_variant_04",
+        "football/body-06/player/sequence_0021_variant_04"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Dive and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0030_variant_09",
+        "football/body-06/player/sequence_0031_variant_09"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0034_variant_01",
+        "football/body-06/player/sequence_0035_variant_01"
+      ],
+      "movement": [
+        "Turning steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0036_variant_12",
+        "football/body-06/player/sequence_0037_variant_12"
+      ],
+      "movement": [
+        "Forward fall to ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0038_variant_12",
+        "football/body-06/player/sequence_0039_variant_12"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          2.2,
+          2.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0040_variant_12",
+        "football/body-06/player/sequence_0041_variant_12"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0042_variant_12",
+        "football/body-06/player/sequence_0043_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0044_variant_12",
+        "football/body-06/player/sequence_0045_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0054_variant_09",
+        "football/body-06/player/sequence_0055_variant_09"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0056_variant_10",
+        "football/body-06/player/sequence_0057_variant_10"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0058_variant_10",
+        "football/body-06/player/sequence_0059_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Forward fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.2
+        ],
+        [
+          1.266667,
+          1.333333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0060_variant_13",
+        "football/body-06/player/sequence_0061_variant_13"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0062_variant_01",
+        "football/body-06/player/sequence_0063_variant_01"
+      ],
+      "movement": [
+        "Running with raised arm",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0064_variant_01",
+        "football/body-06/player/sequence_0065_variant_01"
+      ],
+      "movement": [
+        "Turning steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.133333,
+          0.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0066_variant_12",
+        "football/body-06/player/sequence_0067_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0068_variant_12",
+        "football/body-06/player/sequence_0069_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.110417,
+          0.110417
+        ],
+        [
+          0.607292,
+          0.607292
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0070_variant_12",
+        "football/body-06/player/sequence_0071_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0074_variant_10",
+        "football/body-06/player/sequence_0075_variant_10"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0080_variant_12",
+        "football/body-06/player/sequence_0081_variant_12"
+      ],
+      "movement": [
+        "Turning steps with raised arm",
+        "Dive and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0084_variant_12",
+        "football/body-06/player/sequence_0085_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0086_variant_06",
+        "football/body-06/player/sequence_0087_variant_06"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0092_variant_10",
+        "football/body-06/player/sequence_0093_variant_10"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0098_variant_01",
+        "football/body-06/player/sequence_0099_variant_01"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0104_variant_12",
+        "football/body-06/player/sequence_0105_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.6,
+          0.6
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0112_variant_10",
+        "football/body-06/player/sequence_0113_variant_10"
+      ],
+      "movement": [
+        "Fall and roll to knees",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0114_variant_10",
+        "football/body-06/player/sequence_0115_variant_10"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0120_variant_12",
+        "football/body-06/player/sequence_0121_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0122_variant_12",
+        "football/body-06/player/sequence_0123_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0124_variant_12",
+        "football/body-06/player/sequence_0125_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.583333,
+          0.583333
+        ],
+        [
+          1.516667,
+          1.516667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0126_variant_12",
+        "football/body-06/player/sequence_0127_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0132_variant_12",
+        "football/body-06/player/sequence_0133_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0142_variant_10",
+        "football/body-06/player/sequence_0143_variant_10"
+      ],
+      "movement": [
+        "Fall and rise",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0150_variant_01",
+        "football/body-06/player/sequence_0151_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0154_variant_12",
+        "football/body-06/player/sequence_0155_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0156_variant_12",
+        "football/body-06/player/sequence_0157_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0158_variant_12",
+        "football/body-06/player/sequence_0159_variant_12"
+      ],
+      "movement": [
+        "Dive to ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.666667,
+          1.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0160_variant_12",
+        "football/body-06/player/sequence_0161_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0162_variant_04",
+        "football/body-06/player/sequence_0163_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0166_variant_10",
+        "football/body-06/player/sequence_0167_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0168_variant_10",
+        "football/body-06/player/sequence_0169_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Roll onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0174_variant_12",
+        "football/body-06/player/sequence_0175_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.666667,
+          1.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0180_variant_12",
+        "football/body-06/player/sequence_0181_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0182_variant_12",
+        "football/body-06/player/sequence_0183_variant_12"
+      ],
+      "movement": [
+        "Dive to ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.733333,
+          1.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0184_variant_12",
+        "football/body-06/player/sequence_0185_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0185_variant_12",
+        "football/body-06/player/sequence_0186_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.266667
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0186_variant_12",
+        "football/body-06/player/sequence_0187_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0190_variant_04",
+        "football/body-06/player/sequence_0191_variant_04"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0198_variant_10",
+        "football/body-06/player/sequence_0199_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Roll onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0204_variant_12",
+        "football/body-06/player/sequence_0205_variant_12"
+      ],
+      "movement": [
+        "Fall to ground and rise",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0206_variant_12",
+        "football/body-06/player/sequence_0207_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.4,
+          0.4
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0212_variant_14",
+        "football/body-06/player/sequence_0213_variant_14"
+      ],
+      "movement": [
+        "Standing steps and arm movement",
+        "Forward fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0214_variant_02",
+        "football/body-06/player/sequence_0215_variant_02"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Forward reach and turning steps"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0224_variant_01",
+        "football/body-06/player/sequence_0225_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0226_variant_12",
+        "football/body-06/player/sequence_0227_variant_12"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          2.066667,
+          2.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0228_variant_12",
+        "football/body-06/player/sequence_0229_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.165625,
+          0.165625
+        ],
+        [
+          0.386458,
+          0.386458
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0232_variant_06",
+        "football/body-06/player/sequence_0233_variant_06"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll to knees"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0234_variant_14",
+        "football/body-06/player/sequence_0235_variant_14"
+      ],
+      "movement": [
+        "Standing steps and arm movement",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0240_variant_10",
+        "football/body-06/player/sequence_0241_variant_10"
+      ],
+      "movement": [
+        "Dive and roll on ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.466667,
+          1.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0242_variant_10",
+        "football/body-06/player/sequence_0243_variant_10"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0246_variant_12",
+        "football/body-06/player/sequence_0247_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          2.333333,
+          2.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0248_variant_12",
+        "football/body-06/player/sequence_0249_variant_12"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0254_variant_14",
+        "football/body-06/player/sequence_0255_variant_14"
+      ],
+      "movement": [
+        "Standing steps and arm movement",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0258_variant_01",
+        "football/body-06/player/sequence_0259_variant_01"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0260_variant_01",
+        "football/body-06/player/sequence_0261_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0264_variant_12",
+        "football/body-06/player/sequence_0265_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0272_variant_09",
+        "football/body-06/player/sequence_0273_variant_09"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.666667,
+          0.666667
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0274_variant_10",
+        "football/body-06/player/sequence_0275_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0280_variant_01",
+        "football/body-06/player/sequence_0281_variant_01"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0282_variant_01",
+        "football/body-06/player/sequence_0283_variant_01"
+      ],
+      "movement": [
+        "Running with raised arm",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0284_variant_12",
+        "football/body-06/player/sequence_0285_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.466667,
+          1.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0288_variant_14",
+        "football/body-06/player/sequence_0289_variant_14"
+      ],
+      "movement": [
+        "Bend forward and rise",
+        "Fall to ground and rise"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0294_variant_09",
+        "football/body-06/player/sequence_0295_variant_09"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0296_variant_10",
+        "football/body-06/player/sequence_0297_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0302_variant_01",
+        "football/body-06/player/sequence_0303_variant_01"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0304_variant_01",
+        "football/body-06/player/sequence_0305_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0306_variant_12",
+        "football/body-06/player/sequence_0307_variant_12"
+      ],
+      "movement": [
+        "Tumble to ground",
+        "Lower to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          2.933333,
+          2.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0310_variant_14",
+        "football/body-06/player/sequence_0311_variant_14"
+      ],
+      "movement": [
+        "Bend forward and rise",
+        "Fall to ground and rise"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.4,
+          0.4
+        ],
+        [
+          1.066667,
+          1.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0312_variant_02",
+        "football/body-06/player/sequence_0313_variant_02"
+      ],
+      "movement": [
+        "Bent running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0318_variant_09",
+        "football/body-06/player/sequence_0319_variant_09"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bend low and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.6,
+          0.6
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0322_variant_10",
+        "football/body-06/player/sequence_0323_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll to knees"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0324_variant_01",
+        "football/body-06/player/sequence_0325_variant_01"
+      ],
+      "movement": [
+        "Running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.066667
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0326_variant_01",
+        "football/body-06/player/sequence_0327_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0328_variant_01",
+        "football/body-06/player/sequence_0329_variant_01"
+      ],
+      "movement": [
+        "Turning steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.133333,
+          0.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0332_variant_12",
+        "football/body-06/player/sequence_0333_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.733333,
+          1.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0334_variant_12",
+        "football/body-06/player/sequence_0335_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0336_variant_10",
+        "football/body-06/player/sequence_0337_variant_10"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0338_variant_01",
+        "football/body-06/player/sequence_0339_variant_01"
+      ],
+      "movement": [
+        "Turning steps with raised arm",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0342_variant_01",
+        "football/body-06/player/sequence_0343_variant_01"
+      ],
+      "movement": [
+        "Running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0344_variant_01",
+        "football/body-06/player/sequence_0345_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0346_variant_12",
+        "football/body-06/player/sequence_0347_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0348_variant_12",
+        "football/body-06/player/sequence_0349_variant_12"
+      ],
+      "movement": [
+        "Fall to ground and rise",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.533333,
+          1.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0350_variant_12",
+        "football/body-06/player/sequence_0351_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0352_variant_12",
+        "football/body-06/player/sequence_0353_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0354_variant_12",
+        "football/body-06/player/sequence_0355_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0356_variant_06",
+        "football/body-06/player/sequence_0357_variant_06"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Turning bent steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          1.066667,
+          1.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0360_variant_14",
+        "football/body-06/player/sequence_0361_variant_14"
+      ],
+      "movement": [
+        "Bend forward and rise",
+        "Forward tumble to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0366_variant_10",
+        "football/body-06/player/sequence_0367_variant_10"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Lower to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0368_variant_13",
+        "football/body-06/player/sequence_0369_variant_13"
+      ],
+      "movement": [
+        "Running steps",
+        "Dive to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0370_variant_01",
+        "football/body-06/player/sequence_0371_variant_01"
+      ],
+      "movement": [
+        "Running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0372_variant_01",
+        "football/body-06/player/sequence_0373_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0374_variant_01",
+        "football/body-06/player/sequence_0375_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Bent running steps"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0376_variant_12",
+        "football/body-06/player/sequence_0377_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0378_variant_12",
+        "football/body-06/player/sequence_0379_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0380_variant_12",
+        "football/body-06/player/sequence_0381_variant_12"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0382_variant_12",
+        "football/body-06/player/sequence_0383_variant_12"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0384_variant_06",
+        "football/body-06/player/sequence_0385_variant_06"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-06/player/sequence_0386_variant_14",
+        "football/body-06/player/sequence_0387_variant_14"
+      ],
+      "movement": [
+        "Bend forward and rise",
+        "Tumble forward onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0000_variant_04",
+        "football/body-07/player/sequence_0001_variant_04"
+      ],
+      "movement": [
+        "Fall backward to ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0002_variant_00",
+        "football/body-07/player/sequence_0003_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0003_variant_00",
+        "football/body-07/player/sequence_0004_variant_00"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.2
+        ],
+        [
+          0.4,
+          0.466667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0008_variant_01",
+        "football/body-07/player/sequence_0009_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.466667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0012_variant_00",
+        "football/body-07/player/sequence_0013_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0014_variant_05",
+        "football/body-07/player/sequence_0015_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0016_variant_00",
+        "football/body-07/player/sequence_0017_variant_00"
+      ],
+      "movement": [
+        "Moving steps into bent stance",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.133333,
+          0.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0018_variant_05",
+        "football/body-07/player/sequence_0019_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Moving steps into bent stance"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0022_variant_04",
+        "football/body-07/player/sequence_0023_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0024_variant_04",
+        "football/body-07/player/sequence_0025_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0026_variant_05",
+        "football/body-07/player/sequence_0027_variant_05"
+      ],
+      "movement": [
+        "Moving steps into bent stance",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0030_variant_05",
+        "football/body-07/player/sequence_0031_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Moving steps into bent stance"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.466667,
+          1.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0032_variant_05",
+        "football/body-07/player/sequence_0033_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0037_variant_00",
+        "football/body-07/player/sequence_0038_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0039_variant_00",
+        "football/body-07/player/sequence_0040_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0041_variant_05",
+        "football/body-07/player/sequence_0042_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0045_variant_04",
+        "football/body-07/player/sequence_0046_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0047_variant_00",
+        "football/body-07/player/sequence_0048_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0049_variant_05",
+        "football/body-07/player/sequence_0050_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          2,
+          2.066667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0063_variant_01",
+        "football/body-07/player/sequence_0064_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0068_variant_05",
+        "football/body-07/player/sequence_0069_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          2.933333,
+          2.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0074_variant_06",
+        "football/body-07/player/sequence_0075_variant_06"
+      ],
+      "movement": [
+        "Moving steps into bent stance",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.220833,
+          0.220833
+        ],
+        [
+          0.607292,
+          0.607292
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0077_variant_02",
+        "football/body-07/player/sequence_0078_variant_02"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.110417,
+          0.110417
+        ],
+        [
+          0.717708,
+          0.717708
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0083_variant_03",
+        "football/body-07/player/sequence_0084_variant_03"
+      ],
+      "movement": [
+        "Running movement into bent stance",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          1.733333,
+          1.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0087_variant_04",
+        "football/body-07/player/sequence_0088_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Move while lying prone"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0089_variant_05",
+        "football/body-07/player/sequence_0090_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0091_variant_00",
+        "football/body-07/player/sequence_0092_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0093_variant_05",
+        "football/body-07/player/sequence_0094_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0097_variant_04",
+        "football/body-07/player/sequence_0098_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0099_variant_05",
+        "football/body-07/player/sequence_0100_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0101_variant_05",
+        "football/body-07/player/sequence_0102_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0103_variant_00",
+        "football/body-07/player/sequence_0104_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall and roll onto ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0105_variant_00",
+        "football/body-07/player/sequence_0106_variant_00"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.533333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-07/player/sequence_0110_variant_00",
+        "football/body-07/player/sequence_0111_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Low running steps and turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0002_variant_05",
+        "football/body-08/player/sequence_0003_variant_05"
+      ],
+      "movement": [
+        "Drop to ground and rise",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0004_variant_04",
+        "football/body-08/player/sequence_0005_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0008_variant_00",
+        "football/body-08/player/sequence_0009_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0010_variant_00",
+        "football/body-08/player/sequence_0011_variant_00"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.6,
+          0.533333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0012_variant_00",
+        "football/body-08/player/sequence_0013_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0014_variant_05",
+        "football/body-08/player/sequence_0015_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0016_variant_04",
+        "football/body-08/player/sequence_0017_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0018_variant_00",
+        "football/body-08/player/sequence_0019_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0020_variant_05",
+        "football/body-08/player/sequence_0021_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.8,
+          1.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0024_variant_00",
+        "football/body-08/player/sequence_0025_variant_00"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.466667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0026_variant_05",
+        "football/body-08/player/sequence_0027_variant_05"
+      ],
+      "movement": [
+        "Fall and roll onto ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          3.533333,
+          3.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0030_variant_05",
+        "football/body-08/player/sequence_0031_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0032_variant_03",
+        "football/body-08/player/sequence_0033_variant_03"
+      ],
+      "movement": [
+        "Drop to ground and rise",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          4.133333,
+          4.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0034_variant_04",
+        "football/body-08/player/sequence_0035_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Move while lying prone"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0036_variant_05",
+        "football/body-08/player/sequence_0037_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0042_variant_00",
+        "football/body-08/player/sequence_0043_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0052_variant_05",
+        "football/body-08/player/sequence_0053_variant_05"
+      ],
+      "movement": [
+        "Fall backward to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0053_variant_05",
+        "football/body-08/player/sequence_0054_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.133333
+        ],
+        [
+          1.2,
+          1.133333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0054_variant_05",
+        "football/body-08/player/sequence_0055_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0058_variant_02",
+        "football/body-08/player/sequence_0059_variant_02"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0060_variant_04",
+        "football/body-08/player/sequence_0061_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0068_variant_06",
+        "football/body-08/player/sequence_0069_variant_06"
+      ],
+      "movement": [
+        "Moving steps into bent stance",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0073_variant_05",
+        "football/body-08/player/sequence_0074_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0075_variant_05",
+        "football/body-08/player/sequence_0076_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          2.066667,
+          2.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0079_variant_04",
+        "football/body-08/player/sequence_0080_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0086_variant_04",
+        "football/body-08/player/sequence_0087_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0095_variant_00",
+        "football/body-08/player/sequence_0096_variant_00"
+      ],
+      "movement": [
+        "Moving steps with arms raised",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-08/player/sequence_0100_variant_05",
+        "football/body-08/player/sequence_0101_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.666667,
+          1.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0011_variant_00",
+        "football/body-09/player/sequence_0012_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0013_variant_03",
+        "football/body-09/player/sequence_0014_variant_03"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.733333,
+          1.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0015_variant_04",
+        "football/body-09/player/sequence_0016_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0019_variant_05",
+        "football/body-09/player/sequence_0020_variant_05"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0021_variant_01",
+        "football/body-09/player/sequence_0022_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0025_variant_00",
+        "football/body-09/player/sequence_0026_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0027_variant_05",
+        "football/body-09/player/sequence_0028_variant_05"
+      ],
+      "movement": [
+        "Fall forward to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0031_variant_04",
+        "football/body-09/player/sequence_0032_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0036_variant_00",
+        "football/body-09/player/sequence_0037_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0038_variant_05",
+        "football/body-09/player/sequence_0039_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0040_variant_05",
+        "football/body-09/player/sequence_0041_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0042_variant_04",
+        "football/body-09/player/sequence_0043_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0046_variant_05",
+        "football/body-09/player/sequence_0047_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          2.4,
+          2.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0050_variant_01",
+        "football/body-09/player/sequence_0051_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0056_variant_03",
+        "football/body-09/player/sequence_0057_variant_03"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0058_variant_04",
+        "football/body-09/player/sequence_0059_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0060_variant_00",
+        "football/body-09/player/sequence_0061_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0062_variant_00",
+        "football/body-09/player/sequence_0063_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0064_variant_05",
+        "football/body-09/player/sequence_0065_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0070_variant_05",
+        "football/body-09/player/sequence_0071_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.8,
+          1.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0072_variant_06",
+        "football/body-09/player/sequence_0073_variant_06"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.110417,
+          0.110417
+        ],
+        [
+          0.496875,
+          0.496875
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0076_variant_05",
+        "football/body-09/player/sequence_0077_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.133333,
+          1.133333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0087_variant_00",
+        "football/body-09/player/sequence_0088_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0089_variant_05",
+        "football/body-09/player/sequence_0090_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0091_variant_05",
+        "football/body-09/player/sequence_0092_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0092_variant_05",
+        "football/body-09/player/sequence_0093_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0093_variant_05",
+        "football/body-09/player/sequence_0094_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0100_variant_02",
+        "football/body-09/player/sequence_0101_variant_02"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.1,
+          0.1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0104_variant_05",
+        "football/body-09/player/sequence_0105_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-09/player/sequence_0108_variant_05",
+        "football/body-09/player/sequence_0109_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Dive forward to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.066667,
+          1.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0000_variant_00",
+        "football/body-10/player/sequence_0001_variant_00"
+      ],
+      "movement": [
+        "Run into a wide step",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0004_variant_05",
+        "football/body-10/player/sequence_0005_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0006_variant_05",
+        "football/body-10/player/sequence_0007_variant_05"
+      ],
+      "movement": [
+        "Drop to ground and rise",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0008_variant_05",
+        "football/body-10/player/sequence_0009_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0012_variant_05",
+        "football/body-10/player/sequence_0013_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0016_variant_03",
+        "football/body-10/player/sequence_0017_variant_03"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.366667,
+          0.366667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0018_variant_04",
+        "football/body-10/player/sequence_0019_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0020_variant_00",
+        "football/body-10/player/sequence_0021_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0022_variant_05",
+        "football/body-10/player/sequence_0023_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Drop to ground and rise"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0024_variant_05",
+        "football/body-10/player/sequence_0025_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.666667,
+          1.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0028_variant_00",
+        "football/body-10/player/sequence_0029_variant_00"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.4
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0030_variant_05",
+        "football/body-10/player/sequence_0031_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0032_variant_04",
+        "football/body-10/player/sequence_0033_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0037_variant_00",
+        "football/body-10/player/sequence_0038_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.066667
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0038_variant_00",
+        "football/body-10/player/sequence_0039_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0040_variant_05",
+        "football/body-10/player/sequence_0041_variant_05"
+      ],
+      "movement": [
+        "Stumble forward and recover standing",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0042_variant_05",
+        "football/body-10/player/sequence_0043_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.4,
+          1.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0044_variant_06",
+        "football/body-10/player/sequence_0045_variant_06"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0049_variant_00",
+        "football/body-10/player/sequence_0050_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.333333,
+          0.266667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0055_variant_03",
+        "football/body-10/player/sequence_0056_variant_03"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall and rise to kneeling"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0057_variant_01",
+        "football/body-10/player/sequence_0058_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.533333,
+          0.6
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0059_variant_04",
+        "football/body-10/player/sequence_0060_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0063_variant_04",
+        "football/body-10/player/sequence_0064_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.466667,
+          1.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0075_variant_05",
+        "football/body-10/player/sequence_0076_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.333333,
+          1.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0080_variant_02",
+        "football/body-10/player/sequence_0081_variant_02"
+      ],
+      "movement": [
+        "Fall and rise to kneeling",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.165625,
+          0.110417
+        ],
+        [
+          1.65625,
+          1.65625
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0082_variant_00",
+        "football/body-10/player/sequence_0083_variant_00"
+      ],
+      "movement": [
+        "Turn and run",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0084_variant_05",
+        "football/body-10/player/sequence_0085_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "other-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.6,
+          0.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0089_variant_05",
+        "football/body-10/player/sequence_0090_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0093_variant_01",
+        "football/body-10/player/sequence_0094_variant_01"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0098_variant_03",
+        "football/body-10/player/sequence_0099_variant_03"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.066667,
+          1.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0100_variant_04",
+        "football/body-10/player/sequence_0101_variant_04"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0102_variant_05",
+        "football/body-10/player/sequence_0103_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Running steps with a turn"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.066667,
+          1.066667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0104_variant_00",
+        "football/body-10/player/sequence_0105_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0106_variant_00",
+        "football/body-10/player/sequence_0107_variant_00"
+      ],
+      "movement": [
+        "Running steps with a turn",
+        "Fall to ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-10/player/sequence_0108_variant_05",
+        "football/body-10/player/sequence_0109_variant_05"
+      ],
+      "movement": [
+        "Fall to ground",
+        "Lower to ground and rise into movement"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.533333,
+          1.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0000_variant_00",
+        "football/body-17/player/sequence_0001_variant_00"
+      ],
+      "movement": [
+        "Drop to ground and recover standing",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.6,
+          1.6
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0004_variant_05",
+        "football/body-17/player/sequence_0005_variant_05"
+      ],
+      "movement": [
+        "Bent-over running steps",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0008_variant_04",
+        "football/body-17/player/sequence_0009_variant_04"
+      ],
+      "movement": [
+        "Running steps with bends",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0010_variant_04",
+        "football/body-17/player/sequence_0011_variant_04"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Turning running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.466667,
+          0.4
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0018_variant_00",
+        "football/body-17/player/sequence_0019_variant_00"
+      ],
+      "movement": [
+        "Fall and roll to hands and knees",
+        "Fall, roll and rise"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0022_variant_05",
+        "football/body-17/player/sequence_0023_variant_05"
+      ],
+      "movement": [
+        "Crouch into turning steps",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0054_variant_05",
+        "football/body-17/player/sequence_0055_variant_05"
+      ],
+      "movement": [
+        "Kneel into running steps",
+        "Fall and roll onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.333333,
+          0.333333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0056_variant_04",
+        "football/body-17/player/sequence_0057_variant_04"
+      ],
+      "movement": [
+        "Bent-over running steps",
+        "Fall and roll onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          0.866667,
+          0.866667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0058_variant_04",
+        "football/body-17/player/sequence_0059_variant_04"
+      ],
+      "movement": [
+        "Fall and roll onto back",
+        "Turning steps with arms held close"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0060_variant_01",
+        "football/body-17/player/sequence_0061_variant_01"
+      ],
+      "movement": [
+        "Bent-over running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0080_variant_00",
+        "football/body-17/player/sequence_0081_variant_00"
+      ],
+      "movement": [
+        "Fall and rise to standing",
+        "Fall and rise to knees"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.266667,
+          1.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0088_variant_00",
+        "football/body-17/player/sequence_0089_variant_00"
+      ],
+      "movement": [
+        "Fall and roll to hands and knees",
+        "Fall and rise to standing"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.066667,
+          0.066667
+        ],
+        [
+          1.533333,
+          1.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0094_variant_04",
+        "football/body-17/player/sequence_0095_variant_04"
+      ],
+      "movement": [
+        "Fall onto back",
+        "Running with arm reach"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          0.533333,
+          0.6
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0096_variant_01",
+        "football/body-17/player/sequence_0097_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0102_variant_06",
+        "football/body-17/player/sequence_0103_variant_06"
+      ],
+      "movement": [
+        "Fall onto front",
+        "Fall and rise to standing"
+      ],
+      "outcomes": [
+        "ends-low",
+        "rises-after-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.266667,
+          0.266667
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0106_variant_01",
+        "football/body-17/player/sequence_0107_variant_01"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall and roll onto front"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0114_variant_06",
+        "football/body-17/player/sequence_0115_variant_06"
+      ],
+      "movement": [
+        "Fall and roll to hands and knees",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0116_variant_06",
+        "football/body-17/player/sequence_0117_variant_06"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.6
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0118_variant_04",
+        "football/body-17/player/sequence_0119_variant_04"
+      ],
+      "movement": [
+        "Leaning running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.466667,
+          0.466667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0120_variant_04",
+        "football/body-17/player/sequence_0121_variant_04"
+      ],
+      "movement": [
+        "Fall and roll on ground",
+        "Turning running steps"
+      ],
+      "outcomes": [
+        "ends-low",
+        "upright-exit"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.4,
+          0.466667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0130_variant_06",
+        "football/body-17/player/sequence_0131_variant_06"
+      ],
+      "movement": [
+        "Fall and roll to hands and knees",
+        "Lower and roll onto back"
+      ],
+      "outcomes": [
+        "rises-after-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.666667,
+          0.666667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0132_variant_04",
+        "football/body-17/player/sequence_0133_variant_04"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall and roll on ground"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.733333,
+          0.733333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0150_variant_05",
+        "football/body-17/player/sequence_0151_variant_05"
+      ],
+      "movement": [
+        "Crouch into bent-over running steps",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0158_variant_06",
+        "football/body-17/player/sequence_0159_variant_06"
+      ],
+      "movement": [
+        "Fall and roll onto back",
+        "Ground roll onto back"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.333333,
+          0.333333
+        ],
+        [
+          1,
+          1.066667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0160_variant_05",
+        "football/body-17/player/sequence_0161_variant_05"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0172_variant_06",
+        "football/body-17/player/sequence_0173_variant_06"
+      ],
+      "movement": [
+        "Fall and roll onto front",
+        "Fall onto front"
+      ],
+      "outcomes": [
+        "ends-low",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.208333,
+          0.208333
+        ],
+        [
+          0.989583,
+          1.041667
+        ]
+      ],
+      "agreement": "nearby-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0174_variant_05",
+        "football/body-17/player/sequence_0175_variant_05"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall and roll onto front"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.266667,
+          0.266667
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0190_variant_00",
+        "football/body-17/player/sequence_0191_variant_00"
+      ],
+      "movement": [
+        "Fall to hands and knees",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "other-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.133333,
+          0.133333
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0198_variant_04",
+        "football/body-17/player/sequence_0199_variant_04"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.933333,
+          0.933333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    },
+    {
+      "clips": [
+        "football/body-17/player/sequence_0200_variant_04",
+        "football/body-17/player/sequence_0201_variant_04"
+      ],
+      "movement": [
+        "Turning running steps",
+        "Fall onto back"
+      ],
+      "outcomes": [
+        "upright-exit",
+        "ends-low"
+      ],
+      "cueSamplesSeconds": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.533333,
+          0.533333
+        ]
+      ],
+      "agreement": "same-sample-times"
+    }
+  ]
+}

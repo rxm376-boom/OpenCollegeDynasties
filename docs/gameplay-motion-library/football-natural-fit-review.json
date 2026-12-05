@@ -1,0 +1,461 @@
+{
+  "method": "Paired and ball trajectory previews in Chromium. The noted kickoff, field-goal, onside and punt use the kick form plus an independently fitted launch. Coordinates are in the preview rig frame. The selected tackle placements are instances of geometry screened against catalog pair leads.",
+  "trials": [
+    {
+      "id": "tackle-front-wrap-0",
+      "action": "tackle.front-wrap",
+      "clips": [
+        "football/body-07/player/sequence_0026_variant_05",
+        "football/body-07/player/sequence_0027_variant_05"
+      ],
+      "observation": "Chest-high approach, brief front contact and falling reaction. Check hand placement and velocity through the follow-through.",
+      "participants": [
+        {
+          "key": "football/body-07/player/sequence_0026_variant_05",
+          "role": "tackler",
+          "sampleSeconds": 0.2,
+          "yawRadians": 0,
+          "anchor": ["lwrist", "rwrist"]
+        },
+        {
+          "key": "football/body-07/player/sequence_0027_variant_05",
+          "role": "carrier",
+          "sampleSeconds": 0.2,
+          "yawRadians": 2.5435,
+          "anchor": ["up_torso"]
+        }
+      ],
+      "secondActorOffsetM": [-0.0097, 0, 1.5495],
+      "samples": [
+        {
+          "secondsRelativeToContact": -0.1,
+          "anchorGapM": 0.4464,
+          "horizontalPelvisGapM": 1.2887
+        },
+        {
+          "secondsRelativeToContact": -0.05,
+          "anchorGapM": 0.2958,
+          "horizontalPelvisGapM": 1.0896
+        },
+        {
+          "secondsRelativeToContact": 0,
+          "anchorGapM": 0.14,
+          "horizontalPelvisGapM": 0.9167
+        },
+        {
+          "secondsRelativeToContact": 0.05,
+          "anchorGapM": 0.0175,
+          "horizontalPelvisGapM": 0.7991
+        },
+        {
+          "secondsRelativeToContact": 0.1,
+          "anchorGapM": 0.1159,
+          "horizontalPelvisGapM": 0.6764
+        },
+        {
+          "secondsRelativeToContact": 0.1667,
+          "anchorGapM": 0.3027,
+          "horizontalPelvisGapM": 0.5298
+        },
+        {
+          "secondsRelativeToContact": 0.25,
+          "anchorGapM": 0.4545,
+          "horizontalPelvisGapM": 0.3741
+        },
+        {
+          "secondsRelativeToContact": 0.3667,
+          "anchorGapM": 0.8272,
+          "horizontalPelvisGapM": 0.0615
+        },
+        {
+          "secondsRelativeToContact": 0.5167,
+          "anchorGapM": 1.7714,
+          "horizontalPelvisGapM": 0.6048
+        }
+      ]
+    },
+    {
+      "id": "tackle-from-behind-2",
+      "action": "tackle.from-behind",
+      "clips": [
+        "football/body-09/player/sequence_0015_variant_04",
+        "football/body-09/player/sequence_0016_variant_04"
+      ],
+      "observation": "The approach stays near the rear of the carrier with the target and defender both moving through the fall. Test arm placement and ground recovery.",
+      "participants": [
+        {
+          "key": "football/body-09/player/sequence_0015_variant_04",
+          "role": "tackler",
+          "sampleSeconds": 0.2667,
+          "yawRadians": 0,
+          "anchor": ["lwrist", "rwrist"]
+        },
+        {
+          "key": "football/body-09/player/sequence_0016_variant_04",
+          "role": "carrier",
+          "sampleSeconds": 0.2667,
+          "yawRadians": -4.6949,
+          "anchor": ["main"]
+        }
+      ],
+      "secondActorOffsetM": [-0.2915, 0, 1.0239],
+      "samples": [
+        {
+          "secondsRelativeToContact": -0.1,
+          "anchorGapM": 0.334,
+          "horizontalPelvisGapM": 0.7757
+        },
+        {
+          "secondsRelativeToContact": -0.05,
+          "anchorGapM": 0.3682,
+          "horizontalPelvisGapM": 0.8455
+        },
+        {
+          "secondsRelativeToContact": 0,
+          "anchorGapM": 0.3701,
+          "horizontalPelvisGapM": 0.8981
+        },
+        {
+          "secondsRelativeToContact": 0.05,
+          "anchorGapM": 0.3671,
+          "horizontalPelvisGapM": 0.9364
+        },
+        {
+          "secondsRelativeToContact": 0.1,
+          "anchorGapM": 0.3853,
+          "horizontalPelvisGapM": 0.9564
+        },
+        {
+          "secondsRelativeToContact": 0.1667,
+          "anchorGapM": 0.4455,
+          "horizontalPelvisGapM": 0.9719
+        },
+        {
+          "secondsRelativeToContact": 0.25,
+          "anchorGapM": 0.5414,
+          "horizontalPelvisGapM": 1.0168
+        },
+        {
+          "secondsRelativeToContact": 0.3667,
+          "anchorGapM": 0.6447,
+          "horizontalPelvisGapM": 1.1502
+        },
+        {
+          "secondsRelativeToContact": 0.5167,
+          "anchorGapM": 0.884,
+          "horizontalPelvisGapM": 1.4315
+        }
+      ]
+    },
+    {
+      "id": "tackle-side-0",
+      "action": "tackle.side",
+      "clips": [
+        "football/body-17/player/sequence_0019_variant_00",
+        "football/body-17/player/sequence_0018_variant_00"
+      ],
+      "observation": "Lateral shoulder approach into a low fall. Verify that the carrier shoulder stays within the reaching arms as body proportions change.",
+      "participants": [
+        {
+          "key": "football/body-17/player/sequence_0019_variant_00",
+          "role": "tackler",
+          "sampleSeconds": 0.1333,
+          "yawRadians": 0,
+          "anchor": ["lwrist", "rwrist"]
+        },
+        {
+          "key": "football/body-17/player/sequence_0018_variant_00",
+          "role": "carrier",
+          "sampleSeconds": 0.1333,
+          "yawRadians": -3.9647,
+          "anchor": ["rhip"]
+        }
+      ],
+      "secondActorOffsetM": [-0.4628, 0, 0.9711],
+      "samples": [
+        {
+          "secondsRelativeToContact": -0.1,
+          "anchorGapM": 0.3486,
+          "horizontalPelvisGapM": 1.0966
+        },
+        {
+          "secondsRelativeToContact": -0.05,
+          "anchorGapM": 0.0328,
+          "horizontalPelvisGapM": 0.878
+        },
+        {
+          "secondsRelativeToContact": 0,
+          "anchorGapM": 0.1687,
+          "horizontalPelvisGapM": 0.7868
+        },
+        {
+          "secondsRelativeToContact": 0.05,
+          "anchorGapM": 0.2279,
+          "horizontalPelvisGapM": 0.7684
+        },
+        {
+          "secondsRelativeToContact": 0.1,
+          "anchorGapM": 0.3122,
+          "horizontalPelvisGapM": 0.8043
+        },
+        {
+          "secondsRelativeToContact": 0.1667,
+          "anchorGapM": 0.4787,
+          "horizontalPelvisGapM": 0.9576
+        },
+        {
+          "secondsRelativeToContact": 0.25,
+          "anchorGapM": 0.6796,
+          "horizontalPelvisGapM": 1.2094
+        },
+        {
+          "secondsRelativeToContact": 0.3667,
+          "anchorGapM": 1.1218,
+          "horizontalPelvisGapM": 1.6297
+        },
+        {
+          "secondsRelativeToContact": 0.5167,
+          "anchorGapM": 1.5222,
+          "horizontalPelvisGapM": 2.2186
+        }
+      ]
+    },
+    {
+      "id": "tackle-low-dive-2",
+      "action": "tackle.low-dive",
+      "clips": [
+        "football/body-17/player/sequence_0190_variant_00",
+        "football/body-17/player/sequence_0191_variant_00"
+      ],
+      "observation": "Lower strike sample at the knees. The moving contact and fall establish a low-contact candidate. Check leg and helmet clearance.",
+      "participants": [
+        {
+          "key": "football/body-17/player/sequence_0190_variant_00",
+          "role": "tackler",
+          "sampleSeconds": 0.2333,
+          "yawRadians": 0,
+          "anchor": ["lwrist", "rwrist"]
+        },
+        {
+          "key": "football/body-17/player/sequence_0191_variant_00",
+          "role": "carrier",
+          "sampleSeconds": 0.2333,
+          "yawRadians": 9.1259,
+          "anchor": ["lknee", "rknee"]
+        }
+      ],
+      "secondActorOffsetM": [-1.0001, 0, 1.6706],
+      "samples": [
+        {
+          "secondsRelativeToContact": -0.1,
+          "anchorGapM": 0.503,
+          "horizontalPelvisGapM": 1.4541
+        },
+        {
+          "secondsRelativeToContact": -0.05,
+          "anchorGapM": 0.3112,
+          "horizontalPelvisGapM": 1.3444
+        },
+        {
+          "secondsRelativeToContact": 0,
+          "anchorGapM": 0.2074,
+          "horizontalPelvisGapM": 1.2906
+        },
+        {
+          "secondsRelativeToContact": 0.05,
+          "anchorGapM": 0.2683,
+          "horizontalPelvisGapM": 1.262
+        },
+        {
+          "secondsRelativeToContact": 0.1,
+          "anchorGapM": 0.3889,
+          "horizontalPelvisGapM": 1.2347
+        },
+        {
+          "secondsRelativeToContact": 0.1667,
+          "anchorGapM": 0.5565,
+          "horizontalPelvisGapM": 1.1668
+        },
+        {
+          "secondsRelativeToContact": 0.25,
+          "anchorGapM": 0.7761,
+          "horizontalPelvisGapM": 1.1761
+        },
+        {
+          "secondsRelativeToContact": 0.3667,
+          "anchorGapM": 1.1913,
+          "horizontalPelvisGapM": 1.347
+        },
+        {
+          "secondsRelativeToContact": 0.5167,
+          "anchorGapM": 1.8858,
+          "horizontalPelvisGapM": 1.8866
+        }
+      ]
+    },
+    {
+      "id": "kickoff-strike",
+      "action": "kick.kickoff",
+      "clips": ["football/body-01/player/sequence_0255"],
+      "strikeSeconds": 1.6,
+      "strikeFoot": "right",
+      "toePositionM": [0.5082, 1.4021, 5.3416],
+      "ballAtStrikeM": [0.5404, 1.368, 5.4405],
+      "toeDistanceToBallCenterM": 0.1095,
+      "footSpeedMps": 25.9267,
+      "observation": "A manually fitted ball path at the sampled right-foot swing. This records a visual contact placement and separates it from the kickoff, punt or placekick outcome."
+    },
+    {
+      "id": "placekick-strike",
+      "action": "kick.field-goal",
+      "clips": ["football/body-01/player/sequence_0254", "football/body-01/player/sequence_0250"],
+      "strikeSeconds": 0.9,
+      "strikeFoot": "right",
+      "toePositionM": [0.0097, 1.2989, 2.4497],
+      "ballAtStrikeM": [0.0233, 1.328, 2.5528],
+      "toeDistanceToBallCenterM": 0.108,
+      "footSpeedMps": 20.9542,
+      "holderClip": "football/body-01/player/sequence_0250",
+      "holderSeconds": 0.65,
+      "offsetM": [0.3879, 0, 3.0933],
+      "yawRadians": -2.4435,
+      "minimumPelvisSeparationM": 1.003,
+      "gripHeightErrorM": 0.0001,
+      "observation": "A manually fitted ball path at the sampled right-foot swing. This records a visual contact placement and separates it from the kickoff, punt or placekick outcome."
+    },
+    {
+      "id": "onside-low-strike",
+      "action": "kick.onside",
+      "clips": ["football/body-01/player/sequence_0257"],
+      "strikeSeconds": 0.9333,
+      "strikeFoot": "right",
+      "toePositionM": [0.0441, 1.2699, 3.1562],
+      "ballAtStrikeM": [0.0752, 1.343, 3.2554],
+      "toeDistanceToBallCenterM": 0.1271,
+      "footSpeedMps": 25.0017,
+      "observation": "A manually fitted ball path at the sampled right-foot swing. This records a visual contact placement and separates it from the kickoff, punt or placekick outcome."
+    },
+    {
+      "id": "punt-drop-strike",
+      "action": "kick.punt",
+      "clips": ["football/body-01/player/sequence_0256"],
+      "strikeSeconds": 0.6667,
+      "strikeFoot": "right",
+      "toePositionM": [-0.032, 1.3762, 2.7067],
+      "ballAtStrikeM": [-0.0253, 1.3762, 2.8104],
+      "toeDistanceToBallCenterM": 0.104,
+      "footSpeedMps": 27.254,
+      "dropSeconds": 0.3833,
+      "flightToFootSeconds": 0.2833,
+      "gripAtDropM": [0.3055, 2.4441, 1.5742],
+      "dropVelocityMps": [-1.1675, -2.3795, 4.3633],
+      "observation": "A manually fitted ball path at the sampled right-foot swing. This records a visual contact placement and separates it from the kickoff, punt or placekick outcome."
+    },
+    {
+      "id": "spike-release-fit",
+      "action": "pass.spike",
+      "clips": ["football/body-03/player/sequence_0002"],
+      "releaseSeconds": 0.45,
+      "launchM": [1.4313, 2.2047, 0.2152],
+      "launchVelocityMps": [-0.6676, -12.347, -1.6689],
+      "floorContactSeconds": 0.0736,
+      "floorContactM": [1.3822, 1.27, 0.0925],
+      "observation": "Uses the descending portion of an overarm throw as a late-release spike variant. The ball is directed to the ground. The approach still reads like an overarm load and remains an adaptation until a clearly distinct spike clip is available.",
+      "adapted": true
+    },
+    {
+      "id": "drive-to-shed-bridge",
+      "action": "block.drive-to-shed",
+      "adapted": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-17/player/sequence_0109_variant_07",
+        "football/body-06/player/sequence_0215_variant_02",
+        "football/body-06/player/sequence_0214_variant_02"
+      ],
+      "from": [
+        {
+          "key": "football/body-05/player/sequence_0091",
+          "clipSeconds": 0.1,
+          "offsetM": [0, 0, 0],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-17/player/sequence_0109_variant_07",
+          "clipSeconds": 0.05,
+          "offsetM": [0.12431104731551745, 0, 1.3238033106262164],
+          "yawRadians": 3.1475860616415656
+        }
+      ],
+      "to": [
+        {
+          "key": "football/body-06/player/sequence_0215_variant_02",
+          "clipSeconds": 0.06666666666666667,
+          "offsetM": [-0.05980660862174867, 0, 0.7979315673535058],
+          "yawRadians": -5.972085025365105
+        },
+        {
+          "key": "football/body-06/player/sequence_0214_variant_02",
+          "clipSeconds": 0.16666666666666666,
+          "offsetM": [-0.42752720289414425, 0, 2.0157512164900573],
+          "yawRadians": -4.750354548969074
+        }
+      ],
+      "blendStartsSeconds": 0.36,
+      "blendSeconds": 0.18,
+      "startPoseErrorsM": [0.3032, 0.36],
+      "pairedSeparationMismatchM": 0.0077,
+      "samples": [
+        {
+          "seconds": 0.17,
+          "horizontalPelvisGapM": 1.2055524456396256
+        },
+        {
+          "seconds": 0.23,
+          "horizontalPelvisGapM": 1.1901586481798583
+        },
+        {
+          "seconds": 0.29,
+          "horizontalPelvisGapM": 1.1825549755395932
+        },
+        {
+          "seconds": 0.36,
+          "horizontalPelvisGapM": 1.1273792496525255
+        },
+        {
+          "seconds": 0.4,
+          "horizontalPelvisGapM": 0.6609953991713302
+        },
+        {
+          "seconds": 0.45,
+          "horizontalPelvisGapM": 1.4515000853226332
+        },
+        {
+          "seconds": 0.5,
+          "horizontalPelvisGapM": 1.0302828596563631
+        },
+        {
+          "seconds": 0.54,
+          "horizontalPelvisGapM": 1.1614201805518585
+        },
+        {
+          "seconds": 0.6,
+          "horizontalPelvisGapM": 1.3244904687347563
+        },
+        {
+          "seconds": 0.7,
+          "horizontalPelvisGapM": 1.5315852469730438
+        },
+        {
+          "seconds": 0.8,
+          "horizontalPelvisGapM": 1.5873681265239346
+        },
+        {
+          "seconds": 0.9,
+          "horizontalPelvisGapM": 1.6106574689242739
+        }
+      ],
+      "observation": "Both participants share the same smoothstep transition into the destination fit. Their hips separate on the shed. The unblended poses differ by 0.30 and 0.36 m RMS. Use the tested blend and check planted feet and pad contact through the change."
+    }
+  ]
+}

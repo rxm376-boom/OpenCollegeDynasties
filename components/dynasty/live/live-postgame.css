@@ -1,0 +1,200 @@
+:root .dynasty-app .showcase.moment.live-postgame {
+  --stage-primary: var(--school-stage, var(--surface-sunken));
+  --stage-accent: var(--school-accent, var(--glare));
+  color: var(--text);
+  text-shadow: none;
+}
+:root .dynasty-app .showcase.moment.live-postgame.tone-quiet {
+  --stage-primary: color-mix(in srgb, var(--school-stage, var(--surface)) 55%, var(--shade));
+}
+.live-postgame .graphic-eyebrow .named-sport {
+  gap: var(--space-2);
+}
+.postgame-final-label {
+  border-inline-start: 1px solid var(--border-control);
+  padding-inline-start: var(--space-3);
+}
+.live-postgame .moment-body > .moment-mark > .postgame-score {
+  width: 100%;
+  zoom: 1;
+}
+.postgame-score {
+  --hero-disc: clamp(var(--space-14), 18vw, 112px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--elev-2);
+}
+.postgame-score-side {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-template-rows: auto auto 1fr;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-6) var(--space-4);
+  border-block-start: var(--space-1) solid var(--school-accent);
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--school-primary) 29%, var(--surface)),
+    var(--surface) 68%
+  );
+}
+.postgame-score-side + .postgame-score-side {
+  border-inline-start: 1px solid var(--border);
+}
+:root:root .dynasty-app .live-postgame .postgame-score-side img.school-logo[src] {
+  box-shadow:
+    0 0 0 var(--space-half) var(--school-accent),
+    var(--elev-1);
+}
+:root .dynasty-app .live-postgame .postgame-score-side .graphic-hero-stat strong {
+  color: var(--text-muted);
+  font-size: clamp(var(--text-display-xl), 8vw, 112px);
+}
+:root .dynasty-app .live-postgame .postgame-score-side[data-winner] .graphic-hero-stat strong {
+  color: var(--text);
+}
+.postgame-score-side > b {
+  align-self: center;
+  color: var(--text);
+  font: 750 var(--text-title) / 1.08 var(--font-display);
+  overflow-wrap: break-word;
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.postgame-leader {
+  display: grid;
+  justify-items: inherit;
+  gap: var(--space-2);
+  color: var(--text);
+  font: 700 var(--text-body) / 1.15 var(--font-display);
+  text-transform: uppercase;
+}
+.postgame-leader > span {
+  color: var(--text-muted);
+  letter-spacing: 0.12em;
+}
+.postgame-leader-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--text-title);
+}
+.postgame-leader .graphic-line {
+  font-size: var(--text-small);
+}
+.postgame-leader .graphic-line > span {
+  padding-inline: var(--space-2);
+}
+.overlay-panel.is-sheet.live-postgame-sheet {
+  width: min(1100px, 100%);
+  height: min(88dvh, 820px);
+  max-height: 100%;
+  border: 1px solid var(--border);
+  border-block-start: var(--space-half) solid var(--trophy);
+  border-radius: var(--radius-md);
+}
+.live-postgame-sheet .overlay-head h2 {
+  flex-direction: column;
+  align-items: flex-start;
+  font: italic 800 var(--text-display) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.live-postgame-sheet .overlay-head .named-sport {
+  color: var(--trophy);
+  font: 750 var(--text-small) / 1.2 var(--font-display);
+  letter-spacing: 0.08em;
+}
+.live-postgame-sheet .overlay-actions {
+  justify-content: flex-end;
+}
+.dynasty-app .live-postgame-sheet .overlay-actions > .primary {
+  flex: 0 1 auto;
+  margin-inline-start: auto;
+}
+.dynasty-app .live-postgame-sheet .game-stat-table {
+  max-height: none;
+}
+@media (min-width: 1101px) {
+  .live-postgame .postgame-leader-name {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 760px) {
+  .overlay-panel.is-sheet.live-postgame-sheet {
+    height: 100%;
+  }
+  .dynasty-app .live-postgame-sheet .overlay-actions > .primary {
+    flex: 1;
+    margin-inline-start: 0;
+  }
+  .live-postgame-sheet .game-score-line {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .live-postgame-sheet .game-periods {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .live-postgame-sheet .game-score-side {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-2);
+    justify-items: start;
+    padding: var(--space-2);
+    text-align: start;
+    overflow-wrap: break-word;
+  }
+  .live-postgame-sheet .game-score-side:nth-child(2) {
+    justify-items: start;
+    text-align: start;
+  }
+  .live-postgame-sheet .game-score-side .school-logo {
+    width: var(--space-8);
+    height: var(--space-8);
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  :root .dynasty-app .showcase.moment.live-postgame .moment-body {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-rows: auto auto;
+    align-content: center;
+    gap: var(--space-2) var(--space-4);
+  }
+  .live-postgame .moment-body > .graphic-title,
+  .live-postgame .moment-body > .postgame-leader {
+    grid-column: 1;
+    width: 100%;
+    text-align: start;
+  }
+  .live-postgame .moment-body:not(:has(> .postgame-leader)) > .graphic-title {
+    grid-row: 1 / span 2;
+  }
+  .live-postgame .graphic-title {
+    justify-items: start;
+  }
+  .live-postgame .moment-body > .moment-mark {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+    margin: 0;
+  }
+  .postgame-score {
+    --hero-disc: var(--space-14);
+  }
+  .live-postgame .graphic-eyebrow,
+  .live-postgame .postgame-leader-name,
+  .live-postgame .postgame-leader .graphic-line {
+    justify-content: flex-start;
+  }
+  .postgame-score-side {
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-2);
+  }
+}

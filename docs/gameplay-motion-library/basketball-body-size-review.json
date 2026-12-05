@@ -1,0 +1,7736 @@
+{
+  "sport": "basketball",
+  "floorReferenceM": -0.0166,
+  "method": "Compact, standard and large bodies replay the fitted contacts at authored speed on the existing GLBs. The mixed-size placements preserve the reference contact offset and adjust the root to limit added floor penetration. Contact clearance measures landmarks around the cue. Ball cues follow the measured grip difference while preserving the target and flight time where available.",
+  "sizes": [
+    {
+      "label": "standard",
+      "model": "models/player-high.glb",
+      "size": 1,
+      "soleToHeadLandmarkM": 1.732,
+      "sampledChestWidthM": 0.4178
+    },
+    {
+      "label": "compact",
+      "model": "models/player-high.glb",
+      "size": 0.92,
+      "morph": "appearance_player_leanB_0",
+      "soleToHeadLandmarkM": 1.5934,
+      "sampledChestWidthM": 0.3844
+    },
+    {
+      "label": "large",
+      "model": "models/player-high.glb",
+      "size": 1.13,
+      "morph": "appearance_player_thickB_0",
+      "soleToHeadLandmarkM": 1.9571,
+      "sampledChestWidthM": 0.4721
+    }
+  ],
+  "contact": [
+    {
+      "action": "post.back-down",
+      "fit": "basketball-post.back-down",
+      "actors": [
+        {
+          "key": "basketball/cutting/player/3mZiqI",
+          "time": 0.0657,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/cutting/player/2c99Yh",
+          "time": 0.7333,
+          "yaw": -0.1608,
+          "offset": [
+            -0.5857,
+            0.0131,
+            -0.0518
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "chest"
+          ],
+          1,
+          [
+            "chest"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.3032,
+                0.3542
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0147,
+          "adjustedLowestSoleRelativeToFloorM": 0.0147,
+          "nearestHeadLandmarksM": 0.4793,
+          "nearestPelvisLandmarksM": 0.587,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0015,
+              0
+            ],
+            [
+              -0.0442,
+              -0.0002,
+              -0.0067
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.2987,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0002,
+              "measuredVerticalOffsetM": 0.2936,
+              "contactHeightBandM": [
+                -0.5665,
+                0.1046
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0147,
+          "adjustedLowestSoleRelativeToFloorM": 0.0147,
+          "nearestHeadLandmarksM": 0.5146,
+          "nearestPelvisLandmarksM": 0.6315,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0025,
+              0
+            ],
+            [
+              0.0409,
+              0.0001,
+              0.0044
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.3011,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0003,
+              "measuredVerticalOffsetM": 0.2956,
+              "contactHeightBandM": [
+                -0.0569,
+                0.6227
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0147,
+          "adjustedLowestSoleRelativeToFloorM": 0.0147,
+          "nearestHeadLandmarksM": 0.6326,
+          "nearestPelvisLandmarksM": 0.5459,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0025,
+              0
+            ],
+            [
+              -0.0085,
+              -0.0002,
+              -0.006
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.0129,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0003,
+              "measuredVerticalOffsetM": 0.0053,
+              "contactHeightBandM": [
+                -0.3471,
+                0.4035
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0147,
+          "adjustedLowestSoleRelativeToFloorM": 0.0147,
+          "nearestHeadLandmarksM": 0.475,
+          "nearestPelvisLandmarksM": 0.596,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "post.front-deny",
+      "fit": "basketball-post.front-deny",
+      "actors": [
+        {
+          "key": "basketball/steals/player/18dt4U",
+          "time": 0.2667,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/cutting/player/3mZiqI",
+          "time": 1.1667,
+          "yaw": 3.2683,
+          "offset": [
+            0.8913,
+            0.0065,
+            1.2674
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "rightHand"
+          ],
+          1,
+          [
+            "leftShoulder"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.1382,
+                0.1823
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.3296,
+          "nearestPelvisLandmarksM": 0.7419,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0011,
+              0
+            ],
+            [
+              -0.0397,
+              -0.0026,
+              -0.1457
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.3326,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0245,
+              "measuredVerticalOffsetM": 0.2926,
+              "contactHeightBandM": [
+                -0.4308,
+                -0.0694
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.5149,
+          "nearestPelvisLandmarksM": 0.685,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0017,
+              0
+            ],
+            [
+              0.0843,
+              0.0016,
+              0.2091
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.3692,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.04,
+              "measuredVerticalOffsetM": 0.2891,
+              "contactHeightBandM": [
+                0.1509,
+                0.4462
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.9383,
+                        1.3134,
+                        1.3371
+                      ],
+                      "elbowM": [
+                        0.7401,
+                        1.4246,
+                        1.1179
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.8372,
+                        1.2882,
+                        1.6706
+                      ],
+                      "elbowM": [
+                        0.706,
+                        1.383,
+                        1.3994
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7922,
+                        1.2534,
+                        1.8101
+                      ],
+                      "elbowM": [
+                        0.6907,
+                        1.3634,
+                        1.5326
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7791,
+                        1.2426,
+                        1.9167
+                      ],
+                      "elbowM": [
+                        0.6876,
+                        1.3669,
+                        1.6415
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.4165,
+          "nearestPelvisLandmarksM": 0.8399,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0017,
+              0
+            ],
+            [
+              0.1159,
+              -0.0026,
+              0.1648
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.2017,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0402,
+              "measuredVerticalOffsetM": 0.0091,
+              "contactHeightBandM": [
+                -0.1473,
+                0.2142
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.3717,
+          "nearestPelvisLandmarksM": 0.8384,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "pass.hand-off",
+      "fit": "waist-handoff-fit-0",
+      "actors": [
+        {
+          "key": "basketball/passing/player/2p3wS3",
+          "time": 0.1,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/passing/player/3u811n",
+          "time": 0.15,
+          "yaw": 1.5961,
+          "offset": [
+            0.9017,
+            0,
+            0.6863
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "LHandBallSnap",
+            "RHandBallSnap"
+          ],
+          1,
+          [
+            "LHandBallSnap",
+            "RHandBallSnap"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ],
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.0349,
+                -0.0349
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0177,
+          "adjustedLowestSoleRelativeToFloorM": 0.0177,
+          "nearestHeadLandmarksM": 0.8963,
+          "nearestPelvisLandmarksM": 1.1284,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0014,
+              0
+            ],
+            [
+              -0.0336,
+              -0.0034,
+              0.0615
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ],
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ]
+              ],
+              "rawCueDriftM": 0.3045,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0449,
+              "measuredVerticalOffsetM": 0.2915,
+              "contactHeightBandM": [
+                -0.3264,
+                -0.3264
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5058,
+                        1.5231,
+                        -0.0844
+                      ],
+                      "elbowM": [
+                        0.3105,
+                        1.3599,
+                        -0.1191
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.5296,
+                        1.5802,
+                        0.2301
+                      ],
+                      "elbowM": [
+                        0.3016,
+                        1.4619,
+                        0.2227
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.4365,
+                        1.6187,
+                        0.2375
+                      ],
+                      "elbowM": [
+                        0.4359,
+                        1.4863,
+                        0.5244
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.6648,
+                        1.7097,
+                        0.1601
+                      ],
+                      "elbowM": [
+                        0.9289,
+                        1.6173,
+                        0.3084
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5789,
+                        1.2,
+                        0.2545
+                      ],
+                      "elbowM": [
+                        0.4787,
+                        1.3315,
+                        0.5232
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7893,
+                        1.2647,
+                        0.2362
+                      ],
+                      "elbowM": [
+                        1.0126,
+                        1.4029,
+                        0.414
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.7452,
+                        1.1236,
+                        0.2694
+                      ],
+                      "elbowM": [
+                        0.5614,
+                        1.2412,
+                        0.4973
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.9528,
+                        1.1543,
+                        0.3152
+                      ],
+                      "elbowM": [
+                        1.0925,
+                        1.3021,
+                        0.5572
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.9038,
+                        1.0723,
+                        0.3042
+                      ],
+                      "elbowM": [
+                        0.6842,
+                        1.2267,
+                        0.4699
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        1.0921,
+                        1.1001,
+                        0.4096
+                      ],
+                      "elbowM": [
+                        1.1332,
+                        1.2882,
+                        0.6598
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0177,
+          "adjustedLowestSoleRelativeToFloorM": 0.0177,
+          "nearestHeadLandmarksM": 0.9089,
+          "nearestPelvisLandmarksM": 1.145,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0023,
+              0
+            ],
+            [
+              0.0787,
+              0.0021,
+              -0.0272
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ],
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ]
+              ],
+              "rawCueDriftM": 0.3061,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.016,
+              "measuredVerticalOffsetM": 0.2902,
+              "contactHeightBandM": [
+                0.2553,
+                0.2553
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.6213,
+                        1.4968,
+                        -0.1037
+                      ],
+                      "elbowM": [
+                        0.3114,
+                        1.472,
+                        -0.1574
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.6805,
+                        1.5784,
+                        0.2855
+                      ],
+                      "elbowM": [
+                        0.375,
+                        1.6559,
+                        0.2991
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.6291,
+                        1.6194,
+                        0.2436
+                      ],
+                      "elbowM": [
+                        0.6464,
+                        1.4051,
+                        0.3849
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.8192,
+                        1.6898,
+                        0.1858
+                      ],
+                      "elbowM": [
+                        0.9613,
+                        1.5401,
+                        0.3404
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.745,
+                        1.5063,
+                        0.2575
+                      ],
+                      "elbowM": [
+                        0.697,
+                        1.2668,
+                        0.3367
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.9162,
+                        1.559,
+                        0.2426
+                      ],
+                      "elbowM": [
+                        1.0024,
+                        1.3199,
+                        0.2882
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5998,
+                        1.4,
+                        0.037
+                      ],
+                      "elbowM": [
+                        0.3296,
+                        1.5027,
+                        -0.0877
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7783,
+                        1.648,
+                        0.2102
+                      ],
+                      "elbowM": [
+                        0.4708,
+                        1.7131,
+                        0.2352
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.8803,
+                        1.2822,
+                        0.2696
+                      ],
+                      "elbowM": [
+                        0.7839,
+                        1.0718,
+                        0.3809
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        1.0494,
+                        1.3072,
+                        0.3069
+                      ],
+                      "elbowM": [
+                        1.141,
+                        1.092,
+                        0.4143
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5654,
+                        1.3836,
+                        0.0946
+                      ],
+                      "elbowM": [
+                        0.3269,
+                        1.5116,
+                        -0.0674
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7527,
+                        1.6905,
+                        0.1712
+                      ],
+                      "elbowM": [
+                        0.4584,
+                        1.7619,
+                        0.2594
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        1.0095,
+                        1.23,
+                        0.2979
+                      ],
+                      "elbowM": [
+                        0.8694,
+                        1.0388,
+                        0.3968
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        1.1628,
+                        1.2526,
+                        0.3837
+                      ],
+                      "elbowM": [
+                        1.226,
+                        1.0642,
+                        0.5468
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0177,
+          "adjustedLowestSoleRelativeToFloorM": 0.0177,
+          "nearestHeadLandmarksM": 1.0406,
+          "nearestPelvisLandmarksM": 1.1731,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0023,
+              0
+            ],
+            [
+              0.1172,
+              -0.0034,
+              0.0892
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ],
+                [
+                  "LHandBallSnap",
+                  "RHandBallSnap"
+                ]
+              ],
+              "rawCueDriftM": 0.1474,
+              "adjustedCueDriftM": 0.0035,
+              "contactWindowDriftM": 0.0527,
+              "measuredVerticalOffsetM": 0.0035,
+              "contactHeightBandM": [
+                -0.0384,
+                -0.0384
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.6213,
+                        1.591,
+                        -0.1037
+                      ],
+                      "elbowM": [
+                        0.3258,
+                        1.4931,
+                        -0.1553
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.6805,
+                        1.6726,
+                        0.2855
+                      ],
+                      "elbowM": [
+                        0.3683,
+                        1.6712,
+                        0.3307
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5874,
+                        1.6936,
+                        0.2652
+                      ],
+                      "elbowM": [
+                        0.5936,
+                        1.5103,
+                        0.5226
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.8156,
+                        1.7845,
+                        0.1878
+                      ],
+                      "elbowM": [
+                        1.0528,
+                        1.6389,
+                        0.339
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.896,
+                        1.4098,
+                        0.2971
+                      ],
+                      "elbowM": [
+                        0.7298,
+                        1.2485,
+                        0.5113
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        1.1036,
+                        1.4405,
+                        0.343
+                      ],
+                      "elbowM": [
+                        1.2478,
+                        1.3028,
+                        0.5882
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        0.5882,
+                        1.5029,
+                        0.1064
+                      ],
+                      "elbowM": [
+                        0.3278,
+                        1.5105,
+                        -0.0715
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7527,
+                        1.8227,
+                        0.1712
+                      ],
+                      "elbowM": [
+                        0.4575,
+                        1.7658,
+                        0.2666
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "left",
+                      "wristM": [
+                        1.0546,
+                        1.3564,
+                        0.3319
+                      ],
+                      "elbowM": [
+                        0.8242,
+                        1.2221,
+                        0.5003
+                      ]
+                    },
+                    {
+                      "side": "right",
+                      "wristM": [
+                        1.243,
+                        1.3842,
+                        0.4373
+                      ],
+                      "elbowM": [
+                        1.3017,
+                        1.3026,
+                        0.7365
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0177,
+          "adjustedLowestSoleRelativeToFloorM": 0.0177,
+          "nearestHeadLandmarksM": 1.0129,
+          "nearestPelvisLandmarksM": 1.2751,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "screen.contact",
+      "fit": "screen-contact-fit-2",
+      "actors": [
+        {
+          "key": "basketball/cutting/player/1mzhRE",
+          "time": 0.9,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/cutting/player/1JCbop",
+          "time": 0.4,
+          "yaw": -0.238,
+          "offset": [
+            -0.1543,
+            0,
+            -0.6319
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "LArm"
+          ],
+          1,
+          [
+            "RArm"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm"
+                ],
+                [
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.1899,
+                0.3408
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.013,
+          "adjustedLowestSoleRelativeToFloorM": -0.013,
+          "nearestHeadLandmarksM": 0.5628,
+          "nearestPelvisLandmarksM": 0.6062,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0005,
+              0
+            ],
+            [
+              -0.0429,
+              0.0017,
+              -0.0185
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm"
+                ],
+                [
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.29,
+              "adjustedCueDriftM": 0.0525,
+              "contactWindowDriftM": 0.1065,
+              "measuredVerticalOffsetM": 0.2884,
+              "contactHeightBandM": [
+                -0.4529,
+                0.079
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.013,
+          "adjustedLowestSoleRelativeToFloorM": -0.013,
+          "nearestHeadLandmarksM": 0.5655,
+          "nearestPelvisLandmarksM": 0.6312,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0008,
+              0
+            ],
+            [
+              0.0353,
+              -0.001,
+              -0.0046
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm"
+                ],
+                [
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.2949,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0011,
+              "measuredVerticalOffsetM": 0.2946,
+              "contactHeightBandM": [
+                0.0635,
+                0.6191
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.013,
+          "adjustedLowestSoleRelativeToFloorM": -0.013,
+          "nearestHeadLandmarksM": 0.7134,
+          "nearestPelvisLandmarksM": 0.6054,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0008,
+              0
+            ],
+            [
+              -0.0198,
+              0.0017,
+              -0.06
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm"
+                ],
+                [
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.0655,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0019,
+              "measuredVerticalOffsetM": 0.0162,
+              "contactHeightBandM": [
+                -0.2149,
+                0.3836
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.013,
+          "adjustedLowestSoleRelativeToFloorM": -0.013,
+          "nearestHeadLandmarksM": 0.6145,
+          "nearestPelvisLandmarksM": 0.6637,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "rebound.box-out",
+      "fit": "box-out-fit-0",
+      "actors": [
+        {
+          "key": "basketball/cutting/player/2c99Yh",
+          "time": 0.9,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/cutting/player/1JCbop",
+          "time": 0.55,
+          "yaw": -0.5098,
+          "offset": [
+            -0.5487,
+            0,
+            0.045
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "Hips"
+          ],
+          1,
+          [
+            "Hips"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "Hips"
+                ],
+                [
+                  "Hips"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.1513,
+                0.1087
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0204,
+          "adjustedLowestSoleRelativeToFloorM": -0.0204,
+          "nearestHeadLandmarksM": 0.5363,
+          "nearestPelvisLandmarksM": 0.5484,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0001,
+              0
+            ],
+            [
+              -0.0003,
+              0.0027,
+              -0.0026
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "Hips"
+                ],
+                [
+                  "Hips"
+                ]
+              ],
+              "rawCueDriftM": 0.2219,
+              "adjustedCueDriftM": 0.0944,
+              "contactWindowDriftM": 0.095,
+              "measuredVerticalOffsetM": 0.2244,
+              "contactHeightBandM": [
+                -0.3758,
+                -0.1158
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0204,
+          "adjustedLowestSoleRelativeToFloorM": -0.0204,
+          "nearestHeadLandmarksM": 0.5066,
+          "nearestPelvisLandmarksM": 0.5482,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0002,
+              0
+            ],
+            [
+              0.0001,
+              -0.0016,
+              0.0012
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "Hips"
+                ],
+                [
+                  "Hips"
+                ]
+              ],
+              "rawCueDriftM": 0.2209,
+              "adjustedCueDriftM": 0.0923,
+              "contactWindowDriftM": 0.0927,
+              "measuredVerticalOffsetM": 0.2223,
+              "contactHeightBandM": [
+                0.0709,
+                0.3309
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0204,
+          "adjustedLowestSoleRelativeToFloorM": -0.0204,
+          "nearestHeadLandmarksM": 0.7144,
+          "nearestPelvisLandmarksM": 0.5485,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0002,
+              0
+            ],
+            [
+              -0.0005,
+              0.0027,
+              -0.0037
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "Hips"
+                ],
+                [
+                  "Hips"
+                ]
+              ],
+              "rawCueDriftM": 0.0047,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0032,
+              "measuredVerticalOffsetM": 0.0056,
+              "contactHeightBandM": [
+                -0.157,
+                0.103
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0204,
+          "adjustedLowestSoleRelativeToFloorM": -0.0204,
+          "nearestHeadLandmarksM": 0.5355,
+          "nearestPelvisLandmarksM": 0.5482,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "contact.charge-taken",
+      "fit": "charge-fit-upright-exit-1",
+      "actors": [
+        {
+          "key": "basketball/collisions/player/3GLllY",
+          "time": 0.05,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/locomotion/player/129tYI",
+          "time": 0,
+          "yaw": 2.9897,
+          "offset": [
+            0.5664,
+            0,
+            -0.0463
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "LArm",
+            "RArm"
+          ],
+          1,
+          [
+            "LArm",
+            "RArm"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.3717,
+                0.5268
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.3503,
+          "nearestPelvisLandmarksM": 0.5683,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0011,
+              0
+            ],
+            [
+              0.0346,
+              0.0014,
+              0.0108
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.3064,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0405,
+              "measuredVerticalOffsetM": 0.3067,
+              "contactHeightBandM": [
+                -0.6385,
+                0.2682
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.4324,
+          "nearestPelvisLandmarksM": 0.5902,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0018,
+              0
+            ],
+            [
+              -0.0348,
+              -0.0009,
+              -0.0134
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.3135,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0393,
+              "measuredVerticalOffsetM": 0.3139,
+              "contactHeightBandM": [
+                -0.1225,
+                0.811
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.527,
+          "nearestPelvisLandmarksM": 0.5349,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0018,
+              0
+            ],
+            [
+              -0.0005,
+              0.0014,
+              -0.0066
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.0195,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0182,
+              "measuredVerticalOffsetM": 0.0187,
+              "contactHeightBandM": [
+                -0.4177,
+                0.5936
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.3248,
+          "nearestPelvisLandmarksM": 0.5684,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "contact.charge-committed",
+      "fit": "charge-upright-driver",
+      "actors": [
+        {
+          "key": "basketball/collisions/player/3GLllY",
+          "time": 0.05,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/locomotion/player/129tYI",
+          "time": 0,
+          "yaw": 2.9897,
+          "offset": [
+            0.5664,
+            0,
+            -0.0463
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "LArm",
+            "RArm"
+          ],
+          1,
+          [
+            "LArm",
+            "RArm"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.3717,
+                0.5268
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.3503,
+          "nearestPelvisLandmarksM": 0.5683,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0011,
+              0
+            ],
+            [
+              0.0346,
+              0.0014,
+              0.0108
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.3064,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0405,
+              "measuredVerticalOffsetM": 0.3067,
+              "contactHeightBandM": [
+                -0.6385,
+                0.2682
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.4324,
+          "nearestPelvisLandmarksM": 0.5902,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0018,
+              0
+            ],
+            [
+              -0.0348,
+              -0.0009,
+              -0.0134
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.3135,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0393,
+              "measuredVerticalOffsetM": 0.3139,
+              "contactHeightBandM": [
+                -0.1225,
+                0.811
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.527,
+          "nearestPelvisLandmarksM": 0.5349,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0018,
+              0
+            ],
+            [
+              -0.0005,
+              0.0014,
+              -0.0066
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "LArm",
+                  "RArm"
+                ],
+                [
+                  "LArm",
+                  "RArm"
+                ]
+              ],
+              "rawCueDriftM": 0.0195,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0182,
+              "measuredVerticalOffsetM": 0.0187,
+              "contactHeightBandM": [
+                -0.4177,
+                0.5936
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0135,
+          "adjustedLowestSoleRelativeToFloorM": -0.0135,
+          "nearestHeadLandmarksM": 0.3248,
+          "nearestPelvisLandmarksM": 0.5684,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "contact.shooting-foul",
+      "fit": "basketball-contact.shooting-foul",
+      "actors": [
+        {
+          "key": "basketball/steals/player/18dt4U",
+          "time": 0.2667,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/scenes/player/25YJoj",
+          "time": 4.8167,
+          "yaw": 1.7164,
+          "offset": [
+            0.8534,
+            0.2725,
+            -0.0946
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "rightHand"
+          ],
+          1,
+          [
+            "leftShoulder"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.0566,
+                0.2278
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.4361,
+          "nearestPelvisLandmarksM": 1.1981,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0011,
+              0
+            ],
+            [
+              -0.0446,
+              0.0006,
+              -0.3227
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.4114,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0292,
+              "measuredVerticalOffsetM": 0.2507,
+              "contactHeightBandM": [
+                -0.3073,
+                0.0135
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.5056,
+          "nearestPelvisLandmarksM": 1.1893,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0017,
+              0
+            ],
+            [
+              0.0873,
+              -0.0004,
+              0.318
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.4229,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0425,
+              "measuredVerticalOffsetM": 0.2633,
+              "contactHeightBandM": [
+                0.2067,
+                0.4688
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.9383,
+                        1.3434,
+                        1.3371
+                      ],
+                      "elbowM": [
+                        0.7355,
+                        1.4472,
+                        1.1185
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.8372,
+                        1.3141,
+                        1.6706
+                      ],
+                      "elbowM": [
+                        0.7029,
+                        1.4101,
+                        1.4013
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7938,
+                        1.2754,
+                        1.8149
+                      ],
+                      "elbowM": [
+                        0.6901,
+                        1.3751,
+                        1.5344
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.7807,
+                        1.2617,
+                        1.9219
+                      ],
+                      "elbowM": [
+                        0.687,
+                        1.3771,
+                        1.6436
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.5552,
+          "nearestPelvisLandmarksM": 1.2669,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0017,
+              0
+            ],
+            [
+              0.1109,
+              0.0006,
+              -0.0123
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "leftShoulder"
+                ]
+              ],
+              "rawCueDriftM": 0.117,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0366,
+              "measuredVerticalOffsetM": 0.0329,
+              "contactHeightBandM": [
+                -0.0238,
+                0.2971
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0133,
+          "adjustedLowestSoleRelativeToFloorM": 0.0133,
+          "nearestHeadLandmarksM": 0.4906,
+          "nearestPelvisLandmarksM": 1.3538,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "recovery.help-up",
+      "fit": "basketball-recovery.help-up",
+      "actors": [
+        {
+          "key": "basketball/passing/player/4ZRPFr",
+          "time": 0.1333,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/collisions/player/2z6X7Z",
+          "time": 1.05,
+          "yaw": 2.7301,
+          "offset": [
+            0.9112,
+            -0.023,
+            0.3418
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "rightHand"
+          ],
+          1,
+          [
+            "rightHand"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                0.0855,
+                0.0855
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0006,
+          "adjustedLowestSoleRelativeToFloorM": -0.0006,
+          "nearestHeadLandmarksM": 0.588,
+          "nearestPelvisLandmarksM": 0.918,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0001,
+              0
+            ],
+            [
+              0.0407,
+              -0.004,
+              -0.0668
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.1571,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0157,
+              "measuredVerticalOffsetM": 0.1323,
+              "contactHeightBandM": [
+                -0.0467,
+                -0.0467
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.384,
+                        0.8624,
+                        0.3921
+                      ],
+                      "elbowM": [
+                        0.1302,
+                        0.8297,
+                        0.372
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.3409,
+                        0.7481,
+                        0.4873
+                      ],
+                      "elbowM": [
+                        0.1057,
+                        0.7719,
+                        0.3867
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.3696,
+                        0.6941,
+                        0.5458
+                      ],
+                      "elbowM": [
+                        0.1535,
+                        0.7247,
+                        0.4105
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4794,
+                        0.6747,
+                        0.6031
+                      ],
+                      "elbowM": [
+                        0.2568,
+                        0.689,
+                        0.4757
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0006,
+          "adjustedLowestSoleRelativeToFloorM": -0.0006,
+          "nearestHeadLandmarksM": 0.6925,
+          "nearestPelvisLandmarksM": 0.9327,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0001,
+              0
+            ],
+            [
+              0.0049,
+              0.0025,
+              0.0839
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.1628,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0194,
+              "measuredVerticalOffsetM": 0.137,
+              "contactHeightBandM": [
+                0.2225,
+                0.2225
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4716,
+                        0.796,
+                        0.4816
+                      ],
+                      "elbowM": [
+                        0.2567,
+                        1.0176,
+                        0.4179
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4874,
+                        0.4775,
+                        0.6067
+                      ],
+                      "elbowM": [
+                        0.5298,
+                        0.728,
+                        0.6168
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4186,
+                        0.6749,
+                        0.5986
+                      ],
+                      "elbowM": [
+                        0.5708,
+                        0.8736,
+                        0.6468
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4186,
+                        0.6678,
+                        0.5986
+                      ],
+                      "elbowM": [
+                        0.5669,
+                        0.8706,
+                        0.6421
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.5808,
+                        0.6588,
+                        0.7326
+                      ],
+                      "elbowM": [
+                        0.4065,
+                        0.8872,
+                        0.6025
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4186,
+                        0.6335,
+                        0.5986
+                      ],
+                      "elbowM": [
+                        0.545,
+                        0.8531,
+                        0.6259
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0006,
+          "adjustedLowestSoleRelativeToFloorM": -0.0006,
+          "nearestHeadLandmarksM": 0.6232,
+          "nearestPelvisLandmarksM": 0.9492,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0001,
+              0
+            ],
+            [
+              0.1185,
+              -0.004,
+              0.0444
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.1268,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0257,
+              "measuredVerticalOffsetM": 0.0123,
+              "contactHeightBandM": [
+                0.0978,
+                0.0978
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4716,
+                        0.8624,
+                        0.4816
+                      ],
+                      "elbowM": [
+                        0.203,
+                        1.0245,
+                        0.4509
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4186,
+                        0.6749,
+                        0.5986
+                      ],
+                      "elbowM": [
+                        0.4739,
+                        0.9813,
+                        0.6314
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.4186,
+                        0.6678,
+                        0.5986
+                      ],
+                      "elbowM": [
+                        0.4631,
+                        0.9757,
+                        0.6342
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": -0.0006,
+          "adjustedLowestSoleRelativeToFloorM": -0.0006,
+          "nearestHeadLandmarksM": 0.6643,
+          "nearestPelvisLandmarksM": 1.0373,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "reaction.high-five",
+      "fit": "basketball-reaction.high-five",
+      "actors": [
+        {
+          "key": "basketball/celebrations/player/yI6FS",
+          "time": 0.8667,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/celebrations/player/yI6FS",
+          "time": 0.8667,
+          "yaw": 3.1416,
+          "offset": [
+            0.2266,
+            0,
+            0.6633
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "rightHand"
+          ],
+          1,
+          [
+            "rightHand"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                0,
+                0
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0329,
+          "adjustedLowestSoleRelativeToFloorM": 0.0329,
+          "nearestHeadLandmarksM": 0.7643,
+          "nearestPelvisLandmarksM": 0.8046,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0026,
+              0
+            ],
+            [
+              0.1545,
+              -0.0036,
+              -0.0044
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.4169,
+              "adjustedCueDriftM": 0.0702,
+              "contactWindowDriftM": 0.0735,
+              "measuredVerticalOffsetM": 0.3809,
+              "contactHeightBandM": [
+                -0.3809,
+                -0.3809
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.0864,
+                        2.027,
+                        0.2794
+                      ],
+                      "elbowM": [
+                        0.0185,
+                        1.7836,
+                        0.2337
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.1017,
+                        2.0926,
+                        0.3165
+                      ],
+                      "elbowM": [
+                        0.4085,
+                        2.1585,
+                        0.3486
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.0857,
+                        2.0269,
+                        0.2836
+                      ],
+                      "elbowM": [
+                        0.0165,
+                        1.7839,
+                        0.2371
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.1042,
+                        2.0911,
+                        0.3051
+                      ],
+                      "elbowM": [
+                        0.4088,
+                        2.1606,
+                        0.348
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.0864,
+                        2.0282,
+                        0.2846
+                      ],
+                      "elbowM": [
+                        0.0169,
+                        1.7852,
+                        0.2382
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.1018,
+                        2.0925,
+                        0.303
+                      ],
+                      "elbowM": [
+                        0.4054,
+                        2.1657,
+                        0.3487
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.0876,
+                        2.0288,
+                        0.2847
+                      ],
+                      "elbowM": [
+                        0.0179,
+                        1.786,
+                        0.2388
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.1018,
+                        2.0945,
+                        0.3065
+                      ],
+                      "elbowM": [
+                        0.4039,
+                        2.1733,
+                        0.3528
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "cueOffsetsSeconds": [
+            0,
+            -0.6
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0329,
+          "adjustedLowestSoleRelativeToFloorM": 0.0329,
+          "nearestHeadLandmarksM": 0.9013,
+          "nearestPelvisLandmarksM": 0.8282,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0049,
+              0
+            ],
+            [
+              0.1414,
+              0.0027,
+              -0.0098
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.439,
+              "adjustedCueDriftM": 0.0776,
+              "contactWindowDriftM": 0.1987,
+              "measuredVerticalOffsetM": 0.4078,
+              "contactHeightBandM": [
+                0.4078,
+                0.4078
+              ],
+              "armTargets": [
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2769,
+                        2.1049,
+                        0.3509
+                      ],
+                      "elbowM": [
+                        -0.0264,
+                        2.1786,
+                        0.304
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": -0.05,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2737,
+                        2.0368,
+                        0.3849
+                      ],
+                      "elbowM": [
+                        0.3395,
+                        1.7928,
+                        0.4304
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2648,
+                        2.1062,
+                        0.358
+                      ],
+                      "elbowM": [
+                        -0.0336,
+                        2.1887,
+                        0.2974
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2838,
+                        2.0347,
+                        0.3814
+                      ],
+                      "elbowM": [
+                        0.3479,
+                        1.7902,
+                        0.4267
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2486,
+                        2.212,
+                        0.3628
+                      ],
+                      "elbowM": [
+                        -0.0622,
+                        2.1638,
+                        0.3375
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.033,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.3034,
+                        2.0428,
+                        0.4013
+                      ],
+                      "elbowM": [
+                        0.3557,
+                        1.7937,
+                        0.4355
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 0,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.2275,
+                        2.2171,
+                        0.3625
+                      ],
+                      "elbowM": [
+                        -0.0826,
+                        2.1677,
+                        0.331
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "secondsFromCue": 0.067,
+                  "actor": 1,
+                  "targets": [
+                    {
+                      "side": "right",
+                      "wristM": [
+                        0.3039,
+                        2.0407,
+                        0.4003
+                      ],
+                      "elbowM": [
+                        0.3568,
+                        1.7917,
+                        0.4337
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "cueOffsetsSeconds": [
+            -0.45,
+            -0.12
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0329,
+          "adjustedLowestSoleRelativeToFloorM": 0.0329,
+          "nearestHeadLandmarksM": 0.8986,
+          "nearestPelvisLandmarksM": 0.8333,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0043,
+              0
+            ],
+            [
+              0.0295,
+              -0.0043,
+              0.0862
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "rightHand"
+                ],
+                [
+                  "rightHand"
+                ]
+              ],
+              "rawCueDriftM": 0.0911,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0011,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                0,
+                0
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0329,
+          "adjustedLowestSoleRelativeToFloorM": 0.0329,
+          "nearestHeadLandmarksM": 0.8636,
+          "nearestPelvisLandmarksM": 0.9092,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    },
+    {
+      "action": "reaction.chest-bump",
+      "fit": "basketball-reaction.chest-bump",
+      "actors": [
+        {
+          "key": "basketball/celebrations/player/yI6FS",
+          "time": 0.2667,
+          "yaw": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "basketball/celebrations/player/yI6FS",
+          "time": 0.2667,
+          "yaw": 3.1416,
+          "offset": [
+            0.336,
+            0,
+            -0.0669
+          ]
+        }
+      ],
+      "relations": [
+        [
+          0,
+          [
+            "chest"
+          ],
+          1,
+          [
+            "chest"
+          ]
+        ]
+      ],
+      "placements": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.4087,
+                0.4087
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0323,
+          "adjustedLowestSoleRelativeToFloorM": 0.0323,
+          "nearestHeadLandmarksM": 0.2982,
+          "nearestPelvisLandmarksM": 0.3782,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              0.0026,
+              0
+            ],
+            [
+              -0.0002,
+              -0.0042,
+              -0.0033
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.3341,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0002,
+              "measuredVerticalOffsetM": 0.3273,
+              "contactHeightBandM": [
+                -0.701,
+                0.1384
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0323,
+          "adjustedLowestSoleRelativeToFloorM": 0.0323,
+          "nearestHeadLandmarksM": 0.4633,
+          "nearestPelvisLandmarksM": 0.3792,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0042,
+              0
+            ],
+            [
+              -0.0002,
+              0.0026,
+              -0.0033
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.3341,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.0002,
+              "measuredVerticalOffsetM": 0.3273,
+              "contactHeightBandM": [
+                -0.1384,
+                0.701
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0323,
+          "adjustedLowestSoleRelativeToFloorM": 0.0323,
+          "nearestHeadLandmarksM": 0.4633,
+          "nearestPelvisLandmarksM": 0.3792,
+          "status": "within-landmark-tolerance"
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "rootCorrectionsM": [
+            [
+              0,
+              -0.0042,
+              0
+            ],
+            [
+              -0.0011,
+              -0.0042,
+              -0.017
+            ]
+          ],
+          "contact": [
+            {
+              "actors": [
+                0,
+                1
+              ],
+              "anchors": [
+                [
+                  "chest"
+                ],
+                [
+                  "chest"
+                ]
+              ],
+              "rawCueDriftM": 0.017,
+              "adjustedCueDriftM": 0,
+              "contactWindowDriftM": 0.001,
+              "measuredVerticalOffsetM": 0,
+              "contactHeightBandM": [
+                -0.4658,
+                0.4658
+              ]
+            }
+          ],
+          "baselineLowestSoleRelativeToFloorM": 0.0323,
+          "adjustedLowestSoleRelativeToFloorM": 0.0323,
+          "nearestHeadLandmarksM": 0.2915,
+          "nearestPelvisLandmarksM": 0.3834,
+          "status": "within-landmark-tolerance"
+        }
+      ]
+    }
+  ],
+  "balls": [
+    {
+      "action": "dribble.crossover",
+      "fit": "motion-crossover-0",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.6869,
+            0.8378,
+            0.2589
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.632,
+            0.7694,
+            0.2382
+          ],
+          "displacementM": [
+            -0.0549,
+            -0.0684,
+            -0.0207
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.7762,
+            0.9489,
+            0.2926
+          ],
+          "displacementM": [
+            0.0893,
+            0.1111,
+            0.0337
+          ]
+        }
+      ]
+    },
+    {
+      "action": "dribble.between-legs",
+      "fit": "motion-between-legs-0",
+      "grip": [
+        "leftGrip"
+      ],
+      "cueSeconds": 0.2,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.0077,
+            0.7635,
+            -0.4422
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.0071,
+            0.7011,
+            -0.4068
+          ],
+          "displacementM": [
+            -0.0006,
+            -0.0624,
+            0.0354
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.0087,
+            0.8649,
+            -0.4997
+          ],
+          "displacementM": [
+            0.001,
+            0.1014,
+            -0.0575
+          ]
+        }
+      ]
+    },
+    {
+      "action": "dribble.behind-back",
+      "fit": "motion-behind-back-0",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.3702,
+            1.1526,
+            0.5259
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.3406,
+            1.0591,
+            0.4838
+          ],
+          "displacementM": [
+            -0.0296,
+            -0.0935,
+            -0.0421
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.4183,
+            1.3046,
+            0.5943
+          ],
+          "displacementM": [
+            0.0481,
+            0.152,
+            0.0684
+          ]
+        }
+      ]
+    },
+    {
+      "action": "pass.chest",
+      "fit": "basketball-pass.chest",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.0833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.7374,
+            1.3886,
+            0.1206
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.7099,
+            1.3886,
+            1.4842
+          ],
+          "launchVelocityMps": [
+            9.4583,
+            2.0601,
+            3.2467
+          ],
+          "seconds": 0.42
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.6784,
+            1.2762,
+            0.111
+          ],
+          "displacementM": [
+            -0.059,
+            -0.1124,
+            -0.0096
+          ],
+          "fixedTargetM": [
+            4.7099,
+            1.3886,
+            1.4842
+          ],
+          "launchVelocityMps": [
+            9.5988,
+            2.3278,
+            3.2696
+          ],
+          "seconds": 0.42
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.8333,
+            1.5713,
+            0.1363
+          ],
+          "displacementM": [
+            0.0959,
+            0.1827,
+            0.0157
+          ],
+          "fixedTargetM": [
+            4.7099,
+            1.3886,
+            1.4842
+          ],
+          "launchVelocityMps": [
+            9.2301,
+            1.6252,
+            3.2093
+          ],
+          "seconds": 0.42
+        }
+      ]
+    },
+    {
+      "action": "pass.overhead",
+      "fit": "basketball-pass.overhead",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.3833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.4303,
+            2.1134,
+            0.136
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            3.533,
+            2.1134,
+            4.5556
+          ],
+          "launchVelocityMps": [
+            5.4433,
+            2.7958,
+            7.7537
+          ],
+          "seconds": 0.57
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.3959,
+            1.943,
+            0.1251
+          ],
+          "displacementM": [
+            -0.0344,
+            -0.1704,
+            -0.0109
+          ],
+          "fixedTargetM": [
+            3.533,
+            2.1134,
+            4.5556
+          ],
+          "launchVelocityMps": [
+            5.5037,
+            3.0948,
+            7.7727
+          ],
+          "seconds": 0.57
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.4862,
+            2.3903,
+            0.1537
+          ],
+          "displacementM": [
+            0.0559,
+            0.2769,
+            0.0177
+          ],
+          "fixedTargetM": [
+            3.533,
+            2.1134,
+            4.5556
+          ],
+          "launchVelocityMps": [
+            5.3452,
+            2.3101,
+            7.7227
+          ],
+          "seconds": 0.57
+        }
+      ]
+    },
+    {
+      "action": "pass.lob",
+      "fit": "basketball-pass.lob",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.5546,
+            2.0966,
+            0.3704
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.5827,
+            2.3,
+            3.6589
+          ],
+          "launchVelocityMps": [
+            4.63,
+            4.5011,
+            3.7799
+          ],
+          "seconds": 0.87
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.5102,
+            1.9276,
+            0.3408
+          ],
+          "displacementM": [
+            -0.0444,
+            -0.169,
+            -0.0296
+          ],
+          "fixedTargetM": [
+            4.5827,
+            2.3,
+            3.6589
+          ],
+          "launchVelocityMps": [
+            4.681,
+            4.6954,
+            3.8139
+          ],
+          "seconds": 0.87
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.6267,
+            2.3713,
+            0.4186
+          ],
+          "displacementM": [
+            0.0721,
+            0.2747,
+            0.0482
+          ],
+          "fixedTargetM": [
+            4.5827,
+            2.3,
+            3.6589
+          ],
+          "launchVelocityMps": [
+            4.5471,
+            4.1854,
+            3.7245
+          ],
+          "seconds": 0.87
+        }
+      ]
+    },
+    {
+      "action": "pass.no-look",
+      "fit": "basketball-pass.no-look",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1333,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.4417,
+            1.1238,
+            -0.2273
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.8797,
+            1.1238,
+            -4.0669
+          ],
+          "launchVelocityMps": [
+            3.1261,
+            2.2563,
+            -8.347
+          ],
+          "seconds": 0.46
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.4064,
+            1.0326,
+            -0.2091
+          ],
+          "displacementM": [
+            -0.0353,
+            -0.0912,
+            0.0182
+          ],
+          "fixedTargetM": [
+            1.8797,
+            1.1238,
+            -4.0669
+          ],
+          "launchVelocityMps": [
+            3.2029,
+            2.4546,
+            -8.3865
+          ],
+          "seconds": 0.46
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.4991,
+            1.272,
+            -0.2568
+          ],
+          "displacementM": [
+            0.0574,
+            0.1482,
+            -0.0295
+          ],
+          "fixedTargetM": [
+            1.8797,
+            1.1238,
+            -4.0669
+          ],
+          "launchVelocityMps": [
+            3.0013,
+            1.934,
+            -8.2827
+          ],
+          "seconds": 0.46
+        }
+      ]
+    },
+    {
+      "action": "pass.outlet",
+      "fit": "basketball-pass.outlet",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1333,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            1.1666,
+            1.6017,
+            0.2052
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.7575,
+            3.6787,
+            2.4004
+          ],
+          "seconds": 0.75
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            1.0733,
+            1.4722,
+            0.1888
+          ],
+          "displacementM": [
+            -0.0933,
+            -0.1295,
+            -0.0164
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.8819,
+            3.8514,
+            2.4223
+          ],
+          "seconds": 0.75
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.3182,
+            1.8121,
+            0.2319
+          ],
+          "displacementM": [
+            0.1516,
+            0.2104,
+            0.0267
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.5553,
+            3.3982,
+            2.3648
+          ],
+          "seconds": 0.75
+        }
+      ]
+    },
+    {
+      "action": "pass.post-entry",
+      "fit": "basketball-pass.post-entry",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.0833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.7374,
+            1.3886,
+            0.1206
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.3316,
+            1.3886,
+            1.3543
+          ],
+          "launchVelocityMps": [
+            8.5576,
+            2.0601,
+            2.9374
+          ],
+          "seconds": 0.42
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.6784,
+            1.2762,
+            0.111
+          ],
+          "displacementM": [
+            -0.059,
+            -0.1124,
+            -0.0096
+          ],
+          "fixedTargetM": [
+            4.3316,
+            1.3886,
+            1.3543
+          ],
+          "launchVelocityMps": [
+            8.6981,
+            2.3278,
+            2.9603
+          ],
+          "seconds": 0.42
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.8333,
+            1.5713,
+            0.1363
+          ],
+          "displacementM": [
+            0.0959,
+            0.1827,
+            0.0157
+          ],
+          "fixedTargetM": [
+            4.3316,
+            1.3886,
+            1.3543
+          ],
+          "launchVelocityMps": [
+            8.3294,
+            1.6252,
+            2.9001
+          ],
+          "seconds": 0.42
+        }
+      ]
+    },
+    {
+      "action": "pass.inbound",
+      "fit": "basketball-pass.inbound",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.0833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.7374,
+            1.3886,
+            0.1206
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            5.0882,
+            1.3886,
+            1.614
+          ],
+          "launchVelocityMps": [
+            8.8792,
+            2.4034,
+            3.0478
+          ],
+          "seconds": 0.49
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.6784,
+            1.2762,
+            0.111
+          ],
+          "displacementM": [
+            -0.059,
+            -0.1124,
+            -0.0096
+          ],
+          "fixedTargetM": [
+            5.0882,
+            1.3886,
+            1.614
+          ],
+          "launchVelocityMps": [
+            8.9996,
+            2.6329,
+            3.0674
+          ],
+          "seconds": 0.49
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.8333,
+            1.5713,
+            0.1363
+          ],
+          "displacementM": [
+            0.0959,
+            0.1827,
+            0.0157
+          ],
+          "fixedTargetM": [
+            5.0882,
+            1.3886,
+            1.614
+          ],
+          "launchVelocityMps": [
+            8.6835,
+            2.0306,
+            3.0158
+          ],
+          "seconds": 0.49
+        }
+      ]
+    },
+    {
+      "action": "pass.alley-oop",
+      "fit": "basketball-pass.alley-oop",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.5546,
+            2.0966,
+            0.3704
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.8151,
+            3.02,
+            3.8486
+          ],
+          "launchVelocityMps": [
+            4.6819,
+            5.4783,
+            3.8222
+          ],
+          "seconds": 0.91
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.5102,
+            1.9276,
+            0.3408
+          ],
+          "displacementM": [
+            -0.0444,
+            -0.169,
+            -0.0296
+          ],
+          "fixedTargetM": [
+            4.8151,
+            3.02,
+            3.8486
+          ],
+          "launchVelocityMps": [
+            4.7306,
+            5.664,
+            3.8548
+          ],
+          "seconds": 0.91
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.6267,
+            2.3713,
+            0.4186
+          ],
+          "displacementM": [
+            0.0721,
+            0.2747,
+            0.0482
+          ],
+          "fixedTargetM": [
+            4.8151,
+            3.02,
+            3.8486
+          ],
+          "launchVelocityMps": [
+            4.6026,
+            5.1764,
+            3.7693
+          ],
+          "seconds": 0.91
+        }
+      ]
+    },
+    {
+      "action": "receive.chest",
+      "fit": "basketball-receive.chest",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.0667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            1.0548,
+            1.2768,
+            -0.1217
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.9704,
+            1.1733,
+            -0.112
+          ],
+          "displacementM": [
+            -0.0844,
+            -0.1035,
+            0.0097
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.1919,
+            1.445,
+            -0.1375
+          ],
+          "displacementM": [
+            0.1371,
+            0.1682,
+            -0.0158
+          ]
+        }
+      ]
+    },
+    {
+      "action": "receive.high",
+      "fit": "basketball-receive.high",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1603,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.6701,
+            2.147,
+            0.0718
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.6165,
+            1.9739,
+            0.0661
+          ],
+          "displacementM": [
+            -0.0536,
+            -0.1731,
+            -0.0057
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.7572,
+            2.4283,
+            0.0811
+          ],
+          "displacementM": [
+            0.0871,
+            0.2813,
+            0.0093
+          ]
+        }
+      ]
+    },
+    {
+      "action": "receive.alley-oop",
+      "fit": "basketball-receive.alley-oop",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.2948,
+            2.2101,
+            -0.0807
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.2712,
+            2.032,
+            -0.0742
+          ],
+          "displacementM": [
+            -0.0236,
+            -0.1781,
+            0.0065
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.3331,
+            2.4996,
+            -0.0912
+          ],
+          "displacementM": [
+            0.0383,
+            0.2895,
+            -0.0105
+          ]
+        }
+      ]
+    },
+    {
+      "action": "shot.set",
+      "fit": "basketball-shot.set",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.3667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.6479,
+            1.6886,
+            -0.0075
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            5.3197,
+            3.071,
+            -0.5216
+          ],
+          "launchVelocityMps": [
+            4.9177,
+            6.1149,
+            -0.5412
+          ],
+          "seconds": 0.95,
+          "entryDownwardMps": 3.2046
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.5961,
+            1.5522,
+            -0.0069
+          ],
+          "displacementM": [
+            -0.0518,
+            -0.1364,
+            0.0006
+          ],
+          "fixedTargetM": [
+            5.3197,
+            3.071,
+            -0.5216
+          ],
+          "launchVelocityMps": [
+            4.9722,
+            6.2585,
+            -0.5418
+          ],
+          "seconds": 0.95,
+          "entryDownwardMps": 3.061
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.7321,
+            1.9103,
+            -0.0085
+          ],
+          "displacementM": [
+            0.0842,
+            0.2217,
+            -0.001
+          ],
+          "fixedTargetM": [
+            5.3197,
+            3.071,
+            -0.5216
+          ],
+          "launchVelocityMps": [
+            4.829,
+            5.8816,
+            -0.5401
+          ],
+          "seconds": 0.95,
+          "entryDownwardMps": 3.4379
+        }
+      ]
+    },
+    {
+      "action": "shot.free-throw",
+      "fit": "stationary-free-throw-fit",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.8,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.4217,
+            2.2921,
+            0.0808
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.6026,
+            3.071,
+            -0.5617
+          ],
+          "launchVelocityMps": [
+            4.4478,
+            5.4393,
+            -0.6835
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 3.7821
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.3928,
+            2.2254,
+            0.0587
+          ],
+          "displacementM": [
+            -0.0289,
+            -0.0667,
+            -0.0221
+          ],
+          "fixedTargetM": [
+            4.6026,
+            3.071,
+            -0.5617
+          ],
+          "launchVelocityMps": [
+            4.4785,
+            5.5103,
+            -0.66
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 3.7111
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.4687,
+            2.4005,
+            0.1167
+          ],
+          "displacementM": [
+            0.047,
+            0.1084,
+            0.0359
+          ],
+          "fixedTargetM": [
+            4.6026,
+            3.071,
+            -0.5617
+          ],
+          "launchVelocityMps": [
+            4.3978,
+            5.324,
+            -0.7217
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 3.8974
+        }
+      ]
+    },
+    {
+      "action": "shot.jump",
+      "fit": "basketball-shot.jump",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.1896,
+            2.3064,
+            0.1362
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.9783,
+            3.071,
+            0.4644
+          ],
+          "launchVelocityMps": [
+            5.0944,
+            5.4241,
+            0.3491
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 3.7973
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.1744,
+            2.1206,
+            0.1253
+          ],
+          "displacementM": [
+            -0.0152,
+            -0.1858,
+            -0.0109
+          ],
+          "fixedTargetM": [
+            4.9783,
+            3.071,
+            0.4644
+          ],
+          "launchVelocityMps": [
+            5.1105,
+            5.6218,
+            0.3607
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 3.5996
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.2142,
+            2.6084,
+            0.1539
+          ],
+          "displacementM": [
+            0.0246,
+            0.302,
+            0.0177
+          ],
+          "fixedTargetM": [
+            4.9783,
+            3.071,
+            0.4644
+          ],
+          "launchVelocityMps": [
+            5.0682,
+            5.1028,
+            0.3303
+          ],
+          "seconds": 0.94,
+          "entryDownwardMps": 4.1186
+        }
+      ]
+    },
+    {
+      "action": "shot.three",
+      "fit": "basketball-shot.three",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.1896,
+            2.3064,
+            0.1362
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            6.9736,
+            3.071,
+            0.6012
+          ],
+          "launchVelocityMps": [
+            6.4,
+            5.9206,
+            0.4387
+          ],
+          "seconds": 1.06,
+          "entryDownwardMps": 4.478
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.1744,
+            2.1206,
+            0.1253
+          ],
+          "displacementM": [
+            -0.0152,
+            -0.1858,
+            -0.0109
+          ],
+          "fixedTargetM": [
+            6.9736,
+            3.071,
+            0.6012
+          ],
+          "launchVelocityMps": [
+            6.4143,
+            6.0959,
+            0.449
+          ],
+          "seconds": 1.06,
+          "entryDownwardMps": 4.3027
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.2142,
+            2.6084,
+            0.1539
+          ],
+          "displacementM": [
+            0.0246,
+            0.302,
+            0.0177
+          ],
+          "fixedTargetM": [
+            6.9736,
+            3.071,
+            0.6012
+          ],
+          "launchVelocityMps": [
+            6.3768,
+            5.6357,
+            0.422
+          ],
+          "seconds": 1.06,
+          "entryDownwardMps": 4.7629
+        }
+      ]
+    },
+    {
+      "action": "shot.pull-up",
+      "fit": "basketball-shot.pull-up",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2058,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.5918,
+            1.5876,
+            0.03
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.5749,
+            3.071,
+            0.3968
+          ],
+          "launchVelocityMps": [
+            4.4257,
+            6.0627,
+            0.4076
+          ],
+          "seconds": 0.9,
+          "entryDownwardMps": 2.7663
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.5445,
+            1.4593,
+            0.0276
+          ],
+          "displacementM": [
+            -0.0473,
+            -0.1283,
+            -0.0024
+          ],
+          "fixedTargetM": [
+            4.5749,
+            3.071,
+            0.3968
+          ],
+          "launchVelocityMps": [
+            4.4783,
+            6.2053,
+            0.4102
+          ],
+          "seconds": 0.9,
+          "entryDownwardMps": 2.6237
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.6687,
+            1.7961,
+            0.0339
+          ],
+          "displacementM": [
+            0.0769,
+            0.2085,
+            0.0039
+          ],
+          "fixedTargetM": [
+            4.5749,
+            3.071,
+            0.3968
+          ],
+          "launchVelocityMps": [
+            4.3402,
+            5.831,
+            0.4032
+          ],
+          "seconds": 0.9,
+          "entryDownwardMps": 2.998
+        }
+      ]
+    },
+    {
+      "action": "shot.fadeaway",
+      "fit": "basketball-shot.fadeaway",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.0833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.2769,
+            2.4681,
+            -0.0612
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            4.3307,
+            3.071,
+            -0.6748
+          ],
+          "launchVelocityMps": [
+            4.4063,
+            5.1679,
+            -0.667
+          ],
+          "seconds": 0.92,
+          "entryDownwardMps": 3.8573
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.2547,
+            2.2693,
+            -0.0563
+          ],
+          "displacementM": [
+            -0.0222,
+            -0.1988,
+            0.0049
+          ],
+          "fixedTargetM": [
+            4.3307,
+            3.071,
+            -0.6748
+          ],
+          "launchVelocityMps": [
+            4.4304,
+            5.384,
+            -0.6723
+          ],
+          "seconds": 0.92,
+          "entryDownwardMps": 3.6412
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.3129,
+            2.7911,
+            -0.0692
+          ],
+          "displacementM": [
+            0.036,
+            0.323,
+            -0.008
+          ],
+          "fixedTargetM": [
+            4.3307,
+            3.071,
+            -0.6748
+          ],
+          "launchVelocityMps": [
+            4.3672,
+            4.8168,
+            -0.6583
+          ],
+          "seconds": 0.92,
+          "entryDownwardMps": 4.2084
+        }
+      ]
+    },
+    {
+      "action": "shot.floater",
+      "fit": "basketball-shot.floater",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.3386,
+            2.1959,
+            -0.1729
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            3.1378,
+            3.071,
+            -0.109
+          ],
+          "launchVelocityMps": [
+            3.3324,
+            5.162,
+            0.0761
+          ],
+          "seconds": 0.84,
+          "entryDownwardMps": 3.0784
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.3115,
+            2.0189,
+            -0.1591
+          ],
+          "displacementM": [
+            -0.0271,
+            -0.177,
+            0.0138
+          ],
+          "fixedTargetM": [
+            3.1378,
+            3.071,
+            -0.109
+          ],
+          "launchVelocityMps": [
+            3.3646,
+            5.3727,
+            0.0596
+          ],
+          "seconds": 0.84,
+          "entryDownwardMps": 2.8677
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.3826,
+            2.4835,
+            -0.1954
+          ],
+          "displacementM": [
+            0.044,
+            0.2876,
+            -0.0225
+          ],
+          "fixedTargetM": [
+            3.1378,
+            3.071,
+            -0.109
+          ],
+          "launchVelocityMps": [
+            3.28,
+            4.8196,
+            0.1028
+          ],
+          "seconds": 0.84,
+          "entryDownwardMps": 3.4208
+        }
+      ]
+    },
+    {
+      "action": "shot.hook",
+      "fit": "basketball-shot.hook",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.2937,
+            2.2058,
+            0.387
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            2.1751,
+            3.071,
+            0.6525
+          ],
+          "launchVelocityMps": [
+            2.4434,
+            4.9005,
+            0.3448
+          ],
+          "seconds": 0.77,
+          "entryDownwardMps": 2.6532
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.2702,
+            2.028,
+            0.356
+          ],
+          "displacementM": [
+            -0.0235,
+            -0.1778,
+            -0.031
+          ],
+          "fixedTargetM": [
+            2.1751,
+            3.071,
+            0.6525
+          ],
+          "launchVelocityMps": [
+            2.4739,
+            5.1314,
+            0.385
+          ],
+          "seconds": 0.77,
+          "entryDownwardMps": 2.4223
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.3319,
+            2.4947,
+            0.4373
+          ],
+          "displacementM": [
+            0.0382,
+            0.2889,
+            0.0503
+          ],
+          "fixedTargetM": [
+            2.1751,
+            3.071,
+            0.6525
+          ],
+          "launchVelocityMps": [
+            2.3938,
+            4.5253,
+            0.2795
+          ],
+          "seconds": 0.77,
+          "entryDownwardMps": 3.0284
+        }
+      ]
+    },
+    {
+      "action": "finish.layup",
+      "fit": "one-hand-layup-fit",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1333,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.1773,
+            2.2889,
+            0.2025
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.9762,
+            3.071,
+            0.0689
+          ],
+          "launchVelocityMps": [
+            1.1096,
+            4.6179,
+            -0.1856
+          ],
+          "seconds": 0.72,
+          "entryDownwardMps": 2.4453
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.1374,
+            2.1216,
+            0.2066
+          ],
+          "displacementM": [
+            -0.0399,
+            -0.1673,
+            0.0041
+          ],
+          "fixedTargetM": [
+            0.9762,
+            3.071,
+            0.0689
+          ],
+          "launchVelocityMps": [
+            1.1649,
+            4.8502,
+            -0.1912
+          ],
+          "seconds": 0.72,
+          "entryDownwardMps": 2.213
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.2421,
+            2.5608,
+            0.1959
+          ],
+          "displacementM": [
+            0.0648,
+            0.2719,
+            -0.0066
+          ],
+          "fixedTargetM": [
+            0.9762,
+            3.071,
+            0.0689
+          ],
+          "launchVelocityMps": [
+            1.0196,
+            4.2403,
+            -0.1764
+          ],
+          "seconds": 0.72,
+          "entryDownwardMps": 2.8229
+        }
+      ]
+    },
+    {
+      "action": "finish.reverse-layup",
+      "fit": "basketball-finish.reverse-layup",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1833,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.2297,
+            2.4219,
+            0.063
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.1793,
+            3.071,
+            0.0346
+          ],
+          "launchVelocityMps": [
+            1.6957,
+            3.9059,
+            -0.0507
+          ],
+          "seconds": 0.56,
+          "entryDownwardMps": 1.5877
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.2113,
+            2.2268,
+            0.058
+          ],
+          "displacementM": [
+            -0.0184,
+            -0.1951,
+            -0.005
+          ],
+          "fixedTargetM": [
+            1.1793,
+            3.071,
+            0.0346
+          ],
+          "launchVelocityMps": [
+            1.7285,
+            4.2543,
+            -0.0417
+          ],
+          "seconds": 0.56,
+          "entryDownwardMps": 1.2393
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.2596,
+            2.7389,
+            0.0712
+          ],
+          "displacementM": [
+            0.0299,
+            0.317,
+            0.0082
+          ],
+          "fixedTargetM": [
+            1.1793,
+            3.071,
+            0.0346
+          ],
+          "launchVelocityMps": [
+            1.6424,
+            3.3398,
+            -0.0653
+          ],
+          "seconds": 0.56,
+          "entryDownwardMps": 2.1538
+        }
+      ]
+    },
+    {
+      "action": "finish.finger-roll",
+      "fit": "basketball-finish.finger-roll",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.2522,
+            2.2274,
+            0.2584
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.2246,
+            3.071,
+            0.6547
+          ],
+          "launchVelocityMps": [
+            1.6481,
+            4.3238,
+            0.6717
+          ],
+          "seconds": 0.59,
+          "entryDownwardMps": 1.4641
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.232,
+            2.0479,
+            0.2377
+          ],
+          "displacementM": [
+            -0.0202,
+            -0.1795,
+            -0.0207
+          ],
+          "fixedTargetM": [
+            1.2246,
+            3.071,
+            0.6547
+          ],
+          "launchVelocityMps": [
+            1.6823,
+            4.628,
+            0.7067
+          ],
+          "seconds": 0.59,
+          "entryDownwardMps": 1.1599
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.285,
+            2.5191,
+            0.292
+          ],
+          "displacementM": [
+            0.0328,
+            0.2917,
+            0.0336
+          ],
+          "fixedTargetM": [
+            1.2246,
+            3.071,
+            0.6547
+          ],
+          "launchVelocityMps": [
+            1.5926,
+            3.8293,
+            0.6148
+          ],
+          "seconds": 0.59,
+          "entryDownwardMps": 1.9586
+        }
+      ]
+    },
+    {
+      "action": "finish.one-hand-dunk",
+      "fit": "one-hand-dunk-fit",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.35,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            -0.0841,
+            3.291,
+            0.0164
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.0341,
+            3.071,
+            0.0369
+          ],
+          "launchVelocityMps": [
+            0.7388,
+            -0.5902,
+            0.1281
+          ],
+          "seconds": 0.16,
+          "entryDownwardMps": 2.1598
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            -0.0984,
+            3.1141,
+            0.0205
+          ],
+          "displacementM": [
+            -0.0143,
+            -0.1769,
+            0.0041
+          ],
+          "fixedTargetM": [
+            0.0341,
+            3.071,
+            0.0369
+          ],
+          "launchVelocityMps": [
+            0.8283,
+            0.5155,
+            0.1023
+          ],
+          "seconds": 0.16,
+          "entryDownwardMps": 1.0541
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            -0.0608,
+            3.5785,
+            0.0097
+          ],
+          "displacementM": [
+            0.0233,
+            0.2875,
+            -0.0067
+          ],
+          "fixedTargetM": [
+            0.0341,
+            3.071,
+            0.0369
+          ],
+          "launchVelocityMps": [
+            0.5932,
+            -2.3869,
+            0.1701
+          ],
+          "seconds": 0.16,
+          "entryDownwardMps": 3.9565
+        }
+      ]
+    },
+    {
+      "action": "finish.two-hand-dunk",
+      "fit": "two-hand-dunk-fit",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.1079,
+            3.291,
+            0.1002
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.2076,
+            3.071,
+            0.0921
+          ],
+          "launchVelocityMps": [
+            0.5865,
+            -0.4603,
+            -0.0476
+          ],
+          "seconds": 0.17,
+          "entryDownwardMps": 2.128
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.0662,
+            3.1077,
+            0.0961
+          ],
+          "displacementM": [
+            -0.0417,
+            -0.1833,
+            -0.0041
+          ],
+          "fixedTargetM": [
+            0.2076,
+            3.071,
+            0.0921
+          ],
+          "launchVelocityMps": [
+            0.832,
+            0.6177,
+            -0.0236
+          ],
+          "seconds": 0.17,
+          "entryDownwardMps": 1.05
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.1757,
+            3.5888,
+            0.1068
+          ],
+          "displacementM": [
+            0.0678,
+            0.2978,
+            0.0066
+          ],
+          "fixedTargetM": [
+            0.2076,
+            3.071,
+            0.0921
+          ],
+          "launchVelocityMps": [
+            0.1874,
+            -2.212,
+            -0.0867
+          ],
+          "seconds": 0.17,
+          "entryDownwardMps": 3.8797
+        }
+      ]
+    },
+    {
+      "action": "finish.alley-oop-dunk",
+      "fit": "basketball-finish.alley-oop-dunk",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2692,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.104,
+            3.191,
+            0.0992
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.2336,
+            3.071,
+            0.0889
+          ],
+          "launchVelocityMps": [
+            0.9969,
+            -0.2854,
+            -0.0792
+          ],
+          "seconds": 0.13
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.0957,
+            2.9709,
+            0.0913
+          ],
+          "displacementM": [
+            -0.0083,
+            -0.2201,
+            -0.0079
+          ],
+          "fixedTargetM": [
+            0.2336,
+            3.071,
+            0.0889
+          ],
+          "launchVelocityMps": [
+            1.0609,
+            1.4075,
+            -0.0182
+          ],
+          "seconds": 0.13
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.1175,
+            3.5486,
+            0.1121
+          ],
+          "displacementM": [
+            0.0135,
+            0.3576,
+            0.0129
+          ],
+          "fixedTargetM": [
+            0.2336,
+            3.071,
+            0.0889
+          ],
+          "launchVelocityMps": [
+            0.893,
+            -3.0364,
+            -0.1784
+          ],
+          "seconds": 0.13
+        }
+      ]
+    },
+    {
+      "action": "finish.tip-in",
+      "fit": "basketball-finish.tip-in",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.05,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            -0.0498,
+            2.681,
+            0.0575
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.485,
+            3.071,
+            0.2417
+          ],
+          "launchVelocityMps": [
+            1.3713,
+            2.913,
+            0.4723
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            -0.0458,
+            2.4749,
+            0.0529
+          ],
+          "displacementM": [
+            0.004,
+            -0.2061,
+            -0.0046
+          ],
+          "fixedTargetM": [
+            0.485,
+            3.071,
+            0.2417
+          ],
+          "launchVelocityMps": [
+            1.3611,
+            3.4413,
+            0.4841
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            -0.0563,
+            3.0159,
+            0.065
+          ],
+          "displacementM": [
+            -0.0065,
+            0.3349,
+            0.0075
+          ],
+          "fixedTargetM": [
+            0.485,
+            3.071,
+            0.2417
+          ],
+          "launchVelocityMps": [
+            1.3879,
+            2.0543,
+            0.4532
+          ],
+          "seconds": 0.39
+        }
+      ]
+    },
+    {
+      "action": "finish.putback",
+      "fit": "basketball-finish.putback",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2106,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.394,
+            2.2333,
+            0.1091
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.0194,
+            3.071,
+            0.286
+          ],
+          "launchVelocityMps": [
+            1.1371,
+            4.2208,
+            0.3216
+          ],
+          "seconds": 0.55,
+          "entryDownwardMps": 1.1747
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.3625,
+            2.0533,
+            0.1004
+          ],
+          "displacementM": [
+            -0.0315,
+            -0.18,
+            -0.0087
+          ],
+          "fixedTargetM": [
+            1.0194,
+            3.071,
+            0.286
+          ],
+          "launchVelocityMps": [
+            1.1944,
+            4.5481,
+            0.3375
+          ],
+          "seconds": 0.55,
+          "entryDownwardMps": 0.8474
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.4452,
+            2.5258,
+            0.1233
+          ],
+          "displacementM": [
+            0.0512,
+            0.2925,
+            0.0142
+          ],
+          "fixedTargetM": [
+            1.0194,
+            3.071,
+            0.286
+          ],
+          "launchVelocityMps": [
+            1.044,
+            3.689,
+            0.2959
+          ],
+          "seconds": 0.55,
+          "entryDownwardMps": 1.7065
+        }
+      ]
+    },
+    {
+      "action": "defense.block",
+      "fit": "basketball-defense.block",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.05,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            -0.0498,
+            2.5592,
+            0.0575
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.4152,
+            2.2592,
+            0.605
+          ],
+          "launchVelocityMps": [
+            1.1923,
+            1.1437,
+            1.4038
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            -0.0458,
+            2.3531,
+            0.0529
+          ],
+          "displacementM": [
+            0.004,
+            -0.2061,
+            -0.0046
+          ],
+          "fixedTargetM": [
+            0.4152,
+            2.2592,
+            0.605
+          ],
+          "launchVelocityMps": [
+            1.1821,
+            1.6721,
+            1.4156
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            -0.0563,
+            2.8941,
+            0.065
+          ],
+          "displacementM": [
+            -0.0065,
+            0.3349,
+            0.0075
+          ],
+          "fixedTargetM": [
+            0.4152,
+            2.2592,
+            0.605
+          ],
+          "launchVelocityMps": [
+            1.2089,
+            0.2851,
+            1.3847
+          ],
+          "seconds": 0.39
+        }
+      ]
+    },
+    {
+      "action": "defense.chase-block",
+      "fit": "basketball-defense.chase-block",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.55,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.9359,
+            2.4916,
+            -0.653
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.5283,
+            2.1516,
+            -0.0323
+          ],
+          "launchVelocityMps": [
+            1.519,
+            1.0412,
+            1.5915
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.861,
+            2.2909,
+            -0.6008
+          ],
+          "displacementM": [
+            -0.0749,
+            -0.2007,
+            0.0522
+          ],
+          "fixedTargetM": [
+            1.5283,
+            2.1516,
+            -0.0323
+          ],
+          "launchVelocityMps": [
+            1.711,
+            1.5557,
+            1.4576
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.0576,
+            2.8177,
+            -0.7379
+          ],
+          "displacementM": [
+            0.1217,
+            0.3261,
+            -0.0849
+          ],
+          "fixedTargetM": [
+            1.5283,
+            2.1516,
+            -0.0323
+          ],
+          "launchVelocityMps": [
+            1.207,
+            0.2051,
+            1.8092
+          ],
+          "seconds": 0.39
+        }
+      ]
+    },
+    {
+      "action": "defense.deflection",
+      "fit": "basketball-defense.deflection",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.25,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.917,
+            1.3645,
+            1.3962
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            1.5555,
+            1.4045,
+            2.1242
+          ],
+          "launchVelocityMps": [
+            1.6372,
+            2.0155,
+            1.8667
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.8436,
+            1.254,
+            1.2845
+          ],
+          "displacementM": [
+            -0.0734,
+            -0.1105,
+            -0.1117
+          ],
+          "fixedTargetM": [
+            1.5555,
+            1.4045,
+            2.1242
+          ],
+          "launchVelocityMps": [
+            1.8253,
+            2.2988,
+            2.1531
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.0362,
+            1.544,
+            1.5777
+          ],
+          "displacementM": [
+            0.1192,
+            0.1795,
+            0.1815
+          ],
+          "fixedTargetM": [
+            1.5555,
+            1.4045,
+            2.1242
+          ],
+          "launchVelocityMps": [
+            1.3315,
+            1.5552,
+            1.4013
+          ],
+          "seconds": 0.39
+        }
+      ]
+    },
+    {
+      "action": "rebound.tip",
+      "fit": "basketball-rebound.tip",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.05,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            -0.0498,
+            2.5592,
+            0.0575
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            0.4096,
+            2.7792,
+            0.6345
+          ],
+          "launchVelocityMps": [
+            1.1779,
+            2.4771,
+            1.4795
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            -0.0458,
+            2.3531,
+            0.0529
+          ],
+          "displacementM": [
+            0.004,
+            -0.2061,
+            -0.0046
+          ],
+          "fixedTargetM": [
+            0.4096,
+            2.7792,
+            0.6345
+          ],
+          "launchVelocityMps": [
+            1.1677,
+            3.0054,
+            1.4913
+          ],
+          "seconds": 0.39
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            -0.0563,
+            2.8941,
+            0.065
+          ],
+          "displacementM": [
+            -0.0065,
+            0.3349,
+            0.0075
+          ],
+          "fixedTargetM": [
+            0.4096,
+            2.7792,
+            0.6345
+          ],
+          "launchVelocityMps": [
+            1.1946,
+            1.6184,
+            1.4603
+          ],
+          "seconds": 0.39
+        }
+      ]
+    },
+    {
+      "action": "rebound.secure",
+      "fit": "basketball-rebound.secure",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.3379,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            0.7532,
+            1.365,
+            0.2769
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            0.6929,
+            1.2545,
+            0.2547
+          ],
+          "displacementM": [
+            -0.0603,
+            -0.1105,
+            -0.0222
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            0.8511,
+            1.5446,
+            0.3129
+          ],
+          "displacementM": [
+            0.0979,
+            0.1796,
+            0.036
+          ]
+        }
+      ]
+    },
+    {
+      "action": "rebound.outlet",
+      "fit": "basketball-rebound.outlet",
+      "grip": [
+        "leftGrip",
+        "rightGrip"
+      ],
+      "cueSeconds": 0.1333,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            1.1666,
+            1.6017,
+            0.2052
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.7575,
+            3.6787,
+            2.4004
+          ],
+          "seconds": 0.75
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            1.0733,
+            1.4722,
+            0.1888
+          ],
+          "displacementM": [
+            -0.0933,
+            -0.1295,
+            -0.0164
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.8819,
+            3.8514,
+            2.4223
+          ],
+          "seconds": 0.75
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.3182,
+            1.8121,
+            0.2319
+          ],
+          "displacementM": [
+            0.1516,
+            0.2104,
+            0.0267
+          ],
+          "fixedTargetM": [
+            9.9847,
+            1.6017,
+            2.0055
+          ],
+          "launchVelocityMps": [
+            11.5553,
+            3.3982,
+            2.3648
+          ],
+          "seconds": 0.75
+        }
+      ]
+    },
+    {
+      "action": "loose-ball.scoop",
+      "fit": "basketball-loose-ball.scoop",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 1.7667,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            3.0628,
+            0.1668,
+            0.4934
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            2.8178,
+            0.1521,
+            0.4539
+          ],
+          "displacementM": [
+            -0.245,
+            -0.0147,
+            -0.0395
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            3.461,
+            0.1906,
+            0.5575
+          ],
+          "displacementM": [
+            0.3982,
+            0.0238,
+            0.0641
+          ]
+        }
+      ]
+    },
+    {
+      "action": "loose-ball.dive",
+      "fit": "basketball-loose-ball.dive",
+      "grip": [
+        "rightGrip"
+      ],
+      "cueSeconds": 0.2752,
+      "profiles": [
+        {
+          "profile": "standard",
+          "cueM": [
+            1.635,
+            0.1649,
+            -0.604
+          ],
+          "displacementM": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "profile": "compact",
+          "cueM": [
+            1.5042,
+            0.1504,
+            -0.5557
+          ],
+          "displacementM": [
+            -0.1308,
+            -0.0145,
+            0.0483
+          ]
+        },
+        {
+          "profile": "large",
+          "cueM": [
+            1.8475,
+            0.1885,
+            -0.6825
+          ],
+          "displacementM": [
+            0.2125,
+            0.0236,
+            -0.0785
+          ]
+        }
+      ]
+    }
+  ],
+  "ballTransfers": [
+    {
+      "action": "dribble.stationary",
+      "fit": "basketball-dribble.stationary",
+      "gripClocks": [
+        {
+          "key": "basketball/cutting/player/2AmLey",
+          "seconds": 0.6333
+        },
+        {
+          "key": "basketball/cutting/player/2AmLey",
+          "seconds": 0.9667
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.6908,
+            1.1035,
+            0.4647
+          ],
+          "targetM": [
+            0.2976,
+            0.6845,
+            0.5263
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.1794,
+            -4.2396,
+            0.1848
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.4706,
+            0.141,
+            0.4992
+          ],
+          "reboundVelocityMps": [
+            -1.1794,
+            4.4244,
+            0.1848
+          ],
+          "effectiveRestitution": 0.7288
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.6355,
+            1.0139,
+            0.4275
+          ],
+          "targetM": [
+            0.2738,
+            0.6284,
+            0.4842
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.085,
+            -3.7596,
+            0.17
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.433,
+            0.141,
+            0.4593
+          ],
+          "reboundVelocityMps": [
+            -1.085,
+            4.0421,
+            0.17
+          ],
+          "effectiveRestitution": 0.723
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.7806,
+            1.2491,
+            0.5251
+          ],
+          "targetM": [
+            0.3363,
+            0.7756,
+            0.5947
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.3327,
+            -5.0195,
+            0.2088
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.5318,
+            0.141,
+            0.5641
+          ],
+          "reboundVelocityMps": [
+            -1.3327,
+            5.0456,
+            0.2088
+          ],
+          "effectiveRestitution": 0.7365
+        }
+      ]
+    },
+    {
+      "action": "dribble.traveling",
+      "fit": "basketball-dribble.traveling",
+      "gripClocks": [
+        {
+          "key": "basketball/cutting/player/oFlRk",
+          "seconds": 0.3333
+        },
+        {
+          "key": "basketball/cutting/player/oFlRk",
+          "seconds": 0.8333
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.4054,
+            1.1036,
+            0.276
+          ],
+          "targetM": [
+            0.3756,
+            0.8271,
+            0.3424
+          ],
+          "seconds": 0.5,
+          "launchVelocityMps": [
+            -0.0596,
+            -3.0571,
+            0.1328
+          ],
+          "bounceAfterReleaseSeconds": 0.23,
+          "bouncePointM": [
+            0.3917,
+            0.141,
+            0.3065
+          ],
+          "reboundVelocityMps": [
+            -0.0596,
+            3.8655,
+            0.1328
+          ],
+          "effectiveRestitution": 0.7275
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.373,
+            1.014,
+            0.2539
+          ],
+          "targetM": [
+            0.3456,
+            0.7596,
+            0.315
+          ],
+          "seconds": 0.5,
+          "launchVelocityMps": [
+            -0.0548,
+            -2.6674,
+            0.1222
+          ],
+          "bounceAfterReleaseSeconds": 0.23,
+          "bouncePointM": [
+            0.3604,
+            0.141,
+            0.282
+          ],
+          "reboundVelocityMps": [
+            -0.0548,
+            3.6155,
+            0.1222
+          ],
+          "effectiveRestitution": 0.7343
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.4581,
+            1.2492,
+            0.3119
+          ],
+          "targetM": [
+            0.4244,
+            0.9368,
+            0.3869
+          ],
+          "seconds": 0.5,
+          "launchVelocityMps": [
+            -0.0674,
+            -3.6903,
+            0.1501
+          ],
+          "bounceAfterReleaseSeconds": 0.23,
+          "bouncePointM": [
+            0.4426,
+            0.141,
+            0.3464
+          ],
+          "reboundVelocityMps": [
+            -0.0674,
+            4.2717,
+            0.1501
+          ],
+          "effectiveRestitution": 0.7183
+        }
+      ]
+    },
+    {
+      "action": "dribble.protect",
+      "fit": "basketball-dribble.protect",
+      "gripClocks": [
+        {
+          "key": "basketball/cutting/player/2AmLey",
+          "seconds": 0.6333
+        },
+        {
+          "key": "basketball/cutting/player/2AmLey",
+          "seconds": 0.9667
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.6908,
+            1.1035,
+            0.4647
+          ],
+          "targetM": [
+            0.2976,
+            0.6845,
+            0.5263
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.1794,
+            -4.2396,
+            0.1848
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.4706,
+            0.141,
+            0.4992
+          ],
+          "reboundVelocityMps": [
+            -1.1794,
+            4.4244,
+            0.1848
+          ],
+          "effectiveRestitution": 0.7288
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.6355,
+            1.0139,
+            0.4275
+          ],
+          "targetM": [
+            0.2738,
+            0.6284,
+            0.4842
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.085,
+            -3.7596,
+            0.17
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.433,
+            0.141,
+            0.4593
+          ],
+          "reboundVelocityMps": [
+            -1.085,
+            4.0421,
+            0.17
+          ],
+          "effectiveRestitution": 0.723
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.7806,
+            1.2491,
+            0.5251
+          ],
+          "targetM": [
+            0.3363,
+            0.7756,
+            0.5947
+          ],
+          "seconds": 0.3334,
+          "launchVelocityMps": [
+            -1.3327,
+            -5.0195,
+            0.2088
+          ],
+          "bounceAfterReleaseSeconds": 0.1867,
+          "bouncePointM": [
+            0.5318,
+            0.141,
+            0.5641
+          ],
+          "reboundVelocityMps": [
+            -1.3327,
+            5.0456,
+            0.2088
+          ],
+          "effectiveRestitution": 0.7365
+        }
+      ]
+    },
+    {
+      "action": "dribble.hesitation",
+      "fit": "basketball-dribble.hesitation",
+      "gripClocks": [
+        {
+          "key": "basketball/cutting/player/4Irzoh",
+          "seconds": 0.5598
+        },
+        {
+          "key": "basketball/cutting/player/4Irzoh",
+          "seconds": 1.1197
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.3289,
+            1.1532,
+            0.429
+          ],
+          "targetM": [
+            0.0977,
+            0.948,
+            0.3361
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.4129,
+            -3.2823,
+            -0.1659
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2341,
+            0.141,
+            0.3909
+          ],
+          "reboundVelocityMps": [
+            -0.4129,
+            4.0634,
+            -0.1659
+          ],
+          "effectiveRestitution": 0.7342
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.3026,
+            1.0596,
+            0.3947
+          ],
+          "targetM": [
+            0.0899,
+            0.8708,
+            0.3092
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.3799,
+            -2.8747,
+            -0.1526
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2154,
+            0.141,
+            0.3596
+          ],
+          "reboundVelocityMps": [
+            -0.3799,
+            3.8297,
+            -0.1526
+          ],
+          "effectiveRestitution": 0.747
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.3716,
+            1.3053,
+            0.4848
+          ],
+          "targetM": [
+            0.1104,
+            1.0734,
+            0.3798
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.4666,
+            -3.9447,
+            -0.1875
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2645,
+            0.141,
+            0.4417
+          ],
+          "reboundVelocityMps": [
+            -0.4666,
+            4.443,
+            -0.1875
+          ],
+          "effectiveRestitution": 0.717
+        }
+      ]
+    },
+    {
+      "action": "dribble.step-back",
+      "fit": "basketball-dribble.step-back",
+      "gripClocks": [
+        {
+          "key": "basketball/scenes/player/3PJfxC",
+          "seconds": 0.4333
+        },
+        {
+          "key": "basketball/scenes/player/3PJfxC",
+          "seconds": 0.8
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.7169,
+            1.0852,
+            0.0759
+          ],
+          "targetM": [
+            0.0002,
+            0.7536,
+            0.0602
+          ],
+          "seconds": 0.3667,
+          "launchVelocityMps": [
+            -1.9545,
+            -4.132,
+            -0.0428
+          ],
+          "bounceAfterReleaseSeconds": 0.187,
+          "bouncePointM": [
+            0.3514,
+            0.141,
+            0.0679
+          ],
+          "reboundVelocityMps": [
+            -1.9545,
+            4.2904,
+            -0.0428
+          ],
+          "effectiveRestitution": 0.7191
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.6596,
+            0.997,
+            0.0698
+          ],
+          "targetM": [
+            0.0002,
+            0.692,
+            0.0554
+          ],
+          "seconds": 0.3667,
+          "launchVelocityMps": [
+            -1.7981,
+            -3.6606,
+            -0.0394
+          ],
+          "bounceAfterReleaseSeconds": 0.187,
+          "bouncePointM": [
+            0.3233,
+            0.141,
+            0.0625
+          ],
+          "reboundVelocityMps": [
+            -1.7981,
+            3.9476,
+            -0.0394
+          ],
+          "effectiveRestitution": 0.7184
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.8101,
+            1.2284,
+            0.0858
+          ],
+          "targetM": [
+            0.0002,
+            0.8537,
+            0.068
+          ],
+          "seconds": 0.3667,
+          "launchVelocityMps": [
+            -2.2085,
+            -4.898,
+            -0.0484
+          ],
+          "bounceAfterReleaseSeconds": 0.187,
+          "bouncePointM": [
+            0.3971,
+            0.141,
+            0.0767
+          ],
+          "reboundVelocityMps": [
+            -2.2085,
+            4.8475,
+            -0.0484
+          ],
+          "effectiveRestitution": 0.72
+        }
+      ]
+    },
+    {
+      "action": "dribble.size-up",
+      "fit": "basketball-dribble.size-up",
+      "gripClocks": [
+        {
+          "key": "basketball/cutting/player/4Irzoh",
+          "seconds": 0.5598
+        },
+        {
+          "key": "basketball/cutting/player/4Irzoh",
+          "seconds": 1.1197
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            0.3289,
+            1.1532,
+            0.429
+          ],
+          "targetM": [
+            0.0977,
+            0.948,
+            0.3361
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.4129,
+            -3.2823,
+            -0.1659
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2341,
+            0.141,
+            0.3909
+          ],
+          "reboundVelocityMps": [
+            -0.4129,
+            4.0634,
+            -0.1659
+          ],
+          "effectiveRestitution": 0.7342
+        },
+        {
+          "bodies": [
+            "compact",
+            "compact"
+          ],
+          "startM": [
+            0.3026,
+            1.0596,
+            0.3947
+          ],
+          "targetM": [
+            0.0899,
+            0.8708,
+            0.3092
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.3799,
+            -2.8747,
+            -0.1526
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2154,
+            0.141,
+            0.3596
+          ],
+          "reboundVelocityMps": [
+            -0.3799,
+            3.8297,
+            -0.1526
+          ],
+          "effectiveRestitution": 0.747
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            0.3716,
+            1.3053,
+            0.4848
+          ],
+          "targetM": [
+            0.1104,
+            1.0734,
+            0.3798
+          ],
+          "seconds": 0.5599,
+          "launchVelocityMps": [
+            -0.4666,
+            -3.9447,
+            -0.1875
+          ],
+          "bounceAfterReleaseSeconds": 0.2296,
+          "bouncePointM": [
+            0.2645,
+            0.141,
+            0.4417
+          ],
+          "reboundVelocityMps": [
+            -0.4666,
+            4.443,
+            -0.1875
+          ],
+          "effectiveRestitution": 0.717
+        }
+      ]
+    },
+    {
+      "action": "pass.bounce",
+      "fit": "moving-two-hand-bounce-pass",
+      "gripClocks": [
+        {
+          "key": "basketball/passing/player/4TgmVt",
+          "seconds": 0.45
+        },
+        {
+          "key": "basketball/passing/player/4ZRPFr",
+          "seconds": 0.2333
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            2.6826,
+            1.1936,
+            0.1376
+          ],
+          "targetM": [
+            6.4424,
+            0.5695,
+            -0.1393
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            10.77,
+            -3.3002,
+            -0.7932
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.2254,
+            0.141,
+            -0.0497
+          ],
+          "reboundVelocityMps": [
+            10.77,
+            4.3463,
+            -0.7932
+          ],
+          "effectiveRestitution": 0.7739
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "startM": [
+            2.468,
+            1.0968,
+            0.1266
+          ],
+          "targetM": [
+            6.3165,
+            0.6457,
+            -0.162
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            11.024,
+            -3.4922,
+            -0.8267
+          ],
+          "bounceAfterReleaseSeconds": 0.2111,
+          "bouncePointM": [
+            4.7952,
+            0.141,
+            -0.0479
+          ],
+          "reboundVelocityMps": [
+            11.024,
+            4.3341,
+            -0.8267
+          ],
+          "effectiveRestitution": 0.7791
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "startM": [
+            3.0313,
+            1.3509,
+            0.1555
+          ],
+          "targetM": [
+            6.5199,
+            0.5226,
+            -0.1253
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            9.993,
+            -3.9666,
+            -0.8044
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.3907,
+            0.141,
+            -0.0344
+          ],
+          "reboundVelocityMps": [
+            9.993,
+            3.9314,
+            -0.8044
+          ],
+          "effectiveRestitution": 0.6257
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            3.0313,
+            1.3509,
+            0.1555
+          ],
+          "targetM": [
+            6.3165,
+            0.6457,
+            -0.162
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            9.4103,
+            -3.9666,
+            -0.9095
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.2531,
+            0.141,
+            -0.0592
+          ],
+          "reboundVelocityMps": [
+            9.4103,
+            5.0206,
+            -0.9095
+          ],
+          "effectiveRestitution": 0.7991
+        }
+      ]
+    },
+    {
+      "action": "receive.low",
+      "fit": "moving-two-hand-bounce-pass",
+      "gripClocks": [
+        {
+          "key": "basketball/passing/player/4TgmVt",
+          "seconds": 0.45
+        },
+        {
+          "key": "basketball/passing/player/4ZRPFr",
+          "seconds": 0.2333
+        }
+      ],
+      "profiles": [
+        {
+          "bodies": [
+            "standard",
+            "standard"
+          ],
+          "startM": [
+            2.6826,
+            1.1936,
+            0.1376
+          ],
+          "targetM": [
+            6.4424,
+            0.5695,
+            -0.1393
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            10.77,
+            -3.3002,
+            -0.7932
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.2254,
+            0.141,
+            -0.0497
+          ],
+          "reboundVelocityMps": [
+            10.77,
+            4.3463,
+            -0.7932
+          ],
+          "effectiveRestitution": 0.7739
+        },
+        {
+          "bodies": [
+            "compact",
+            "large"
+          ],
+          "startM": [
+            2.468,
+            1.0968,
+            0.1266
+          ],
+          "targetM": [
+            6.3165,
+            0.6457,
+            -0.162
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            11.024,
+            -3.4922,
+            -0.8267
+          ],
+          "bounceAfterReleaseSeconds": 0.2111,
+          "bouncePointM": [
+            4.7952,
+            0.141,
+            -0.0479
+          ],
+          "reboundVelocityMps": [
+            11.024,
+            4.3341,
+            -0.8267
+          ],
+          "effectiveRestitution": 0.7791
+        },
+        {
+          "bodies": [
+            "large",
+            "compact"
+          ],
+          "startM": [
+            3.0313,
+            1.3509,
+            0.1555
+          ],
+          "targetM": [
+            6.5199,
+            0.5226,
+            -0.1253
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            9.993,
+            -3.9666,
+            -0.8044
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.3907,
+            0.141,
+            -0.0344
+          ],
+          "reboundVelocityMps": [
+            9.993,
+            3.9314,
+            -0.8044
+          ],
+          "effectiveRestitution": 0.6257
+        },
+        {
+          "bodies": [
+            "large",
+            "large"
+          ],
+          "startM": [
+            3.0313,
+            1.3509,
+            0.1555
+          ],
+          "targetM": [
+            6.3165,
+            0.6457,
+            -0.162
+          ],
+          "seconds": 0.3491,
+          "launchVelocityMps": [
+            9.4103,
+            -3.9666,
+            -0.9095
+          ],
+          "bounceAfterReleaseSeconds": 0.2361,
+          "bouncePointM": [
+            5.2531,
+            0.141,
+            -0.0592
+          ],
+          "reboundVelocityMps": [
+            9.4103,
+            5.0206,
+            -0.9095
+          ],
+          "effectiveRestitution": 0.7991
+        }
+      ]
+    }
+  ]
+}

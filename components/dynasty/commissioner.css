@@ -1,0 +1,945 @@
+/* Commissioner mode: league office, members and conference screens. */
+.commissioner-office,
+.commissioner-members,
+.commissioner-conference,
+.commissioner-support {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+.commissioner-office .page-title > svg,
+.commissioner-office .page-title > img {
+  flex: none;
+}
+.commissioner-office .hub-tasks {
+  margin: 0;
+}
+.commissioner-members td:first-child .name-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.count-badge {
+  display: inline-block;
+  min-width: 18px;
+  margin-left: var(--space-2);
+  padding: 1px var(--space-2);
+  vertical-align: 1px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-small);
+  background: var(--text);
+  color: var(--bg);
+}
+.group-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0;
+}
+.group-column {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  min-width: 0;
+}
+.group-column ul,
+.plain-list {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+  font-size: var(--text-small);
+}
+.group-column li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.schedule-rules {
+  display: grid;
+  gap: var(--space-3);
+}
+.conference-pick {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-3);
+}
+.dynasty-app .conference-pick button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  justify-content: flex-start;
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+}
+.conference-pick span {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.conference-pick button > span:not(.conference-mark) {
+  flex: 1;
+}
+/* the grades sit below the pick's check badge, so they may use its room */
+.conference-pick .conference-grades {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: calc(var(--space-6) * -1);
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+}
+.conference-pick .conference-grades .sport-grade-chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  min-width: max-content;
+  align-items: center;
+  gap: var(--space-half);
+  padding: var(--space-half) var(--space-half) var(--space-half) var(--space-1);
+  border-radius: var(--radius-md);
+  background: var(--surface-sunken);
+  box-shadow: var(--elev-well);
+}
+.conference-pick span.conference-grades .rating {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-small);
+}
+.conference-pick small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.mode-choice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.dynasty-app .mode-choice button {
+  display: grid;
+  gap: var(--space-1);
+  justify-items: start;
+  justify-content: stretch;
+  text-align: left;
+  padding: var(--space-4) var(--space-4);
+}
+.mode-choice small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+@media (max-width: 760px) {
+  .mode-choice {
+    grid-template-columns: 1fr;
+  }
+}
+.commissioner-office .fine-print,
+.commissioner-members .fine-print,
+.commissioner-conference .fine-print,
+.commissioner-support .fine-print,
+.help-form .fine-print {
+  font-size: var(--text-small);
+}
+.health-parts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+.health-parts > div {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.health-parts span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.health-parts b {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-heading);
+}
+.health-parts small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.service-list {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: grid;
+}
+.service-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+}
+.service-list li:last-child {
+  border-bottom: 0;
+}
+.service-list li > div:first-child {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.service-list small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.vote-line {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+}
+.help-form {
+  display: grid;
+  gap: var(--space-3);
+}
+.help-form label,
+.commissioner-support label {
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+}
+.commissioner-support .panel > .primary {
+  margin-top: var(--space-3);
+}
+@media (max-width: 760px) {
+  .health-parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .service-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.dynasty-app button.metric-link {
+  display: block;
+  text-align: left;
+  font-weight: inherit;
+}
+.dynasty-app button.metric-link:hover {
+  border-color: var(--text);
+}
+.commissioner-office > *,
+.commissioner-members > *,
+.commissioner-conference > *,
+.commissioner-support > * {
+  min-width: 0;
+}
+.network-offers {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-4);
+  margin-top: var(--space-4);
+  display: grid;
+  gap: var(--space-2);
+}
+.network-head {
+  display: grid;
+  gap: var(--space-1);
+}
+.network-head small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.offer-actions {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-shrink: 0;
+}
+.offer-actions select {
+  width: auto;
+}
+.check-line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-body);
+  margin: var(--space-2) 0;
+}
+.bowl-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-2) 0 var(--space-5);
+}
+@media (max-width: 760px) {
+  .offer-actions {
+    width: 100%;
+  }
+  .offer-actions select {
+    flex: 1;
+  }
+}
+.ctree-branches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+.ctree-branch {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  min-width: 0;
+}
+.ctree-node {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  display: grid;
+  gap: var(--space-2);
+}
+.ctree-node.owned {
+  border-color: var(--text);
+}
+.ctree-node b {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-body);
+}
+.ctree-node small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+@media (max-width: 760px) {
+  .ctree-branches {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* The screen grid already spaces the tabs from the section below. */
+.dynasty-app .commissioner-office > .tabs,
+.dynasty-app .commissioner-members > .tabs,
+.dynasty-app .commissioner-conference > .tabs,
+.dynasty-app .commissioner-support > .tabs,
+.dynasty-app .help-form > .tabs {
+  margin-bottom: 0;
+}
+
+/* Setup, league lobby and My universes: the universe a dynasty plays in. */
+.school-base [role='group'] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.dynasty-app .school-base [role='group'] button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+  justify-items: start;
+  text-align: left;
+  min-height: 112px;
+  padding: var(--space-4);
+  padding-right: calc(var(--space-4) + var(--space-6));
+  border-radius: var(--radius-lg);
+}
+.dynasty-app .school-base [role='group'] button > b {
+  font: 700 var(--text-heading) / 1.1 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.dynasty-app .school-base [role='group'] button > small {
+  grid-column: 2;
+}
+/* each universe's mark: the game's charcoal and gold, like the main menu */
+.universe-mark {
+  grid-row: 1 / span 2;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--brand-ink);
+  color: var(--trophy);
+  transform: skewX(-8deg);
+}
+.school-base small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.universe-list {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.universe-list > li {
+  display: grid;
+}
+/* A universe row in My universes: a slanted dark game row, like the main menu. */
+.dynasty-app .universe-open {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 64px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--surface-inverse);
+  border-left: 6px solid var(--trophy);
+  border-radius: var(--radius-md);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  text-align: left;
+  cursor: pointer;
+}
+.dynasty-app .universe-open:hover:not(:disabled) {
+  transform: translateX(2px);
+  background: var(--surface-inverse);
+}
+.dynasty-app .universe-open > span {
+  display: grid;
+  gap: var(--space-1);
+  flex: 1;
+  min-width: 0;
+}
+.dynasty-app .universe-open b {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.dynasty-app .universe-open small {
+  color: inherit;
+  opacity: 0.8;
+}
+.universe-editor .page-title h1 {
+  overflow-wrap: break-word;
+}
+.universe-head {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--section-gap);
+}
+.universe-head .fine-print {
+  margin: 0;
+}
+.universe-notice svg {
+  flex-shrink: 0;
+}
+.universe-notice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-weight: 700;
+}
+.dynasty-app .universe-editor > .tabs {
+  margin-bottom: var(--section-gap);
+}
+.universe-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.universe-rows > li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.universe-rows > li > span {
+  display: grid;
+  gap: var(--space-1);
+  flex: 1;
+  min-width: 0;
+}
+.universe-rows small,
+.universe-school small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.universe-group h3 {
+  display: flex;
+  gap: var(--space-2);
+  align-items: baseline;
+  margin: var(--space-4) 0 var(--space-2);
+}
+.universe-group h3 small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.universe-school-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: var(--space-2);
+}
+.dynasty-app .universe-school {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.dynasty-app .universe-school:hover {
+  border-color: var(--text-muted);
+}
+.universe-school > span:not(.rating) {
+  display: grid;
+  flex: 1;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.universe-school b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.universe-school-form {
+  display: grid;
+  gap: var(--space-3);
+}
+.universe-roster-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.universe-roster-pick .field {
+  flex: 1;
+  min-width: 220px;
+}
+.universe-roster {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.universe-roster > li {
+  display: block;
+}
+.dynasty-app .universe-player {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 56px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.dynasty-app .universe-player:hover {
+  border-color: var(--text-muted);
+}
+.universe-player-pos {
+  flex: 0 0 40px;
+  font-weight: 800;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.universe-player-name {
+  display: grid;
+  gap: var(--space-half);
+  flex: 1;
+  min-width: 0;
+}
+.universe-player-name b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.universe-player-name small,
+.universe-player-ovr small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.universe-player-ovr {
+  display: grid;
+  justify-items: end;
+  font-variant-numeric: tabular-nums;
+}
+.universe-roster {
+  margin-top: var(--space-3);
+}
+.universe-school-form h3 {
+  margin: var(--space-3) 0 0;
+}
+.universe-school-form h3:first-child {
+  margin-top: 0;
+}
+.universe-school-form .school-ratings {
+  margin: 0;
+}
+.universe-save-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: var(--layer-nav);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding: var(--space-3) 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+.universe-save-bar > .fine-print {
+  margin: 0 auto 0 0;
+}
+@media (max-width: 760px) {
+  .universe-save-bar > .fine-print {
+    flex-basis: 100%;
+  }
+  .universe-save-bar > button {
+    flex: 1;
+  }
+}
+.dynasty-app .save-universe {
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+.dynasty-app .save-universe .action-row {
+  align-items: end;
+}
+.universe-classes {
+  display: grid;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+.universe-classes h3 {
+  margin: 0;
+}
+.dynasty-app .school-base [role='group'] button {
+  justify-content: start;
+}
+.dynasty-app .overlay-panel .school-base .action-row > *,
+.dynasty-app .universe-classes .action-row > *,
+.dynasty-app .save-universe .wide {
+  width: 100%;
+  justify-content: center;
+}
+.dynasty-app .setup-rules > .tabs {
+  margin-bottom: 0;
+}
+.dynasty-app .setup-rules .universe-alignment > .section-heading {
+  margin-top: 0;
+}
+@media (max-width: 600px) {
+  .dynasty-app .setup-footer > button {
+    flex: 1;
+  }
+}
+/* Create custom school */
+.found-school {
+  display: grid;
+  gap: var(--space-3);
+}
+.found-school h3 {
+  margin: var(--space-2) 0 0;
+}
+.found-school .fine-print {
+  margin: 0;
+}
+.found-map {
+  display: grid;
+  gap: var(--space-2);
+}
+.found-map .map-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 32px;
+}
+.found-map svg {
+  width: 100%;
+  display: block;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+.found-map path {
+  fill: var(--surface-sunken);
+  stroke: var(--surface);
+}
+.found-map path.chosen {
+  fill: var(--sport-football-soft);
+}
+.found-map-school {
+  fill: var(--text-muted);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.found-map-spot {
+  pointer-events: none;
+}
+.found-map-spot circle {
+  fill: var(--negative);
+}
+.found-map-spot circle:first-child {
+  opacity: 0.25;
+}
+.found-place {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-weight: 700;
+}
+.found-identity {
+  display: grid;
+  gap: var(--space-3);
+}
+.found-identity > img {
+  justify-self: center;
+}
+.found-plans {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.dynasty-app .found-plans button {
+  display: grid;
+  align-content: start;
+  justify-content: stretch;
+  gap: var(--space-2);
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+}
+.found-plans small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.found-plans dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin: 0;
+}
+.found-plans dt {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.found-plans dd {
+  margin: 0;
+  font-weight: 700;
+}
+.dynasty-app .found-actions {
+  justify-content: flex-end;
+}
+@media (max-width: 600px) {
+  .found-plans {
+    grid-template-columns: 1fr;
+  }
+}
+/* Importing a universe that leaves schools out */
+.import-review {
+  display: grid;
+  gap: var(--space-3);
+}
+.import-review .fine-print,
+.import-review-count {
+  margin: 0;
+}
+.import-review-count {
+  font-weight: 700;
+}
+.import-review-group h3 {
+  margin: 0 0 var(--space-2);
+}
+.import-review-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+/* What the game fills in for a universe */
+
+/* A vote card (league committee or a conference's own ballot): the item and its projected
+   result lead, then each voter as a small set-in tile. */
+.dynasty-app .vote-card-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+.dynasty-app .vote-card-head .eyebrow {
+  margin: 0 0 var(--space-1);
+  color: var(--text-muted);
+}
+.dynasty-app .vote-card-head h2 {
+  margin: 0;
+  font: 800 var(--text-display) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.dynasty-app .vote-verdict {
+  display: grid;
+  justify-items: end;
+  flex: none;
+}
+.dynasty-app .vote-verdict strong {
+  font: 800 var(--text-display) / 1 var(--font-display);
+}
+.dynasty-app .vote-verdict span {
+  font: 700 var(--text-small) / 1.4 var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.dynasty-app .vote-verdict.pass {
+  color: var(--positive);
+}
+.dynasty-app .vote-verdict.fail {
+  color: var(--negative);
+}
+.dynasty-app .vote-voters {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: var(--space-2);
+}
+.dynasty-app .vote-voters li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--surface-sunken);
+  box-shadow: inset 4px 0 0 var(--positive);
+}
+.dynasty-app .vote-voters li.no {
+  box-shadow: inset 4px 0 0 var(--negative);
+}
+.dynasty-app .vote-voters li > div {
+  display: grid;
+  min-width: 0;
+}
+.dynasty-app .vote-voters li > button {
+  flex: none;
+}
+.dynasty-app .vote-voters b {
+  font-size: var(--text-small);
+}
+.dynasty-app .vote-voters small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.dynasty-app .vote-voters em {
+  flex: none;
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--positive);
+}
+.dynasty-app .vote-voters li.no em {
+  color: var(--negative);
+}
+.dynasty-app .vote-voters li.leaning em {
+  color: var(--text-muted);
+}
+.dynasty-app .vote-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  .dynasty-app .vote-card-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .dynasty-app .vote-verdict {
+    justify-items: start;
+  }
+  .dynasty-app .vote-card-head h2,
+  .dynasty-app .vote-verdict strong {
+    font-size: var(--text-headline);
+  }
+}
+.dynasty-app .vote-card-foot > small {
+  margin-right: auto;
+}
+/* An athletic director's Votes tab: open ballots, the agenda form, past votes, the committee */
+.dynasty-app .conference-votes {
+  display: grid;
+  gap: var(--space-4);
+}
+.dynasty-app .conference-propose {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-4);
+}
+.dynasty-app .conference-propose > .field {
+  flex: 0 1 auto;
+}
+.dynasty-app .conference-propose > label.field {
+  flex: 1 1 220px;
+}
+.dynasty-app .conference-propose > button {
+  margin-left: auto;
+}
+/* A roster row to look at (a league's universe, read-only): no hover, no pointer */
+.dynasty-app div.universe-player {
+  cursor: default;
+}
+.dynasty-app div.universe-player:hover {
+  border-color: var(--border);
+}
+/* A universe school to look at: its card, then its ratings two to a row */
+.universe-school-view {
+  display: grid;
+  gap: var(--space-4);
+}
+.universe-school-view h3 {
+  margin: 0;
+}
+.universe-school-view .school-ratings {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-2);
+}
+.universe-school-view .school-rating {
+  display: flex !important;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.universe-school-view .school-rating b small {
+  display: inline;
+  margin-left: var(--space-1);
+}
+/* The committee's proposal row sits clear of the rules board above it */
+.dynasty-app .committee-propose {
+  margin-top: var(--space-5);
+}

@@ -1,0 +1,140 @@
+/* Conference membership */
+.conference-membership {
+  display: grid;
+  gap: var(--space-5);
+}
+.membership-inbox {
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+}
+.membership-inbox h3 {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  margin: 0 0 var(--space-3);
+}
+.membership-offer {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--border);
+}
+.membership-offer p {
+  margin: var(--space-2) 0 0;
+}
+.membership-offer small,
+.membership-history small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+}
+.membership-selector {
+  flex: 1;
+  max-width: 560px;
+}
+.membership-selector select {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+.membership-strategy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-4) 0;
+}
+.membership-strategy span {
+  color: var(--text-muted);
+}
+.membership-grade {
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface-sunken);
+  color: var(--text);
+  white-space: nowrap;
+}
+.membership-factors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 var(--space-6);
+  margin-bottom: var(--space-4);
+}
+.membership-factors > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+}
+.membership-factors small {
+  display: block;
+  color: var(--text-muted);
+  margin-top: var(--space-1);
+  line-height: 1.4;
+}
+.membership-factors strong {
+  font-size: var(--text-title);
+}
+.membership-response {
+  padding: var(--space-4);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-lg);
+  margin: var(--space-4) 0;
+}
+.membership-response.is-open {
+  border-left: 4px solid var(--text);
+}
+.membership-candidates > div {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border);
+}
+.membership-candidates small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+}
+.membership-candidates > div > div {
+  flex: 1;
+}
+.membership-candidates img {
+  object-fit: contain;
+}
+.membership-history {
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-4) 0;
+}
+.membership-history p {
+  margin: var(--space-2) 0;
+}
+.membership-inbox button {
+  flex-shrink: 0;
+}
+#membership-conference {
+  scroll-margin-top: 100px;
+}
+@media (max-width: 600px) {
+  .membership-factors {
+    grid-template-columns: 1fr;
+  }
+  .membership-offer {
+    display: block;
+  }
+  .membership-offer button {
+    margin-top: var(--space-3);
+  }
+  .membership-strategy {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .membership-inbox {
+    padding: var(--space-4);
+  }
+}

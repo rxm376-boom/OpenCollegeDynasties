@@ -1,0 +1,1025 @@
+/* The console layer: the display face, school colors on the shell, the title screen, the
+   Home matchup hero, game mode and motion. School colors arrive on .dynasty-app as
+   --school-primary, --school-secondary and --school-ink (see showcase.tsx schoolStyle). */
+@font-face {
+  font-family: 'Saira Condensed';
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/saira-condensed-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/saira-condensed-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/saira-condensed-800.woff2') format('woff2');
+}
+
+/* Display type: condensed, heavy, uppercase, like a broadcast graphic. */
+.dynasty-app h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+  line-height: 0.98;
+}
+.dynasty-app .section-heading h2,
+.dynasty-app .panel > h2,
+.dynasty-app .section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: var(--text-headline);
+}
+.dynasty-app .eyebrow {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* School colors on the shell. */
+.dynasty-app.is-themed .game-header {
+  position: relative;
+  border-bottom: 0;
+  box-shadow: inset 0 -4px 0 var(--school-primary, var(--border));
+}
+.dynasty-app.is-themed .game-sidebar {
+  overflow-y: auto;
+  row-gap: var(--space-5);
+  padding-top: 0;
+  border-right: 0;
+  box-shadow: inset -4px 0 0 var(--school-primary, var(--border));
+}
+.dynasty-app.is-themed .game-sidebar > * {
+  flex-shrink: 0;
+}
+.dynasty-app.is-themed .game-sidebar nav {
+  flex: 1 0 auto;
+  align-content: space-evenly;
+  margin-top: 0;
+}
+.dynasty-app.is-themed .sidebar-season,
+.dynasty-app.is-themed .sidebar-bottom {
+  padding-top: 0;
+}
+.dynasty-app.is-themed .sidebar-school {
+  margin: 0 calc(-1 * var(--sidebar-pad));
+  padding: var(--space-6) var(--sidebar-pad);
+  border: 0;
+  color: var(--school-ink, var(--text-on-inverse));
+  text-shadow: var(--school-halo, none);
+  background: linear-gradient(
+    160deg,
+    var(--school-primary, var(--surface-inverse)) 0 70%,
+    color-mix(in srgb, var(--school-primary, var(--surface-inverse)) 80%, var(--shade)) 70%
+  );
+  box-shadow: inset 0 -5px 0 var(--school-secondary, var(--surface-strong));
+}
+.dynasty-app.is-themed .sidebar-school .school-logo {
+  background: var(--glare);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2);
+  width: 64px;
+  height: 64px;
+}
+.dynasty-app.is-themed .sidebar-school b {
+  font: 800 var(--text-title) / 1 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.dynasty-app.is-themed .sidebar-school span {
+  color: inherit;
+}
+.dynasty-app.is-themed .game-sidebar nav button {
+  position: relative;
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transition:
+    background var(--motion-fast),
+    color var(--motion-fast),
+    transform var(--motion-fast) var(--ease-out);
+}
+.dynasty-app.is-themed .game-sidebar nav button:hover {
+  transform: translateX(3px);
+}
+.dynasty-app.is-themed .game-sidebar nav button.selected {
+  background: var(--school-accent, var(--surface-sunken));
+  color: var(--school-accent-ink, var(--text));
+}
+.dynasty-app.is-themed .game-sidebar nav button.selected::before {
+  content: '';
+  position: absolute;
+  inset: 6px auto 6px -10px;
+  width: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--school-secondary, var(--surface-strong));
+}
+.dynasty-app.is-themed button.primary {
+  background: var(--school-accent, var(--surface-inverse));
+  border-color: var(--school-accent, var(--surface-inverse));
+  color: var(--school-accent-ink, var(--text-on-inverse));
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.dynasty-app.is-themed button.primary:hover {
+  background: color-mix(in srgb, var(--school-accent, var(--surface-inverse)) 82%, var(--shade));
+}
+.dynasty-app.is-themed .mobile-nav button.selected {
+  color: var(--school-accent, var(--text));
+  box-shadow: inset 0 3px 0 var(--school-accent, var(--text));
+}
+
+/* Press feedback on every button. */
+.dynasty-app button:not(:disabled):active {
+  transform: scale(0.97);
+}
+.dynasty-app button {
+  transition:
+    background var(--motion-fast),
+    border-color var(--motion-fast),
+    color var(--motion-fast),
+    transform var(--motion-fast) var(--ease-out);
+}
+
+/* Screens slide in; tiles follow one after another. The slide must not widen the page on phones. */
+.game-main {
+  overflow-x: clip;
+}
+/* Backwards fill only: a transform left on the screen after it slides in would pin every
+   full-screen sheet to the page instead of the screen, cutting off its bottom. */
+.game-content.screen-enter {
+  animation: screen-enter var(--motion-screen) var(--ease-out) backwards;
+}
+.home-grid > * {
+  animation: tile-in var(--motion-slow) var(--ease-out) backwards;
+}
+.home-grid > *:nth-child(2) {
+  animation-delay: 60ms;
+}
+@keyframes screen-enter {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+}
+@keyframes tile-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* Title screen: the stadium behind the menu, in the game's own colors (the same for everyone). */
+.title-screen {
+  position: relative;
+  margin: calc(var(--space-8) * -1) calc(var(--space-10) * -1) 0;
+  padding: 72px var(--space-10) var(--space-10);
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: var(--glare);
+  background: radial-gradient(
+    ellipse at 70% 0%,
+    color-mix(in srgb, var(--brand-ink) 88%, var(--glare)) 0%,
+    var(--brand-ink) 40%,
+    var(--shade) 100%
+  );
+}
+.title-stadium {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s var(--ease-out);
+}
+.title-stadium.is-ready {
+  opacity: 1;
+}
+.title-stadium canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.title-screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--shade) 92%, transparent) 0%,
+      color-mix(in srgb, var(--shade) 30%, transparent) 55%,
+      transparent 100%
+    ),
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--brand-ink) 55%, transparent) 0%,
+      transparent 60%
+    );
+  pointer-events: none;
+}
+.title-screen .main-menu-head {
+  position: relative;
+  z-index: 1;
+  animation: tile-in 700ms var(--ease-out) backwards;
+}
+.dynasty-app .title-screen .eyebrow {
+  color: inherit;
+}
+.dynasty-app .title-screen h1 {
+  font: 800 clamp(56px, 10vw, 112px) / 0.86 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0;
+  margin: var(--space-2) 0;
+  text-shadow: 0 6px 30px color-mix(in srgb, var(--shade) 60%, transparent);
+}
+.title-screen h1 span {
+  /* The title sits on the dark stadium in both themes. */
+  color: var(--school-accent, var(--trophy));
+}
+.title-screen .main-menu-head p:last-child {
+  margin: 0;
+  font-size: var(--text-heading);
+}
+@media (min-width: 1101px) {
+  .title-screen {
+    min-height: max(300px, 46vh);
+  }
+}
+
+/* Home: the matchup hero in both schools' colors. */
+.dynasty-app.is-themed .feature-panel {
+  color: var(--school-ink, var(--text-on-inverse));
+  text-shadow: var(--school-halo, none);
+  border: 0;
+  background: linear-gradient(
+    105deg,
+    var(--school-primary, var(--surface-inverse)) 0 52%,
+    var(--team-primary, color-mix(in srgb, var(--school-primary) 78%, var(--shade))) 52% 100%
+  );
+  box-shadow: inset 0 -6px 0 var(--school-secondary, var(--surface-strong));
+}
+.dynasty-app.is-themed .feature-panel.no-opponent {
+  background: linear-gradient(
+    120deg,
+    var(--school-primary, var(--surface-inverse)) 0%,
+    color-mix(in srgb, var(--school-primary, var(--surface-inverse)) 75%, var(--shade)) 100%
+  );
+}
+.dynasty-app.is-themed .feature-panel .section-label,
+.dynasty-app.is-themed .feature-panel .light,
+.dynasty-app.is-themed .feature-panel .matchup-large small,
+.dynasty-app.is-themed .feature-panel .versus,
+.dynasty-app.is-themed .feature-panel p {
+  color: inherit;
+}
+.dynasty-app.is-themed .feature-panel .matchup-large > button:last-child {
+  color: var(--team-ink, inherit) !important;
+}
+.dynasty-app.is-themed .feature-panel .matchup-large img {
+  background: var(--glare);
+  border-radius: var(--radius-pill);
+  padding: var(--space-2);
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--shade) 35%, transparent);
+}
+.dynasty-app.is-themed .feature-panel .matchup-large b {
+  font: 800 var(--text-headline) / 1 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.dynasty-app.is-themed .feature-panel .versus {
+  font: 800 var(--text-display) / 1 var(--font-display);
+  letter-spacing: 0.04em;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--shade);
+  color: var(--glare);
+  opacity: 1;
+  transform: skewX(-8deg);
+}
+.dynasty-app.is-themed .feature-panel .section-label span {
+  /* the date can straddle both schools' colors, so it carries its own dark plate */
+  background: color-mix(in srgb, var(--shade) 80%, transparent);
+  color: var(--glare);
+}
+.dynasty-app.is-themed .feature-panel .phase-feature h2 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+.home-hero-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 var(--space-2);
+}
+.home-hero-actions.single {
+  grid-template-columns: 1fr;
+}
+.home-hero-actions.triple {
+  grid-template-columns: repeat(3, 1fr);
+}
+/* three to a row on a phone: the labels keep their size and the side padding gives way */
+@media (max-width: 600px) {
+  :root .dynasty-app .home-hero-actions.triple button {
+    padding: 0 var(--space-2);
+  }
+}
+.dynasty-app .home-headline {
+  font-size: clamp(30px, 3.4vw, 44px);
+  max-width: 24ch;
+}
+@media (max-width: 760px) {
+  .dynasty-app .home-headline {
+    font-size: var(--text-headline);
+  }
+}
+/* small.rank-badge outranks the panel's `.matchup-large small` color, which made dark-ink
+   schools' rank unreadable on the dark pill. */
+.dynasty-app.is-themed .feature-panel small.rank-badge {
+  background: var(--shade);
+  color: var(--glare);
+  opacity: 1;
+}
+.dynasty-app .season-record strong {
+  font: 800 var(--text-hero) / 0.9 var(--font-display);
+  letter-spacing: 0;
+}
+
+/* Game mode keeps the same header as every screen; the phone tab bar gives way to the game's
+   docked control bar, and the broadcast takes the full content width. */
+.dynasty-app.game-mode .mobile-nav {
+  display: none;
+}
+.dynasty-app.game-mode .game-content {
+  max-width: none;
+}
+
+@media (max-width: 1100px) {
+  .title-screen {
+    margin: calc(var(--space-6) * -1) calc(var(--space-4) * -1) 0;
+    padding: var(--space-14) var(--space-4) var(--space-8);
+  }
+}
+@media (max-width: 600px) {
+  .title-screen {
+    min-height: 260px;
+  }
+  .dynasty-app.is-themed .feature-panel .matchup-large b {
+    font-size: var(--text-title);
+  }
+  .dynasty-app .season-record strong {
+    font-size: var(--text-display-xl);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-content.screen-enter,
+  .home-grid > *,
+  .title-screen .main-menu-head {
+    animation: none !important;
+  }
+  .dynasty-app button:not(:disabled):active {
+    transform: none;
+  }
+}
+
+/* Game screen: play-call cards, pace toggle, post-game */
+.play-cards {
+  display: grid;
+  gap: var(--space-3);
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: var(--space-half);
+}
+.play-cards .play-card {
+  display: grid;
+  gap: var(--space-half);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-2);
+  justify-content: stretch;
+  justify-items: start;
+  align-content: center;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--border-control);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast);
+}
+.play-cards .play-card b {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.play-cards .play-card small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.play-cards .play-special {
+  border-left-color: var(--warning);
+}
+.play-cards .coach-card {
+  border-left-color: var(--school-primary, var(--surface-inverse));
+}
+.play-cards .play-card:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: var(--text-muted);
+}
+.play-cards .play-card[aria-checked='true'] {
+  background: var(--school-primary, var(--surface-inverse));
+  border-color: var(--school-primary, var(--surface-inverse));
+  color: var(--school-ink, var(--text-on-inverse));
+  text-shadow: var(--school-halo, none);
+}
+.play-cards .play-card[aria-checked='true'] small {
+  color: inherit;
+}
+.play-cards .play-card:disabled {
+  opacity: 0.5;
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+/* Setup: the chosen school as a neutral card, stepped with arrows. The logo carries the school's
+   colors; the card itself has no school fill, so the sport cards inside read cleanly. */
+.school-hero {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 40px;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-5) var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--surface-sunken);
+  box-shadow: var(--elev-well);
+  color: var(--text);
+  overflow: hidden;
+}
+.school-hero:has(.sport-rating-cards) {
+  container: school-hero / inline-size;
+  position: relative;
+}
+.school-hero-body {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: var(--space-1);
+  min-width: 0;
+  animation: school-hero-in var(--motion-base) var(--ease-out);
+}
+:root:root .dynasty-app .school-hero-body > img.school-logo[src] {
+  width: 112px;
+  height: 112px;
+  padding: var(--space-3);
+  border-radius: 50%;
+  background: var(--glare);
+  object-fit: contain;
+  box-shadow: var(--elev-2);
+}
+.school-hero h2 {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-display);
+  font-size: var(--text-display-xl);
+  line-height: 1;
+  text-transform: uppercase;
+  color: inherit;
+  overflow-wrap: break-word;
+}
+.school-hero-body p {
+  margin: 0;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.school-hero dl {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-3) 0 0;
+}
+.school-hero dl div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+.school-hero dt {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.school-hero dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: 700;
+}
+/* The card's own buttons, side by side under the cards */
+.dynasty-app .school-hero-actions {
+  justify-content: center;
+  margin-top: var(--space-3);
+}
+/* Team rating cards share one surface so the sport marks and grades carry the color. */
+.sport-rating-cards {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 148px), 1fr));
+  width: 100%;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 var(--space-2);
+  padding: 0;
+  list-style: none;
+  text-shadow: none;
+}
+.sport-rating-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  animation: sport-card-in var(--motion-slow) var(--ease-spring) backwards;
+}
+.sport-rating-card:nth-child(2) {
+  animation-delay: 60ms;
+}
+.sport-rating-card header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4) 0;
+  font: 700 var(--text-heading) / 1.1 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sport-rating-card header > span:not(.rating) {
+  flex: 1;
+  text-align: left;
+}
+.sport-rating-card footer {
+  padding: 0 var(--space-3) var(--space-3);
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+/* Three rating dials: a ring that fills toward 99 around the number, its short name under it */
+.rating-dials {
+  display: flex;
+  justify-content: space-around;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-3);
+}
+.rating-dial {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+}
+.rating-dial b {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, var(--surface) 84%, transparent 86%),
+    conic-gradient(var(--border-control) calc(var(--pct, 0) * 360deg), var(--surface-strong) 0);
+  font: 700 var(--text-headline) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-on-color);
+  animation: dial-in var(--motion-slow) var(--ease-out) backwards 120ms;
+}
+.rating-dial small {
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+.sport-rating-card .rating-dial b {
+  width: 64px;
+  height: 64px;
+}
+@container (max-width: 540px) {
+  .sport-rating-card header {
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+    font-size: var(--text-small);
+    letter-spacing: 0;
+  }
+  .sport-rating-card header .rating {
+    padding: var(--space-1) var(--space-half);
+  }
+  .sport-rating-card .rating-dials {
+    gap: var(--space-1);
+    padding: var(--space-3) var(--space-2);
+  }
+  .sport-rating-card .rating-dial b {
+    width: clamp(36px, 11cqi, 56px);
+    height: clamp(36px, 11cqi, 56px);
+    font-size: var(--text-title);
+  }
+}
+@keyframes dial-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+@keyframes sport-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sport-rating-card,
+  .rating-dial b {
+    animation: none;
+  }
+}
+@container school-hero (max-width: 420px) {
+  .school-hero-body {
+    grid-column: 1 / -1;
+  }
+  .school-hero > span:empty {
+    display: none;
+  }
+  .dynasty-app .school-hero .school-hero-step {
+    position: absolute;
+    top: calc(var(--space-5) + 36px);
+    inset-inline-start: var(--space-3);
+  }
+  .dynasty-app .school-hero .school-hero-step:last-child {
+    inset-inline-start: auto;
+    inset-inline-end: var(--space-3);
+  }
+}
+@media (max-width: 600px) {
+  /* the arrows sit beside the logo so the sport cards get the card's full width */
+  .school-hero {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: var(--space-3);
+  }
+  .school-hero > span:empty {
+    display: none;
+  }
+  .dynasty-app .school-hero .school-hero-step {
+    position: absolute;
+    top: calc(var(--space-5) + 36px);
+    left: var(--space-3);
+    z-index: 1;
+  }
+  .dynasty-app .school-hero .school-hero-step:last-child {
+    left: auto;
+    right: var(--space-3);
+  }
+  .rating-dial b {
+    width: 60px;
+    height: 60px;
+    font-size: var(--text-title);
+  }
+}
+.dynasty-app .school-hero-body .conference-mark {
+  filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--shade) 25%, transparent));
+}
+.dynasty-app .school-hero .school-hero-step {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--elev-1);
+  color: var(--text);
+}
+.setup-summary .school-hero {
+  margin: calc(var(--space-2) * -1) calc(var(--space-2) * -1) var(--space-4);
+}
+.school-hero.no-steps {
+  grid-template-columns: minmax(0, 1fr);
+}
+@keyframes school-hero-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .school-hero-body {
+    animation: none;
+  }
+}
+
+/* Commissioner office: the member logos under the frame */
+.office-members-strip {
+  display: flex;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.dynasty-app .office-member {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  min-height: 46px;
+  padding: var(--space-1);
+  border-radius: 50%;
+  border: 0;
+  background: var(--glare);
+  transition: transform var(--motion-fast) var(--ease-out);
+}
+.dynasty-app .office-member:hover {
+  transform: translateY(-2px) scale(1.06);
+}
+:root:root .dynasty-app .office-member img[src] {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+@media (max-width: 760px) {
+  .dynasty-app .office-member {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+  }
+  :root:root .dynasty-app .office-member img[src] {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* League lobby: every seat on stage, with a ready light and the kickoff clock */
+.lobby-stage {
+  display: grid;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.lobby-seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.lobby-seat {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+  width: 96px;
+  text-align: center;
+  animation: rise-in var(--motion-slow) var(--ease-out) backwards;
+}
+:root:root .dynasty-app .lobby-seat img[src] {
+  width: 56px;
+  height: 56px;
+  padding: var(--space-2);
+  border-radius: 50%;
+  background: var(--glare);
+  object-fit: contain;
+}
+.lobby-seat b {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lobby-seat small {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-small);
+  color: var(--text-on-inverse-muted);
+}
+.lobby-seat i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--text-on-inverse-muted);
+}
+.lobby-seat.is-ready i {
+  background: var(--positive);
+  box-shadow: 0 0 8px var(--positive);
+}
+.lobby-seat.is-ready small {
+  color: var(--text-on-inverse);
+}
+.lobby-seat.is-open span {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px dashed var(--text-on-inverse-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  color: var(--text-on-inverse-muted);
+}
+.lobby-seat.is-open b {
+  color: var(--text-on-inverse-muted);
+}
+.lobby-stage-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid color-mix(in srgb, var(--text-on-inverse) 14%, transparent);
+}
+.lobby-stage-head p {
+  margin: 0;
+  font-size: var(--text-small);
+  color: var(--text-on-inverse-muted);
+}
+.lobby-countdown {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+.lobby-countdown small {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-on-inverse-muted);
+}
+.lobby-countdown b {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: 1;
+}
+@media (max-width: 760px) {
+  .lobby-stage {
+    padding: var(--space-4);
+  }
+  .lobby-seat {
+    width: 76px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lobby-seat {
+    animation: none;
+  }
+}
+
+.processing-inline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-4) 0;
+}
+.dynasty-app .lobby-seat .lobby-coach {
+  color: var(--text-on-inverse);
+}
+.dynasty-app .lobby-seat .text-link {
+  color: var(--text-on-inverse-muted);
+  font-size: var(--text-small);
+}
+.dynasty-app button.lobby-seat {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.dynasty-app button.lobby-seat.is-open:hover span {
+  border-color: var(--text-on-inverse);
+  color: var(--text-on-inverse);
+}
+.dynasty-app button.lobby-seat.is-open {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: var(--space-1);
+  min-height: 0;
+  width: 96px;
+  text-transform: none;
+  letter-spacing: normal;
+}
+@media (max-width: 760px) {
+  .dynasty-app button.lobby-seat.is-open {
+    width: 76px;
+  }
+}
+
+/* Home's stage scales its content with the card in both sports, so a wide screen never leaves
+   the game small in a big empty card. Checked in a browser by tests/design-layout.test.cjs. */
+.dynasty-app .feature-panel {
+  container-type: inline-size;
+}
+.dynasty-app.is-themed .feature-panel .matchup-large img {
+  width: clamp(88px, 13cqi, 168px);
+  height: clamp(88px, 13cqi, 168px);
+}
+.dynasty-app.is-themed .feature-panel .matchup-large b {
+  font-size: clamp(var(--text-title), 4.6cqi, 64px);
+}
+.dynasty-app .feature-panel .matchup-large .versus {
+  font: 800 clamp(var(--text-small), 3.4cqi, 48px) / 1 var(--font-display);
+}
+.dynasty-app .feature-panel .phase-feature h2 {
+  font-size: clamp(32px, 6.5cqi, 88px);
+}
+
+/* The full school card's program ratings: two even columns of bars, each filled in its grade's
+ * color toward 99, the label left and the grade chip with its number right. */
+.program-ratings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 0 var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.program-ratings li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+.rating-value {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The full school card: hero, tabs and panel spaced evenly, the tabs no closer to one than the
+   other. */
+.dynasty-app .school-card {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 1fr);
+}
+.dynasty-app .school-card > * {
+  margin: 0;
+}
+/* Campus facts read like the ratings under them: the label, then the figure at the line's end */
+.campus-facts .named-sport .sport-icon {
+  margin-right: var(--space-1);
+}
+@media (max-width: 600px) {
+  /* on a phone the roster tabs name their sport by its mark, so all three fit */
+  .dynasty-app .school-card > .tabs .named-sport .named-sport > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+/* A school's rivals take the grid's full width: the label, then every rival's logo and name,
+   wrapping onto as many lines as they need */
+.program-ratings li.campus-rivals {
+  grid-column: 1 / -1;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4);
+}
+.campus-rivals ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.program-ratings .campus-rivals ul li {
+  display: block;
+  padding: 0;
+  border: 0;
+  font: 700 var(--text-body) / 1.2 var(--font-display);
+  white-space: nowrap;
+}

@@ -1,0 +1,881 @@
+{
+  "method": "Three.js playback on the shared staff rig. The authored signals were checked on the visible referee model at authored speed. Standard GLTFLoader samples verify the signal cues, steady foot positions, and a return to the shared neutral stance.",
+  "trials": [
+    {
+      "id": "basketball-coach.watch",
+      "action": "coach.watch",
+      "description": "Watch while standing with a small hand gesture",
+      "role": "staff",
+      "target": "coach",
+      "model": "models/coach.glb",
+      "clips": [
+        "basketball/coaches/staff/AFSUf"
+      ],
+      "form": "stance",
+      "windowSeconds": [
+        0,
+        2.9167
+      ],
+      "cueSeconds": 1,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          0.1753,
+          -0.1492,
+          -0.285
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          -0.1551,
+          -0.1634,
+          -0.2672
+        ],
+        "handSpreadM": 0.0584,
+        "hipAboveLowestAnkleM": 0.9796
+      },
+      "horizontalTravelM": 0.6607,
+      "boundaryPoseRmsM": 0.0049,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-coach.bench-sit",
+      "action": "coach.bench-sit",
+      "description": "Sit with hands near the knees",
+      "role": "staff",
+      "target": "coach",
+      "model": "models/coach.glb",
+      "clips": [
+        "basketball/bench/staff/1zQ0f"
+      ],
+      "form": "seat",
+      "windowSeconds": [
+        0,
+        0.0833
+      ],
+      "cueSeconds": 0,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          0.0047,
+          -0.297,
+          -0.3491
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.0137,
+          -0.2814,
+          -0.3349
+        ],
+        "handSpreadM": 0.395,
+        "hipAboveLowestAnkleM": 0.5156
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "support": "bench",
+      "anchor": "pelvis and soles"
+    },
+    {
+      "id": "basketball-coach.bench-rise",
+      "action": "coach.bench-rise",
+      "description": "Stand up from the bench and sit back down",
+      "role": "staff",
+      "target": "coach",
+      "model": "models/coach.glb",
+      "clips": [
+        "basketball/bench/staff/4dDRQF"
+      ],
+      "form": "seat-transition",
+      "windowSeconds": [
+        0,
+        7.7
+      ],
+      "cueSeconds": 3.5,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0852,
+          -0.5837,
+          -0.0233
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1324,
+          -0.4961,
+          -0.1295
+        ],
+        "handSpreadM": 0.6202,
+        "hipAboveLowestAnkleM": 1.0105
+      },
+      "horizontalTravelM": 3.0946,
+      "boundaryPoseRmsM": 0.1081,
+      "support": "bench",
+      "anchor": "pelvis and soles"
+    },
+    {
+      "id": "basketball-coach.direct",
+      "action": "coach.direct",
+      "description": "Step and give a broad outward arm instruction",
+      "role": "staff",
+      "target": "coach",
+      "model": "models/coach.glb",
+      "clips": [
+        "basketball/scenes/staff/3KyEEl"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        0.8833
+      ],
+      "cueSeconds": 0.63,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.569,
+          -0.0903,
+          -0.0198
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.3204,
+          -0.3195,
+          -0.2232
+        ],
+        "handSpreadM": 1.3155,
+        "hipAboveLowestAnkleM": 0.7197
+      },
+      "horizontalTravelM": 0.8296,
+      "boundaryPoseRmsM": 0.2956,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-coach.celebrate",
+      "action": "coach.celebrate",
+      "description": "Raise both arms briefly and lower them",
+      "role": "staff",
+      "target": "coach",
+      "model": "models/coach.glb",
+      "clips": [
+        "basketball/celebrations/staff/yI6FS"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.95
+      ],
+      "cueSeconds": 0.85,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.175,
+          0.5508,
+          -0.0846
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1836,
+          0.5088,
+          -0.1975
+        ],
+        "handSpreadM": 0.6949,
+        "hipAboveLowestAnkleM": 1.0108
+      },
+      "horizontalTravelM": 0.21,
+      "boundaryPoseRmsM": 0.519,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.watch",
+      "action": "official.watch",
+      "description": "Watch while standing with a small arm movement",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/coaches/staff/AFSUf"
+      ],
+      "form": "stance",
+      "windowSeconds": [
+        0,
+        2.9167
+      ],
+      "cueSeconds": 1,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          0.1753,
+          -0.1492,
+          -0.285
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          -0.1551,
+          -0.1634,
+          -0.2672
+        ],
+        "handSpreadM": 0.0584,
+        "hipAboveLowestAnkleM": 0.9796
+      },
+      "horizontalTravelM": 0.6607,
+      "boundaryPoseRmsM": 0.0049,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.reposition",
+      "action": "official.reposition",
+      "description": "Take a short lateral step as play moves",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/locomotion/staff/129tYI"
+      ],
+      "form": "travel",
+      "windowSeconds": [
+        0,
+        1.1167
+      ],
+      "cueSeconds": 0.5,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.2347,
+          -0.4146,
+          -0.0913
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          -0.1649,
+          -0.1244,
+          -0.4784
+        ],
+        "handSpreadM": 0.6272,
+        "hipAboveLowestAnkleM": 0.6918
+      },
+      "horizontalTravelM": 2.5402,
+      "boundaryPoseRmsM": 0.3628,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.trail",
+      "action": "official.trail",
+      "description": "Take a short forward run after a change of direction",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/locomotion/staff/2bmpjP"
+      ],
+      "form": "travel",
+      "windowSeconds": [
+        0,
+        0.4
+      ],
+      "cueSeconds": 0.2,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0741,
+          -0.2928,
+          -0.2895
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.2143,
+          -0.1634,
+          -0.2313
+        ],
+        "handSpreadM": 0.6961,
+        "hipAboveLowestAnkleM": 0.8889
+      },
+      "horizontalTravelM": 1.3491,
+      "boundaryPoseRmsM": 0.3161,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.signal-one-arm",
+      "action": "official.signal-one-arm",
+      "description": "Raise the right hand into a held stop-clock cue.",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/celebrations/staff/1zpsZX"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.4333
+      ],
+      "cueSeconds": 0.8,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0587,
+          -0.5831,
+          0.059
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.094,
+          0.5345,
+          -0.1811
+        ],
+        "handSpreadM": 1.4105,
+        "hipAboveLowestAnkleM": 1.0113
+      },
+      "horizontalTravelM": 0.2096,
+      "boundaryPoseRmsM": 0.5123,
+      "support": "playing surface",
+      "heldGestureWindowSeconds": [
+        0.5,
+        1.4333
+      ],
+      "heldGestureTravelM": 0.0442,
+      "returnToWatchBlendSeconds": 0.2
+    },
+    {
+      "id": "basketball-official.signal-direction",
+      "action": "official.signal-direction",
+      "description": "Hold the left arm outward to indicate direction of possession.",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/celebrations/staff/9LqZ1"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        1.1,
+        3.6333
+      ],
+      "cueSeconds": 1.7333,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.4904,
+          0.0818,
+          -0.3309
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1526,
+          -0.5148,
+          -0.1454
+        ],
+        "handSpreadM": 1.1768,
+        "hipAboveLowestAnkleM": 1.0189
+      },
+      "horizontalTravelM": 0.8146,
+      "boundaryPoseRmsM": 0.0669,
+      "support": "playing surface",
+      "heldGestureWindowSeconds": [
+        1.3667,
+        2.0333
+      ],
+      "aimVectorInAnimationSpace": [
+        0.7021,
+        0,
+        -0.7121
+      ],
+      "heldGestureTravelM": 0.1046
+    },
+    {
+      "id": "basketball-official.fall-and-recover",
+      "action": "official.fall-and-recover",
+      "description": "Fall and stand back up after incidental contact",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee.glb",
+      "clips": [
+        "basketball/scenes/staff/4corpC"
+      ],
+      "form": "fall",
+      "windowSeconds": [
+        0,
+        3.9667
+      ],
+      "cueSeconds": 1.4,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.154,
+          0.4771,
+          -0.0137
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1575,
+          0.3724,
+          0.3877
+        ],
+        "handSpreadM": 0.775,
+        "hipAboveLowestAnkleM": -0.0045
+      },
+      "horizontalTravelM": 3.2192,
+      "boundaryPoseRmsM": 0.1914,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.timeout-short",
+      "action": "official.timeout-short",
+      "description": "Thirty-second timeout",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/timeout-30"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.8
+      ],
+      "cueSeconds": 0.8,
+      "heldGestureWindowSeconds": [
+        0.42,
+        1.25
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0814,
+          0.1077,
+          -0.1549
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1,
+          0.0998,
+          -0.1549
+        ],
+        "handSpreadM": 0.566,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "left": 0.2055,
+        "right": 0.2097,
+        "measure": "Wrist-to-shoulder distance in meters"
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.timeout",
+      "action": "official.timeout",
+      "description": "Full timeout with clasp and spread",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/timeout-full"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        2.25
+      ],
+      "cueSeconds": 1.37,
+      "heldGestureWindowSeconds": [
+        0.37,
+        1.77
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.5713,
+          0.0128,
+          -0.036
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.588,
+          0.0048,
+          -0.0358
+        ],
+        "handSpreadM": 1.544,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "claspWristSeparationM": 0.1678,
+        "extendedWristSeparationM": 1.544
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.cancel-score",
+      "action": "official.cancel-score",
+      "description": "Cancel score with crossed arms and a horizontal sweep",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/cancel-score"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.85
+      ],
+      "cueSeconds": 0.82,
+      "heldGestureWindowSeconds": [
+        0.35,
+        1.36
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.5669,
+          0.0116,
+          -0.037
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.5847,
+          0.0048,
+          -0.0373
+        ],
+        "handSpreadM": 1.5364,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "wristOffsetsInCrossedPoseM": [
+          0.1271,
+          -0.127
+        ],
+        "extendedWristSeparationM": 1.5364
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.traveling",
+      "action": "official.traveling",
+      "description": "Traveling with circling fists",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/traveling"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        2.1
+      ],
+      "cueSeconds": 0.65,
+      "heldGestureWindowSeconds": [
+        0.38,
+        1.65
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          0.0941,
+          -0.1406,
+          -0.2981
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          -0.0752,
+          -0.0639,
+          -0.46
+        ],
+        "handSpreadM": 0.2825,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "left": {
+          "heightRangeM": 0.1803,
+          "depthRangeM": 0.1834
+        },
+        "right": {
+          "heightRangeM": 0.1803,
+          "depthRangeM": 0.1836
+        }
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface",
+      "handPose": "fist",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_lfistShape",
+          "basketball_staff_rfistShape"
+        ],
+        "hide": [
+          "basketball_staff_lhifiveShape",
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    },
+    {
+      "id": "basketball-official.double-dribble",
+      "action": "official.double-dribble",
+      "description": "Illegal dribble with alternating downward palms",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/double-dribble"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        2.1
+      ],
+      "cueSeconds": 0.65,
+      "heldGestureWindowSeconds": [
+        0.38,
+        1.65
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0629,
+          -0.1889,
+          -0.4041
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.0818,
+          -0.1152,
+          -0.3762
+        ],
+        "handSpreadM": 0.5364,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "left": {
+          "heightRangeM": 0.2078,
+          "depthRangeM": 0.0711
+        },
+        "right": {
+          "heightRangeM": 0.2078,
+          "depthRangeM": 0.0712
+        }
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface"
+    },
+    {
+      "id": "basketball-official.signal-three-attempt",
+      "action": "official.signal-three-attempt",
+      "description": "Signal a three-point attempt with one raised hand",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/three-point-attempt"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.87
+      ],
+      "cueSeconds": 0.87,
+      "heldGestureWindowSeconds": [
+        0.47,
+        1.32
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.126,
+          -0.4237,
+          -0.0212
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1419,
+          0.5148,
+          -0.102
+        ],
+        "handSpreadM": 1.1525,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "left": -0.5854,
+        "right": 0.3611,
+        "measure": "Wrist height above the head landmark in meters"
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface",
+      "handPose": "right-three",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_rthreeSignalShape"
+        ],
+        "hide": [
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    },
+    {
+      "id": "basketball-official.signal-two-arms",
+      "action": "official.signal-two-arms",
+      "description": "Signal a made three-pointer with both arms",
+      "role": "staff",
+      "target": "official",
+      "model": "models/referee-signals.glb",
+      "clips": [
+        "basketball/official-signals/staff/made-three-pointer"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        1.93
+      ],
+      "cueSeconds": 0.95,
+      "heldGestureWindowSeconds": [
+        0.47,
+        1.42
+      ],
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.1162,
+          0.5337,
+          -0.0851
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1349,
+          0.5258,
+          -0.085
+        ],
+        "handSpreadM": 0.6359,
+        "hipAboveLowestAnkleM": 0.9818
+      },
+      "gestureCheck": {
+        "left": 0.372,
+        "right": 0.3721,
+        "measure": "Wrist height above the head landmark in meters"
+      },
+      "horizontalTravelM": 0,
+      "boundaryPoseRmsM": 0,
+      "footDriftM": 0,
+      "support": "playing surface",
+      "handPose": "both-three",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_lthreeSignalShape",
+          "basketball_staff_rthreeSignalShape"
+        ],
+        "hide": [
+          "basketball_staff_lhifiveShape",
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    }
+  ],
+  "officialSignalBindings": [
+    {
+      "call": "stop-clock",
+      "action": "official.signal-one-arm",
+      "evidence": "browser-previewed",
+      "handShape": "right open hand"
+    },
+    {
+      "call": "foul-stop",
+      "action": "official.signal-one-arm",
+      "evidence": "browser-previewed-with-hand-swap",
+      "handShape": "right fist",
+      "showMesh": "basketball_staff_rfistShape",
+      "hideMesh": "basketball_staff_rhifiveShape"
+    },
+    {
+      "call": "possession-direction",
+      "action": "official.signal-direction",
+      "evidence": "browser-previewed",
+      "handShape": "left open hand",
+      "detail": "Rotate the actor so the stored arm vector points along the awarded direction."
+    },
+    {
+      "call": "timeout-30-second",
+      "action": "official.timeout-short",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "open"
+    },
+    {
+      "call": "timeout-60-or-75-second",
+      "action": "official.timeout",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "open"
+    },
+    {
+      "call": "cancel-score",
+      "action": "official.cancel-score",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "open"
+    },
+    {
+      "call": "traveling",
+      "action": "official.traveling",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "fist",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_lfistShape",
+          "basketball_staff_rfistShape"
+        ],
+        "hide": [
+          "basketball_staff_lhifiveShape",
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    },
+    {
+      "call": "double-dribble",
+      "action": "official.double-dribble",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "open"
+    },
+    {
+      "call": "three-point-attempt",
+      "action": "official.signal-three-attempt",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "right-three",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_rthreeSignalShape"
+        ],
+        "hide": [
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    },
+    {
+      "call": "made-three-pointer",
+      "action": "official.signal-two-arms",
+      "evidence": "authored-and-browser-previewed",
+      "handPose": "both-three",
+      "handMeshes": {
+        "show": [
+          "basketball_staff_lthreeSignalShape",
+          "basketball_staff_rthreeSignalShape"
+        ],
+        "hide": [
+          "basketball_staff_lhifiveShape",
+          "basketball_staff_rhifiveShape"
+        ]
+      }
+    }
+  ],
+  "authoredOfficials": {
+    "reference": {
+      "title": "NCAA Men’s Basketball Rulebook, Appendix VIII",
+      "url": "https://ncaaorg.s3.amazonaws.com/championships/sports/basketball/rules/men/PRMBB_RulesBook.pdf",
+      "printedPages": [
+        139,
+        140,
+        141,
+        145,
+        148
+      ]
+    },
+    "model": "models/referee-signals.glb",
+    "bank": "animations/staff/official-signals.glb",
+    "threeFingerMeshes": [
+      {
+        "side": "l",
+        "mesh": "basketball_staff_lthreeSignalShape",
+        "vertices": 183,
+        "extensionOfThreeRaisedDigitsM": [
+          0.1822,
+          0.2012,
+          0.1867
+        ],
+        "tuckedThumbLateralExtentM": 0.0337,
+        "tuckedPinkyLongitudinalExtentM": 0.1207
+      },
+      {
+        "side": "r",
+        "mesh": "basketball_staff_rthreeSignalShape",
+        "vertices": 183,
+        "extensionOfThreeRaisedDigitsM": [
+          0.1822,
+          0.2012,
+          0.1867
+        ],
+        "tuckedThumbLateralExtentM": 0.0337,
+        "tuckedPinkyLongitudinalExtentM": 0.1207
+      }
+    ]
+  }
+}

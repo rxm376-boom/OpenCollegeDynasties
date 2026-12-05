@@ -1,0 +1,357 @@
+.overlay-backdrop:has(.pause-console) {
+  padding: var(--space-6);
+  align-items: center;
+}
+.overlay-backdrop:has(.pause-console:not([data-online])) {
+  background:
+    linear-gradient(
+      90deg,
+      var(--scrim),
+      color-mix(in srgb, var(--shade) 32%, transparent) 48%,
+      var(--scrim)
+    ),
+    var(--pause-venue) center / cover;
+  backdrop-filter: none;
+}
+.overlay-backdrop:has(.pause-console[data-sport='mbb']) {
+  --pause-venue: url('/menu/basketball.webp');
+}
+.overlay-backdrop:has(.pause-console[data-sport='football']) {
+  --pause-venue: url('/menu/football.webp');
+}
+.overlay-backdrop:has(.pause-console.game-timeout-console) {
+  background: color-mix(in srgb, var(--shade) 62%, transparent);
+}
+.game-timeout-status {
+  align-self: center;
+  color: var(--star);
+  font: 700 var(--text-small) / 1.2 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.overlay-panel:has(.pause-console) {
+  --pause-gutter: var(--space-8);
+  --pause-gap: var(--space-5);
+  position: relative;
+  max-height: 100%;
+  overflow: clip;
+  padding: var(--space-6) var(--pause-gutter);
+  gap: var(--pause-gap);
+  background: linear-gradient(135deg, var(--surface), var(--bg) 62%);
+  border: 1px solid var(--border-control);
+  border-top: 3px solid var(--glare);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+}
+.overlay-panel:has(.pause-console:not([data-confirming-quit])) {
+  width: min(1100px, 100%);
+}
+.overlay-panel:has(.pause-console) .overlay-head {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: var(--pause-gap) var(--space-3);
+  padding: 0;
+  border: 0;
+}
+.overlay-panel:has(.pause-console) .overlay-head h2 {
+  flex: 1;
+  display: grid;
+  justify-items: start;
+  gap: var(--space-1);
+  font: italic 800 var(--text-display-xl) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.overlay-panel:has(.pause-console[data-confirming-quit]) .overlay-head h2 {
+  display: grid;
+  flex: 1;
+  gap: var(--space-1);
+  font-size: var(--text-headline);
+}
+.overlay-panel:has(.pause-console) .named-sport {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.08em;
+  color: var(--trophy);
+}
+.overlay-panel:has(.pause-console) .overlay-content {
+  padding: 0;
+}
+.overlay-panel:has(.pause-console[data-confirming-quit]) .overlay-content {
+  display: none;
+}
+.overlay-panel:has(.pause-console) .overlay-actions {
+  justify-content: space-between;
+  padding: var(--space-4) 0 0;
+  background: transparent;
+}
+.overlay-panel:has(.pause-console) .overlay-actions .primary {
+  flex: 0 1 150px;
+  margin-left: auto;
+}
+.overlay-panel:has(.pause-console) .overlay-actions .primary:not(.danger) {
+  background: linear-gradient(115deg, var(--trophy), var(--star));
+  color: var(--shade);
+  font-style: italic;
+}
+.overlay-backdrop:has(> .overlay-panel.camera-preview-sheet) {
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: max(var(--space-4), env(safe-area-inset-top))
+    max(var(--space-4), env(safe-area-inset-right)) max(var(--space-4), env(safe-area-inset-bottom))
+    max(var(--space-4), env(safe-area-inset-left));
+  background: transparent;
+  backdrop-filter: none;
+}
+.overlay-panel.is-sheet.camera-preview-sheet {
+  width: min(320px, max(252px, 28vw), 100%);
+  max-height: 100%;
+  border: 1px solid var(--border-control);
+  border-top: 2px solid var(--trophy);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  color: var(--text);
+}
+.camera-preview-sheet .overlay-head {
+  padding: var(--space-1) var(--space-3);
+}
+.camera-preview-sheet .overlay-head h2 {
+  font: 800 var(--text-heading) / 1.1 var(--font-display);
+}
+.camera-preview-sheet .overlay-content {
+  padding: 0 var(--space-3) var(--space-3);
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-control) transparent;
+}
+.camera-options > :is(.field, .toggle) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(132px, 49%);
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--border);
+  font: 650 var(--text-small) / 1.1 var(--font-display);
+}
+.camera-options > .toggle + .toggle {
+  border-top: 0;
+}
+.camera-options > .toggle {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.camera-options .toggle-switch {
+  justify-self: end;
+}
+.camera-options > button {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+.court-game:has(.camera-preview-sheet) .court-hud,
+.football-game:has(.camera-preview-sheet) :is(.live-matchup, .live-panel, .live-replay) {
+  visibility: hidden;
+}
+.pause-score {
+  display: flex;
+  align-items: stretch;
+  background: var(--shade);
+  border: 1px solid var(--border-control);
+  line-height: 1;
+  color: var(--glare);
+}
+.pause-score > span,
+.pause-score > strong {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+}
+.pause-score > span:first-child {
+  border-left: 4px solid var(--school-accent);
+}
+.pause-score > span:last-child {
+  border-right: 4px solid var(--school-accent);
+  flex-direction: row-reverse;
+}
+.pause-score b {
+  font-size: var(--text-title);
+}
+.pause-score > strong {
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-half);
+  color: var(--star);
+  font-size: var(--text-small);
+  border-inline: 1px solid var(--border);
+}
+.pause-score small {
+  font: inherit;
+}
+.pause-console {
+  display: grid;
+  gap: var(--pause-gap);
+}
+.dynasty-app .overlay-head:has(+ .overlay-content .pause-console) .tabs {
+  order: 1;
+  flex: 1 0 100%;
+  margin: 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border-control);
+}
+.dynasty-app .overlay-panel:has(.pause-console) .tabs-list > button.selected::before {
+  inset: 0;
+  transform: none;
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 9px) 100%, 0 100%);
+  background: linear-gradient(110deg, var(--star), var(--trophy));
+}
+.pause-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+.pause-plate {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.pause-plate > header,
+.pause-plate > h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface-sunken);
+  border-bottom: 1px solid var(--border);
+}
+.pause-console h3 {
+  margin: 0;
+  font: italic 800 var(--text-title) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.pause-plate > header > span,
+.pause-plate small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.pause-manual span {
+  flex: 1;
+}
+.pause-manual b {
+  display: block;
+  font: italic 800 var(--text-headline) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.pause-manual small {
+  display: block;
+  margin-top: var(--space-1);
+}
+.pause-manual svg,
+.pause-setting svg {
+  flex: none;
+  color: var(--star);
+}
+.dynasty-app .pause-plate > .toggle {
+  position: relative;
+  padding: var(--space-3) var(--space-5);
+}
+.pause-plate > .field,
+.pause-plate > .field-row,
+.pause-plate > .tabs,
+.pause-plate > .table-wrap {
+  margin: var(--space-4);
+}
+.pause-plate > .table-wrap {
+  width: auto;
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .overlay-backdrop:has(.pause-console) {
+    padding: var(--space-2);
+  }
+  .overlay-panel:has(.pause-console) {
+    --pause-gutter: var(--space-3);
+    --pause-gap: var(--space-3);
+    padding-block: var(--space-3);
+  }
+  .overlay-panel:has(.pause-console) .overlay-head h2 {
+    font-size: var(--text-headline);
+  }
+  .pause-score > span,
+  .pause-score > strong {
+    padding: var(--space-1);
+  }
+  .pause-columns {
+    grid-template-columns: 1fr;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .overlay-backdrop:has(.pause-console) {
+    padding: var(--space-2) max(var(--space-3), env(safe-area-inset-right)) var(--space-2)
+      max(var(--space-3), env(safe-area-inset-left));
+  }
+  .overlay-panel:has(.pause-console) {
+    --pause-gutter: var(--space-4);
+    --pause-gap: var(--space-2);
+    padding-block: var(--space-2);
+  }
+  .overlay-panel:has(.pause-console) .overlay-head h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: var(--text-headline);
+  }
+  .overlay-panel:has(.pause-console) .overlay-actions {
+    padding-top: var(--space-2);
+  }
+  .pause-score > span,
+  .pause-score > strong {
+    padding: var(--space-1) var(--space-2);
+  }
+  .pause-columns {
+    gap: var(--space-3);
+  }
+  .pause-plate > header,
+  .pause-plate > h3 {
+    padding: var(--space-2) var(--space-3);
+  }
+  .pause-console h3 {
+    font-size: var(--text-heading);
+  }
+  .pause-plate:has(.segmented) header {
+    padding: var(--space-1) var(--space-2);
+  }
+  .pause-manual b {
+    font-size: var(--text-title);
+  }
+  .pause-manual small {
+    display: none;
+  }
+}
+@media (orientation: landscape) and (min-width: 600px) and (max-height: 520px) {
+  .overlay-panel:has(.pause-console) .overlay-head {
+    flex-wrap: nowrap;
+  }
+  .overlay-panel:has(.pause-console) .overlay-head h2 {
+    display: grid;
+    flex: 0 1 auto;
+    gap: var(--space-half);
+    font-size: var(--text-title);
+  }
+  .dynasty-app .overlay-head:has(+ .overlay-content .pause-console) .tabs {
+    order: 0;
+    flex: 0 1 auto;
+    margin-right: auto;
+    background: transparent;
+    border: 0;
+  }
+  .overlay-panel.game-timeout-sheet .overlay-head {
+    flex-wrap: wrap;
+  }
+  .dynasty-app .game-timeout-sheet .overlay-head .tabs {
+    order: 1;
+    flex-basis: 100%;
+  }
+}

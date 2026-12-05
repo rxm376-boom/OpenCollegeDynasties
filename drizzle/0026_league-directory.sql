@@ -1,0 +1,1 @@
+ALTER TABLE `leagues` ADD `football_field` text;

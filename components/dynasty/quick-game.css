@@ -1,0 +1,318 @@
+/* Quick games, friends and the versus screen (online games and quick games) */
+.quick-game {
+  display: grid;
+  gap: var(--space-4);
+}
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-3);
+}
+.quick-join label {
+  margin: 0;
+  font-weight: 600;
+}
+.quick-join input {
+  font-family: var(--font-display);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.quick-code {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+}
+.quick-code-value {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  letter-spacing: 0.2em;
+}
+
+/* Friends */
+.dynasty-app .friends-panel {
+  display: grid;
+  gap: var(--space-3);
+}
+.dynasty-app .friends-panel > .section-heading {
+  margin: 0;
+}
+.friends-panel .section-heading small,
+.friends-name small,
+.friends-found small,
+.friends-note,
+.friends-empty {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.friends-list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Each friend or found player is a set-in row, its action on the right. */
+.friends-list li,
+.friends-found {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  min-height: 56px;
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--surface-sunken) 60%, var(--surface));
+}
+.friends-name {
+  display: inline-flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+.friends-name > span {
+  min-width: 0;
+}
+.friends-name .friends-note {
+  display: block;
+}
+.dynasty-app .friends-signin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+.friends-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--border-control);
+}
+.friends-dot.is-on {
+  background: var(--positive);
+}
+.dynasty-app .friends-search {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+.friends-search input {
+  flex: 1;
+}
+.friends-empty {
+  margin: 0;
+}
+.invite-banner {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  margin: var(--space-2) var(--space-4) 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  box-shadow: var(--elev-2);
+}
+.invite-banner span {
+  flex: 1;
+}
+.dynasty-app .quick-code .friends-panel {
+  width: 100%;
+  text-align: left;
+}
+
+/* Rated quick games */
+.dynasty-app .quick-game .section-card + .section-card {
+  margin-top: 0;
+}
+.dynasty-app .quick-rated {
+  display: grid;
+  gap: var(--space-3);
+}
+.quick-rated p {
+  margin: 0;
+}
+.quick-rated-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  gap: var(--space-4);
+  align-items: stretch;
+}
+.quick-searching {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border: 1px dashed var(--border-control);
+  border-radius: var(--control-radius);
+}
+.quick-private .quick-actions {
+  margin-top: var(--space-3);
+}
+.dynasty-app .quick-join {
+  display: grid;
+  gap: var(--space-2);
+}
+.dynasty-app .overlay-panel .tabs {
+  margin-bottom: var(--space-4);
+}
+.dynasty-app .overlay-panel .friends-panel {
+  margin-top: var(--space-4);
+}
+.dynasty-app .overlay-content > .friends-panel:first-child {
+  margin-top: 0;
+}
+.quick-history,
+.quick-leaders {
+  display: grid;
+  gap: var(--space-3);
+}
+.quick-teams {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  align-items: center;
+}
+.quick-won {
+  color: var(--positive);
+}
+.quick-lost {
+  color: var(--negative);
+}
+.quick-opponent {
+  margin: 0;
+  color: var(--text-muted);
+}
+@media (max-width: 600px) {
+  .quick-rated-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Quick game: Play a friend, and the versus screen */
+.quick-friend {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+.quick-friend .section-heading {
+  margin: 0;
+}
+.quick-friend + .quick-friend {
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border);
+}
+.quick-friend.quick-join {
+  justify-items: stretch;
+}
+.dynasty-app .versus {
+  display: grid;
+  gap: var(--space-4);
+}
+.versus > h2 {
+  margin: 0;
+  text-align: center;
+  color: var(--text);
+}
+.versus-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.versus-vs {
+  align-self: center;
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  color: var(--text-muted);
+}
+.versus-side {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.versus-side .school-hero {
+  margin: 0;
+  min-height: 300px;
+}
+.versus-side .school-hero:not([style]) {
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+}
+.versus-side .school-hero-body h2 {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+.versus-side.is-locked .school-hero {
+  box-shadow: 0 0 0 3px var(--positive);
+}
+.versus-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.versus-status {
+  font-weight: 700;
+}
+.versus-side.is-locked .versus-status {
+  color: var(--positive);
+}
+.dynasty-app .versus-side .versus-all {
+  justify-self: center;
+}
+.versus-all.is-spacer {
+  visibility: hidden;
+}
+.versus-actions {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: stretch;
+}
+@media (max-width: 600px) {
+  .versus-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .versus-vs {
+    justify-self: center;
+    font-size: var(--text-title);
+  }
+  .versus-side .school-hero {
+    min-height: 0;
+  }
+  .versus-side .school-hero dl {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+  .versus-all.is-spacer {
+    display: none;
+  }
+}
+.quick-join-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: stretch;
+}
+.quick-join-row input {
+  flex: 1;
+  min-width: 0;
+}
+/* a private game choice waits for the schools when they are still being built */
+.quick-actions[aria-busy='true'] {
+  cursor: progress;
+}
+.quick-actions[aria-busy='true'] > * {
+  pointer-events: none;
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `leagues` ADD `fcs` integer DEFAULT 1 NOT NULL;

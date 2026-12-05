@@ -1,0 +1,557 @@
+/* Home's big-moment banners (the national champion is one): the moment as the headline, the
+   schools under it as equals, a drawing for the moment and the number that matters on the right.
+   Your own moment adds the ribbon; titles add falling sparks. Colors come from tokens.css and the
+   --school-* properties set on the banner. */
+.moment-banner {
+  margin: 0;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: clamp(140px, 20cqi, 200px) 1fr;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  color: var(--school-ink, var(--glare));
+  text-shadow: var(--school-halo, none);
+  background: radial-gradient(
+    ellipse at 18% 40%,
+    color-mix(in srgb, var(--school-primary, var(--surface-inverse)) 88%, var(--glare)) 0%,
+    var(--school-primary, var(--surface-inverse)) 45%,
+    color-mix(in srgb, var(--school-primary, var(--surface-inverse)) 50%, var(--shade)) 100%
+  );
+  box-shadow:
+    inset 0 0 0 3px color-mix(in srgb, var(--trophy) 70%, transparent),
+    0 18px 44px color-mix(in srgb, var(--shade) 35%, transparent);
+  text-align: left;
+  animation: champion-in 700ms var(--ease-spring) both;
+}
+/* Entrances only move things, never hide them: when the device is busy (a league turn running,
+   a big save loading) animations can sit on their first frame, and the banner must still read in
+   full. The showcase's .moment-line and .moment-actions fade-ins don't apply here. */
+.moment-banner .moment-line,
+.moment-banner .moment-actions {
+  animation: none;
+}
+.moment-banner:not(.is-mine) {
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--school-secondary, var(--glare)) 45%, transparent),
+    0 12px 30px color-mix(in srgb, var(--shade) 25%, transparent);
+}
+.champion-rays {
+  position: absolute;
+  inset: -60%;
+  z-index: -1;
+  background: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    color-mix(in srgb, var(--school-secondary, var(--glare)) 16%, transparent) 0deg 8deg,
+    transparent 8deg 20deg
+  );
+  transform-origin: 30% 50%;
+  animation: champion-spin 40s linear infinite;
+  opacity: 0.55;
+  mask-image: radial-gradient(circle at 30% 50%, black 10%, transparent 60%);
+}
+.moment-banner:not(.is-mine) .champion-rays {
+  opacity: 0.3;
+  animation-duration: 80s;
+}
+.champion-trophy-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.champion-trophy-wrap::before {
+  content: '';
+  position: absolute;
+  inset: 8% 4%;
+  border-radius: var(--radius-pill);
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--trophy) 55%, transparent),
+    transparent 70%
+  );
+  filter: blur(6px);
+  animation: champion-glow 2.8s ease-in-out infinite alternate;
+}
+.champion-trophy {
+  position: relative;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  filter: drop-shadow(0 10px 14px color-mix(in srgb, var(--shade) 45%, transparent));
+  animation: champion-trophy-in 900ms var(--ease-spring) 150ms both;
+}
+.champion-trophy .tr-gold {
+  fill: var(--trophy);
+}
+.champion-trophy .tr-dark {
+  fill: var(--trophy-deep);
+}
+.champion-trophy .tr-shine {
+  fill: color-mix(in srgb, var(--glare) 55%, transparent);
+}
+.champion-trophy .tr-plate {
+  fill: var(--school-primary, var(--surface-inverse));
+  stroke: var(--trophy-deep);
+  stroke-width: 1.5;
+}
+.champion-trophy .tr-laurel,
+.champion-trophy .tr-handle {
+  stroke: var(--trophy);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.champion-trophy .tr-laurel {
+  stroke-dasharray: 3 5;
+  stroke-width: 7;
+}
+.champion-trophy .tr-lace {
+  stroke: var(--glare);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.champion-trophy .tr-lace.thin {
+  stroke-width: 2;
+}
+.champion-trophy .tr-net {
+  stroke: color-mix(in srgb, var(--trophy-deep) 70%, transparent);
+  stroke-width: 1.5;
+  fill: none;
+}
+.champion-trophy .tr-ball {
+  fill: var(--trophy);
+  stroke: var(--trophy-deep);
+  stroke-width: 2;
+}
+.champion-trophy .tr-seam {
+  stroke: var(--trophy-deep);
+  stroke-width: 2;
+}
+.champion-trophy .tr-star {
+  transform-origin: 80px 24px;
+  animation: champion-twinkle 2.4s ease-in-out infinite;
+}
+.champion-trophy .tr-lines,
+.champion-trophy .tr-arrow,
+.champion-trophy .tr-dark-line {
+  stroke: var(--trophy);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.champion-trophy .tr-dark-line {
+  stroke: var(--trophy-deep);
+  stroke-width: 3;
+}
+.champion-trophy .tr-arrow {
+  stroke: var(--glare);
+  stroke-width: 7;
+}
+.champion-trophy .tr-slot {
+  fill: color-mix(in srgb, var(--glare) 80%, transparent);
+}
+.champion-trophy .tr-halo {
+  fill: color-mix(in srgb, var(--school-secondary, var(--glare)) 55%, transparent);
+}
+.champion-trophy .tr-glow {
+  animation: champion-glow 2.8s ease-in-out infinite alternate;
+}
+.champion-trophy .tr-card {
+  fill: var(--glare);
+  stroke: var(--trophy-deep);
+  stroke-width: 2;
+}
+.champion-trophy .tr-mark {
+  fill: var(--school-primary, var(--surface-inverse));
+  font: 800 var(--text-display-xl) / 1 var(--font-display);
+}
+.champion-trophy .tr-seal {
+  fill: var(--school-primary, var(--surface-inverse));
+  stroke: var(--trophy);
+  stroke-width: 3;
+}
+.champion-trophy .tr-band {
+  fill: var(--school-secondary, var(--glare));
+}
+.champion-trophy .tr-band.alt {
+  fill: color-mix(in srgb, var(--school-secondary, var(--glare)) 60%, var(--shade));
+}
+.champion-trophy .tr-rule {
+  stroke: color-mix(in srgb, var(--trophy-deep) 45%, transparent);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.champion-trophy .tr-ink,
+.champion-trophy .tr-check {
+  stroke: var(--school-primary, var(--surface-inverse));
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.champion-trophy .tr-shine-line {
+  stroke: color-mix(in srgb, var(--glare) 70%, transparent);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.champion-trophy .tr-lanyard {
+  stroke: var(--school-secondary, var(--glare));
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.champion-trophy .tr-lens {
+  fill: color-mix(in srgb, var(--school-primary, var(--surface-inverse)) 60%, var(--shade));
+}
+.moment-wrap {
+  container: moment / inline-size;
+}
+/* One column of copy on one spacing step: head, headline, the strip, the actions. */
+.champion-copy {
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  min-width: 0;
+}
+/* Built from graphic.tsx like every graphic: eyebrow, title and line, the schools as the hero,
+   the facts band, the ribbon as a badge, then the actions bar. */
+.moment-banner .graphic-eyebrow {
+  justify-content: flex-start;
+}
+.dynasty-app .moment-banner .graphic-eyebrow .eyebrow {
+  color: inherit;
+  font: 700 var(--text-small) / 1.2 var(--font-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.moment-banner .graphic-title {
+  justify-items: start;
+}
+.moment-banner .graphic-hero-stat {
+  justify-items: end;
+  padding-left: var(--space-5);
+  text-align: right;
+}
+.dynasty-app .moment-banner .graphic-hero-stat strong {
+  font-size: clamp(40px, 6cqi, 64px);
+  line-height: 0.95;
+}
+.moment-banner .graphic-badges {
+  justify-content: flex-start;
+}
+/* the moment is the headline */
+.dynasty-app .moment-banner h2 {
+  margin: 0;
+  color: inherit;
+  font: 800 clamp(34px, 6.4cqi, 72px) / 0.95 var(--font-display);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  animation: moment-rise var(--motion-slow) var(--ease-out) 250ms both;
+}
+.moment-banner.is-mine h2 {
+  text-shadow: 0 4px 18px color-mix(in srgb, var(--shade) 35%, transparent);
+}
+/* the hero strip: the schools as equals, or each school with its score */
+.moment-scoreline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--shade) 22%, transparent);
+  box-shadow: inset 0 0 0 1px
+    color-mix(in srgb, var(--school-secondary, var(--glare)) 30%, transparent);
+}
+.dynasty-app .moment-banner .moment-line {
+  font: 700 var(--text-small) / 1.2 var(--font-ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+/* a played game: each school with its own score, the winner's lit */
+.moment-final {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-4);
+}
+.moment-final > .moment-team:last-child {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+.moment-final > b {
+  font: 800 clamp(40px, 6cqi, 64px) / 0.95 var(--font-display);
+}
+.moment-final > b.won {
+  opacity: 1;
+  text-shadow: 0 4px 18px color-mix(in srgb, var(--shade) 40%, transparent);
+}
+.moment-teams {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+}
+.moment-versus {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.moment-team {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.moment-team > div {
+  display: grid;
+  gap: var(--space-half);
+}
+.moment-team b {
+  font: 800 clamp(20px, 2.8cqi, 28px) / 1 var(--font-display);
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.dynasty-app .moment-banner .moment-team span {
+  color: inherit;
+  font: 600 var(--text-body) / 1.3 var(--font-ui);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dynasty-app .moment-team img.school-logo,
+.moment-team .hoops-mark {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  padding: var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--glare);
+  box-shadow:
+    0 0 0 3px var(--school-secondary, var(--surface-strong)),
+    0 0 0 6px var(--trophy);
+}
+.moment-team .hoops-mark {
+  padding: 0;
+}
+.dynasty-app .moment-banner .moment-vs {
+  color: inherit;
+  font: 800 var(--text-body) / 1 var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+/* the way onward: its own bar along the bottom of the banner, buttons to the right */
+.moment-banner .moment-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin: 0 calc(-1 * var(--space-6)) calc(-1 * var(--space-6));
+  padding: var(--space-4) var(--space-6);
+  background: color-mix(in srgb, var(--shade) 28%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--school-secondary, var(--glare)) 30%, transparent);
+}
+.dynasty-app .moment-actions > .home-hero-actions {
+  display: contents;
+}
+.dynasty-app .moment-actions > p {
+  flex: 1 1 240px;
+  margin: 0;
+  color: inherit;
+}
+.dynasty-app .moment-actions button {
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+.champion-sparks {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.champion-sparks i {
+  position: absolute;
+  top: -12px;
+  width: 7px;
+  height: 11px;
+  border-radius: var(--radius-sm);
+  background: var(--trophy);
+  animation: champion-fall 4s linear infinite;
+}
+.champion-sparks i:nth-child(3n) {
+  background: var(--school-secondary, var(--glare));
+}
+.champion-sparks i:nth-child(4n) {
+  background: var(--glare);
+}
+
+/* Narrow banners (phones, narrow columns): one centered column. */
+@container moment (max-width: 620px) {
+  .moment-banner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: var(--space-4);
+    padding: var(--space-5) var(--space-4);
+    text-align: center;
+  }
+  .champion-trophy {
+    max-width: 112px;
+  }
+  .champion-copy {
+    width: 100%;
+    justify-items: center;
+  }
+  .moment-banner .graphic-eyebrow,
+  .moment-banner .graphic-badges {
+    justify-content: center;
+  }
+  .moment-banner .graphic-title {
+    justify-items: center;
+  }
+  .moment-scoreline {
+    width: 100%;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+  .moment-final {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-areas:
+      'a . b'
+      'sa vs sb';
+    row-gap: var(--space-2);
+  }
+  .moment-final > .moment-team,
+  .moment-final > .moment-team:last-child {
+    flex-direction: column;
+    text-align: center;
+  }
+  .moment-final > .moment-team:first-child {
+    grid-area: a;
+  }
+  .moment-final > .moment-team:last-child {
+    grid-area: b;
+  }
+  .moment-final > b:nth-of-type(1) {
+    grid-area: sa;
+  }
+  .moment-final > b:nth-of-type(2) {
+    grid-area: sb;
+  }
+  .moment-final > .moment-vs {
+    grid-area: vs;
+  }
+  .moment-final .moment-team b {
+    font-size: var(--text-title);
+  }
+  .moment-teams {
+    justify-content: center;
+  }
+  .moment-teams.is-vs {
+    flex-wrap: nowrap;
+    align-items: start;
+    width: 100%;
+  }
+  .moment-teams.is-vs > .moment-team,
+  .moment-versus,
+  .moment-versus .moment-team {
+    flex: 1 1 0;
+  }
+  .moment-versus {
+    align-items: start;
+  }
+  .moment-teams.is-vs .moment-team {
+    flex-direction: column;
+    text-align: center;
+  }
+  .moment-teams.is-vs .moment-team b {
+    font-size: var(--text-title);
+  }
+  .moment-versus .moment-vs {
+    align-self: center;
+    margin-top: calc(var(--space-5) * -1);
+  }
+  .moment-banner .moment-actions {
+    justify-self: stretch;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0 calc(-1 * var(--space-4)) calc(-1 * var(--space-5));
+    padding: var(--space-4);
+  }
+}
+
+@keyframes champion-in {
+  from {
+    transform: translateY(16px) scale(0.98);
+  }
+}
+@keyframes champion-trophy-in {
+  from {
+    transform: translateY(16px) scale(0.85);
+  }
+}
+@keyframes champion-stamp {
+  from {
+    transform: scale(1.25) rotate(-4deg);
+  }
+}
+@keyframes moment-rise {
+  from {
+    transform: translateY(10px);
+  }
+}
+@keyframes champion-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes champion-glow {
+  to {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+@keyframes champion-twinkle {
+  50% {
+    transform: scale(1.15) rotate(8deg);
+  }
+}
+@keyframes champion-fall {
+  to {
+    transform: translateY(420px) rotate(540deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .moment-banner,
+  .moment-banner * {
+    animation: none !important;
+  }
+}
+
+/* On football Home the banner takes over the whole feature panel. */
+.dynasty-app .feature-panel:has(> .moment-wrap),
+.dynasty-app.is-themed .feature-panel:has(> .moment-wrap) {
+  padding: 0;
+  min-height: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+}
+.dynasty-app .feature-panel:has(> .moment-wrap) > .section-label {
+  display: none;
+}
+.dynasty-app .moment-banner .graphic-actions {
+  width: auto;
+  justify-content: flex-end;
+}
+.graphic-actions-secondary:empty {
+  display: none;
+}

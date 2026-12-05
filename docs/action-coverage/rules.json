@@ -1,0 +1,2669 @@
+{
+  "exclusions": {
+    "playerCoreBanks": [
+      "bench",
+      "celebrations",
+      "coaches"
+    ],
+    "referencePose": "static rest pose|static arms.out rest pose"
+  },
+  "basketball": [
+    {
+      "id": "stance.idle",
+      "name": "Standing idle / ready stance",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "idle-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^standing (?:idle|still|weight shift|with subtle|with small)|^standing pose$"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeDescription": "seated|overhead|raised|arms extended|rest pose",
+      "allowConstant": true,
+      "rankingPreferences": [
+        {
+          "id": "limited-travel-preference",
+          "tier": "component",
+          "explanation": "Limited measured travel is preferable for a standing stance.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "travelM",
+              "op": "lte",
+              "value": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stance.crouch",
+      "name": "Crouched ready stance",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "crouch-pose",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:crouched|bent.over|low) (?:stance|pose)|^crouched stance$"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "move.walk",
+      "name": "Walking",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "walk-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bwalk(?:ing)?\\b"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "plain-walk-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^walking(?: steps?| stride)?$"
+            }
+          ]
+        },
+        {
+          "id": "walking-continuity",
+          "tier": "component",
+          "explanation": "Close endpoint posture supports reviewing a walking cycle.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "endpointRmsM",
+              "op": "lte",
+              "value": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.run",
+      "name": "Running / jogging",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "run-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\b(?:run(?:ning)?|jog(?:ging)?)\\b"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "plain-run-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:running|jogging)(?: stride| steps)?$"
+            }
+          ]
+        },
+        {
+          "id": "running-continuity",
+          "tier": "component",
+          "explanation": "Close endpoint posture supports reviewing a running cycle.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "endpointRmsM",
+              "op": "lte",
+              "value": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.turn",
+      "name": "Turning footwork",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "turn-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bturn(?:ing|s)?\\b|directional change"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "turn-small",
+        "turn-large"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeCategories": [
+        "fall",
+        "ground",
+        "ground-recovery",
+        "recovery"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "measured-turn-preference",
+          "tier": "component",
+          "explanation": "Reliable heading changes by at least 15 degrees.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "turnDegrees",
+              "op": "gte",
+              "value": 15
+            }
+          ]
+        }
+      ],
+      "excludeDescription": "airborne|jump|torso turning"
+    },
+    {
+      "id": "move.stop",
+      "name": "Movement to standing / stop candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "stop-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "walk to standing|steps into standing|(?:run|running|walk|walking).*(?:stop|stand(?:ing)?)"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "whether description spans a complete stop",
+        "entry speed and deceleration",
+        "final stance"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "move.backpedal",
+      "name": "Backward locomotion",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "explicit-backward-locomotion",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^backpedal|^(?:steps|stepping|walking|running) backward|^backward (?:steps|walking|running)"
+            }
+          ]
+        },
+        {
+          "id": "backward-mention-component",
+          "tier": "component",
+          "explanation": "Backward body lean with steps does not establish backward locomotion.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "backward"
+            },
+            {
+              "source": "description",
+              "pattern": "steps|walk|run"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeCategories": [
+        "fall",
+        "ground",
+        "recovery",
+        "ground-recovery"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "jump.takeoff",
+      "name": "Jump / takeoff components",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "takeoff-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "into (?:a )?jump|takeoff|jump with|crouch(?:ing)?.*jump|jump and reach"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-foot-takeoff",
+        "right-foot-takeoff",
+        "two-foot-takeoff"
+      ],
+      "needs": [
+        "takeoff foot",
+        "takeoff/airborne/landing sequence boundaries"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "takeoff-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "into (?:a )?jump|crouch(?:ing)?.*jump|takeoff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jump.landing",
+      "name": "Landing / recovery components",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "landing-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bland(?:ing)?\\b"
+            }
+          ]
+        },
+        {
+          "id": "landing-event",
+          "tier": "context",
+          "explanation": "Named landing event associates the clip with landing; its time is absent.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_PlyrLanding"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "actual foot contact time",
+        "whether landing is inside this clip",
+        "entry airborne state and recovery"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "landing-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^landing|^lowering.*landing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reaction.fall",
+      "name": "Falling / ground reaction",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "fall-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bfall(?:s|ing)?\\b|tumble|roll.*(?:ground|floor)"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "fall-forward-description",
+        "fall-backward-description"
+      ],
+      "needs": [
+        "ground placement",
+        "whether clip also contains recovery",
+        "contact state if used in a contest"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "recovery.getup",
+      "name": "Getting up / ground recovery",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "getup-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "(?:ris(?:e|es|ing)|get(?:s|ting)? up).*(?:ground|floor|prone|lying|kneel|seated)|(?:ground|floor|prone|lying).*(?:ris(?:e|es|ing)|stand)|fall.*(?:and|then) rise"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "whether recovery ends standing or in a low pose",
+        "ground placement",
+        "sequence boundaries"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "recovery-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:ris(?:e|es|ing)|gets? up)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.cut",
+      "name": "Cuts / changes of direction",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "cut-bank-motion",
+          "tier": "context",
+          "explanation": "Cutting bank plus a turn or direction-change description.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "cutting"
+              ]
+            },
+            {
+              "source": "description",
+              "pattern": "turn|directional change"
+            }
+          ]
+        },
+        {
+          "id": "cut-bank-component",
+          "tier": "component",
+          "explanation": "Cutting-bank membership without an explicit direction-change description.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "cutting"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "defense.shuffle",
+      "name": "Lateral defensive-footwork candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "lateral-low-footwork",
+          "tier": "context",
+          "explanation": "Court-movement bank and a low side-step description; defensive purpose is unconfirmed.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "cutting",
+                "locomotion"
+              ]
+            },
+            {
+              "source": "description",
+              "pattern": "(?:low|crouched).*side steps|side steps.*(?:low|crouch)"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "defensive stance suitability",
+        "foot contacts and facing",
+        "not a confirmed defensive assignment"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "dribble.limited-travel",
+      "name": "Dribble-tagged clips with limited travel",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "dribble-limited",
+          "tier": "context",
+          "explanation": "Dribble/bounce event plus root path no greater than 0.15m.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Dribble|EVENT_BALL_BOUNCE"
+            },
+            {
+              "source": "measurement",
+              "field": "travelM",
+              "op": "lte",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "dribble.traveling",
+      "name": "Dribble-tagged clips with travel",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "dribble-travel",
+          "tier": "context",
+          "explanation": "Dribble/bounce event plus root path greater than 0.15m.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Dribble|EVENT_BALL_BOUNCE"
+            },
+            {
+              "source": "measurement",
+              "field": "travelM",
+              "op": "gt",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "dribble.pickup",
+      "name": "Dribble pickup",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "pickup-cooccurrence",
+          "tier": "context",
+          "explanation": "Dribble and catch cues co-occur; their order and pickup purpose remain unconfirmed.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Dribble|EVENT_BALL_BOUNCE"
+            },
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Catch"
+            }
+          ]
+        },
+        {
+          "id": "pickup-dribble-component",
+          "tier": "component",
+          "explanation": "Dribble-tagged motion only; no pickup association.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Dribble|EVENT_BALL_BOUNCE"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "event order and explicit pickup suitability"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "dribble.crossover",
+      "name": "Crossover / change of ball hand",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "crossover-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "crossover|cross.over|switch.*hand"
+            }
+          ]
+        },
+        {
+          "id": "crossover-dribble-component",
+          "tier": "component",
+          "explanation": "Dribble-tagged material only; two hand tags do not prove a crossover.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Dribble|EVENT_BALL_BOUNCE"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-to-right-action",
+        "right-to-left-action"
+      ],
+      "needs": [
+        "ordered ball-hand transfer",
+        "two generic hand tags are insufficient"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "pass.general",
+      "name": "Passing-bank candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "passing-bank",
+          "tier": "context",
+          "explanation": "Passing-bank membership associates the clip with passing, not a specific pass type.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "passing"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pass.chest",
+      "name": "Chest pass",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "chest-pass-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "chest pass"
+            }
+          ]
+        },
+        {
+          "id": "chest-pass-component",
+          "tier": "component",
+          "explanation": "Passing-bank arm motion; chest-pass subtype is not established.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "passing"
+              ]
+            },
+            {
+              "source": "measurement",
+              "field": "overheadFraction",
+              "op": "lte",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "chest-pass subtype confirmation"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pass.bounce",
+      "name": "Bounce pass",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "bounce-pass-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "bounce pass"
+            }
+          ]
+        },
+        {
+          "id": "bounce-pass-component",
+          "tier": "component",
+          "explanation": "Passing-bank material; a bounce event alone cannot establish a bounce pass.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "passing"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "pass-to-floor trajectory and bounce-pass subtype"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pass.overhead",
+      "name": "Overhead pass",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "overhead-pass-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "overhead pass"
+            }
+          ]
+        },
+        {
+          "id": "overhead-pass-component",
+          "tier": "component",
+          "explanation": "Passing bank and raised-hand measurement only; overhead-pass subtype is unconfirmed.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "passing"
+              ]
+            },
+            {
+              "source": "measurement",
+              "field": "overheadFraction",
+              "op": "gt",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "overhead-pass subtype confirmation"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receive.general",
+      "name": "Catch / receiving candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "catch-event",
+          "tier": "context",
+          "explanation": "Named catch event associates the clip with a catch; contact time and outcome are absent.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Catch"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "limited-travel",
+        "traveling",
+        "high-ball-contact",
+        "low-ball-contact"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "shot.general",
+      "name": "Shooting-bank candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "shooting-bank",
+          "tier": "context",
+          "explanation": "Shooting-bank membership; complete shot versus ingredient remains unknown.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "shooting"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        },
+        {
+          "id": "shooting-hand-pose-preference",
+          "tier": "description",
+          "explanation": "Hand-near-head descriptions are useful shooting ingredients, not confirmed release frames.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "hands? near (?:face|head)|raised.hands?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shot.airborne",
+      "name": "Airborne shooting components",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "airborne-shot",
+          "tier": "context",
+          "explanation": "Shooting bank and an airborne/jumping description.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "shooting"
+              ]
+            },
+            {
+              "source": "description",
+              "pattern": "airborne|jump|takeoff"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "takeoff/release/landing boundaries"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "ordinary-upright-posture-preference",
+          "tier": "description",
+          "explanation": "Prefer descriptions without an explicit ground/seated/kneeling state for this initial on-court shortlist; retain all matches in the pool.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?!.*(?:seated|kneel|lying|floor|ground|fall)).*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shot.set",
+      "name": "Set shot / free-throw candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "set-shot-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "set shot|free.throw"
+            }
+          ]
+        },
+        {
+          "id": "standing-shot-component",
+          "tier": "component",
+          "explanation": "Shooting-bank standing or bent stance; set-shot/free-throw purpose is not established.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "shooting"
+              ]
+            },
+            {
+              "source": "description",
+              "pattern": "standing|bent.*stance|crouched.*stance"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "set-shot/free-throw suitability"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "shot.layup",
+      "name": "Layup",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "layup-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "layup|lay.up"
+            }
+          ]
+        },
+        {
+          "id": "layup-component",
+          "tier": "component",
+          "explanation": "Moving airborne shooting material only; no layup identification.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "shooting"
+              ]
+            },
+            {
+              "source": "description",
+              "pattern": "airborne|jump|takeoff"
+            },
+            {
+              "source": "measurement",
+              "field": "travelM",
+              "op": "gt",
+              "value": 0.15
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "left-foot-takeoff",
+        "right-foot-takeoff"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "layup versus other airborne finish"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "finish.dunk",
+      "name": "Dunk / rim-interaction candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "dunk-event",
+          "tier": "context",
+          "explanation": "Named dunk/rim-release event supplies an association, not verified stage timing.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_SlamDunk|Sfx_SlamBig|Sfx_RimRelease"
+            }
+          ]
+        },
+        {
+          "id": "dunk-bank",
+          "tier": "context",
+          "explanation": "Dunk-bank membership; may be approach, airborne or recovery material.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "dunking",
+                "dunking-alternate"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "one-hand-finish",
+        "two-hand-finish",
+        "left-foot-takeoff",
+        "right-foot-takeoff",
+        "two-foot-takeoff"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "rim alignment and attachment",
+        "approach/finish/release/landing boundaries"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "defense.block",
+      "name": "Block-attempt candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "block-event",
+          "tier": "context",
+          "explanation": "Named block event is a classification cue; outcome and timing remain unknown.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_Block"
+            }
+          ]
+        },
+        {
+          "id": "backboard-component",
+          "tier": "component",
+          "explanation": "Backboard-slap cue is not sufficient to identify a defensive block.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "Sfx_BackboardSlap"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "defensive versus other rim interaction"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "defense.steal",
+      "name": "Steal-attempt candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "steals-bank",
+          "tier": "context",
+          "explanation": "Steals-bank membership; possession success/failure is not established.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "steals"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "opponent and ball alignment"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "rebound.general",
+      "name": "Rebound",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "rebound-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "rebound"
+            }
+          ]
+        },
+        {
+          "id": "rebound-jump-component",
+          "tier": "component",
+          "explanation": "Jumping-bank raised-hand motion only; rebound purpose is unconfirmed.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "jumping"
+              ]
+            },
+            {
+              "source": "measurement",
+              "field": "overheadFraction",
+              "op": "gt",
+              "value": 0.2
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "high-ball-contact",
+        "low-ball-contact"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "rebound versus other jump/reach",
+        "airborne/landing sequence"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "defense.boxout",
+      "name": "Box out",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "boxout-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "box.out"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "partner alignment and synchronization",
+        "contact time",
+        "entry and recovery states"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "reaction.contact",
+      "name": "Collision / contact-reaction candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "collision-event",
+          "tier": "context",
+          "explanation": "Named collision cue; no partner pairing is supplied.",
+          "all": [
+            {
+              "source": "event-name",
+              "pattern": "HumanImpact_Collision"
+            }
+          ]
+        },
+        {
+          "id": "collision-bank",
+          "tier": "context",
+          "explanation": "Collision-bank membership; reaction stage is unconfirmed.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "collisions"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "partner alignment and synchronization",
+        "contact time",
+        "entry and recovery states"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "secondary.bench",
+      "name": "Bench / seated movement",
+      "roles": [
+        "player"
+      ],
+      "priority": "secondary",
+      "rules": [
+        {
+          "id": "bench-bank",
+          "tier": "context",
+          "explanation": "Bench-bank membership.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "bench"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "secondary.celebration",
+      "name": "Celebration / reaction",
+      "roles": [
+        "player"
+      ],
+      "priority": "secondary",
+      "rules": [
+        {
+          "id": "celebration-bank",
+          "tier": "context",
+          "explanation": "Celebration-bank membership.",
+          "all": [
+            {
+              "source": "bank",
+              "values": [
+                "celebrations"
+              ]
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "staff.gesture",
+      "name": "Staff gestures / reactions",
+      "roles": [
+        "staff"
+      ],
+      "priority": "secondary",
+      "rules": [
+        {
+          "id": "staff-gesture",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "arm|hand|gestur|clap|weight shift|turn|standing"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "coach/referee suitability and any signal meaning remain unconfirmed"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    }
+  ],
+  "football": [
+    {
+      "id": "stance.idle",
+      "name": "Standing idle / ready stance",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "idle-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^standing (?:idle|still|weight shift|with subtle|with small)|^standing pose$"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeDescription": "seated|overhead|raised|arms extended|rest pose",
+      "allowConstant": true,
+      "rankingPreferences": [
+        {
+          "id": "limited-travel-preference",
+          "tier": "component",
+          "explanation": "Limited measured travel is preferable for a standing stance.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "travelM",
+              "op": "lte",
+              "value": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stance.crouch",
+      "name": "Crouched ready stance",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "crouch-pose",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:crouched|bent.over|low) (?:stance|pose)|^crouched stance$"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "move.walk",
+      "name": "Walking",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "walk-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bwalk(?:ing)?\\b"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "plain-walk-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^walking(?: steps?| stride)?$"
+            }
+          ]
+        },
+        {
+          "id": "walking-continuity",
+          "tier": "component",
+          "explanation": "Close endpoint posture supports reviewing a walking cycle.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "endpointRmsM",
+              "op": "lte",
+              "value": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.run",
+      "name": "Running / jogging",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "run-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\b(?:run(?:ning)?|jog(?:ging)?)\\b"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "plain-run-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:running|jogging)(?: stride| steps)?$"
+            }
+          ]
+        },
+        {
+          "id": "running-continuity",
+          "tier": "component",
+          "explanation": "Close endpoint posture supports reviewing a running cycle.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "endpointRmsM",
+              "op": "lte",
+              "value": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.turn",
+      "name": "Turning footwork",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "turn-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bturn(?:ing|s)?\\b|directional change"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "turn-small",
+        "turn-large"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeCategories": [
+        "fall",
+        "ground",
+        "ground-recovery",
+        "recovery"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "measured-turn-preference",
+          "tier": "component",
+          "explanation": "Reliable heading changes by at least 15 degrees.",
+          "all": [
+            {
+              "source": "measurement",
+              "field": "turnDegrees",
+              "op": "gte",
+              "value": 15
+            }
+          ]
+        }
+      ],
+      "excludeDescription": "airborne|jump|torso turning"
+    },
+    {
+      "id": "move.stop",
+      "name": "Movement to standing / stop candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "stop-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "walk to standing|steps into standing|(?:run|running|walk|walking).*(?:stop|stand(?:ing)?)"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "whether description spans a complete stop",
+        "entry speed and deceleration",
+        "final stance"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "move.backpedal",
+      "name": "Backward locomotion",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "explicit-backward-locomotion",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^backpedal|^(?:steps|stepping|walking|running) backward|^backward (?:steps|walking|running)"
+            }
+          ]
+        },
+        {
+          "id": "backward-mention-component",
+          "tier": "component",
+          "explanation": "Backward body lean with steps does not establish backward locomotion.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "backward"
+            },
+            {
+              "source": "description",
+              "pattern": "steps|walk|run"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "excludeCategories": [
+        "fall",
+        "ground",
+        "recovery",
+        "ground-recovery"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "jump.takeoff",
+      "name": "Jump / takeoff components",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "takeoff-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "into (?:a )?jump|takeoff|jump with|crouch(?:ing)?.*jump|jump and reach"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-foot-takeoff",
+        "right-foot-takeoff",
+        "two-foot-takeoff"
+      ],
+      "needs": [
+        "takeoff foot",
+        "takeoff/airborne/landing sequence boundaries"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "takeoff-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "into (?:a )?jump|crouch(?:ing)?.*jump|takeoff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jump.landing",
+      "name": "Landing / recovery components",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "landing-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bland(?:ing)?\\b"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "actual foot contact time",
+        "whether landing is inside this clip",
+        "entry airborne state and recovery"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "landing-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^landing|^lowering.*landing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reaction.fall",
+      "name": "Falling / ground reaction",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "fall-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bfall(?:s|ing)?\\b|tumble|roll.*(?:ground|floor)"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "fall-forward-description",
+        "fall-backward-description"
+      ],
+      "needs": [
+        "ground placement",
+        "whether clip also contains recovery",
+        "contact state if used in a contest"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "recovery.getup",
+      "name": "Getting up / ground recovery",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "getup-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "(?:ris(?:e|es|ing)|get(?:s|ting)? up).*(?:ground|floor|prone|lying|kneel|seated)|(?:ground|floor|prone|lying).*(?:ris(?:e|es|ing)|stand)|fall.*(?:and|then) rise"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "whether recovery ends standing or in a low pose",
+        "ground placement",
+        "sequence boundaries"
+      ],
+      "rankingPreferences": [
+        {
+          "id": "recovery-stage-preference",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "^(?:ris(?:e|es|ing)|gets? up)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move.cut",
+      "name": "Cuts / changes of direction",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "cut-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "turning running|running steps with a turn|running.*turn|turn.*running"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "limited-travel",
+        "traveling",
+        "lateral-left",
+        "lateral-right"
+      ],
+      "needs": [
+        "entry/exit compatibility",
+        "foot placement and root-motion policy"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "snap.general",
+      "name": "Snap",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "snap-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bsnap"
+            }
+          ]
+        },
+        {
+          "id": "snap-low-reach",
+          "tier": "component",
+          "explanation": "Low/crouched forward reach only; no snap association.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "crouch|bent"
+            },
+            {
+              "source": "description",
+              "pattern": "(?:arms?|hands?).*(?:forward|extended)|forward.*reach"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "center/QB alignment",
+        "snap purpose and sequence"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "handoff.general",
+      "name": "Handoff",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "handoff-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "hand.?off"
+            }
+          ]
+        },
+        {
+          "id": "handoff-reach",
+          "tier": "component",
+          "explanation": "Forward arm reach without high overhead reach; handoff purpose unconfirmed.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "(?:arms?|hands?).*(?:forward|extended)|forward.*reach"
+            },
+            {
+              "source": "measurement",
+              "field": "overheadFraction",
+              "op": "lte",
+              "value": 0.1
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "two-player hand/ball synchronization"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "throw.general",
+      "name": "Forward throwing",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "throw-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "throw|pass release"
+            }
+          ]
+        },
+        {
+          "id": "throw-arm-swing",
+          "tier": "component",
+          "explanation": "Arm swing or overhead reach only; no throwing association.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "arm swing|swing.*arm|one arm overhead"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "throw versus other arm action"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "receive.general",
+      "name": "Receiving / ball-contact candidates",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "catch-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "catch|receiv|intercept"
+            }
+          ]
+        },
+        {
+          "id": "receive-reach",
+          "tier": "component",
+          "explanation": "Reach or hands-to-chest motion only; no ball-contact or possession evidence.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "reach|hands to chest"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-handed-action",
+        "right-handed-action",
+        "high-ball-contact",
+        "low-ball-contact",
+        "limited-travel",
+        "traveling"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "block.engage",
+      "name": "Block engagement / sustained block",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "block-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "block|engag|push"
+            }
+          ]
+        },
+        {
+          "id": "block-crouched-arms",
+          "tier": "component",
+          "explanation": "Crouched forward-arm motion only; no opponent/contact evidence.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "crouch|bent"
+            },
+            {
+              "source": "description",
+              "pattern": "(?:arms?|hands?).*(?:forward|extended)|forward.*reach"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "partner alignment and synchronization",
+        "contact time",
+        "entry and recovery states"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "block.release",
+      "name": "Block release / disengagement",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "disengage-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "disengag|block release"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "partner alignment and synchronization",
+        "contact time",
+        "entry and recovery states"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "tackle.general",
+      "name": "Tackle interaction",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "tackle-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "tackle"
+            }
+          ]
+        },
+        {
+          "id": "tackle-reaction",
+          "tier": "component",
+          "explanation": "Fall/ground-reaction material only; does not identify a tackle or paired attacker motion.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "fall|tumble"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "front-contact",
+        "rear-contact",
+        "side-contact"
+      ],
+      "needs": [
+        "partner alignment and synchronization",
+        "contact time",
+        "entry and recovery states",
+        "carrier/tackler roles and partner clip pairing"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "ball.loose-recovery",
+      "name": "Loose-ball pickup / recovery",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "loose-ball-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "fumble|loose.ball|pick.*ball"
+            }
+          ]
+        },
+        {
+          "id": "loose-ball-low-reach",
+          "tier": "component",
+          "explanation": "Low forward reach only; no ball recovery evidence.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "crouch|low|bent"
+            },
+            {
+              "source": "description",
+              "pattern": "reach|hands forward"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "ball-on-ground alignment and recovery purpose"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "kick.general",
+      "name": "Place kick / kickoff",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "kick-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bkick"
+            }
+          ]
+        },
+        {
+          "id": "kick-knee-component",
+          "tier": "component",
+          "explanation": "Standing knee-lift material only; no kicking association.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "standing knee lifts"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-foot-kick",
+        "right-foot-kick"
+      ],
+      "needs": [
+        "striking foot and ball-contact time",
+        "kick purpose and approach sequence"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "punt.general",
+      "name": "Punt",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "punt-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bpunt"
+            }
+          ]
+        },
+        {
+          "id": "punt-knee-component",
+          "tier": "component",
+          "explanation": "Standing knee-lift material only; no punt association.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "standing knee lifts"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-foot-kick",
+        "right-foot-kick"
+      ],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "ball drop and striking foot synchronization"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "stance.kneel",
+      "name": "Kneeling / kneel transition",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "kneel-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "kneel"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "kneeling motion versus recovery ingredient",
+        "ball and dead-ball logic if used for a QB kneel"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "ball.spike",
+      "name": "Ball spike",
+      "roles": [
+        "player"
+      ],
+      "priority": "core",
+      "rules": [
+        {
+          "id": "spike-description",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "\\bspike"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "ball attachment/release/contact time",
+        "action handedness",
+        "complete action versus sequence ingredient",
+        "spike purpose and release direction"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "hands.open",
+      "name": "Open-hand attachment poses",
+      "roles": [
+        "hands"
+      ],
+      "priority": "attachment",
+      "rules": [
+        {
+          "id": "open-hand",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "open hand"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-hand-rig",
+        "right-hand-rig"
+      ],
+      "needs": [
+        "attachment skeleton and intended grip"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "hands.flex",
+      "name": "Finger curl / hand motion",
+      "roles": [
+        "hands"
+      ],
+      "priority": "attachment",
+      "rules": [
+        {
+          "id": "finger-motion",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "curl|extend|finger"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [
+        "left-hand-rig",
+        "right-hand-rig"
+      ],
+      "needs": [
+        "attachment skeleton and grip synchronization"
+      ],
+      "rankingPreferences": []
+    },
+    {
+      "id": "staff.coach-gesture",
+      "name": "Coach gestures / reactions",
+      "roles": [
+        "coach"
+      ],
+      "priority": "secondary",
+      "rules": [
+        {
+          "id": "coach-gesture",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "arm|hand|gestur|clap|turn|standing"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "sideline use and transition suitability"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    },
+    {
+      "id": "staff.referee-gesture",
+      "name": "Referee gestures / movement",
+      "roles": [
+        "referee"
+      ],
+      "priority": "secondary",
+      "rules": [
+        {
+          "id": "referee-gesture",
+          "tier": "description",
+          "explanation": "Existing description names this physical movement.",
+          "all": [
+            {
+              "source": "description",
+              "pattern": "arm|hand|gestur|clap|turn|standing|jog"
+            }
+          ]
+        }
+      ],
+      "requiredVariants": [],
+      "needs": [
+        "specific signal meaning and officiating timing remain unconfirmed"
+      ],
+      "allowConstant": true,
+      "rankingPreferences": []
+    }
+  ]
+}

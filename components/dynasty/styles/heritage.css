@@ -1,0 +1,62 @@
+/* Program history and traditions */
+.heritage table {
+  font-variant-numeric: tabular-nums;
+}
+.heritage td {
+  font-size: var(--text-small);
+}
+.heritage table td small {
+  display: block;
+  white-space: normal;
+  min-width: 140px;
+  margin: var(--space-half) 0 0;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  max-width: none;
+}
+.heritage .fine-print {
+  font-size: var(--text-small);
+}
+
+@media (max-width: 760px) {
+  .dynasty-app .heritage td {
+    font-size: var(--text-small);
+  }
+  .dynasty-app .heritage th {
+    font-size: var(--text-small);
+  }
+  .heritage .section-heading > span {
+    font-size: var(--text-small);
+  }
+}
+.panel.heritage {
+  margin-top: var(--space-5);
+}
+.heritage .heritage-name-form {
+  margin-top: 0;
+}
+
+/* A rivalry's card (in a sheet): heat, a row per sport, the trophy last */
+.rivalry-card {
+  display: grid;
+  gap: var(--space-4);
+}
+.rivalry-card .rivalry-sport {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+.rivalry-card .rivalry-games li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+.rivalry-card .rivalry-games li {
+  justify-content: flex-start;
+}
+.dynasty-app .rivalry-name {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}

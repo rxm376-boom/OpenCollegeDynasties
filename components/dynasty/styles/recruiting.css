@@ -1,0 +1,715 @@
+/* Recruiting: dense editorial lists with a shared school/conference context. */
+.recruiting-desk {
+  max-width: 1100px;
+  margin: auto;
+}
+.recruiting-navigation {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  gap: var(--space-6);
+}
+.recruiting-navigation button {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: var(--space-4) var(--space-1);
+  color: var(--text-muted);
+  font-weight: 650;
+  border-bottom: 3px solid transparent;
+}
+.recruiting-navigation button.selected {
+  color: var(--text);
+  border-bottom-color: var(--text);
+}
+.recruit-conference-bar {
+  display: flex;
+  gap: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-sunken);
+  margin: 0 0 var(--space-5);
+}
+.recruit-conference-bar button {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  font-size: var(--text-small);
+  white-space: nowrap;
+  padding: var(--space-4) var(--space-5);
+  color: var(--text-muted);
+}
+.recruit-conference-bar button.selected {
+  background: var(--surface-raised);
+  color: var(--text);
+  font-weight: 750;
+}
+.recruiting-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin: var(--space-5) 0;
+}
+
+.recruiting-controls select {
+  min-width: 150px;
+}
+.recruit-search-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+/* the filters players use most sit in the one bar; the rest open in the Filters sheet */
+.dynasty-app .recruit-search-row > select {
+  flex: 0 0 170px;
+  width: auto;
+}
+.dynasty-app .recruit-search-row > button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+.recruit-search-row .search-control {
+  flex: 1;
+}
+.recruiting-controls > label {
+  margin: 0;
+}
+.recruit-filter-menu {
+  position: relative;
+}
+.recruit-filter-menu > div {
+  position: absolute;
+  right: 0;
+  top: 55px;
+  width: 290px;
+  padding: var(--space-4);
+  background: var(--surface);
+  z-index: 5;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-popover);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+.recruit-filter-menu label {
+  margin: 0;
+  font-size: var(--text-small);
+}
+.recruit-filter-menu select {
+  width: 100%;
+  min-width: 0;
+}
+.recruit-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-6) var(--space-3) var(--space-4);
+}
+.recruit-list-header > b {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.recruit-list {
+  background: var(--surface);
+}
+
+.recruiting-desk .portrait-button {
+  border: 0;
+  padding: 0;
+  background: none;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.recruit-portrait {
+  width: 82px;
+  height: 82px;
+  display: block;
+  border-radius: 50%;
+}
+
+.recruit-stars {
+  font-size: var(--text-title);
+  color: var(--star);
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+.recruit-stars > span {
+  color: var(--text-muted);
+}
+.recruit-stars > small {
+  font-size: var(--text-small);
+  letter-spacing: 0;
+}
+.school-recruit-selector {
+  margin: var(--space-4) 0 var(--space-6);
+}
+.school-recruit-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5) 0;
+}
+.school-recruit-header h2 {
+  font-size: var(--text-display);
+  margin: var(--space-1) 0;
+}
+.school-recruit-header p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.recruit-section-title {
+  font-size: var(--text-title);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  margin: var(--space-8) 0 0;
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--border);
+}
+.recruit-deadline {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.recruit-deadline p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+.recruit-fit {
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  margin: var(--space-6) 0;
+}
+.offer-net {
+  color: var(--text-muted);
+  font-weight: 650;
+  font-size: var(--text-small);
+}
+.recruiting-desk .fine-print {
+  margin: var(--space-5) 0;
+  line-height: 1.65;
+}
+@media (max-width: 600px) {
+  .recruiting-navigation {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .recruiting-navigation button {
+    font-size: var(--text-small);
+    padding: var(--space-4) var(--space-2);
+    flex: 1;
+    white-space: nowrap;
+  }
+  .recruit-conference-bar {
+    margin-left: calc(var(--space-4) * -1);
+    margin-right: calc(var(--space-4) * -1);
+    padding-left: var(--space-3);
+  }
+  .recruit-conference-bar button {
+    font-size: var(--text-small);
+    padding: var(--space-3) var(--space-4);
+  }
+  .recruiting-controls {
+    gap: var(--space-3);
+    margin: var(--space-3) 0;
+  }
+
+  .recruiting-controls select {
+    min-width: 120px;
+    font-size: var(--text-small);
+    padding: var(--space-3);
+  }
+
+  .recruiting-controls > select {
+    flex: 1;
+  }
+  .recruit-search-row {
+    gap: var(--space-2);
+  }
+  .dynasty-app .recruit-search-row .mobile-only {
+    display: inline-flex !important;
+    align-items: center;
+    gap: var(--space-2);
+    white-space: nowrap;
+  }
+
+  .recruit-portrait {
+    width: 55px;
+    height: 55px;
+  }
+
+  .recruit-stars {
+    font-size: var(--text-heading);
+  }
+  .school-recruit-header {
+    gap: var(--space-4);
+    padding: var(--space-3) 0;
+  }
+  .school-recruit-header h2 {
+    font-size: var(--text-headline);
+  }
+  .recruit-section-title {
+    font-size: var(--text-title);
+  }
+  .recruit-deadline {
+    display: block;
+    padding: var(--space-4);
+  }
+  .recruit-deadline button {
+    width: 100%;
+    margin-top: var(--space-3);
+  }
+  .recruit-list-header {
+    padding: var(--space-4) var(--space-1);
+  }
+}
+.recruit-conference-bar {
+  scrollbar-width: none;
+}
+.recruit-conference-bar::-webkit-scrollbar {
+  display: none;
+}
+.school-recruit-selector {
+  margin: var(--space-3) 0;
+}
+@media (max-width: 600px) {
+  .school-recruit-selector {
+    margin: var(--space-3) 0;
+  }
+  .school-recruit-selector select {
+    width: 100%;
+  }
+}
+
+.tv-controls {
+  display: flex;
+  gap: var(--space-3);
+  margin: var(--space-3) 0 var(--space-5);
+}
+.tv-controls select {
+  width: auto;
+  min-width: 180px;
+  max-width: 50%;
+}
+/* the settings button closes the row, on the right */
+.tv-controls > button:last-child {
+  margin-left: auto;
+}
+.tv-profile {
+  margin-top: var(--space-5);
+}
+.tv-method {
+  margin: var(--space-6) 0;
+}
+.tv-game-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+.tv-game-card {
+  margin: 0;
+}
+.tv-game-card .section-heading {
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+.tv-game-card .section-heading b {
+  font-size: var(--text-body);
+}
+.tv-game-card label {
+  font-size: var(--text-small);
+}
+.media-center td small {
+  display: block;
+  max-width: 200px;
+  white-space: normal;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.tv-profile a,
+.tv-method a {
+  font-size: var(--text-small);
+  color: var(--surface-inverse);
+}
+@media (max-width: 600px) {
+  .tv-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+  .tv-controls select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .tv-game-list {
+    grid-template-columns: 1fr;
+  }
+
+  .media-center .offer-row {
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+  .media-center .offer-row p {
+    font-size: var(--text-small);
+  }
+}
+
+@media (max-width: 600px) {
+  .tv-controls {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .tv-controls select {
+    font-size: var(--text-small);
+    padding-left: var(--space-2);
+    padding-right: var(--space-5);
+  }
+  .tv-profile .section-heading > select {
+    max-width: 75%;
+    width: auto;
+  }
+}
+.sound-settings .stepper-row {
+  margin: var(--space-4) 0;
+}
+.decision-preview {
+  margin: var(--space-4) 0;
+}
+.decision-preview .fine-print {
+  margin: var(--space-3) 0 0;
+}
+.signing-recap-link {
+  margin: var(--space-4) 0 var(--space-6);
+}
+@media (max-width: 600px) {
+  .decision-preview th,
+  .decision-preview td {
+    padding: var(--space-3);
+  }
+}
+.recruit-filter-menu .filter-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 var(--space-1);
+  margin-left: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--warning);
+  color: var(--text-on-color);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.recruit-list-header .active-filters {
+  flex: 1;
+  margin: 0 var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--warning-soft);
+  color: var(--warning);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+/* The prospect sheet leads with your offer: amount, length, standing and Send offer together. */
+.offer-card {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.offer-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.offer-card-head h3 {
+  margin: 0;
+}
+.offer-standing {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.offer-card .offer-net {
+  margin: var(--space-3) 0;
+  font-size: var(--text-small);
+}
+.offer-card .action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.offer-card .action-row > .primary {
+  flex: 1 1 100%;
+  justify-content: center;
+}
+.offer-card .action-row > :not(.primary) {
+  flex: 1;
+  justify-content: center;
+}
+.prospect-more {
+  margin: var(--space-4) 0 0;
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-3);
+}
+.prospect-more > :is(h3, h4):first-child {
+  margin-top: 0;
+}
+
+/*
+ * A recruit or transfer in the list: every row is the same grid, so ranks, names, ratings, what
+ * he wants, fit and standing line up down the page. The whole row opens the player's card; the
+ * school logos open that school's class.
+ */
+.recruit-row {
+  position: relative;
+  display: grid;
+  grid-template-columns:
+    var(--space-8) 56px minmax(0, 1.6fr) 104px minmax(0, 1.2fr)
+    56px minmax(0, 1fr) var(--space-4);
+  grid-template-areas: 'rank face player rating wants fit status go';
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+.recruit-row.own-row {
+  background: var(--surface-sunken);
+}
+.recruit-list:has(.recruit-row) {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.recruit-list .recruit-row:last-child {
+  border-bottom: 0;
+}
+.dynasty-app .recruit-row .recruit-row-open {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+.dynasty-app .recruit-row .recruit-row-open:hover {
+  background: var(--surface-sunken);
+}
+.recruit-row-head {
+  padding-block: var(--space-2);
+  background: var(--surface-sunken);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.recruit-row-head > span {
+  font: inherit;
+}
+.recruit-row-head .recruit-row-player {
+  grid-column: face / player;
+}
+.recruit-row-head .recruit-row-fit {
+  white-space: nowrap;
+}
+.recruit-row:not(.recruit-row-head) .recruit-row-fit small {
+  display: none;
+}
+.recruit-row > :not(.recruit-row-open) {
+  position: relative;
+  pointer-events: none;
+}
+.recruit-row-rank {
+  grid-area: rank;
+  font: 700 var(--text-title) var(--font-display);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.recruit-row .recruit-portrait {
+  grid-area: face;
+  width: 56px;
+  height: 56px;
+}
+.recruit-row-player {
+  grid-area: player;
+  display: grid;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.recruit-row-player b {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-heading);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.recruit-row-player span,
+.recruit-row-player small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.recruit-row-player small {
+  font-size: var(--text-small);
+}
+.recruit-row-rating {
+  grid-area: rating;
+  display: grid;
+  gap: var(--space-half);
+}
+.recruit-row-rating .recruit-stars {
+  font-size: var(--text-heading);
+}
+.recruit-row-rating b {
+  font: 700 var(--text-heading) var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.recruit-row-wants {
+  grid-area: wants;
+  min-width: 0;
+}
+.recruit-row-fit {
+  grid-area: fit;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+}
+.recruit-row-fit small {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.recruit-row-status {
+  grid-area: status;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.recruit-row-status > span {
+  display: grid;
+  min-width: 0;
+}
+.recruit-row-status b {
+  font-size: var(--text-small);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.recruit-row-status small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.recruit-row-logos {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--space-1);
+  width: 60px;
+}
+.recruit-row .recruit-row-logos button {
+  pointer-events: auto;
+  display: grid;
+  place-items: center;
+  min-width: var(--target-min);
+  min-height: var(--target-min);
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.recruit-row-go {
+  grid-area: go;
+  color: var(--text-muted);
+}
+@media (max-width: 1100px) {
+  .recruit-row {
+    grid-template-columns: var(--space-8) 56px minmax(0, 1fr) 96px 56px minmax(0, 0.9fr) var(
+        --space-4
+      );
+    grid-template-areas:
+      'rank face player rating fit status go'
+      '. . wants wants wants wants .';
+    row-gap: var(--space-2);
+  }
+  .recruit-row-head .recruit-row-wants {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .recruit-row {
+    grid-template-columns: var(--space-6) 48px minmax(0, 1fr) auto;
+    grid-template-areas:
+      'rank face player fit'
+      '. . rating rating'
+      '. . status status'
+      '. . wants wants';
+    gap: var(--space-2) var(--space-3);
+    align-items: start;
+    padding: var(--space-4) var(--space-3);
+  }
+  .recruit-row .recruit-portrait {
+    width: 48px;
+    height: 48px;
+  }
+  .recruit-row-rank {
+    font-size: var(--text-heading);
+    padding-top: var(--space-3);
+  }
+  .recruit-row-fit {
+    grid-auto-flow: column;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .recruit-row-rating {
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .recruit-row-go,
+  .recruit-row-head {
+    display: none;
+  }
+  .recruit-row:not(.recruit-row-head) .recruit-row-fit small {
+    display: inline;
+  }
+  .recruit-row-logos {
+    width: auto;
+  }
+}
+.recruit-filter-row {
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  margin: var(--space-4) 0;
+}

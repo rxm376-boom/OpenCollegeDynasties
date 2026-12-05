@@ -1,0 +1,50 @@
+{
+  "scope": "Animation and motion labels only",
+  "datasets": {
+    "football-player.json": {
+      "entries": 4120,
+      "named": 4120,
+      "confidence": {
+        "verified": 4120
+      }
+    },
+    "football-staff-hands.json": {
+      "entries": 304,
+      "named": 304,
+      "confidence": {
+        "verified": 304
+      }
+    },
+    "basketball-player.json": {
+      "entries": 2164,
+      "named": 2164,
+      "confidence": {
+        "provisional": 1976,
+        "verified": 188
+      }
+    },
+    "basketball-staff-usage.json": {
+      "entries": 391,
+      "named": 391,
+      "confidence": {
+        "provisional": 391
+      }
+    },
+    "basketball-official-signals.json": {
+      "entries": 7,
+      "named": 7,
+      "confidence": {
+        "authored": 7
+      }
+    }
+  },
+  "confidenceDefinitions": {
+    "verified": "Visible physical motion reviewed directly or inherited from a proven matching motion. This does not prove a gameplay outcome.",
+    "provisional": "A concrete observation or cross-rig correspondence with remaining interpretation/context uncertainty.",
+    "unresolved": "The observation or intended motion cannot yet be established reliably.",
+    "authored": "A motion created for the project with a defined action and cue."
+  },
+  "evidenceIndex": "evidence-index.json",
+  "reviewEvidenceArchive": "motion-label-review-evidence.zip",
+  "contentPolicy": "Existing assets and stable clip IDs are retained."
+}

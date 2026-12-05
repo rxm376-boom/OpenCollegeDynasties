@@ -1,0 +1,357 @@
+/* The chalkboard SVG carries the dark palette. */
+.play-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 300 / 170;
+}
+.play-art.is-focus {
+  aspect-ratio: 300 / 64.8;
+}
+.play-art .art-field {
+  fill: var(--brand-ink);
+}
+.play-art .art-yard {
+  stroke: var(--text-muted);
+  stroke-opacity: 0.25;
+}
+.play-art .art-los {
+  stroke: var(--field-scrimmage);
+  stroke-dasharray: 5 4;
+  stroke-width: 1.5;
+}
+.play-art path,
+.play-art ellipse {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.play-art .art-us .art-o {
+  fill: var(--text);
+}
+.play-art .art-us .art-qb {
+  fill: var(--field-first-down);
+}
+.play-art .art-us .art-x {
+  stroke: var(--text);
+  stroke-width: 2.6;
+}
+.play-art .art-them circle {
+  fill: var(--negative);
+  fill-opacity: 0.3;
+  stroke: var(--negative);
+  stroke-width: 1.6;
+}
+.play-art .art-them .art-x {
+  stroke: var(--negative);
+  stroke-width: 2.2;
+}
+.play-art .art-route,
+.play-art .art-carry,
+.play-art .art-rush,
+.play-art .art-blitz {
+  stroke: var(--field-first-down);
+  stroke-width: 2.2;
+}
+.play-art .art-carry,
+.play-art .art-blitz {
+  stroke-width: 3;
+}
+.play-art .art-block {
+  stroke: var(--text-muted);
+  stroke-width: 2;
+}
+.play-art .art-release {
+  stroke: var(--text-muted);
+  stroke-width: 1.6;
+  stroke-dasharray: 3 3;
+}
+.play-art .art-motion,
+.play-art .art-fake,
+.play-art .art-qb-path,
+.play-art .art-drop,
+.play-art .art-man {
+  stroke: var(--text-muted);
+  stroke-width: 1.6;
+  stroke-dasharray: 3 3;
+}
+.play-art .art-man {
+  stroke: var(--field-first-down);
+}
+.play-art .art-zone {
+  fill: var(--field-scrimmage);
+  fill-opacity: 0.16;
+  stroke: var(--field-scrimmage);
+  stroke-opacity: 0.55;
+  stroke-width: 1.2;
+}
+.play-art .art-kick {
+  stroke: var(--field-first-down);
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+}
+.play-art .art-return {
+  stroke: var(--field-first-down);
+  stroke-width: 2.6;
+}
+.play-art .art-returner-label {
+  fill: var(--field-first-down);
+  font: 700 11px var(--font-display);
+}
+.play-art .art-returner,
+.call-choice .call-diagram .play-art .art-returner {
+  r: 5.5px;
+}
+.play-art .art-head {
+  fill: var(--field-first-down);
+  stroke: none;
+}
+.play-art .art-cap {
+  stroke: var(--text-muted);
+  stroke-width: 2.4;
+}
+.play-art .art-note {
+  fill: var(--warning);
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+}
+/* A picked call draws itself in: routes and lanes trace out, zones fade up. */
+.play-art .art-route,
+.play-art .art-carry,
+.play-art .art-rush,
+.play-art .art-blitz {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: art-draw var(--motion-slow) var(--ease-out) forwards;
+}
+.play-art .art-zone {
+  animation: art-fade var(--motion-slow) var(--ease-out) both;
+}
+@keyframes art-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes art-fade {
+  from {
+    opacity: 0;
+  }
+}
+/* Players slide to their spots when a call or a look changes. */
+.play-art circle,
+.play-art .art-x {
+  transition: transform var(--motion-base) var(--ease-out);
+}
+@media (prefers-reduced-motion: reduce) {
+  .play-art .art-route,
+  .play-art .art-carry,
+  .play-art .art-rush,
+  .play-art .art-blitz {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .play-art .art-zone {
+    animation: none;
+  }
+}
+
+/* The live play dock. Tabs stay put while a deck of diagrams scrolls underneath. */
+.call-sheet {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.dynasty-app .call-sheet .tabs {
+  flex: none;
+  margin: 0;
+  padding: var(--space-1) var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+.dynasty-app .call-sheet .tabs-list {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+.dynasty-app .call-sheet .tabs-list > button {
+  flex: 1;
+  border-radius: var(--radius-sm);
+}
+.call-scroll {
+  min-height: 0;
+  padding: var(--space-2) var(--space-4) var(--space-4);
+  overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+.call-book {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.call-book-head {
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+.call-book-head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  text-transform: uppercase;
+}
+.call-entry {
+  position: relative;
+  min-width: 0;
+}
+.dynasty-app .call-entry .call-choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  justify-content: stretch;
+  width: 100%;
+  gap: 0;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--text);
+  text-align: left;
+}
+.dynasty-app .call-entry .call-choice:hover {
+  border-color: var(--trophy);
+}
+.call-diagram {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: clamp(78px, 26dvh, 150px);
+  padding: var(--space-1) var(--space-2);
+  background: var(--surface-raised);
+}
+.call-diagram .play-art {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+}
+.call-diagram .art-field {
+  fill: var(--surface-raised);
+}
+.call-diagram .art-yard {
+  opacity: 0.25;
+}
+.call-diagram :is(.art-route, .art-carry, .art-rush, .art-blitz) {
+  animation: none;
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+}
+.call-choice .call-diagram .play-art circle {
+  r: 4px;
+}
+.call-choice .call-diagram .play-art .art-x {
+  stroke-width: 2.1;
+}
+.call-choice .call-diagram :is(.art-block, .art-release, .art-fake, .art-qb-path) {
+  opacity: 0.45;
+}
+.call-choice .call-diagram .art-route {
+  stroke: var(--field-scrimmage);
+  stroke-width: 2.7;
+}
+.call-choice .call-diagram :is(.art-primary, .art-carry) {
+  stroke: var(--field-first-down);
+  stroke-width: 3.4;
+}
+.call-diagram .art-head-route {
+  fill: var(--field-scrimmage);
+}
+.call-caption {
+  display: grid;
+  align-content: center;
+  gap: var(--space-half);
+  padding: var(--space-2) var(--space-3);
+  padding-right: calc(var(--target) + var(--space-2));
+  background: var(--surface-sunken);
+  border-top: 1px solid var(--border);
+}
+.dynasty-app .call-caption b {
+  font: 800 var(--text-heading) / 1 var(--font-display);
+}
+.call-caption small {
+  font: 600 var(--text-small) / 1 var(--font-display);
+  color: var(--text-muted);
+}
+.call-next {
+  position: absolute;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  rotate: 180deg;
+  color: var(--trophy);
+}
+.dynasty-app .call-entry .call-favorite {
+  position: absolute;
+  right: var(--space-1);
+  bottom: var(--space-half);
+  width: var(--target);
+  height: var(--target);
+  color: var(--text-muted);
+}
+.dynasty-app .call-entry .call-favorite.is-saved {
+  color: var(--trophy);
+}
+.call-favorite.is-saved svg {
+  fill: currentColor;
+}
+.call-more {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--space-3);
+}
+@media (max-width: 600px) {
+  .call-book {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.dynasty-app .play-card.book-card,
+.dynasty-app .play-card.pc-card {
+  align-content: start;
+}
+.play-card .play-art {
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-1);
+}
+.play-card.book-card b,
+.play-card.pc-card b {
+  overflow-wrap: break-word;
+}
+.pc-sheet-head {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+/* On a card the marks are drawn bigger, so a small picture still reads. */
+.play-card .play-art circle {
+  r: 8px;
+}
+.play-card .play-art .art-x {
+  stroke-width: 3.4;
+}
+.play-card .play-art :is(.art-route, .art-rush, .art-man, .art-kick) {
+  stroke-width: 3.4;
+}
+.play-card .play-art :is(.art-carry, .art-blitz) {
+  stroke-width: 4.4;
+}
+.play-card .play-art .art-block {
+  stroke-width: 3;
+}

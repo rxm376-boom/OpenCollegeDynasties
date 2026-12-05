@@ -1,0 +1,1282 @@
+/*
+ * The live basketball game: the court picture fills the screen and everything drawn over it sits
+ * on inverse plates so it reads on any arena. Sheets and moments are the shared Sheet and
+ * GraphicStage; only what lives over the picture is styled here.
+ */
+.court-game {
+  position: relative;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  touch-action: none;
+  user-select: none;
+}
+/* A real game takes the whole screen over the dynasty, under its sheets and confirms */
+.court-stage {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-overlay);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.court-wait {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  height: 100%;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  text-transform: uppercase;
+}
+.court-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.court-loading-cover {
+  position: absolute;
+  inset: 0;
+  z-index: var(--layer-overlay);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.court-hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--layer-sticky);
+}
+.court-hud > * {
+  pointer-events: auto;
+}
+.court-hud > .court-control-guide {
+  position: absolute;
+  top: var(--live-top);
+  right: var(--live-right);
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--brand-ink) 94%, transparent);
+  box-shadow: var(--elev-2);
+  color: var(--text-on-color);
+  font: 600 var(--text-small) / 1.15 var(--font-display);
+  pointer-events: none;
+}
+.court-control-guide > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.court-control-guide dd {
+  margin: 0;
+}
+.court-control-guide kbd {
+  color: var(--trophy);
+  font: inherit;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .court-hud > .court-control-guide {
+    top: calc(var(--live-top) + var(--live-score-height) + var(--space-2));
+  }
+}
+
+/* The staffs playing on: a plate in the middle of the court, the scorebug keeping up above */
+.court-sim {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--surface-inverse);
+  box-shadow: var(--elev-2);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* The same short score strip across both live sports. */
+.live-scoreboard {
+  position: absolute;
+  top: var(--live-top, var(--space-3));
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: stretch;
+  min-height: var(--target);
+  max-width: calc(100% - 2 * var(--space-4));
+  overflow: hidden;
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--brand-ink) 92%, transparent);
+  box-shadow: var(--elev-2);
+  color: var(--text-on-color);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.live-scoreboard > * {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-3);
+  border-inline-start: 1px solid var(--glass-line);
+}
+.live-score-team {
+  position: relative;
+  border-bottom: var(--space-half) solid var(--team);
+  background: linear-gradient(
+    105deg,
+    color-mix(in srgb, var(--team) 25%, transparent),
+    transparent
+  );
+}
+.live-score-team.has-ball {
+  border-bottom-color: var(--trophy);
+}
+.live-score-football {
+  --team: var(--school-primary);
+}
+.live-score-number,
+.live-score-clock strong {
+  font-size: var(--text-heading);
+}
+.live-score-number {
+  min-width: 1.4ch;
+  text-align: right;
+}
+.live-score-to,
+.live-score-clock > span {
+  opacity: 0.75;
+}
+.live-score-arrow,
+.live-score-bonus,
+.live-score-down,
+.live-score-count {
+  color: var(--field-first-down);
+}
+.live-score-count.is-late {
+  background: color-mix(in srgb, var(--negative) 70%, var(--shade));
+  color: var(--text-on-color);
+}
+@media (pointer: coarse) {
+  .live-scoreboard > * {
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+  }
+}
+@media (max-width: 600px) {
+  .football-game .live-scoreboard > * {
+    padding-inline: var(--space-2);
+    gap: var(--space-1);
+  }
+  .live-score-football img {
+    display: none;
+  }
+}
+
+/* Both sports match the score strip and call banner height. */
+:is(.court-game, .football-game) {
+  --live-score-height: var(--space-14);
+}
+:is(.court-game, .football-game) .live-scoreboard {
+  min-height: var(--live-score-height);
+  font-size: var(--text-heading);
+}
+:is(.court-game, .football-game) .live-score-number,
+:is(.court-game, .football-game) .live-score-clock strong {
+  font-size: var(--text-title);
+}
+
+/* The live play marks sit above the court without taking pointer input. */
+.court-hud > :is(.court-points-pop, .court-defense-tag) {
+  pointer-events: none;
+}
+.live-score-team[data-scored] {
+  isolation: isolate;
+  border-bottom-color: var(--trophy);
+}
+.court-score-flash {
+  border-radius: var(--radius-sm);
+  background: var(--trophy);
+  color: var(--shade);
+  text-align: center;
+  animation: court-score-flash var(--motion-slow) var(--ease-out) both;
+}
+.court-score-sweep {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(100deg, transparent 12%, var(--trophy), transparent 88%),
+    linear-gradient(105deg, var(--team), transparent);
+  animation: court-score-sweep calc(var(--motion-slow) + var(--motion-base)) var(--ease-out) both;
+}
+.court-points-pop,
+.court-defense-tag {
+  position: absolute;
+  translate: -50% -50%;
+  isolation: isolate;
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+}
+.court-points-pop {
+  --points-cut: polygon(13% 0, 100% 0, 100% 66%, 87% 100%, 0 100%, 0 34%);
+  color: var(--shade);
+  font-size: var(--text-headline);
+  font-style: italic;
+  filter: drop-shadow(0 var(--space-1) var(--space-1) var(--shade));
+  animation: court-score-stamp calc(2 * var(--motion-slow)) var(--ease-out) both;
+}
+.court-points-pop[data-points='3'] {
+  font-size: var(--text-display);
+}
+.court-points-pop::before,
+.court-points-pop::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+}
+.court-points-pop::before {
+  inset: calc(-1 * var(--space-1));
+  clip-path: var(--points-cut);
+  background: linear-gradient(
+    135deg,
+    var(--trophy-deep),
+    color-mix(in srgb, var(--team, var(--shade)) 55%, var(--shade)) 45%
+  );
+}
+.court-points-pop::after {
+  inset: var(--space-1) calc(-1 * var(--space-3));
+  border-top: var(--space-half) solid var(--glare);
+  border-bottom: var(--space-half) solid var(--trophy);
+  transform: skewX(-24deg);
+  animation: court-stamp-traces var(--motion-slow) var(--ease-out) both;
+}
+.court-points-face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(var(--space-14) + var(--space-4));
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3) var(--space-2);
+  clip-path: var(--points-cut);
+  background:
+    repeating-linear-gradient(
+      132deg,
+      transparent 0 var(--space-2),
+      color-mix(in srgb, var(--glare) 22%, transparent) var(--space-2) var(--space-3),
+      transparent var(--space-3) var(--space-5)
+    ),
+    linear-gradient(140deg, var(--glare), var(--trophy) 49%, var(--trophy-deep));
+}
+.court-points-face > span {
+  font-size: var(--text-title);
+}
+.court-defense-tag {
+  --defense-accent: color-mix(in srgb, var(--play-pass) 48%, var(--glare));
+  padding: var(--space-2) var(--space-5);
+  color: var(--shade);
+  font-size: var(--text-heading);
+  font-style: italic;
+  text-transform: uppercase;
+  filter: drop-shadow(0 var(--space-1) var(--space-1) var(--shade));
+  animation: court-defense-strike
+    calc(var(--motion-slow) + var(--motion-screen) + var(--motion-fast)) var(--ease-out) both;
+}
+.court-defense-tag[data-play='block'] {
+  --defense-accent: color-mix(in srgb, var(--play-pass) 30%, var(--glare));
+}
+.court-defense-tag::before,
+.court-defense-tag::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  transform: skewX(-14deg);
+}
+.court-defense-tag::before {
+  inset: 0;
+  border: var(--space-half) solid var(--glare);
+  background: linear-gradient(105deg, var(--defense-accent), var(--glare));
+  box-shadow: inset var(--space-2) 0 var(--team, var(--play-pass));
+}
+.court-defense-tag::after {
+  inset: var(--space-half) var(--space-2) var(--space-half) calc(-1 * var(--space-3));
+  background: repeating-linear-gradient(
+    0deg,
+    var(--defense-accent) 0 var(--space-half),
+    transparent var(--space-half) var(--space-2)
+  );
+  z-index: -2;
+  animation: court-stamp-traces var(--motion-slow) var(--ease-out) both;
+}
+.live-play-call-region {
+  position: absolute;
+  pointer-events: none;
+  top: calc(var(--live-top, var(--space-3)) + var(--live-score-height) + var(--space-2));
+  left: 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - var(--space-8));
+}
+.live-play-call {
+  --call-accent: color-mix(in srgb, var(--negative) 64%, var(--glare));
+  --call-title: var(--text-on-color);
+  --team: var(--school-primary);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: var(--live-score-height);
+  min-width: min(100%, 21rem);
+  gap: var(--space-3);
+  padding: var(--space-1) var(--space-4);
+  border: 1px solid var(--glass-line);
+  border-top: var(--space-1) solid var(--call-accent);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - var(--space-3)),
+    calc(100% - var(--space-3)) 100%,
+    0 100%
+  );
+  background:
+    linear-gradient(
+      105deg,
+      color-mix(in srgb, var(--negative) 62%, var(--shade)),
+      var(--brand-ink) 62%
+    ),
+    var(--surface-inverse);
+  color: var(--call-title);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  box-shadow: var(--elev-3);
+  animation: court-ruling-slide var(--motion-screen) var(--ease-out) both;
+}
+.live-play-call:is([data-kind='and-one'], [data-kind='touchdown']) {
+  --call-accent: var(--trophy);
+  --call-title: var(--shade);
+  background:
+    repeating-linear-gradient(
+      132deg,
+      transparent 0 var(--space-3),
+      color-mix(in srgb, var(--glare) 24%, transparent) var(--space-3) var(--space-4),
+      transparent var(--space-4) var(--space-8)
+    ),
+    linear-gradient(110deg, var(--trophy-deep), var(--trophy) 24%, var(--glare));
+}
+.live-play-call:is(
+  [data-kind='penalty'],
+  [data-kind='first-down'],
+  [data-kind='fumble'],
+  [data-kind='interception']
+) {
+  background: linear-gradient(
+    105deg,
+    color-mix(in srgb, var(--call-accent) 32%, var(--shade)),
+    var(--brand-ink) 66%
+  );
+}
+.live-play-call[data-kind='penalty'] {
+  --call-accent: var(--field-first-down);
+}
+.live-play-call[data-kind='first-down'] {
+  --call-accent: var(--sport-football-on-inverse);
+}
+.live-play-call[data-kind='fumble'] {
+  --call-accent: var(--sport-mbb-on-inverse);
+}
+.live-play-call[data-kind='interception'] {
+  --call-accent: var(--field-scrimmage);
+}
+.football-game .live-play-call {
+  padding-block: var(--space-half);
+}
+.football-game .live-play-call[data-kind='touchdown'] strong {
+  font-size: var(--text-title);
+}
+.football-game .live-play-call-award b {
+  color: var(--call-accent);
+}
+.live-play-call-text {
+  display: grid;
+  min-width: 0;
+  gap: var(--space-half);
+}
+.live-play-call-text strong {
+  font-size: var(--text-title);
+  font-style: italic;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+.live-play-call:is([data-kind='and-one'], [data-kind='touchdown']) strong {
+  font-size: var(--text-headline);
+}
+.live-play-call-text span {
+  border-inline-start: var(--space-1) solid var(--team, var(--call-accent));
+  padding-inline-start: var(--space-2);
+}
+.live-play-call-award {
+  display: grid;
+  gap: var(--space-half);
+  justify-self: end;
+  padding: var(--space-1) var(--space-2);
+  border-inline-start: var(--space-half) solid var(--call-accent);
+  background: var(--shade);
+  color: var(--text-on-color);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+}
+.live-play-call-award span {
+  color: var(--text-on-inverse-muted);
+  text-transform: none;
+}
+.live-play-call:is([data-kind='and-one'], [data-kind='touchdown']) .live-play-call-award {
+  color: var(--trophy);
+}
+:is(.court-game, .football-game):has(.live-play-call) .live-fps-readout {
+  top: calc(var(--live-top) + var(--live-score-height) * 2 + var(--space-5));
+}
+@keyframes court-score-flash {
+  76% {
+    background: var(--trophy);
+    color: var(--shade);
+  }
+  to {
+    background: transparent;
+    color: inherit;
+  }
+}
+@keyframes court-score-sweep {
+  from {
+    opacity: 0.38;
+    transform: translateX(-80%);
+  }
+  to {
+    transform: translateX(80%);
+    opacity: 0;
+  }
+}
+@keyframes court-score-stamp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-2)) scale(0.56) rotate(-12deg);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1.18) rotate(-4deg);
+  }
+  34% {
+    transform: scale(1) rotate(-4deg);
+  }
+  76% {
+    opacity: 1;
+    transform: translateY(calc(-1 * var(--space-1))) rotate(-4deg);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--space-5))) rotate(-4deg);
+  }
+}
+@keyframes court-stamp-traces {
+  from {
+    opacity: 0;
+    transform: skewX(-22deg) scaleX(0.82);
+  }
+  40% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.36;
+    transform: skewX(-22deg) scaleX(1.02);
+  }
+}
+@keyframes court-defense-strike {
+  from {
+    opacity: 0;
+    transform: translate(calc(-1 * var(--space-4)), var(--space-2)) scale(0.88);
+  }
+  22% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  46% {
+    transform: scale(1);
+  }
+  80% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--space-4)));
+  }
+}
+@keyframes court-ruling-slide {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--space-3))) scaleX(0.9);
+  }
+}
+@media (pointer: coarse) {
+  :is(.court-game, .football-game) {
+    --live-score-height: calc(var(--space-14) - var(--space-2));
+  }
+  .live-play-call {
+    gap: var(--space-2);
+    padding-inline: var(--space-3);
+  }
+  .football-game .live-play-call {
+    padding-block: 0;
+  }
+}
+@media (max-width: 600px) {
+  .live-play-call {
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .court-score-flash,
+  .court-points-pop,
+  .court-points-pop::after,
+  .court-defense-tag,
+  .court-defense-tag::after,
+  .live-play-call {
+    animation: none;
+  }
+  .court-score-sweep {
+    display: none;
+  }
+}
+
+/* The shot meter over the shooter: the one meter in the game. It times a person's release and
+ * never shows data (DESIGN_SYSTEM.md, "No sliders, no bars"). It fills by transform. */
+.shot-meter {
+  --meter-width: clamp(calc(2 * var(--space-14)), 18vw, calc(4 * var(--space-14)));
+  --meter-margin: calc(var(--meter-width) / 2 + var(--space-3));
+  position: absolute;
+  left: clamp(var(--meter-margin), var(--meter-x), calc(100% - var(--meter-margin)));
+  top: clamp(calc(var(--space-14) + var(--space-5)), var(--meter-y), calc(100% - var(--space-3)));
+  width: var(--meter-width);
+  height: var(--space-4);
+  transform: translate(-50%, -100%);
+  border: 2px solid var(--text-on-color);
+  border-radius: var(--radius-sm);
+  background: var(--brand-ink);
+  box-shadow: var(--elev-2);
+}
+.court-hud > .shot-meter {
+  pointer-events: none;
+}
+.shot-meter-window,
+.shot-meter-best,
+.shot-meter-fill {
+  position: absolute;
+  inset: 0;
+}
+.shot-meter-window {
+  left: calc(var(--release-good-from) * 100%);
+  right: calc((1 - var(--release-good-to)) * 100%);
+  background: color-mix(in srgb, var(--text-on-color) 52%, var(--brand-ink));
+}
+.shot-meter-best {
+  left: calc(var(--release-best-from) * 100%);
+  right: calc((1 - var(--release-best-to)) * 100%);
+  background: var(--positive);
+}
+.shot-meter-fill {
+  top: auto;
+  height: var(--space-1);
+  background: var(--text-on-color);
+  transform-origin: left center;
+  transform: scaleX(var(--release-fill));
+}
+.shot-meter-cursor {
+  position: absolute;
+  top: calc(-1 * var(--space-half));
+  bottom: calc(-1 * var(--space-half));
+  left: clamp(0px, calc(var(--release-fill) * 100%), 100%);
+  width: var(--space-1);
+  translate: -50% 0;
+  border-radius: var(--radius-sm);
+  background: var(--text-on-color);
+  box-shadow: 0 0 0 1px var(--brand-ink);
+}
+.shot-meter-grade {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + var(--space-1));
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--brand-ink);
+  color: var(--text-on-color);
+  animation: court-pop var(--motion-fast) var(--ease-spring);
+}
+.shot-meter.is-perfect .shot-meter-grade {
+  color: var(--positive);
+}
+.shot-meter.is-very-early .shot-meter-grade,
+.shot-meter.is-very-late .shot-meter-grade {
+  color: var(--negative);
+}
+
+/* The referee's count by the inbounder */
+.court-count {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--scrim);
+}
+
+/* Show a compact keycap inside a full-size target. */
+.dynasty-app .court-hud .court-marker {
+  position: absolute;
+  min-width: var(--target-min);
+  min-height: var(--target-min);
+  transform: translate(-50%, -50%);
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.court-marker > span {
+  display: grid;
+  place-items: center;
+  min-width: var(--space-6);
+  min-height: var(--space-6);
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius-pill);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  padding: 0 var(--space-1);
+}
+.court-marker:is(:hover, :focus-visible) > span {
+  border-color: var(--trophy);
+}
+@media (pointer: coarse) {
+  .court-marker > span {
+    min-width: var(--space-8);
+    min-height: var(--space-8);
+  }
+}
+.court-marker.at-edge {
+  opacity: 0.85;
+}
+
+/* A call menu: the options on the face buttons */
+.court-menu {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  display: grid;
+  gap: var(--space-1);
+  min-width: calc(var(--space-14) * 3);
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  background: var(--surface-inverse);
+  box-shadow: var(--elev-3);
+}
+.court-menu-title {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  padding-bottom: var(--space-1);
+}
+.court-menu-item {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  min-height: var(--target-min);
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-on-inverse);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  text-align: left;
+}
+.court-menu-item:hover,
+.court-menu-item:focus-visible {
+  background: var(--scrim);
+}
+.court-menu kbd {
+  min-width: var(--space-6);
+  text-align: center;
+  font-family: var(--font-ui);
+  font-weight: 700;
+}
+
+/* The words under a crew shot */
+.court-caption {
+  position: absolute;
+  left: 50%;
+  bottom: var(--space-8);
+  transform: translateX(-50%);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--surface-inverse);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  white-space: nowrap;
+  animation: court-pop var(--motion-base) var(--ease-out);
+}
+
+/* The landscape gate occupies the same stage as the game. Keep the court or field sized while
+   hidden, so rotating never rebuilds the renderer or the current play. */
+.live-viewport-content,
+:is(.court-game, .football-game) .live-fps-readout {
+  top: calc(var(--live-top) + var(--live-score-height) + var(--space-2));
+}
+.live-rotate {
+  position: absolute;
+  inset: 0;
+}
+.live-viewport-content[inert] {
+  visibility: hidden;
+}
+.live-fps-readout {
+  position: absolute;
+  top: calc(var(--live-top) + var(--target) + var(--space-2));
+  left: 50%;
+  translate: -50% 0;
+  z-index: var(--layer-sticky);
+  display: grid;
+  gap: var(--space-1);
+  width: max-content;
+  max-width: calc(100% - var(--space-3) * 2);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  font: 700 var(--text-small) / 1.25 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.live-rotate {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  background: var(--shade);
+  color: var(--text-on-color);
+  text-align: center;
+}
+.live-rotate svg {
+  color: var(--trophy);
+  transform: rotate(-90deg);
+}
+.live-rotate h2 {
+  margin: 0;
+  font: 700 var(--text-title) var(--font-display);
+}
+
+/* Both sports use the same controls. Keep them inside device safe areas in either rotation. */
+.live-stage,
+.court-game {
+  --live-left: max(var(--space-4), env(safe-area-inset-left));
+  --live-right: max(var(--space-4), env(safe-area-inset-right));
+  --live-top: max(var(--space-2), env(safe-area-inset-top));
+  --live-bottom: max(var(--space-3), env(safe-area-inset-bottom));
+  --thumb-size: clamp(76px, 26dvh, 112px);
+  --pad-key-height: clamp(var(--target), 15dvh, 72px);
+  --pad-key-width: clamp(66px, 21dvh, 108px);
+  --pad-edge: color-mix(in srgb, var(--text-on-color) 52%, transparent);
+  --pad-plate: color-mix(in srgb, var(--shade) 73%, transparent);
+}
+.live-touch-stick {
+  --stick-x: 0px;
+  --stick-y: 0px;
+  position: absolute;
+  bottom: var(--live-bottom);
+  left: calc(var(--live-left) + var(--thumb-size) / 2);
+  width: var(--thumb-size);
+  height: var(--thumb-size);
+  translate: -50% 0;
+  border: var(--space-half) solid var(--pad-edge);
+  border-radius: 50%;
+  background: radial-gradient(closest-side, transparent 72%, var(--pad-plate) 100%);
+  pointer-events: none;
+}
+.live-touch-stick.is-floating {
+  bottom: auto;
+  translate: -50% -50%;
+}
+.live-touch-stick::after {
+  content: '';
+  position: absolute;
+  inset: 22%;
+  translate: var(--stick-x) var(--stick-y);
+  border: var(--space-half) solid var(--pad-edge);
+  border-radius: 50%;
+  background: linear-gradient(150deg, var(--pad-edge), transparent 43%), var(--pad-plate);
+  box-shadow: var(--elev-1);
+}
+.live-touch-actions {
+  position: absolute;
+  right: var(--live-right);
+  bottom: var(--live-bottom);
+  display: grid;
+  grid-template-columns: repeat(2, var(--pad-key-width));
+  grid-auto-rows: var(--pad-key-height);
+  gap: var(--space-2);
+  pointer-events: none;
+}
+.dynasty-app .live-touch-action {
+  position: relative;
+  isolation: isolate;
+  min-width: var(--target);
+  min-height: var(--target);
+  padding: var(--space-1);
+  border: 0;
+  background: transparent;
+  color: var(--text-on-color);
+  font: 800 var(--text-small) / 1 var(--font-display);
+  text-transform: uppercase;
+  text-shadow: 0 1px var(--shade);
+  touch-action: none;
+  pointer-events: auto;
+}
+.live-touch-action::before,
+.live-touch-action::after {
+  content: '';
+  position: absolute;
+  clip-path: polygon(0 24%, 15% 0, 100% 0, 100% 76%, 85% 100%, 0 100%);
+}
+.live-touch-action::before {
+  z-index: -2;
+  inset: 0;
+  background: var(--pad-edge);
+}
+.live-touch-action::after {
+  z-index: -1;
+  inset: var(--space-half);
+  background: linear-gradient(150deg, var(--pad-edge), transparent 42%), var(--pad-plate);
+}
+.live-touch-action.action-main::before,
+.live-touch-action:active::before {
+  background: var(--trophy);
+}
+.live-touch-action:active {
+  scale: 0.96;
+}
+.football-touch-actions {
+  --football-key: clamp(68px, 20dvh, 96px);
+  --football-primary: calc(var(--football-key) + var(--space-4));
+  grid-template-columns: var(--football-primary) var(--football-key);
+  grid-template-areas:
+    'main alt-1'
+    'main alt-2';
+  grid-template-rows: repeat(2, var(--football-key));
+  align-items: end;
+}
+.dynasty-app .football-touch-actions .live-touch-action {
+  height: var(--football-key);
+  gap: var(--space-half);
+  flex-direction: column;
+  border-radius: 50%;
+}
+.dynasty-app .football-touch-actions .action-main {
+  height: var(--football-primary);
+}
+.football-touch-actions .live-touch-action::before,
+.football-touch-actions .live-touch-action::after {
+  clip-path: none;
+  border-radius: inherit;
+}
+.football-carrier-actions {
+  --carrier-stick: clamp(60px, 20dvh, 88px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, var(--target)) auto;
+  width: max-content;
+}
+.football-carrier-moves {
+  position: relative;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template:
+    '. up .' auto
+    'left center right' var(--carrier-stick)
+    '. down .' auto / 1fr var(--carrier-stick) 1fr;
+  place-items: center;
+  gap: var(--space-half);
+  color: var(--text-on-color);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  text-shadow: var(--ink-halo);
+  white-space: nowrap;
+  touch-action: none;
+  pointer-events: auto;
+}
+.football-carrier-moves > span {
+  pointer-events: none;
+}
+.football-carrier-moves .live-touch-stick {
+  inset: 50% auto auto 50%;
+  width: var(--carrier-stick);
+  height: var(--carrier-stick);
+  translate: -50% -50%;
+}
+.football-move-up {
+  grid-area: up;
+}
+.football-move-left {
+  grid-area: left;
+}
+.football-move-center {
+  grid-area: center;
+  z-index: 1;
+}
+.football-move-right {
+  grid-area: right;
+}
+.football-move-down {
+  grid-area: down;
+}
+.action-main {
+  grid-area: main;
+}
+.action-alt-1 {
+  grid-area: alt-1;
+}
+.action-alt-2 {
+  grid-area: alt-2;
+}
+.dynasty-app .live-pause-button {
+  position: absolute;
+  top: var(--live-top);
+  left: var(--live-left);
+  z-index: var(--layer-sticky);
+  width: var(--target);
+  height: var(--target);
+  padding: 0;
+  border: 1px solid var(--pad-edge);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--shade) 73%, transparent);
+}
+.live-pause-button::before {
+  content: '';
+  position: absolute;
+  inset: 28% 33%;
+  border-inline: var(--space-1) solid var(--text-on-color);
+}
+
+.court-touch {
+  position: absolute;
+  inset: 0;
+  z-index: var(--layer-sticky);
+  pointer-events: none;
+}
+.court-touch-left {
+  position: absolute;
+  inset: auto auto 0 0;
+  width: 39%;
+  height: 62%;
+  pointer-events: auto;
+}
+.court-touch-actions {
+  grid-template-areas:
+    'alt main'
+    'inside outer'
+    'low moves';
+}
+.action-alt {
+  grid-area: alt;
+}
+.action-inside {
+  grid-area: inside;
+}
+.action-outer {
+  grid-area: outer;
+}
+.action-low {
+  grid-area: low;
+}
+.court-touch-moves {
+  position: relative;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  grid-area: moves;
+  color: var(--text-on-color);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  text-shadow: 0 1px var(--shade);
+  pointer-events: auto;
+}
+.court-touch-moves .live-touch-stick {
+  inset: 42% auto auto 50%;
+  width: var(--pad-key-height);
+  height: var(--pad-key-height);
+  translate: -50% -50%;
+}
+.court-touch-moves > span:last-child {
+  z-index: 1;
+  pointer-events: none;
+}
+.court-touch-toolbar {
+  position: absolute;
+  display: grid;
+  gap: var(--space-1);
+  top: calc(var(--live-top) + var(--target) + var(--space-1));
+  left: var(--live-left);
+}
+.dynasty-app .court-touch-chip {
+  min-height: var(--target);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--pad-edge);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--shade) 73%, transparent);
+  color: var(--text-on-color);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  text-transform: uppercase;
+  pointer-events: auto;
+}
+.court-touch-chip.at-right {
+  position: absolute;
+  top: var(--live-top);
+  right: var(--live-right);
+}
+@media (max-width: 600px) {
+  .court-touch-chip.at-right {
+    top: calc(var(--live-top) + var(--target) + var(--space-1));
+  }
+}
+/* Subs: one row of the five, each a card with stamina pips */
+.court-subs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.court-sub {
+  display: grid;
+  gap: var(--space-1);
+  justify-items: center;
+  width: 100%;
+  min-height: calc(var(--target-min) * 2.5);
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+}
+.court-subs b {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+}
+.court-subs span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.court-subs .is-out button {
+  border-color: var(--negative);
+  background: var(--negative-soft);
+}
+@media (max-width: 600px) {
+  .court-subs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .court-sub {
+    grid-template-columns: auto 1fr auto auto;
+    min-height: var(--target-min);
+    justify-items: start;
+    align-items: center;
+  }
+}
+
+.court-plan {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@keyframes court-pop {
+  from {
+    transform: translateX(-50%) scale(0.8);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shot-meter-grade,
+  .court-caption {
+    animation: none;
+  }
+}
+
+/* ---- online: waiting on the other person, their device away, this person's time at a stop */
+.court-wait-on,
+.court-away {
+  color: var(--text-on-inverse);
+}
+.court-wait-on {
+  top: auto;
+  bottom: var(--space-10);
+  transform: translateX(-50%);
+}
+.court-away {
+  top: var(--space-14);
+  transform: translateX(-50%);
+  flex-direction: column;
+  gap: var(--space-1);
+  white-space: normal;
+  text-align: center;
+}
+.court-away span {
+  color: var(--text-on-inverse-muted);
+  font-size: var(--text-small);
+}
+.court-stop-clock {
+  position: absolute;
+  top: var(--space-4);
+  left: var(--space-4);
+  z-index: var(--layer-toast);
+  min-width: var(--target);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  text-align: center;
+}
+
+/* The Quick Play introduction stays on screen through live venue setup. */
+.quick-loading {
+  --mark-size: clamp(80px, 13vw, 178px);
+  position: fixed;
+  z-index: var(--layer-overlay);
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  padding: 5svh 5vw;
+  background:
+    linear-gradient(
+      0deg,
+      var(--shade),
+      transparent 44%,
+      color-mix(in srgb, var(--shade) 32%, transparent)
+    ),
+    var(--venue) center / cover;
+  color: var(--glare);
+  text-transform: uppercase;
+  font: italic 800 var(--text-title) / 1 var(--font-display);
+}
+.quick-loading header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  border-bottom: 1px solid var(--broadcast-edge);
+  padding-bottom: var(--space-4);
+}
+.quick-loading header > img {
+  width: clamp(144px, 23vw, 360px);
+  max-width: 55%;
+  height: auto;
+}
+.quick-loading-sport {
+  color: var(--trophy);
+  font-size: clamp(var(--text-title), 3vw, var(--text-display));
+}
+.loading-matchup {
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  width: min(100%, 1040px);
+  text-align: center;
+}
+.loading-team {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.loading-team:nth-child(2) {
+  grid-column: 3;
+}
+.loading-team strong {
+  font-size: clamp(var(--text-title), 4vw, var(--text-display-xl));
+  text-shadow: 0 2px 4px var(--shade);
+}
+.loading-team small {
+  padding: var(--space-1) var(--space-4);
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+  font-size: var(--text-small);
+}
+:root:root .dynasty-app .loading-team img.school-logo[src] {
+  width: var(--mark-size);
+  height: var(--mark-size);
+  object-fit: contain;
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+.loading-vs {
+  grid-area: 1/2;
+  border-block: 2px solid var(--trophy);
+  padding: var(--space-1);
+}
+.quick-loading footer {
+  grid-row: 3;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+.loading-stripe {
+  display: block;
+  width: min(260px, 48vw);
+  height: 4px;
+  margin-top: var(--space-3);
+  background: var(--broadcast-edge);
+  overflow: hidden;
+}
+.loading-stripe::after {
+  content: '';
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: var(--trophy);
+  animation: loading-sweep var(--motion-loop) ease-in-out infinite alternate;
+}
+@keyframes loading-sweep {
+  to {
+    transform: translateX(233%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loading-stripe::after {
+    animation: none;
+    margin-inline: auto;
+  }
+}

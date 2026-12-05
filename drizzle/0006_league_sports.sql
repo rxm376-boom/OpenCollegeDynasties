@@ -1,0 +1,1 @@
+ALTER TABLE `leagues` ADD `sports` text DEFAULT 'football' NOT NULL;

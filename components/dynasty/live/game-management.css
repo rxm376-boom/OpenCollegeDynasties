@@ -1,0 +1,482 @@
+.game-box-score,
+.lineup-console {
+  display: grid;
+  min-width: 0;
+  gap: var(--space-4);
+}
+.game-score-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr) minmax(0, 1fr);
+  align-items: stretch;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.game-score-side {
+  grid-row: 1;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: linear-gradient(
+    125deg,
+    color-mix(in srgb, var(--school-primary) 52%, var(--shade)),
+    var(--surface)
+  );
+  border-inline-start: 3px solid var(--school-accent);
+  font: italic 800 var(--text-heading) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.game-score-side:nth-child(2) {
+  grid-column: 3;
+  justify-items: end;
+  text-align: end;
+  background: linear-gradient(
+    235deg,
+    color-mix(in srgb, var(--school-primary) 52%, var(--shade)),
+    var(--surface)
+  );
+  border-inline-start: 0;
+  border-inline-end: 3px solid var(--school-accent);
+}
+.game-periods {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  min-width: 0;
+}
+.game-periods .game-score-total {
+  font-weight: 800;
+  color: var(--star);
+}
+.game-box-score > .tabs,
+.dynasty-app .game-box-score > .field-row,
+.lineup-console > .tabs,
+.lineup-console > .field {
+  margin: 0;
+}
+.game-stat-table thead th[scope='col']:first-child:not(.sort-head),
+.game-stat-table thead th[scope='col']:last-child:not(.sort-head) {
+  border-bottom-color: var(--school-accent, var(--border));
+}
+.game-stat-table:not(.game-player-table) :is(td, th):first-child,
+.game-stat-table:not(.game-player-table) :is(td, th):last-child {
+  width: 22%;
+}
+.game-stat-table:not(.game-player-table) tr > :nth-child(2) {
+  text-align: center;
+}
+.game-stat-table:not(.game-player-table) td {
+  font-size: var(--text-title);
+  font-variant-numeric: tabular-nums;
+}
+.dynasty-app .game-player-table {
+  max-height: min(40dvh, 440px);
+}
+.game-player-table .num {
+  white-space: nowrap;
+}
+.game-stat-player {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background: linear-gradient(
+    110deg,
+    color-mix(in srgb, var(--school-primary) 56%, var(--shade)),
+    var(--surface)
+  );
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--school-accent);
+  border-radius: var(--radius-sm);
+}
+.game-stat-player-meta {
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.2 var(--font-display);
+}
+.game-stat-player strong {
+  font: italic 800 var(--text-title) / 1.2 var(--font-display);
+  text-transform: uppercase;
+}
+.game-overall {
+  display: grid;
+  place-items: center;
+  flex: none;
+  gap: var(--space-half);
+  margin-inline-start: auto;
+  padding: var(--space-2);
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1 var(--font-display);
+}
+.game-overall b {
+  color: var(--text);
+  font: italic 800 var(--text-headline) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.game-player-portrait {
+  flex: 0 0 var(--space-14);
+  display: grid;
+  place-items: center;
+  width: var(--space-14);
+  height: var(--space-14);
+  overflow: hidden;
+}
+.game-player-portrait > *,
+.lineup-art > :is(svg, .asset-portrait) {
+  width: 100%;
+  height: 100%;
+}
+.lineup-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--school-primary) 59%, var(--shade)),
+    var(--surface) 76%
+  );
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--school-accent);
+  border-radius: var(--radius-sm);
+}
+.lineup-comparison:has(.lineup-arrow) {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: var(--space-2);
+}
+.lineup-arrow {
+  align-self: center;
+  color: var(--trophy);
+}
+.lineup-spotlight {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+}
+.lineup-art {
+  position: relative;
+  flex: 0 0 clamp(var(--space-14), 8vw, 112px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--text);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--school-primary) 60%, var(--surface-strong)),
+    var(--surface)
+  );
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.lineup-art > b {
+  font: italic 800 var(--text-display) / 1 var(--font-display);
+}
+.lineup-player-copy {
+  display: grid;
+  color: var(--text-muted);
+  font: 650 var(--text-small) / 1.25 var(--font-display);
+}
+.lineup-player-copy > strong {
+  color: var(--text);
+  font: italic 800 var(--text-headline) / 1.06 var(--font-display);
+  text-transform: uppercase;
+}
+.lineup-eyebrow {
+  color: var(--star);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.lineup-tables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+.lineup-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.lineup-panel > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: var(--space-14);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+.lineup-panel > header h3 {
+  margin: 0;
+  font: italic 800 var(--text-title) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.lineup-panel-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+.lineup-budget,
+.lineup-position {
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.25 var(--font-display);
+}
+.lineup-position {
+  display: block;
+}
+.quick-roster-board {
+  grid-template-columns: minmax(0, 1fr);
+}
+.quick-roster-board > .tabs {
+  min-width: 0;
+}
+.dynasty-app .quick-roster-table {
+  max-height: none;
+}
+.quick-roster-table table {
+  table-layout: fixed;
+}
+.quick-roster-table td {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.quick-roster-table .quick-roster-slot {
+  width: 8rem;
+}
+.quick-roster-table .quick-roster-rating {
+  width: 10%;
+}
+.quick-roster-table .quick-roster-minutes {
+  width: 9rem;
+}
+.dynasty-app .quick-roster-table td > .select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target);
+  padding-block: var(--space-1);
+  font-weight: 800;
+}
+.dynasty-app .quick-roster-table td > .quick-roster-reserve {
+  color: var(--text-muted);
+}
+.dynasty-app .quick-roster-table .lineup-minutes .stepper input {
+  appearance: textfield;
+  padding-block: var(--space-1);
+}
+.quick-roster-table .stepper input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.dynasty-app .lineup-table {
+  max-height: min(34dvh, 360px);
+  overscroll-behavior: contain;
+}
+.lineup-table .name-link {
+  text-align: left;
+  white-space: normal;
+}
+.lineup-number {
+  color: var(--text-muted);
+}
+.lineup-rating {
+  font-weight: 800;
+}
+.lineup-row-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--star);
+  font: 650 var(--text-small) / 1.1 var(--font-display);
+}
+.overlay-panel.is-sheet.quick-lineup-sheet {
+  width: min(900px, 100%);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--trophy);
+  border-radius: var(--radius-sm);
+}
+.console-match .quick-lineup-sheet .overlay-head h2 {
+  flex-direction: row;
+  align-items: center;
+}
+.quick-lineup-school {
+  margin-inline-start: auto;
+  color: var(--text-muted);
+  font: italic 800 var(--text-title) / 1.1 var(--font-display);
+  text-align: end;
+  text-transform: uppercase;
+}
+.quick-lineup-loading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.console-match .quick-lineup-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+  align-items: center;
+  gap: var(--space-4);
+  width: min(680px, 85%);
+  margin: 0;
+}
+.console-menu .console-match .quick-lineup-actions .versus-go {
+  width: 100%;
+}
+@media (max-width: 760px) {
+  .game-score-line {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .game-score-side,
+  .game-score-side:nth-child(2) {
+    grid-column: auto;
+    display: flex;
+    align-items: center;
+    padding: var(--space-2);
+  }
+  .game-score-side:nth-child(2) {
+    justify-content: end;
+    flex-direction: row-reverse;
+  }
+  .game-score-side .school-logo {
+    flex-shrink: 0;
+  }
+  .game-periods {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .lineup-spotlight {
+    gap: var(--space-2);
+    padding: var(--space-2);
+  }
+  .lineup-player-copy > strong {
+    font-size: var(--text-title);
+  }
+  .lineup-tables {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+}
+@media (max-width: 600px) {
+  .quick-lineup-sheet .overlay-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .dynasty-app .quick-roster-board .tabs-list {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .quick-lineup-school {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin: 0;
+    text-align: start;
+  }
+  .dynasty-app .game-player-table .col-wide {
+    display: table-cell;
+  }
+  .console-match .quick-lineup-actions {
+    gap: var(--space-2);
+    width: 100%;
+  }
+  .lineup-comparison:has(.lineup-arrow) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+  }
+  .lineup-comparison:has(.lineup-arrow) .lineup-spotlight {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .lineup-comparison:has(.lineup-arrow) .lineup-player-copy {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .lineup-comparison:has(.lineup-arrow) .lineup-art {
+    flex-basis: auto;
+    width: var(--space-14);
+  }
+  .lineup-arrow {
+    display: none;
+  }
+  .dynasty-app .lineup-table {
+    max-height: min(31dvh, 330px);
+  }
+  .quick-roster-table .quick-roster-slot {
+    width: 5.25rem;
+  }
+  .quick-roster-table .quick-roster-minutes {
+    width: 6.125rem;
+  }
+  .quick-roster-table .quick-roster-rating {
+    width: 4.5rem;
+  }
+  .dynasty-app .quick-roster-table :is(td, th) {
+    padding-inline: var(--space-1);
+  }
+  .dynasty-app .quick-roster-table td > .select {
+    padding-inline-start: var(--space-1);
+    padding-inline-end: var(--space-4);
+    background-position:
+      calc(100% - var(--space-1) - 9px) 52%,
+      calc(100% - var(--space-1) - 4px) 52%;
+  }
+  .dynasty-app .quick-roster-table .lineup-minutes .stepper {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) var(--space-8) minmax(0, 1fr);
+  }
+  .dynasty-app .lineup-table :is(td, th) {
+    padding-inline: var(--space-1);
+  }
+  .dynasty-app .lineup-table td .name-link {
+    white-space: normal;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .game-box-score,
+  .lineup-console {
+    gap: var(--space-2);
+  }
+  .lineup-spotlight {
+    padding-block: var(--space-2);
+  }
+  .lineup-art {
+    flex-basis: var(--space-14);
+  }
+  .game-stat-player {
+    padding-block: var(--space-1);
+  }
+  .game-stat-player > div:not(.game-player-portrait),
+  .game-stat-player .game-overall {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .game-stat-player .game-overall {
+    padding-block: 0;
+  }
+  .game-player-portrait {
+    flex-basis: var(--space-10);
+    height: var(--space-10);
+  }
+  .dynasty-app .game-player-table,
+  .dynasty-app .lineup-table {
+    max-height: none;
+  }
+}
+@media (min-width: 760px) and (orientation: landscape) and (max-height: 520px) {
+  .game-box-score:has(> .field-row) {
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: end;
+  }
+  .game-box-score > :is(.game-stat-player, .game-player-table) {
+    grid-column: 1 / -1;
+  }
+}

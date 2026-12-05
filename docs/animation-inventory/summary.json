@@ -1,0 +1,2129 @@
+{
+  "football": {
+    "exports": 4424,
+    "roles": {
+      "player": {
+        "exports": 4120,
+        "exactMotionGroups": 2996,
+        "duplicateExportsWithinCompatibility": 1124,
+        "constantSkeletalTrackExports": 34,
+        "loopFlags": {
+          "false": 3117,
+          "true": 1003
+        },
+        "descriptions": {
+          "fall": 904,
+          "transition": 523,
+          "recovery": 74,
+          "upper-body": 148,
+          "pose": 203,
+          "locomotion": 1698,
+          "reach": 339,
+          "jump": 8,
+          "ground": 11,
+          "ground-recovery": 142,
+          "idle": 69,
+          "gesture": 1
+        },
+        "durationsSeconds": {
+          "min": 0.033333,
+          "p25": 0.760417,
+          "median": 1.2,
+          "p75": 1.866667,
+          "p95": 3.133333,
+          "max": 13.533333
+        },
+        "horizontalPathLengthM": {
+          "min": 0,
+          "p25": 0.32399,
+          "median": 2.427942,
+          "p75": 4.331931,
+          "p95": 6.762241,
+          "max": 12.58617
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0,
+          "p25": 0.379028,
+          "median": 1.668085,
+          "p75": 2.901807,
+          "p95": 4.912204,
+          "max": 10.205567
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0.123453,
+          "median": 0.356892,
+          "p75": 0.566729,
+          "p95": 0.866371,
+          "max": 2.371383
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 3242,
+          "timedEvents": 11222,
+          "untimedEvents": 0
+        },
+        "unboundTrackTargets": []
+      },
+      "hands": {
+        "exports": 50,
+        "exactMotionGroups": 20,
+        "duplicateExportsWithinCompatibility": 30,
+        "constantSkeletalTrackExports": 32,
+        "loopFlags": {
+          "false": 50
+        },
+        "descriptions": {
+          "hand pose": 34,
+          "hand motion": 16
+        },
+        "durationsSeconds": {
+          "min": 0.066667,
+          "p25": 0.066667,
+          "median": 0.133333,
+          "p75": 5.2,
+          "p95": 7.2,
+          "max": 7.2
+        },
+        "horizontalPathLengthM": {
+          "min": 0,
+          "p25": 0,
+          "median": 0,
+          "p75": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0,
+          "p25": 0,
+          "median": 0,
+          "p75": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0,
+          "median": 0,
+          "p75": 0.000077,
+          "p95": 0.005024,
+          "max": 0.059801
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 0,
+          "timedEvents": 0,
+          "untimedEvents": 0
+        },
+        "unboundTrackTargets": []
+      },
+      "referee": {
+        "exports": 127,
+        "exactMotionGroups": 115,
+        "duplicateExportsWithinCompatibility": 12,
+        "constantSkeletalTrackExports": 0,
+        "loopFlags": {
+          "true": 19,
+          "false": 108
+        },
+        "descriptions": {
+          "locomotion": 10,
+          "pose": 11,
+          "gesture": 98,
+          "fall": 6,
+          "transition": 2
+        },
+        "durationsSeconds": {
+          "min": 0.533333,
+          "p25": 2.05,
+          "median": 3,
+          "p75": 4.966667,
+          "p95": 10,
+          "max": 17.866667
+        },
+        "horizontalPathLengthM": {
+          "min": 0.003863,
+          "p25": 0.171532,
+          "median": 0.523636,
+          "p75": 2.286555,
+          "p95": 6.739282,
+          "max": 10.224563
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0.001993,
+          "p25": 0.064324,
+          "median": 0.195008,
+          "p75": 0.458361,
+          "p95": 1.64254,
+          "max": 4.097217
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0.012658,
+          "median": 0.057054,
+          "p75": 0.223132,
+          "p95": 0.741074,
+          "max": 0.796355
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 108,
+          "timedEvents": 1834,
+          "untimedEvents": 0
+        },
+        "unboundTrackTargets": []
+      },
+      "coach": {
+        "exports": 127,
+        "exactMotionGroups": 115,
+        "duplicateExportsWithinCompatibility": 12,
+        "constantSkeletalTrackExports": 0,
+        "loopFlags": {
+          "true": 19,
+          "false": 108
+        },
+        "descriptions": {
+          "locomotion": 10,
+          "pose": 11,
+          "gesture": 98,
+          "fall": 6,
+          "transition": 2
+        },
+        "durationsSeconds": {
+          "min": 0.533333,
+          "p25": 2.05,
+          "median": 3,
+          "p75": 4.966667,
+          "p95": 10,
+          "max": 17.866667
+        },
+        "horizontalPathLengthM": {
+          "min": 0.003863,
+          "p25": 0.171532,
+          "median": 0.523636,
+          "p75": 2.286555,
+          "p95": 6.739282,
+          "max": 10.224563
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0.001993,
+          "p25": 0.064324,
+          "median": 0.195008,
+          "p75": 0.458361,
+          "p95": 1.64254,
+          "max": 4.097217
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0.013672,
+          "median": 0.048294,
+          "p75": 0.206017,
+          "p95": 0.779868,
+          "max": 0.842198
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 108,
+          "timedEvents": 1834,
+          "untimedEvents": 0
+        },
+        "unboundTrackTargets": []
+      }
+    },
+    "libraries": [
+      {
+        "library": "body-01",
+        "role": "player",
+        "exports": 747,
+        "exactRepresentatives": 514,
+        "descriptionCategories": {
+          "fall": 73,
+          "transition": 109,
+          "recovery": 38,
+          "upper-body": 59,
+          "pose": 65,
+          "locomotion": 371,
+          "reach": 23,
+          "jump": 7,
+          "ground": 2
+        },
+        "constantTracks": 7,
+        "durationSeconds": {
+          "min": 0.033333,
+          "p25": 0.883333,
+          "median": 1.266667,
+          "p75": 1.8,
+          "p95": 4.466667,
+          "max": 13.466667
+        },
+        "medianHorizontalSpeedMps": 1.905141
+      },
+      {
+        "library": "body-02",
+        "role": "player",
+        "exports": 357,
+        "exactRepresentatives": 347,
+        "descriptionCategories": {
+          "locomotion": 108,
+          "transition": 25,
+          "reach": 194,
+          "fall": 9,
+          "recovery": 8,
+          "upper-body": 1,
+          "jump": 1,
+          "pose": 11
+        },
+        "constantTracks": 11,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.933333,
+          "median": 1.066667,
+          "p75": 1.325,
+          "p95": 1.866667,
+          "max": 4
+        },
+        "medianHorizontalSpeedMps": 4.404769
+      },
+      {
+        "library": "body-03",
+        "role": "player",
+        "exports": 66,
+        "exactRepresentatives": 64,
+        "descriptionCategories": {
+          "transition": 2,
+          "upper-body": 62,
+          "locomotion": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.6625,
+          "p25": 0.938542,
+          "median": 1.133333,
+          "p75": 1.30625,
+          "p95": 1.5125,
+          "max": 1.970833
+        },
+        "medianHorizontalSpeedMps": 2.732784
+      },
+      {
+        "library": "body-04",
+        "role": "player",
+        "exports": 220,
+        "exactRepresentatives": 167,
+        "descriptionCategories": {
+          "pose": 16,
+          "ground-recovery": 89,
+          "transition": 23,
+          "locomotion": 18,
+          "fall": 74
+        },
+        "constantTracks": 16,
+        "durationSeconds": {
+          "min": 0.166667,
+          "p25": 1.133333,
+          "median": 1.466667,
+          "p75": 1.8,
+          "p95": 2.508333,
+          "max": 4.333333
+        },
+        "medianHorizontalSpeedMps": 1.555974
+      },
+      {
+        "library": "body-05",
+        "role": "player",
+        "exports": 228,
+        "exactRepresentatives": 151,
+        "descriptionCategories": {
+          "reach": 33,
+          "locomotion": 97,
+          "transition": 66,
+          "pose": 24,
+          "fall": 7,
+          "recovery": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.566667,
+          "p25": 0.733333,
+          "median": 0.866667,
+          "p75": 1.333333,
+          "p95": 1.866667,
+          "max": 4.333333
+        },
+        "medianHorizontalSpeedMps": 1.376394
+      },
+      {
+        "library": "body-06",
+        "role": "player",
+        "exports": 388,
+        "exactRepresentatives": 386,
+        "descriptionCategories": {
+          "locomotion": 87,
+          "fall": 235,
+          "transition": 17,
+          "recovery": 21,
+          "reach": 18,
+          "ground": 8,
+          "pose": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.4,
+          "p25": 1.4,
+          "median": 1.933333,
+          "p75": 2.4,
+          "p95": 3.333333,
+          "max": 8.133333
+        },
+        "medianHorizontalSpeedMps": 2.015674
+      },
+      {
+        "library": "body-07",
+        "role": "player",
+        "exports": 112,
+        "exactRepresentatives": 112,
+        "descriptionCategories": {
+          "fall": 74,
+          "locomotion": 19,
+          "transition": 6,
+          "ground-recovery": 13
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.6,
+          "p25": 1.466667,
+          "median": 2.066667,
+          "p75": 2.533333,
+          "p95": 3.202083,
+          "max": 4.933333
+        },
+        "medianHorizontalSpeedMps": 2.074577
+      },
+      {
+        "library": "body-08",
+        "role": "player",
+        "exports": 104,
+        "exactRepresentatives": 104,
+        "descriptionCategories": {
+          "locomotion": 13,
+          "fall": 75,
+          "ground-recovery": 14,
+          "transition": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.4,
+          "p25": 1.666667,
+          "median": 2,
+          "p75": 2.6,
+          "p95": 3.333333,
+          "max": 6.4
+        },
+        "medianHorizontalSpeedMps": 2.120391
+      },
+      {
+        "library": "body-09",
+        "role": "player",
+        "exports": 110,
+        "exactRepresentatives": 110,
+        "descriptionCategories": {
+          "ground-recovery": 13,
+          "fall": 73,
+          "locomotion": 23,
+          "transition": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.466667,
+          "p25": 1.533333,
+          "median": 2,
+          "p75": 2.45,
+          "p95": 3.478125,
+          "max": 6.466667
+        },
+        "medianHorizontalSpeedMps": 2.289456
+      },
+      {
+        "library": "body-10",
+        "role": "player",
+        "exports": 110,
+        "exactRepresentatives": 110,
+        "descriptionCategories": {
+          "locomotion": 25,
+          "fall": 73,
+          "ground-recovery": 11,
+          "transition": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.533333,
+          "p25": 1.466667,
+          "median": 1.933333,
+          "p75": 2.429167,
+          "p95": 3.441667,
+          "max": 8.266667
+        },
+        "medianHorizontalSpeedMps": 2.014292
+      },
+      {
+        "library": "body-11",
+        "role": "player",
+        "exports": 128,
+        "exactRepresentatives": 122,
+        "descriptionCategories": {
+          "reach": 69,
+          "fall": 8,
+          "transition": 37,
+          "upper-body": 13,
+          "ground-recovery": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.733333,
+          "p25": 1,
+          "median": 1.266667,
+          "p75": 1.466667,
+          "p95": 1.933333,
+          "max": 5
+        },
+        "medianHorizontalSpeedMps": 2.217366
+      },
+      {
+        "library": "body-12",
+        "role": "player",
+        "exports": 38,
+        "exactRepresentatives": 32,
+        "descriptionCategories": {
+          "idle": 17,
+          "upper-body": 13,
+          "transition": 8
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 1.416667,
+          "p25": 4.4,
+          "median": 5.466667,
+          "p75": 6.2,
+          "p95": 9.266667,
+          "max": 13.533333
+        },
+        "medianHorizontalSpeedMps": 0.098731
+      },
+      {
+        "library": "body-13",
+        "role": "player",
+        "exports": 824,
+        "exactRepresentatives": 299,
+        "descriptionCategories": {
+          "pose": 85,
+          "locomotion": 691,
+          "idle": 47,
+          "gesture": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.133333,
+          "p25": 0.533333,
+          "median": 0.533333,
+          "p75": 0.533333,
+          "p95": 2,
+          "max": 2
+        },
+        "medianHorizontalSpeedMps": 0.148773
+      },
+      {
+        "library": "body-14",
+        "role": "player",
+        "exports": 30,
+        "exactRepresentatives": 30,
+        "descriptionCategories": {
+          "transition": 25,
+          "idle": 5
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.9,
+          "p25": 1.6,
+          "median": 1.866667,
+          "p75": 2.133333,
+          "p95": 2.866667,
+          "max": 3
+        },
+        "medianHorizontalSpeedMps": 0.492669
+      },
+      {
+        "library": "body-15",
+        "role": "player",
+        "exports": 346,
+        "exactRepresentatives": 181,
+        "descriptionCategories": {
+          "fall": 83,
+          "transition": 133,
+          "locomotion": 128,
+          "reach": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.6,
+          "p25": 1,
+          "median": 1.266667,
+          "p75": 1.666667,
+          "p95": 2.2,
+          "max": 2.8
+        },
+        "medianHorizontalSpeedMps": 2.413754
+      },
+      {
+        "library": "body-16",
+        "role": "player",
+        "exports": 102,
+        "exactRepresentatives": 59,
+        "descriptionCategories": {
+          "transition": 56,
+          "locomotion": 46
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.866667,
+          "p25": 1,
+          "median": 1.066667,
+          "p75": 1.2,
+          "p95": 2.533333,
+          "max": 3.333333
+        },
+        "medianHorizontalSpeedMps": 1.119513
+      },
+      {
+        "library": "body-17",
+        "role": "player",
+        "exports": 210,
+        "exactRepresentatives": 208,
+        "descriptionCategories": {
+          "ground-recovery": 1,
+          "fall": 120,
+          "locomotion": 70,
+          "transition": 12,
+          "recovery": 6,
+          "ground": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.6,
+          "p25": 1.266667,
+          "median": 1.666667,
+          "p75": 2.2,
+          "p95": 3,
+          "max": 4.8
+        },
+        "medianHorizontalSpeedMps": 2.557103
+      },
+      {
+        "library": "hands-01",
+        "role": "hands",
+        "exports": 12,
+        "exactRepresentatives": 9,
+        "descriptionCategories": {
+          "hand pose": 9,
+          "hand motion": 3
+        },
+        "constantTracks": 8,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.066667,
+          "median": 0.133333,
+          "p75": 5.2,
+          "p95": 6.866667,
+          "max": 7.2
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "hands-02",
+        "role": "hands",
+        "exports": 12,
+        "exactRepresentatives": 9,
+        "descriptionCategories": {
+          "hand pose": 8,
+          "hand motion": 4
+        },
+        "constantTracks": 8,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.066667,
+          "median": 0.133333,
+          "p75": 5.2,
+          "p95": 6.866667,
+          "max": 7.2
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "hands-03",
+        "role": "hands",
+        "exports": 12,
+        "exactRepresentatives": 9,
+        "descriptionCategories": {
+          "hand pose": 8,
+          "hand motion": 4
+        },
+        "constantTracks": 8,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.066667,
+          "median": 0.133333,
+          "p75": 5.2,
+          "p95": 6.866667,
+          "max": 7.2
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "hands-04",
+        "role": "hands",
+        "exports": 1,
+        "exactRepresentatives": 1,
+        "descriptionCategories": {
+          "hand motion": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.466667,
+          "p25": 0.466667,
+          "median": 0.466667,
+          "p75": 0.466667,
+          "p95": 0.466667,
+          "max": 0.466667
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "hands-05",
+        "role": "hands",
+        "exports": 12,
+        "exactRepresentatives": 9,
+        "descriptionCategories": {
+          "hand pose": 9,
+          "hand motion": 3
+        },
+        "constantTracks": 8,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.066667,
+          "median": 0.133333,
+          "p75": 5.2,
+          "p95": 6.866667,
+          "max": 7.2
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "hands-06",
+        "role": "hands",
+        "exports": 1,
+        "exactRepresentatives": 1,
+        "descriptionCategories": {
+          "hand motion": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.466667,
+          "p25": 0.466667,
+          "median": 0.466667,
+          "p75": 0.466667,
+          "p95": 0.466667,
+          "max": 0.466667
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "referee",
+        "role": "referee",
+        "exports": 127,
+        "exactRepresentatives": 115,
+        "descriptionCategories": {
+          "locomotion": 10,
+          "pose": 11,
+          "gesture": 98,
+          "fall": 6,
+          "transition": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.533333,
+          "p25": 2.05,
+          "median": 3,
+          "p75": 4.966667,
+          "p95": 10,
+          "max": 17.866667
+        },
+        "medianHorizontalSpeedMps": 0.195008
+      },
+      {
+        "library": "coach",
+        "role": "coach",
+        "exports": 127,
+        "exactRepresentatives": 115,
+        "descriptionCategories": {
+          "locomotion": 10,
+          "pose": 11,
+          "gesture": 98,
+          "fall": 6,
+          "transition": 2
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.533333,
+          "p25": 2.05,
+          "median": 3,
+          "p75": 4.966667,
+          "p95": 10,
+          "max": 17.866667
+        },
+        "medianHorizontalSpeedMps": 0.195008
+      }
+    ],
+    "similarity": {
+      "representativeCenteredGroups": 77,
+      "uniqueMotionRepresentativesInGroups": 164,
+      "candidatePairs": 97,
+      "representativePairsTested": 34374
+    },
+    "events": {
+      "numeric-kind:1": 968,
+      "numeric-kind:0": 997,
+      "numeric-kind:4": 2453,
+      "numeric-kind:38": 53,
+      "numeric-kind:2": 128,
+      "numeric-kind:12": 64,
+      "numeric-kind:16": 1385,
+      "numeric-kind:17": 971,
+      "numeric-kind:13": 982,
+      "numeric-kind:10": 1,
+      "numeric-kind:6": 87,
+      "numeric-kind:21": 24,
+      "numeric-kind:11": 144,
+      "numeric-kind:3": 105,
+      "numeric-kind:7": 1,
+      "numeric-kind:8": 1,
+      "numeric-kind:31": 398,
+      "numeric-kind:19": 10,
+      "numeric-kind:5": 3,
+      "numeric-kind:28": 192,
+      "numeric-kind:27": 354,
+      "numeric-kind:24": 61,
+      "numeric-kind:22": 53,
+      "numeric-kind:14": 1137,
+      "numeric-kind:26": 8,
+      "numeric-kind:40": 62,
+      "numeric-kind:42": 4,
+      "numeric-kind:41": 3,
+      "numeric-kind:35": 316,
+      "numeric-kind:15": 403,
+      "numeric-kind:32": 84,
+      "numeric-kind:20": 10,
+      "numeric-kind:25": 3378,
+      "numeric-kind:30": 50
+    },
+    "signals": {
+      "measurement:horizontal-travel-over-50cm": 3154,
+      "measurement:pelvis-height-range-over-25cm": 1660,
+      "measurement:right-hand-above-head": 749,
+      "existing-description-category:fall": 916,
+      "existing-description-category:transition": 527,
+      "measurement:left-hand-above-head": 609,
+      "existing-description-category:recovery": 74,
+      "measurement:close-endpoint-pose-candidate": 465,
+      "existing-description-category:upper-body": 148,
+      "measurement:limited-horizontal-travel": 385,
+      "existing-description-category:pose": 225,
+      "existing-description-category:locomotion": 1718,
+      "track-values:constant-skeletal-tracks": 66,
+      "existing-description-category:reach": 339,
+      "existing-description-category:jump": 8,
+      "existing-description-category:ground": 11,
+      "existing-description-category:ground-recovery": 142,
+      "existing-description-category:idle": 69,
+      "existing-description-category:gesture": 197,
+      "existing-description-category:hand pose": 34,
+      "existing-description-category:hand motion": 16
+    },
+    "measurementVerification": [
+      {
+        "library": "body-01",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.272,
+          1.008,
+          1.6
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-02",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.181333,
+          0.672,
+          1.066667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-03",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.218167,
+          0.8085,
+          1.283333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-04",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.028333,
+          0.105,
+          0.166667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-05",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.124667,
+          0.462,
+          0.733333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-06",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.249333,
+          0.924,
+          1.466667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-07",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.272,
+          1.008,
+          1.6
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-08",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.068,
+          0.252,
+          0.4
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-09",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.5015,
+          1.8585,
+          2.95
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-10",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.113333,
+          0.42,
+          0.666667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-11",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.136,
+          0.504,
+          0.8
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-12",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.544,
+          2.016,
+          3.2
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-13",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.272,
+          1.008,
+          1.6
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-14",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.272,
+          1.008,
+          1.6
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-15",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.408,
+          1.512,
+          2.4
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-16",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.374,
+          1.386,
+          2.2
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "body-17",
+        "role": "player",
+        "model": "models/high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.725333,
+          2.688,
+          4.266667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-01",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.022667,
+          0.084,
+          0.133333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-02",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.022667,
+          0.084,
+          0.133333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-03",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.022667,
+          0.084,
+          0.133333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-04",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.079333,
+          0.294,
+          0.466667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-05",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.022667,
+          0.084,
+          0.133333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "hands-06",
+        "role": "hands",
+        "model": "attachment-animation-skeleton",
+        "sampleTimesSeconds": [
+          0,
+          0.079333,
+          0.294,
+          0.466667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "referee",
+        "role": "referee",
+        "model": "referees/models/referee-warm-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.116167,
+          0.4305,
+          0.683333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "coach",
+        "role": "coach",
+        "model": "coaches/models/small-warm-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.116167,
+          0.4305,
+          0.683333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      }
+    ],
+    "unconfirmed": [
+      "Gameplay action suitability and success/failure",
+      "Ball release/catch timing where not independently authored",
+      "Paired animation alignment",
+      "Whether a short clip is a fragment or a complete action",
+      "Foot contact and loop quality in an actual gameplay sequence"
+    ]
+  },
+  "basketball": {
+    "exports": 2562,
+    "roles": {
+      "player": {
+        "exports": 2164,
+        "exactMotionGroups": 1961,
+        "duplicateExportsWithinCompatibility": 203,
+        "constantSkeletalTrackExports": 194,
+        "loopFlags": {
+          "missing": 2164
+        },
+        "descriptions": {
+          "bench": 13,
+          "celebrations": 17,
+          "coaches": 1,
+          "collisions": 23,
+          "pose": 188,
+          "common": 6,
+          "cutting": 142,
+          "dunking": 413,
+          "dunking-alternate": 42,
+          "jumping": 107,
+          "locomotion": 165,
+          "passing": 288,
+          "scenes": 339,
+          "shooting": 370,
+          "contextual": 2,
+          "steals": 40,
+          "turning": 8
+        },
+        "durationsSeconds": {
+          "min": 0.016667,
+          "p25": 0.316667,
+          "median": 0.566667,
+          "p75": 1.116667,
+          "p95": 3.413793,
+          "max": 7.7
+        },
+        "horizontalPathLengthM": {
+          "min": 0,
+          "p25": 0.1213,
+          "median": 0.570223,
+          "p75": 1.452981,
+          "p95": 3.241516,
+          "max": 7.275391
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0,
+          "p25": 0.285531,
+          "median": 1.102912,
+          "p75": 2.456933,
+          "p95": 4.445831,
+          "max": 6.456103
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0.166104,
+          "median": 0.361752,
+          "p75": 0.512559,
+          "p95": 0.701252,
+          "max": 0.977495
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 1976,
+          "timedEvents": 0,
+          "untimedEvents": 8783
+        },
+        "unboundTrackTargets": []
+      },
+      "staff": {
+        "exports": 398,
+        "exactMotionGroups": 353,
+        "duplicateExportsWithinCompatibility": 45,
+        "constantSkeletalTrackExports": 48,
+        "loopFlags": {
+          "missing": 398
+        },
+        "descriptions": {
+          "bench": 13,
+          "celebrations": 17,
+          "coaches": 1,
+          "pose": 42,
+          "common": 5,
+          "locomotion": 103,
+          "scenes": 202,
+          "turning": 8,
+          "gesture": 7
+        },
+        "durationsSeconds": {
+          "min": 0.016667,
+          "p25": 0.7,
+          "median": 1.1,
+          "p75": 2,
+          "p95": 3.666667,
+          "max": 7.7
+        },
+        "horizontalPathLengthM": {
+          "min": 0,
+          "p25": 0.384065,
+          "median": 1.01711,
+          "p75": 2.249063,
+          "p95": 3.843723,
+          "max": 7.275391
+        },
+        "meanHorizontalSpeedMps": {
+          "min": 0,
+          "p25": 0.418837,
+          "median": 1.053936,
+          "p75": 1.766526,
+          "p95": 3.280896,
+          "max": 6.107014
+        },
+        "endpointPoseRmsM": {
+          "min": 0,
+          "p25": 0.1081,
+          "median": 0.329121,
+          "p75": 0.446887,
+          "p95": 0.652164,
+          "max": 0.937938
+        },
+        "eventCoverage": {
+          "clipsWithEvents": 349,
+          "timedEvents": 0,
+          "untimedEvents": 1461
+        },
+        "unboundTrackTargets": []
+      }
+    },
+    "libraries": [
+      {
+        "library": "bench",
+        "role": "player",
+        "exports": 13,
+        "exactRepresentatives": 13,
+        "descriptionCategories": {
+          "bench": 13
+        },
+        "constantTracks": 6,
+        "durationSeconds": {
+          "min": 0.016667,
+          "p25": 0.034483,
+          "median": 0.166667,
+          "p75": 5.366667,
+          "p95": 7.433333,
+          "max": 7.7
+        },
+        "medianHorizontalSpeedMps": 0.005972
+      },
+      {
+        "library": "celebrations",
+        "role": "player",
+        "exports": 17,
+        "exactRepresentatives": 17,
+        "descriptionCategories": {
+          "celebrations": 17
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.1,
+          "p25": 0.733333,
+          "median": 1.6,
+          "p75": 2.25,
+          "p95": 3.633333,
+          "max": 4.6
+        },
+        "medianHorizontalSpeedMps": 0.224214
+      },
+      {
+        "library": "coaches",
+        "role": "player",
+        "exports": 1,
+        "exactRepresentatives": 1,
+        "descriptionCategories": {
+          "coaches": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 2.916667,
+          "p25": 2.916667,
+          "median": 2.916667,
+          "p75": 2.916667,
+          "p95": 2.916667,
+          "max": 2.916667
+        },
+        "medianHorizontalSpeedMps": 0.226529
+      },
+      {
+        "library": "collisions",
+        "role": "player",
+        "exports": 23,
+        "exactRepresentatives": 23,
+        "descriptionCategories": {
+          "collisions": 23
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.083333,
+          "p25": 0.3,
+          "median": 0.683333,
+          "p75": 1.05,
+          "p95": 1.433333,
+          "max": 3.216667
+        },
+        "medianHorizontalSpeedMps": 1.346478
+      },
+      {
+        "library": "common",
+        "role": "player",
+        "exports": 7,
+        "exactRepresentatives": 7,
+        "descriptionCategories": {
+          "pose": 1,
+          "common": 6
+        },
+        "constantTracks": 1,
+        "durationSeconds": {
+          "min": 0.282353,
+          "p25": 0.622222,
+          "median": 0.8,
+          "p75": 0.9,
+          "p95": 1.766667,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 0.212423
+      },
+      {
+        "library": "cutting",
+        "role": "player",
+        "exports": 233,
+        "exactRepresentatives": 141,
+        "descriptionCategories": {
+          "cutting": 142,
+          "pose": 91
+        },
+        "constantTracks": 91,
+        "durationSeconds": {
+          "min": 0.316667,
+          "p25": 0.666667,
+          "median": 1.483333,
+          "p75": 3.413793,
+          "p95": 3.413793,
+          "max": 5.5
+        },
+        "medianHorizontalSpeedMps": 0.173568
+      },
+      {
+        "library": "dunking",
+        "role": "player",
+        "exports": 413,
+        "exactRepresentatives": 413,
+        "descriptionCategories": {
+          "dunking": 413
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.05,
+          "p25": 0.283333,
+          "median": 0.416667,
+          "p75": 0.55,
+          "p95": 0.916667,
+          "max": 2.166667
+        },
+        "medianHorizontalSpeedMps": 2.670475
+      },
+      {
+        "library": "dunking-alternate",
+        "role": "player",
+        "exports": 42,
+        "exactRepresentatives": 42,
+        "descriptionCategories": {
+          "dunking-alternate": 42
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.05,
+          "p25": 0.25,
+          "median": 0.366667,
+          "p75": 0.466667,
+          "p95": 0.816667,
+          "max": 1.383333
+        },
+        "medianHorizontalSpeedMps": 1.616042
+      },
+      {
+        "library": "jumping",
+        "role": "player",
+        "exports": 143,
+        "exactRepresentatives": 108,
+        "descriptionCategories": {
+          "jumping": 107,
+          "pose": 36
+        },
+        "constantTracks": 36,
+        "durationSeconds": {
+          "min": 0.033333,
+          "p25": 0.2,
+          "median": 0.35,
+          "p75": 1.516667,
+          "p95": 3.413793,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 0.407704
+      },
+      {
+        "library": "locomotion",
+        "role": "player",
+        "exports": 206,
+        "exactRepresentatives": 158,
+        "descriptionCategories": {
+          "locomotion": 165,
+          "pose": 41
+        },
+        "constantTracks": 41,
+        "durationSeconds": {
+          "min": 0.2,
+          "p25": 0.566667,
+          "median": 0.766667,
+          "p75": 1.133333,
+          "p95": 3.413793,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 1.096788
+      },
+      {
+        "library": "passing",
+        "role": "player",
+        "exports": 288,
+        "exactRepresentatives": 288,
+        "descriptionCategories": {
+          "passing": 288
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.066667,
+          "p25": 0.283333,
+          "median": 0.416667,
+          "p75": 0.55,
+          "p95": 0.833333,
+          "max": 1.166667
+        },
+        "medianHorizontalSpeedMps": 0.830835
+      },
+      {
+        "library": "scenes",
+        "role": "player",
+        "exports": 339,
+        "exactRepresentatives": 339,
+        "descriptionCategories": {
+          "scenes": 339
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.383333,
+          "p25": 0.916667,
+          "median": 1.283333,
+          "p75": 1.766667,
+          "p95": 3.633333,
+          "max": 5.05
+        },
+        "medianHorizontalSpeedMps": 1.573875
+      },
+      {
+        "library": "shooting",
+        "role": "player",
+        "exports": 387,
+        "exactRepresentatives": 371,
+        "descriptionCategories": {
+          "shooting": 370,
+          "pose": 17
+        },
+        "constantTracks": 17,
+        "durationSeconds": {
+          "min": 0.016667,
+          "p25": 0.133333,
+          "median": 0.25,
+          "p75": 0.666667,
+          "p95": 3.413793,
+          "max": 7.166667
+        },
+        "medianHorizontalSpeedMps": 0.292678
+      },
+      {
+        "library": "contextual",
+        "role": "player",
+        "exports": 4,
+        "exactRepresentatives": 3,
+        "descriptionCategories": {
+          "contextual": 2,
+          "pose": 2
+        },
+        "constantTracks": 2,
+        "durationSeconds": {
+          "min": 0.783333,
+          "p25": 0.783333,
+          "median": 1.766667,
+          "p75": 3.413793,
+          "p95": 3.413793,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 0
+      },
+      {
+        "library": "steals",
+        "role": "player",
+        "exports": 40,
+        "exactRepresentatives": 40,
+        "descriptionCategories": {
+          "steals": 40
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.15,
+          "p25": 0.316667,
+          "median": 0.35,
+          "p75": 0.466667,
+          "p95": 0.7,
+          "max": 0.833333
+        },
+        "medianHorizontalSpeedMps": 2.328684
+      },
+      {
+        "library": "turning",
+        "role": "player",
+        "exports": 8,
+        "exactRepresentatives": 8,
+        "descriptionCategories": {
+          "turning": 8
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.420168,
+          "p25": 0.420168,
+          "median": 0.495868,
+          "p75": 0.5,
+          "p95": 0.571429,
+          "max": 0.571429
+        },
+        "medianHorizontalSpeedMps": 0.776988
+      },
+      {
+        "library": "bench",
+        "role": "staff",
+        "exports": 13,
+        "exactRepresentatives": 13,
+        "descriptionCategories": {
+          "bench": 13
+        },
+        "constantTracks": 6,
+        "durationSeconds": {
+          "min": 0.016667,
+          "p25": 0.034483,
+          "median": 0.166667,
+          "p75": 5.366667,
+          "p95": 7.433333,
+          "max": 7.7
+        },
+        "medianHorizontalSpeedMps": 0.005972
+      },
+      {
+        "library": "celebrations",
+        "role": "staff",
+        "exports": 17,
+        "exactRepresentatives": 17,
+        "descriptionCategories": {
+          "celebrations": 17
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.1,
+          "p25": 0.733333,
+          "median": 1.6,
+          "p75": 2.25,
+          "p95": 3.633333,
+          "max": 4.6
+        },
+        "medianHorizontalSpeedMps": 0.224214
+      },
+      {
+        "library": "coaches",
+        "role": "staff",
+        "exports": 1,
+        "exactRepresentatives": 1,
+        "descriptionCategories": {
+          "coaches": 1
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 2.916667,
+          "p25": 2.916667,
+          "median": 2.916667,
+          "p75": 2.916667,
+          "p95": 2.916667,
+          "max": 2.916667
+        },
+        "medianHorizontalSpeedMps": 0.226529
+      },
+      {
+        "library": "common",
+        "role": "staff",
+        "exports": 6,
+        "exactRepresentatives": 6,
+        "descriptionCategories": {
+          "pose": 1,
+          "common": 5
+        },
+        "constantTracks": 1,
+        "durationSeconds": {
+          "min": 0.282353,
+          "p25": 0.622222,
+          "median": 0.783333,
+          "p75": 0.8,
+          "p95": 1.766667,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 0.212423
+      },
+      {
+        "library": "locomotion",
+        "role": "staff",
+        "exports": 144,
+        "exactRepresentatives": 100,
+        "descriptionCategories": {
+          "locomotion": 103,
+          "pose": 41
+        },
+        "constantTracks": 41,
+        "durationSeconds": {
+          "min": 0.2,
+          "p25": 0.55,
+          "median": 0.816667,
+          "p75": 3.413793,
+          "p95": 3.413793,
+          "max": 3.413793
+        },
+        "medianHorizontalSpeedMps": 0.72011
+      },
+      {
+        "library": "scenes",
+        "role": "staff",
+        "exports": 202,
+        "exactRepresentatives": 202,
+        "descriptionCategories": {
+          "scenes": 202
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.533333,
+          "p25": 0.883333,
+          "median": 1.2,
+          "p75": 1.766667,
+          "p95": 4.016667,
+          "max": 5
+        },
+        "medianHorizontalSpeedMps": 1.514326
+      },
+      {
+        "library": "turning",
+        "role": "staff",
+        "exports": 8,
+        "exactRepresentatives": 8,
+        "descriptionCategories": {
+          "turning": 8
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 0.420168,
+          "p25": 0.420168,
+          "median": 0.495868,
+          "p75": 0.5,
+          "p95": 0.571429,
+          "max": 0.571429
+        },
+        "medianHorizontalSpeedMps": 0.776988
+      },
+      {
+        "library": "official-signals",
+        "role": "staff",
+        "exports": 7,
+        "exactRepresentatives": 7,
+        "descriptionCategories": {
+          "gesture": 7
+        },
+        "constantTracks": 0,
+        "durationSeconds": {
+          "min": 1.8,
+          "p25": 1.85,
+          "median": 1.93,
+          "p75": 2.1,
+          "p95": 2.1,
+          "max": 2.25
+        },
+        "medianHorizontalSpeedMps": 0
+      }
+    ],
+    "similarity": {
+      "representativeCenteredGroups": 29,
+      "uniqueMotionRepresentativesInGroups": 58,
+      "candidatePairs": 29,
+      "representativePairsTested": 12512
+    },
+    "events": {
+      "event.TAG_RIGHTHAND": 3926,
+      "event.TAG_LEFTHAND": 3534,
+      "csisEvent.Sfx_HumanImpact_Collision": 68,
+      "csisEvent.Sfx_Volume": 274,
+      "csisEvent.Sfx_Footsteps": 718,
+      "csisEvent.Sfx_SneakersSqueaks": 568,
+      "csisEvent.Sfx_PlyrLanding": 419,
+      "csisEvent.Sfx_HumanImpact_Fall": 19,
+      "csisEvent.Sfx_Catch": 80,
+      "csisEvent.Sfx_Dribble": 215,
+      "event.EVENT_BALL_BOUNCE": 8,
+      "csisEvent.Sfx_Rim1": 48,
+      "csisEvent.Sfx_RimRelease": 79,
+      "csisEvent.Sfx_SlamDunk": 143,
+      "csisEvent.Sfx_PlyrExertion": 50,
+      "csisEvent.Sfx_SlamBig": 56,
+      "csisEvent.Sfx_BackboardSlap": 4,
+      "csisEvent.Sfx_DribbleBig": 15,
+      "csisEvent.Sfx_HumanImpact_Claps": 9,
+      "csisEvent.Sfx_Block": 8,
+      "csisEvent.Sfx_Rim2": 1,
+      "csisEvent.Sfx_PlyrYell": 2
+    },
+    "signals": {
+      "track-values:constant-skeletal-tracks": 242,
+      "existing-description-category:bench": 26,
+      "bank-membership:bench": 26,
+      "measurement:left-hand-above-head": 813,
+      "measurement:horizontal-travel-over-50cm": 1412,
+      "measurement:pelvis-height-range-over-25cm": 684,
+      "measurement:close-endpoint-pose-candidate": 210,
+      "measurement:limited-horizontal-travel": 190,
+      "measurement:right-hand-above-head": 1168,
+      "existing-description-category:celebrations": 34,
+      "bank-membership:celebrations": 34,
+      "existing-description-category:coaches": 2,
+      "bank-membership:coaches": 2,
+      "existing-description-category:collisions": 23,
+      "bank-membership:collisions": 23,
+      "named-event-tag:collision": 62,
+      "named-event-tag:landing": 291,
+      "named-event-tag:catch": 56,
+      "named-event-tag:fall": 15,
+      "existing-description-category:pose": 230,
+      "bank-membership:common": 13,
+      "existing-description-category:common": 11,
+      "named-event-tag:ball-bounce-or-dribble": 174,
+      "existing-description-category:cutting": 142,
+      "bank-membership:cutting": 233,
+      "existing-description-category:dunking": 413,
+      "bank-membership:dunking": 413,
+      "named-event-tag:rim-interaction": 169,
+      "named-event-tag:block-or-backboard": 10,
+      "existing-description-category:dunking-alternate": 42,
+      "bank-membership:dunking-alternate": 42,
+      "existing-description-category:jumping": 107,
+      "bank-membership:jumping": 143,
+      "existing-description-category:locomotion": 268,
+      "bank-membership:locomotion": 350,
+      "existing-description-category:passing": 288,
+      "bank-membership:passing": 288,
+      "existing-description-category:scenes": 541,
+      "bank-membership:scenes": 541,
+      "existing-description-category:shooting": 370,
+      "bank-membership:shooting": 387,
+      "existing-description-category:contextual": 2,
+      "bank-membership:contextual": 4,
+      "existing-description-category:steals": 40,
+      "bank-membership:steals": 40,
+      "existing-description-category:turning": 16,
+      "bank-membership:turning": 16,
+      "existing-description-category:gesture": 7,
+      "bank-membership:official-signals": 7
+    },
+    "measurementVerification": [
+      {
+        "library": "bench",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.014167,
+          0.0525,
+          0.083333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "celebrations",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.096333,
+          0.357,
+          0.566667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "coaches",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.495833,
+          1.8375,
+          2.916667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "collisions",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.053833,
+          0.1995,
+          0.316667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "common",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.580345,
+          2.15069,
+          3.413793
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "cutting",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.192667,
+          0.714,
+          1.133333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "dunking",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.0425,
+          0.1575,
+          0.25
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "dunking-alternate",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.065167,
+          0.2415,
+          0.383333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "jumping",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.0425,
+          0.1575,
+          0.25
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "locomotion",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.189833,
+          0.7035,
+          1.116667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "passing",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.085,
+          0.315,
+          0.5
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "scenes",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.204,
+          0.756,
+          1.2
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "shooting",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.0085,
+          0.0315,
+          0.05
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "contextual",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.133167,
+          0.4935,
+          0.783333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "steals",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.068,
+          0.252,
+          0.4
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "turning",
+        "role": "player",
+        "model": "models/player-high.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.097143,
+          0.36,
+          0.571429
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "bench",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.014167,
+          0.0525,
+          0.083333
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "celebrations",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.096333,
+          0.357,
+          0.566667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "coaches",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.495833,
+          1.8375,
+          2.916667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "common",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.580345,
+          2.15069,
+          3.413793
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "locomotion",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.189833,
+          0.7035,
+          1.116667
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "scenes",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.204,
+          0.756,
+          1.2
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "turning",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.097143,
+          0.36,
+          0.571429
+        ],
+        "maxWorldLandmarkErrorM": 0
+      },
+      {
+        "library": "official-signals",
+        "role": "staff",
+        "model": "models/coach.glb",
+        "sampleTimesSeconds": [
+          0,
+          0.306,
+          1.134,
+          1.8
+        ],
+        "maxWorldLandmarkErrorM": 0
+      }
+    ],
+    "unconfirmed": [
+      "Gameplay action suitability and success/failure",
+      "Ball release/catch timing where not independently authored",
+      "Paired animation alignment",
+      "Whether a short clip is a fragment or a complete action",
+      "Foot contact and loop quality in an actual gameplay sequence"
+    ]
+  }
+}

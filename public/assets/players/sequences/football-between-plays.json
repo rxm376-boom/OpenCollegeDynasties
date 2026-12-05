@@ -1,0 +1,3899 @@
+{
+  "id": "football-between-plays",
+  "sport": "football",
+  "durationSeconds": 11.45,
+  "coordinateSystem": "meters; Y up; a yaw of zero faces negative Z",
+  "actors": [
+    {
+      "id": "wide-left",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -3.2,
+          8.8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.28,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -3.2,
+            8.8
+          ],
+          "toXZ": [
+            -3.2,
+            8.8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.28,
+          "seconds": 1.35146,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -3.2,
+            8.8
+          ],
+          "toXZ": [
+            -2.45,
+            6.7
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.34302,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.63146,
+          "seconds": 2.96854,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -2.45,
+            6.7
+          ],
+          "toXZ": [
+            -2.45,
+            6.7
+          ],
+          "facingFrom": -0.34302,
+          "facingTo": -2.11759,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.03,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -2.45,
+            6.7
+          ],
+          "toXZ": [
+            -2.45,
+            6.7
+          ],
+          "facingFrom": -2.11759,
+          "facingTo": -2.11759,
+          "motion": "hold",
+          "blendSeconds": 0.03,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 4.63,
+          "seconds": 0.63002,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -2.45,
+            6.7
+          ],
+          "toXZ": [
+            -3.01,
+            5.9
+          ],
+          "facingFrom": -2.11759,
+          "facingTo": 0.61073,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.26002,
+          "seconds": 3.0688,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            -3.01,
+            5.9
+          ],
+          "toXZ": [
+            -7.8,
+            0.55
+          ],
+          "facingFrom": 0.61073,
+          "facingTo": 0.73023,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 8.32882,
+          "seconds": 3.12118,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -7.8,
+            0.55
+          ],
+          "toXZ": [
+            -7.8,
+            0.55
+          ],
+          "facingFrom": 0.73023,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "slot-left",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -2.35,
+          9.9
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.355,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -2.35,
+            9.9
+          ],
+          "toXZ": [
+            -2.35,
+            9.9
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.355,
+          "seconds": 1.36665,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -2.35,
+            9.9
+          ],
+          "toXZ": [
+            -1.67,
+            7.75
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.30632,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.72165,
+          "seconds": 2.87835,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.67,
+            7.75
+          ],
+          "toXZ": [
+            -1.67,
+            7.75
+          ],
+          "facingFrom": -0.30632,
+          "facingTo": -1.84381,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.03,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.67,
+            7.75
+          ],
+          "toXZ": [
+            -1.67,
+            7.75
+          ],
+          "facingFrom": -1.84381,
+          "facingTo": -1.84381,
+          "motion": "hold",
+          "blendSeconds": 0.03,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 4.63,
+          "seconds": 0.63002,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -1.67,
+            7.75
+          ],
+          "toXZ": [
+            -2.23,
+            6.95
+          ],
+          "facingFrom": -1.84381,
+          "facingTo": 0.61073,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.26002,
+          "seconds": 2.81524,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            -2.23,
+            6.95
+          ],
+          "toXZ": [
+            -4.4,
+            0.73
+          ],
+          "facingFrom": 0.61073,
+          "facingTo": 0.33567,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 8.07526,
+          "seconds": 3.37474,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -4.4,
+            0.73
+          ],
+          "toXZ": [
+            -4.4,
+            0.73
+          ],
+          "facingFrom": 0.33567,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "left-tackle",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -1.27,
+          10.5
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.43,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.27,
+            10.5
+          ],
+          "toXZ": [
+            -1.27,
+            10.5
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.43,
+          "seconds": 0.65376,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -1.27,
+            10.5
+          ],
+          "toXZ": [
+            -1.47,
+            9.44
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.18649,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.08376,
+          "seconds": 3.51624,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.47,
+            9.44
+          ],
+          "toXZ": [
+            -1.47,
+            9.44
+          ],
+          "facingFrom": 0.18649,
+          "facingTo": -0.91199,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.42,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.47,
+            9.44
+          ],
+          "toXZ": [
+            -1.47,
+            9.44
+          ],
+          "facingFrom": -0.91199,
+          "facingTo": -0.91199,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.02,
+          "seconds": 0.51714,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -1.47,
+            9.44
+          ],
+          "toXZ": [
+            -1.52,
+            8.64
+          ],
+          "facingFrom": -0.91199,
+          "facingTo": 0.06242,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.53714,
+          "seconds": 3.51303,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            -1.52,
+            8.64
+          ],
+          "toXZ": [
+            -1.61,
+            0.42
+          ],
+          "facingFrom": 0.06242,
+          "facingTo": 0.01095,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0030",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0030",
+          "clock": 9.05017,
+          "seconds": 2.39983,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": 3.12616,
+          "sourcePelvisXZ": [
+            -0.00119,
+            -0.11372
+          ],
+          "fromXZ": [
+            -1.61,
+            0.42
+          ],
+          "toXZ": [
+            -1.61,
+            0.42
+          ],
+          "facingFrom": 0.01095,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "left-guard",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -0.6,
+          11
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.505,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -0.6,
+            11
+          ],
+          "toXZ": [
+            -0.6,
+            11
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.505,
+          "seconds": 0.65525,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -0.6,
+            11
+          ],
+          "toXZ": [
+            -0.55,
+            9.92
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.04626,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.16025,
+          "seconds": 3.43975,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -0.55,
+            9.92
+          ],
+          "toXZ": [
+            -0.55,
+            9.92
+          ],
+          "facingFrom": -0.04626,
+          "facingTo": -0.35877,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.477,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -0.55,
+            9.92
+          ],
+          "toXZ": [
+            -0.55,
+            9.92
+          ],
+          "facingFrom": -0.35877,
+          "facingTo": -0.35877,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.077,
+          "seconds": 0.51714,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -0.55,
+            9.92
+          ],
+          "toXZ": [
+            -0.6,
+            9.12
+          ],
+          "facingFrom": -0.35877,
+          "facingTo": 0.06242,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.59414,
+          "seconds": 3.71049,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            -0.6,
+            9.12
+          ],
+          "toXZ": [
+            -0.81,
+            0.44
+          ],
+          "facingFrom": 0.06242,
+          "facingTo": 0.02419,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0030",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0030",
+          "clock": 9.30463,
+          "seconds": 2.14537,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": 3.12616,
+          "sourcePelvisXZ": [
+            -0.00119,
+            -0.11372
+          ],
+          "fromXZ": [
+            -0.81,
+            0.44
+          ],
+          "toXZ": [
+            -0.81,
+            0.44
+          ],
+          "facingFrom": 0.02419,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "center",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          0.15,
+          11.36
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.58,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.15,
+            11.36
+          ],
+          "toXZ": [
+            0.15,
+            11.36
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.58,
+          "seconds": 0.7923,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.15,
+            11.36
+          ],
+          "toXZ": [
+            0.46,
+            10.09
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.23941,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.3723,
+          "seconds": 3.2277,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.46,
+            10.09
+          ],
+          "toXZ": [
+            0.46,
+            10.09
+          ],
+          "facingFrom": -0.23941,
+          "facingTo": 0.20259,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.534,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.46,
+            10.09
+          ],
+          "toXZ": [
+            0.46,
+            10.09
+          ],
+          "facingFrom": 0.20259,
+          "facingTo": 0.20259,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.134,
+          "seconds": 0.51714,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.46,
+            10.09
+          ],
+          "toXZ": [
+            0.51,
+            9.29
+          ],
+          "facingFrom": 0.20259,
+          "facingTo": -0.06242,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.65114,
+          "seconds": 3.82246,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            0.51,
+            9.29
+          ],
+          "toXZ": [
+            0,
+            0.36
+          ],
+          "facingFrom": -0.06242,
+          "facingTo": 0.05705,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-01/player/sequence_0053",
+          "file": "animations/body-01-part-01.glb",
+          "clip": "sequence_0053",
+          "clock": 9.4736,
+          "seconds": 1.9764,
+          "clipSeconds": [
+            0,
+            2.26667
+          ],
+          "sourceFacing": -2.9936,
+          "sourcePelvisXZ": [
+            -0.00001,
+            -0.11373
+          ],
+          "fromXZ": [
+            0,
+            0.36
+          ],
+          "toXZ": [
+            0,
+            0.36
+          ],
+          "facingFrom": 0.05705,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "right-guard",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          0.92,
+          11
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.655,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.92,
+            11
+          ],
+          "toXZ": [
+            0.92,
+            11
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.655,
+          "seconds": 0.90941,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.92,
+            11
+          ],
+          "toXZ": [
+            1.46,
+            9.6
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.36813,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.56441,
+          "seconds": 3.03559,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.46,
+            9.6
+          ],
+          "toXZ": [
+            1.46,
+            9.6
+          ],
+          "facingFrom": -0.36813,
+          "facingTo": 0.7927,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.591,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.46,
+            9.6
+          ],
+          "toXZ": [
+            1.46,
+            9.6
+          ],
+          "facingFrom": 0.7927,
+          "facingTo": 0.7927,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.191,
+          "seconds": 0.51714,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            1.46,
+            9.6
+          ],
+          "toXZ": [
+            1.51,
+            8.8
+          ],
+          "facingFrom": 0.7927,
+          "facingTo": -0.06242,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.70814,
+          "seconds": 3.58515,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            1.51,
+            8.8
+          ],
+          "toXZ": [
+            0.81,
+            0.44
+          ],
+          "facingFrom": -0.06242,
+          "facingTo": 0.08354,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0030",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0030",
+          "clock": 9.29329,
+          "seconds": 2.15671,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": 3.12616,
+          "sourcePelvisXZ": [
+            -0.00119,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.81,
+            0.44
+          ],
+          "toXZ": [
+            0.81,
+            0.44
+          ],
+          "facingFrom": 0.08354,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "right-tackle",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          1.97,
+          10.59
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.73,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.97,
+            10.59
+          ],
+          "toXZ": [
+            1.97,
+            10.59
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.73,
+          "seconds": 1.04877,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            1.97,
+            10.59
+          ],
+          "toXZ": [
+            2.16,
+            8.87
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.11002,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 1.77877,
+          "seconds": 2.82123,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.16,
+            8.87
+          ],
+          "toXZ": [
+            2.16,
+            8.87
+          ],
+          "facingFrom": -0.11002,
+          "facingTo": 1.2767,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.648,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.16,
+            8.87
+          ],
+          "toXZ": [
+            2.16,
+            8.87
+          ],
+          "facingFrom": 1.2767,
+          "facingTo": 1.2767,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.248,
+          "seconds": 0.51714,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.16,
+            8.87
+          ],
+          "toXZ": [
+            2.21,
+            8.07
+          ],
+          "facingFrom": 1.2767,
+          "facingTo": -0.06242,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.76514,
+          "seconds": 3.27894,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            2.21,
+            8.07
+          ],
+          "toXZ": [
+            1.62,
+            0.42
+          ],
+          "facingFrom": -0.06242,
+          "facingTo": 0.07697,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0030",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0030",
+          "clock": 9.04408,
+          "seconds": 2.40592,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": 3.12616,
+          "sourcePelvisXZ": [
+            -0.00119,
+            -0.11372
+          ],
+          "fromXZ": [
+            1.62,
+            0.42
+          ],
+          "toXZ": [
+            1.62,
+            0.42
+          ],
+          "facingFrom": 0.07697,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "tight-end",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          2.77,
+          10.17
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.095,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.77,
+            10.17
+          ],
+          "toXZ": [
+            2.77,
+            10.17
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.095,
+          "seconds": 1.20049,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.77,
+            10.17
+          ],
+          "toXZ": [
+            3.17,
+            8.23
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.20334,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.29549,
+          "seconds": 0.37404,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            3.17,
+            8.23
+          ],
+          "toXZ": [
+            2.62,
+            7.95
+          ],
+          "facingFrom": -0.20334,
+          "facingTo": 1.0999,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.66953,
+          "seconds": 1.93047,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.62,
+            7.95
+          ],
+          "toXZ": [
+            2.62,
+            7.95
+          ],
+          "facingFrom": 1.0999,
+          "facingTo": 1.68448,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.03,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.62,
+            7.95
+          ],
+          "toXZ": [
+            2.62,
+            7.95
+          ],
+          "facingFrom": 1.68448,
+          "facingTo": 1.68448,
+          "motion": "hold",
+          "blendSeconds": 0.03,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 4.63,
+          "seconds": 0.63002,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.62,
+            7.95
+          ],
+          "toXZ": [
+            3.18,
+            7.15
+          ],
+          "facingFrom": 1.68448,
+          "facingTo": -0.61073,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.26002,
+          "seconds": 2.86046,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            3.18,
+            7.15
+          ],
+          "toXZ": [
+            2.62,
+            0.48
+          ],
+          "facingFrom": -0.61073,
+          "facingTo": 0.08376,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0030",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0030",
+          "clock": 8.12048,
+          "seconds": 3.32952,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": 3.12616,
+          "sourcePelvisXZ": [
+            -0.00119,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.62,
+            0.48
+          ],
+          "toXZ": [
+            2.62,
+            0.48
+          ],
+          "facingFrom": 0.08376,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "wide-right",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          4.3,
+          8.88
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.88,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            4.3,
+            8.88
+          ],
+          "toXZ": [
+            4.3,
+            8.88
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.88,
+          "seconds": 1.6672,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            4.3,
+            8.88
+          ],
+          "toXZ": [
+            2.33,
+            6.96
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.79825,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.5472,
+          "seconds": 2.0528,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.33,
+            6.96
+          ],
+          "toXZ": [
+            2.33,
+            6.96
+          ],
+          "facingFrom": 0.79825,
+          "facingTo": 2.08803,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 1,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.33,
+            6.96
+          ],
+          "toXZ": [
+            2.33,
+            6.96
+          ],
+          "facingFrom": 2.08803,
+          "facingTo": 2.08803,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "break-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 5.6,
+          "seconds": 1.46957,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.33,
+            6.96
+          ],
+          "toXZ": [
+            4.55,
+            6.45
+          ],
+          "facingFrom": 2.08803,
+          "facingTo": 4.9382,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6888888888888889
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 7.06957,
+          "seconds": 2.78844,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            4.55,
+            6.45
+          ],
+          "toXZ": [
+            7.5,
+            0.63
+          ],
+          "facingFrom": -1.34498,
+          "facingTo": -0.46913,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.0636363636363635
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 9.85801,
+          "seconds": 1.59199,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            7.5,
+            0.63
+          ],
+          "toXZ": [
+            7.5,
+            0.63
+          ],
+          "facingFrom": -0.46913,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "quarterback",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -0.02,
+          4.1
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "whistle-settle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 0.955,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -0.02,
+            4.1
+          ],
+          "toXZ": [
+            -0.02,
+            4.1
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 0.955,
+          "seconds": 1.98821,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -0.02,
+            4.1
+          ],
+          "toXZ": [
+            0.04,
+            7.38
+          ],
+          "facingFrom": 0,
+          "facingTo": -3.1233,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.94321,
+          "seconds": 1.65679,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.04,
+            7.38
+          ],
+          "toXZ": [
+            0.04,
+            7.38
+          ],
+          "facingFrom": -3.1233,
+          "facingTo": -3.09511,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.25,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.04,
+            7.38
+          ],
+          "toXZ": [
+            0.04,
+            7.38
+          ],
+          "facingFrom": -3.09511,
+          "facingTo": -3.09511,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "clear-huddle-perimeter",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 4.85,
+          "seconds": 1.83671,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            0.04,
+            7.38
+          ],
+          "toXZ": [
+            -3.1,
+            5.14
+          ],
+          "facingFrom": -3.09511,
+          "facingTo": -5.33204,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9545454545454545
+        },
+        {
+          "cue": "wait-for-line-to-clear",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 6.68671,
+          "seconds": 2.66329,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -3.1,
+            5.14
+          ],
+          "toXZ": [
+            -3.1,
+            5.14
+          ],
+          "facingFrom": 0.95115,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 9.35,
+          "seconds": 1.37505,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            -3.1,
+            5.14
+          ],
+          "toXZ": [
+            -0.18,
+            4.25
+          ],
+          "facingFrom": 0,
+          "facingTo": -1.27495,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.009090909090909
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-02/player/sequence_0356",
+          "file": "animations/body-02-part-03.glb",
+          "clip": "sequence_0356",
+          "clock": 10.72505,
+          "seconds": 0.72495,
+          "clipSeconds": [
+            0,
+            0.06667
+          ],
+          "sourceFacing": -2.95312,
+          "sourcePelvisXZ": [
+            -0.00293,
+            -0.11369
+          ],
+          "fromXZ": [
+            -0.18,
+            4.25
+          ],
+          "toXZ": [
+            -0.18,
+            4.25
+          ],
+          "facingFrom": -1.27495,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          2.39,
+          4.82
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "recover-from-turf",
+          "key": "football/body-01/player/sequence_0005",
+          "file": "animations/body-01-part-01.glb",
+          "clip": "sequence_0005",
+          "clock": 0,
+          "seconds": 2.36,
+          "clipSeconds": [
+            1.1,
+            3.9
+          ],
+          "sourceFacing": 2.25037,
+          "sourcePelvisXZ": [
+            0.35888,
+            2.74048
+          ],
+          "fromXZ": [
+            2.39,
+            4.82
+          ],
+          "toXZ": [
+            1.28872,
+            4.0104
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "native",
+          "blendSeconds": 0
+        },
+        {
+          "cue": "return-to-huddle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.36,
+          "seconds": 1.33379,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            1.28872,
+            4.0104
+          ],
+          "toXZ": [
+            1.36,
+            6.21
+          ],
+          "facingFrom": 0,
+          "facingTo": -3.1092,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7333333333333333
+        },
+        {
+          "cue": "huddle",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 3.69379,
+          "seconds": 0.90621,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.36,
+            6.21
+          ],
+          "toXZ": [
+            1.36,
+            6.21
+          ],
+          "facingFrom": -3.1092,
+          "facingTo": -3.70417,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "huddle-listen",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 4.6,
+          "seconds": 0.04,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.36,
+            6.21
+          ],
+          "toXZ": [
+            1.36,
+            6.21
+          ],
+          "facingFrom": 2.57902,
+          "facingTo": 2.57902,
+          "motion": "hold",
+          "blendSeconds": 0.04,
+          "loop": true
+        },
+        {
+          "cue": "clear-huddle-perimeter",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 4.64,
+          "seconds": 0.68097,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            1.36,
+            6.21
+          ],
+          "toXZ": [
+            1.46,
+            4.34
+          ],
+          "facingFrom": 2.57902,
+          "facingTo": -0.05343,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.25
+        },
+        {
+          "cue": "clear-huddle-perimeter",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 5.32097,
+          "seconds": 0.84364,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            1.46,
+            4.34
+          ],
+          "toXZ": [
+            3.78,
+            4.34
+          ],
+          "facingFrom": -0.05343,
+          "facingTo": -1.5708,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.25
+        },
+        {
+          "cue": "wait-for-line-to-clear",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 6.16461,
+          "seconds": 2.75539,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            3.78,
+            4.34
+          ],
+          "toXZ": [
+            3.78,
+            4.34
+          ],
+          "facingFrom": -1.5708,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "move-to-next-alignment",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 8.92,
+          "seconds": 1.26948,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            3.78,
+            4.34
+          ],
+          "toXZ": [
+            1.23,
+            5.54
+          ],
+          "facingFrom": 0,
+          "facingTo": 2.01064,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 1.009090909090909
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 10.18948,
+          "seconds": 1.26052,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.23,
+            5.54
+          ],
+          "toXZ": [
+            1.23,
+            5.54
+          ],
+          "facingFrom": 2.01064,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-1",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -1.6099999999999999,
+          -1.77
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.35,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -1.61,
+            -1.77
+          ],
+          "toXZ": [
+            -1.61,
+            -1.77
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.35,
+          "seconds": 0.62029,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -1.61,
+            -1.77
+          ],
+          "toXZ": [
+            -1.47,
+            -0.8
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0093",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0093",
+          "clock": 1.97029,
+          "seconds": 9.47971,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.06458,
+          "sourcePelvisXZ": [
+            -0.0739,
+            -0.11368
+          ],
+          "fromXZ": [
+            -1.47,
+            -0.8
+          ],
+          "toXZ": [
+            -1.47,
+            -0.8
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-2",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -0.32,
+          -2.13
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.71,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -0.32,
+            -2.13
+          ],
+          "toXZ": [
+            -0.32,
+            -2.13
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.71,
+          "seconds": 0.81496,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -0.32,
+            -2.13
+          ],
+          "toXZ": [
+            -0.46,
+            -0.85
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0093",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0093",
+          "clock": 2.52496,
+          "seconds": 8.92504,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.06458,
+          "sourcePelvisXZ": [
+            -0.0739,
+            -0.11368
+          ],
+          "fromXZ": [
+            -0.46,
+            -0.85
+          ],
+          "toXZ": [
+            -0.46,
+            -0.85
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-3",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          0.4,
+          -2.46
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 2.07,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.4,
+            -2.46
+          ],
+          "toXZ": [
+            0.4,
+            -2.46
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.07,
+          "seconds": 1.01022,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.4,
+            -2.46
+          ],
+          "toXZ": [
+            0.54,
+            -0.87
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0093",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0093",
+          "clock": 3.08022,
+          "seconds": 8.36978,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.06458,
+          "sourcePelvisXZ": [
+            -0.0739,
+            -0.11368
+          ],
+          "fromXZ": [
+            0.54,
+            -0.87
+          ],
+          "toXZ": [
+            0.54,
+            -0.87
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-4",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          1.6400000000000001,
+          -1.7999999999999998
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 2.43,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.64,
+            -1.8
+          ],
+          "toXZ": [
+            1.64,
+            -1.8
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.43,
+          "seconds": 0.62029,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            1.64,
+            -1.8
+          ],
+          "toXZ": [
+            1.5,
+            -0.83
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0093",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0093",
+          "clock": 3.05029,
+          "seconds": 8.39971,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.06458,
+          "sourcePelvisXZ": [
+            -0.0739,
+            -0.11368
+          ],
+          "fromXZ": [
+            1.5,
+            -0.83
+          ],
+          "toXZ": [
+            1.5,
+            -0.83
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-5",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -3.2,
+          -4.859999999999999
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.35,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -3.2,
+            -4.86
+          ],
+          "toXZ": [
+            -3.2,
+            -4.86
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.35,
+          "seconds": 0.81496,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -3.2,
+            -4.86
+          ],
+          "toXZ": [
+            -3.06,
+            -3.58
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.16496,
+          "seconds": 9.28504,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -3.06,
+            -3.58
+          ],
+          "toXZ": [
+            -3.06,
+            -3.58
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-6",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          0.14,
+          -5.66
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.71,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.14,
+            -5.66
+          ],
+          "toXZ": [
+            0.14,
+            -5.66
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.71,
+          "seconds": 1.01022,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.14,
+            -5.66
+          ],
+          "toXZ": [
+            0,
+            -4.07
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.72022,
+          "seconds": 8.72978,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0,
+            -4.07
+          ],
+          "toXZ": [
+            0,
+            -4.07
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-7",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          2.88,
+          -4.59
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 2.07,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            2.88,
+            -4.59
+          ],
+          "toXZ": [
+            2.88,
+            -4.59
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.07,
+          "seconds": 0.62029,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            2.88,
+            -4.59
+          ],
+          "toXZ": [
+            3.02,
+            -3.62
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.69029,
+          "seconds": 8.75971,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            3.02,
+            -3.62
+          ],
+          "toXZ": [
+            3.02,
+            -3.62
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-8",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -7.86,
+          -4.529999999999999
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 2.43,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -7.86,
+            -4.53
+          ],
+          "toXZ": [
+            -7.86,
+            -4.53
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.43,
+          "seconds": 0.81496,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -7.86,
+            -4.53
+          ],
+          "toXZ": [
+            -8,
+            -3.25
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 3.24496,
+          "seconds": 8.20504,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -8,
+            -3.25
+          ],
+          "toXZ": [
+            -8,
+            -3.25
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-9",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          7.86,
+          -4.84
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.35,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            7.86,
+            -4.84
+          ],
+          "toXZ": [
+            7.86,
+            -4.84
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.35,
+          "seconds": 1.01022,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            7.86,
+            -4.84
+          ],
+          "toXZ": [
+            8,
+            -3.25
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.36022,
+          "seconds": 9.08978,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            8,
+            -3.25
+          ],
+          "toXZ": [
+            8,
+            -3.25
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-10",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          -5.16,
+          -8.07
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 1.71,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -5.16,
+            -8.07
+          ],
+          "toXZ": [
+            -5.16,
+            -8.07
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.71,
+          "seconds": 0.62029,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            -5.16,
+            -8.07
+          ],
+          "toXZ": [
+            -5.3,
+            -7.1
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.33029,
+          "seconds": 9.11971,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            -5.3,
+            -7.1
+          ],
+          "toXZ": [
+            -5.3,
+            -7.1
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "defender-11",
+      "team": "away",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          5.16,
+          -8.38
+        ],
+        "facing": 3.141592653589793
+      },
+      "segments": [
+        {
+          "cue": "dead-ball-reset",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 0,
+          "seconds": 2.07,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            5.16,
+            -8.38
+          ],
+          "toXZ": [
+            5.16,
+            -8.38
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "reset-defense",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.07,
+          "seconds": 0.81496,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            5.16,
+            -8.38
+          ],
+          "toXZ": [
+            5.3,
+            -7.1
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.7022222222222223
+        },
+        {
+          "cue": "next-play-ready",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.88496,
+          "seconds": 8.56504,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            5.3,
+            -7.1
+          ],
+          "toXZ": [
+            5.3,
+            -7.1
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "seconds": 0,
+      "position": [
+        6.7,
+        4.4,
+        9.8
+      ],
+      "lookAt": [
+        0.4,
+        0.92,
+        5.5
+      ],
+      "fov": 40
+    },
+    {
+      "seconds": 3.95,
+      "position": [
+        10.5,
+        9.3,
+        15.8
+      ],
+      "lookAt": [
+        0.5,
+        0.8,
+        7
+      ],
+      "fov": 41
+    },
+    {
+      "seconds": 5.3,
+      "position": [
+        11.6,
+        11.3,
+        15.8
+      ],
+      "lookAt": [
+        0.4,
+        0.68,
+        5.5
+      ],
+      "fov": 43
+    },
+    {
+      "seconds": 8.8,
+      "position": [
+        12,
+        13.2,
+        14.1
+      ],
+      "lookAt": [
+        0,
+        0.74,
+        -0.6
+      ],
+      "fov": 43
+    },
+    {
+      "seconds": 11.45,
+      "position": [
+        10.5,
+        12.3,
+        12.1
+      ],
+      "lookAt": [
+        0,
+        0.81,
+        -0.5
+      ],
+      "fov": 43
+    }
+  ],
+  "beats": [
+    {
+      "seconds": 0,
+      "cue": "whistle"
+    },
+    {
+      "seconds": 3.95,
+      "cue": "offense-huddles"
+    },
+    {
+      "seconds": 4.63,
+      "cue": "break-huddle"
+    },
+    {
+      "seconds": 10.9,
+      "cue": "next-play-alignment"
+    }
+  ],
+  "layout": "football-field",
+  "lineOfScrimmageZ": 0,
+  "nominalPlayers": [
+    11,
+    11
+  ]
+}

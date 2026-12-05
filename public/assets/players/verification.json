@@ -1,0 +1,291 @@
+{
+  "glTF": {
+    "files": 179,
+    "errors": 0,
+    "warnings": 0
+  },
+  "football": {
+    "modelResources": 28,
+    "clipExports": 4424,
+    "sampledSkinComparison": {
+      "checks": 3224,
+      "maximumPositionDifference": 4.984562819123361e-6
+    },
+    "animationLibraries": 25,
+    "animationGlbs": 74
+  },
+  "basketball": {
+    "modelResources": 33,
+    "clipGroupsAcrossBanks": 2164,
+    "sampledSkinComparison": {
+      "checks": 1560,
+      "maximumPositionDifferenceMeters": 0.0012033424413821756
+    },
+    "animationLibraries": 23,
+    "animationGlbs": 44,
+    "clipExports": 2555,
+    "rigVariants": ["player", "staff"]
+  },
+  "browser": [
+    {
+      "sport": "football",
+      "actor": "player",
+      "variant": "player",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "coach",
+      "variant": "coach-small-warm",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "referee",
+      "variant": "referee-warm",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "basketball",
+      "actor": "player",
+      "variant": "player",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "basketball",
+      "actor": "coach",
+      "variant": "coach",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "basketball",
+      "actor": "referee",
+      "variant": "referee",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "coach",
+      "variant": "coach-small-cold",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "coach",
+      "variant": "coach-large-cold",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "coach",
+      "variant": "coach-large-warm",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "sport": "football",
+      "actor": "referee",
+      "variant": "referee-cold",
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "branding": {
+    "removedTattooAndObsoleteBrandedTextureFiles": 866,
+    "deduplicatedPngFiles": 234,
+    "deduplicatedPngBytes": 1566646,
+    "modelBytesRemovedBySharingTexturesAndRemovingDecals": 28541452,
+    "removedDecalPrimitives": 34,
+    "sharedTextureReferences": 414
+  },
+  "retainedModelData": {
+    "retainedModelsCompared": 61,
+    "geometryAndSkinPayloadsUnchanged": true
+  },
+  "sharedTextures": {
+    "externalImages": 173,
+    "embeddedImages": 0,
+    "pngFiles": 1723
+  },
+  "animationPreservation": {
+    "retainedPlayerAnimationFilesUnchanged": 109,
+    "retainedStaffClipsCompared": 645,
+    "retainedStaffSamplersCompared": 85546,
+    "retainedModelsCompared": 61,
+    "geometryAndSkinPayloadsUnchanged": true,
+    "scope": "High-detail pruning and staff-pack consolidation before the subsequent basketball root-coordinate normalization."
+  },
+  "compatibility": {
+    "addedUnweightedTargets": [
+      "football_staff_eye_knuckle",
+      "football_staff_reye",
+      "football_staff_leye"
+    ]
+  },
+  "coachRestoration": {
+    "clipsRestored": 108,
+    "totalCoachClips": 127,
+    "allCoachClipsComparedToOriginals": 127,
+    "samplersCompared": 4064,
+    "compatibleCoachBodyVariants": 4,
+    "errors": 0,
+    "warnings": 0,
+    "browserChecks": [
+      {
+        "variant": "coach-restored",
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0
+      },
+      {
+        "variant": "coach-restored-cold",
+        "status": "PASS",
+        "errors": 0,
+        "warnings": 0
+      }
+    ]
+  },
+  "basketballCoordinates": {
+    "files": 44,
+    "convertedClips": 2325,
+    "preservedPoseClips": 230,
+    "unchangedChannels": 488256,
+    "worldMatrixSamples": 492906,
+    "maxWorldMatrixDifference": 1.4302161233104016e-7,
+    "maxRootKeyDifference": 2.9802272871748414e-8,
+    "errors": 0,
+    "warnings": 0,
+    "method": "Root translation and quaternion converted to Y-up; child tracks, time keys, bind data and existing Y-up static poses preserved.",
+    "browserCases": 10,
+    "allBrowserCasesPassed": true,
+    "maxSkinnedVertexDifferenceMeters": 4.824074890178581e-7,
+    "maxAttachmentMatrixDifference": 2.9398821155268706e-8,
+    "browserChecks": [
+      {
+        "role": "player",
+        "library": "locomotion",
+        "clip": "129tYI",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "player",
+        "library": "turning",
+        "clip": "1uWEIk",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "player",
+        "library": "dunking",
+        "clip": "1CxuFg",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "player",
+        "library": "shooting",
+        "clip": "18uBnv",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "player",
+        "library": "common",
+        "clip": "17hfXZ",
+        "preservedPose": true,
+        "passed": true
+      },
+      {
+        "role": "player",
+        "library": "shooting",
+        "clip": "3LYCnC",
+        "preservedPose": true,
+        "passed": true
+      },
+      {
+        "role": "coach",
+        "library": "coaches",
+        "clip": "AFSUf",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "referee",
+        "library": "locomotion",
+        "clip": "129tYI",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "referee",
+        "library": "turning",
+        "clip": "1uWEIk",
+        "preservedPose": false,
+        "passed": true
+      },
+      {
+        "role": "referee",
+        "library": "common",
+        "clip": "17hfXZ",
+        "preservedPose": true,
+        "passed": true
+      }
+    ]
+  },
+  "motionLabels": {
+    "datasets": {
+      "football-player.json": {
+        "entries": 4120,
+        "named": 4120,
+        "confidence": {
+          "verified": 4120
+        }
+      },
+      "football-staff-hands.json": {
+        "entries": 304,
+        "named": 304,
+        "confidence": {
+          "verified": 304
+        }
+      },
+      "basketball-player.json": {
+        "entries": 2164,
+        "named": 2164,
+        "confidence": {
+          "provisional": 1976,
+          "verified": 188
+        }
+      },
+      "basketball-staff-usage.json": {
+        "entries": 391,
+        "named": 391,
+        "confidence": {
+          "provisional": 391
+        }
+      }
+    },
+    "namedEntries": 6979,
+    "totalEntries": 6979,
+    "distinctStoryboardEvidence": 5221,
+    "scope": "Observed physical motion descriptions; gameplay meanings remain explicitly provisional where not established."
+  }
+}

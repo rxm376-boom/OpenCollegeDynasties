@@ -1,0 +1,193 @@
+{
+  "measurements": [
+    {
+      "id": "football-between-plays",
+      "sport": "football",
+      "actors": 22,
+      "seconds": 11.45,
+      "beats": [
+        {
+          "seconds": 0,
+          "cue": "whistle"
+        },
+        {
+          "seconds": 3.95,
+          "cue": "offense-huddles"
+        },
+        {
+          "seconds": 4.63,
+          "cue": "break-huddle"
+        },
+        {
+          "seconds": 10.9,
+          "cue": "next-play-alignment"
+        }
+      ],
+      "actorsInFinalFrame": 22,
+      "sampleHz": 24,
+      "nearestActorPath": {
+        "actors": [
+          "right-tackle",
+          "tight-end"
+        ],
+        "cues": [
+          "return-to-huddle",
+          "whistle-settle"
+        ],
+        "time": 1.0417,
+        "distance": 0.7491
+      },
+      "maximumRootStepM": 0.1397,
+      "lowestSoleY": -0.0669,
+      "closePairs": []
+    },
+    {
+      "id": "football-bench-transition",
+      "sport": "football",
+      "actors": 1,
+      "seconds": 8.59609,
+      "beats": [
+        {
+          "seconds": 0,
+          "cue": "jog-to-bench"
+        },
+        {
+          "seconds": 4.43743,
+          "cue": "seated"
+        },
+        {
+          "seconds": 6.89743,
+          "cue": "standing"
+        },
+        {
+          "seconds": 8.11609,
+          "cue": "sideline-ready"
+        }
+      ],
+      "benchHeightM": 0.4818,
+      "seatedPelvisAboveSeatM": 0.1189,
+      "maximumSoleOffsetWhileSeatedM": 0.0041,
+      "actorsInFinalFrame": 1,
+      "sampleHz": 24,
+      "nearestActorPath": null,
+      "maximumRootStepM": 0.1079,
+      "lowestSoleY": -0.0135,
+      "closePairs": []
+    },
+    {
+      "id": "basketball-bench-transition",
+      "sport": "basketball",
+      "actors": 1,
+      "seconds": 8.45193,
+      "beats": [
+        {
+          "seconds": 0,
+          "cue": "jog-to-bench"
+        },
+        {
+          "seconds": 4.43327,
+          "cue": "seated"
+        },
+        {
+          "seconds": 6.75327,
+          "cue": "standing"
+        },
+        {
+          "seconds": 7.97193,
+          "cue": "sideline-ready"
+        }
+      ],
+      "benchHeightM": 0.453,
+      "seatedPelvisAboveSeatM": 0.1523,
+      "maximumSoleOffsetWhileSeatedM": 0.0274,
+      "actorsInFinalFrame": 1,
+      "sampleHz": 24,
+      "nearestActorPath": null,
+      "maximumRootStepM": 0.1052,
+      "lowestSoleY": -0.0489,
+      "closePairs": []
+    },
+    {
+      "id": "football-pregame-intro",
+      "sport": "football",
+      "actors": 22,
+      "seconds": 11.3,
+      "beats": [
+        {
+          "seconds": 0,
+          "cue": "home-team-entrance"
+        },
+        {
+          "seconds": 2.38,
+          "cue": "away-team-entrance"
+        },
+        {
+          "seconds": 4.5,
+          "cue": "wide-reveal"
+        },
+        {
+          "seconds": 11,
+          "cue": "lineup-ready"
+        }
+      ],
+      "actorsInFinalFrame": 22,
+      "sampleHz": 24,
+      "nearestActorPath": {
+        "actors": [
+          "away-2",
+          "away-3"
+        ],
+        "cues": [
+          "fan-into-lineup",
+          "fan-into-lineup"
+        ],
+        "time": 5.4583,
+        "distance": 0.6494
+      },
+      "maximumRootStepM": 0.1132,
+      "lowestSoleY": -0.0225,
+      "closePairs": []
+    },
+    {
+      "id": "basketball-pregame-intro",
+      "sport": "basketball",
+      "actors": 10,
+      "seconds": 8.75,
+      "beats": [
+        {
+          "seconds": 0,
+          "cue": "home-team-entrance"
+        },
+        {
+          "seconds": 2.38,
+          "cue": "away-team-entrance"
+        },
+        {
+          "seconds": 4.5,
+          "cue": "wide-reveal"
+        },
+        {
+          "seconds": 8.45,
+          "cue": "lineup-ready"
+        }
+      ],
+      "actorsInFinalFrame": 10,
+      "sampleHz": 24,
+      "nearestActorPath": {
+        "actors": [
+          "home-1",
+          "home-2"
+        ],
+        "cues": [
+          "lineup-reveal",
+          "lineup-reveal"
+        ],
+        "time": 8.75,
+        "distance": 0.931
+      },
+      "maximumRootStepM": 0.1031,
+      "lowestSoleY": -0.0547,
+      "closePairs": []
+    }
+  ]
+}

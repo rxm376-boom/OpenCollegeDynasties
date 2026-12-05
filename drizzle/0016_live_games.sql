@@ -1,0 +1,1 @@
+ALTER TABLE `leagues` ADD `live_games` text;

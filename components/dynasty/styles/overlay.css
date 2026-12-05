@@ -1,0 +1,235 @@
+/*
+ * Overlays: the one look for everything that opens over a screen (components/dynasty/overlay.tsx).
+ *   Sheet    a task or choice: title and close, content that scrolls, buttons pinned at the bottom
+ *   Confirm  a yes-or-no question: one sentence, two full-size buttons
+ * Both sit on the same backdrop and panel. Buttons sit in a footer, primary last: the main
+ * action takes the room on the right, the others keep their size. A sheet whose content ends in
+ * an action row pins that row like a footer.
+ */
+.overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-dialog);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background: var(--scrim);
+  backdrop-filter: blur(8px) saturate(1.2);
+  animation: overlay-fade var(--motion-fast) var(--ease-out);
+}
+.overlay-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(720px, 100%);
+  max-height: min(88dvh, 920px);
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--elev-3);
+  animation: overlay-rise var(--motion-base) var(--ease-out);
+}
+.overlay-panel.is-confirm {
+  width: min(440px, 100%);
+}
+.overlay-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-shrink: 0;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--border);
+}
+.overlay-head h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.overlay-panel h2 {
+  margin: 0;
+  font-size: var(--text-title);
+  line-height: 1.2;
+}
+.overlay-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-5);
+}
+.is-confirm .overlay-content {
+  display: grid;
+  gap: var(--space-2);
+  padding-bottom: var(--space-4);
+}
+.is-confirm .overlay-content p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+.overlay-actions,
+.overlay-content > .action-row:last-child {
+  display: flex;
+  gap: var(--space-2);
+  flex-shrink: 0;
+  padding: var(--space-3) var(--space-5) calc(var(--space-3) + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  background: var(--surface-raised);
+}
+.overlay-content > .action-row:last-child {
+  position: sticky;
+  bottom: calc(var(--space-5) * -1);
+  margin: var(--space-5) calc(var(--space-5) * -1) calc(var(--space-5) * -1);
+}
+.overlay-actions:empty {
+  display: none;
+}
+.is-confirm .overlay-actions {
+  border-top: 0;
+  padding-top: 0;
+}
+/* The main action takes the room; the others keep their size. Without one, they share it. */
+.overlay-actions > .primary,
+.overlay-content > .action-row:last-child > .primary {
+  flex: 1 1 auto;
+}
+.overlay-actions:not(:has(> .primary)) > *,
+.overlay-content > .action-row:last-child:not(:has(> .primary)) > * {
+  flex: 1 1 0;
+}
+@keyframes overlay-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes overlay-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+/* Phones: a sheet fills the screen from the bottom; a confirm stays a card. */
+@media (max-width: 760px) {
+  .overlay-backdrop:has(> .is-sheet) {
+    align-items: stretch;
+    padding: var(--space-3) 0 0;
+  }
+  .overlay-panel.is-sheet {
+    width: 100%;
+    max-height: none;
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  }
+  .overlay-head {
+    padding: var(--space-3) var(--space-4);
+  }
+  .overlay-content {
+    padding: var(--space-4);
+  }
+  .overlay-actions,
+  .overlay-content > .action-row:last-child {
+    padding-inline: var(--space-4);
+  }
+  .overlay-content > .action-row:last-child {
+    bottom: calc(var(--space-4) * -1);
+    margin: var(--space-4) calc(var(--space-4) * -1) calc(var(--space-4) * -1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay-backdrop,
+  .overlay-panel {
+    animation: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .overlay-backdrop {
+    backdrop-filter: none;
+  }
+}
+
+/* Notice: something the player must see (an action that couldn't happen). A card like a
+ * confirm, led by its mark in the tone's color, then the title and one sentence, then OK. */
+.overlay-panel.is-notice {
+  width: min(440px, 100%);
+  border-top: 6px solid var(--school-accent, var(--surface-strong));
+}
+.notice-body {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  text-align: center;
+}
+.notice-body p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-body);
+  line-height: 1.45;
+}
+.notice-mark {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-pill);
+  background: var(--negative-soft);
+  color: var(--negative);
+  box-shadow: var(--elev-1);
+}
+.notice-body.is-positive .notice-mark,
+.notice-card .notice-mark {
+  background: var(--positive-soft);
+  color: var(--positive);
+}
+.is-notice .overlay-actions {
+  border-top: 0;
+  padding-top: 0;
+}
+/* NoticeCard: a passing confirmation that slides in above the bottom edge and leaves */
+.notice-card {
+  position: fixed;
+  bottom: var(--space-6);
+  left: 50%;
+  z-index: var(--layer-dialog);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: min(520px, calc(100vw - var(--space-8)));
+  padding: var(--space-2) var(--space-5) var(--space-2) var(--space-2);
+  border-left: 5px solid var(--positive);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--elev-3);
+  font: 700 var(--text-body) / 1.2 var(--font-display);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transform: translateX(-50%);
+  animation: notice-in var(--motion-base) var(--ease-out);
+}
+.notice-card .notice-mark {
+  width: 40px;
+  height: 40px;
+  box-shadow: none;
+}
+@keyframes notice-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+}
+@media (max-width: 760px) {
+  .notice-card {
+    bottom: calc(var(--space-10) + var(--space-10) + env(safe-area-inset-bottom));
+  }
+}
+
+.quick-lobby-cover {
+  position: fixed;
+  z-index: calc(var(--layer-overlay) + 1);
+  inset: 0;
+  overflow: auto;
+}

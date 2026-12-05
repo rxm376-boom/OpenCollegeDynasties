@@ -1,0 +1,226 @@
+/*
+ * The page frame (page-frame.tsx): every screen opens the same way, so a player always knows
+ * where to look. Row one: the school's logo and the screen's name on the left, the resource
+ * strip on the right. Row two: the screen's tabs, with its actions at the right end.
+ * Inside a dynasty the whole screen sits on a backdrop in the school's colors.
+ */
+
+/* The stage: every dynasty screen stands on a lit stage in the school's colors, the same in both
+   themes: --school-stage (the school's color darkened toward --shade by stageOn), lit from the
+   top left, two beams of light across it, the menu tiles' slanted stripes, and a vignette. The plates (cards,
+   tables) stand on it in the player's theme, so each layer reads apart from the one under it. */
+.dynasty-app.is-themed .game-main {
+  background:
+    radial-gradient(
+      120% 80% at 18% -10%,
+      color-mix(in srgb, var(--glare) 8%, transparent) 0,
+      transparent 60%
+    ),
+    linear-gradient(
+      112deg,
+      transparent 0 52%,
+      color-mix(in srgb, var(--glare) 6%, transparent) 52% 60%,
+      transparent 60% 63%,
+      color-mix(in srgb, var(--glare) 4%, transparent) 63% 66%,
+      transparent 66%
+    ),
+    repeating-linear-gradient(
+      115deg,
+      color-mix(in srgb, var(--glare) 3%, transparent) 0 2px,
+      transparent 2px 14px
+    ),
+    radial-gradient(
+      140% 120% at 50% 40%,
+      transparent 40%,
+      color-mix(in srgb, var(--shade) 50%, transparent) 100%
+    ),
+    var(--school-stage, var(--brand-ink));
+  background-attachment: fixed;
+  isolation: isolate;
+  overflow-x: clip;
+  min-height: 100vh;
+}
+/* The school's mark, huge and dim, stands behind the page title on the stage. */
+.dynasty-app.is-themed .game-content {
+  position: relative;
+}
+.dynasty-app .stage-mark {
+  position: absolute;
+  z-index: -1;
+  top: -80px;
+  right: 18%;
+  width: 480px;
+  height: 480px;
+  opacity: 0.1;
+  transform: rotate(-12deg);
+  filter: grayscale(1) brightness(2.2);
+  pointer-events: none;
+}
+.dynasty-app .stage-mark > * {
+  display: block;
+}
+.dynasty-app .stage-mark :is(img, svg) {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dynasty-app .page-title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4) var(--space-6);
+  margin-bottom: var(--space-5);
+}
+.dynasty-app .page-frame-id {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+.dynasty-app .page-frame-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-pill);
+  background: var(--glare);
+  box-shadow:
+    0 0 0 3px var(--school-secondary, var(--border)),
+    var(--elev-1);
+}
+.dynasty-app .page-title h1 {
+  margin: 0;
+  font-size: var(--text-display-xl);
+}
+.dynasty-app .page-frame-actions {
+  margin-left: auto;
+  display: flex;
+  gap: var(--space-2);
+}
+.dynasty-app .page-frame-actions + .resource-strip {
+  margin-left: 0;
+}
+.dynasty-app .page-frame-detail {
+  margin: var(--space-1) 0 0;
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.2 var(--font-ui);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* The resource strip: one tile, each resource a label over its value, split by rules. */
+.dynasty-app .resource-strip {
+  display: flex;
+  margin: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow:
+    inset 0 -3px 0 var(--school-primary, var(--border)),
+    var(--elev-1);
+}
+.dynasty-app .resource-strip > div {
+  flex: none;
+  padding: var(--space-2) var(--space-4) var(--space-3);
+  border-left: 1px solid var(--border);
+}
+.dynasty-app .resource-strip > div:first-child {
+  border-left: 0;
+}
+.dynasty-app .resource-strip dt {
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.3 var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.dynasty-app .resource-strip dd {
+  margin: 0;
+  font: 800 var(--text-title) / 1.1 var(--font-display);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Row two: tabs on the left, the screen's actions on the right. */
+.dynasty-app .page-frame-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.dynasty-app .page-frame-bar > .tabs {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.dynasty-app .page-frame-bar > .action-row {
+  margin-left: auto;
+  flex: none;
+}
+
+@media (max-width: 760px) {
+  .dynasty-app .stage-mark {
+    top: -40px;
+    right: -60px;
+    width: 300px;
+    height: 300px;
+  }
+  /* the strip holds only the budget, so it stays beside the title */
+  .dynasty-app .page-title {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+  .dynasty-app .page-frame-logo {
+    width: 48px;
+    height: 48px;
+  }
+  .dynasty-app .page-frame-logo .school-logo,
+  .dynasty-app .page-frame-logo img {
+    width: 32px;
+    height: 32px;
+  }
+  .dynasty-app .page-title h1 {
+    font-size: var(--text-display);
+  }
+  .dynasty-app .page-title .page-frame-id {
+    min-width: 0;
+  }
+  .dynasty-app .resource-strip {
+    flex: none;
+  }
+  .dynasty-app .resource-strip > div {
+    padding: var(--space-2) var(--space-3);
+  }
+  .dynasty-app .resource-strip dt,
+  .dynasty-app .page-frame-detail {
+    letter-spacing: 0.04em;
+  }
+  .dynasty-app .resource-strip dd {
+    font-size: var(--text-heading);
+  }
+  .dynasty-app .page-frame-bar > .tabs {
+    flex: 1;
+  }
+}
+
+/* Home: the week's headline and the record under the frame, the record on the right. */
+.dynasty-app .home-headline-band {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.dynasty-app .home-headline-band .home-headline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.98;
+}

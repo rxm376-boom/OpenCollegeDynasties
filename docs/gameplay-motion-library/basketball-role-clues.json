@@ -1,0 +1,391 @@
+{
+  "sport": "basketball",
+  "screened": 1954,
+  "method": "Skeletal pose and short time-window screening of one representative per moving player group. Scores order candidates within a clue. They are neither probabilities nor animation markers.",
+  "clues": {
+    "basketball/common/player/UjYKB": [
+      {
+        "use": "rebound-or-receive.high-pull-down",
+        "score": 0.5969,
+        "from": 0.152,
+        "to": 0.2824
+      }
+    ],
+    "basketball/locomotion/player/1HtMrj": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 1.2246,
+        "from": 0.585,
+        "to": 0.845
+      }
+    ],
+    "basketball/locomotion/player/1LQT18": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.5642,
+        "from": 0.0661,
+        "to": 0.3306
+      }
+    ],
+    "basketball/locomotion/player/1kh5Fd": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 1.2777,
+        "from": 0,
+        "to": 0.5833
+      }
+    ],
+    "basketball/locomotion/player/1kwIlq": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 1.2035,
+        "from": 0.0434,
+        "to": 0.6298
+      }
+    ],
+    "basketball/locomotion/player/1vQZQD": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.5616,
+        "from": 0,
+        "to": 0.3333
+      }
+    ],
+    "basketball/locomotion/player/29gmH9": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.6169,
+        "from": 0.065,
+        "to": 0.65
+      }
+    ],
+    "basketball/locomotion/player/2LdazH": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.6119,
+        "from": 0.4301,
+        "to": 0.6667
+      }
+    ],
+    "basketball/locomotion/player/2LdcUm": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.6021,
+        "from": 0.3889,
+        "to": 0.5833
+      }
+    ],
+    "basketball/locomotion/player/OLNQi": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.4679,
+        "from": 0.302,
+        "to": 0.6255
+      }
+    ],
+    "basketball/locomotion/player/uHwn4": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.7819,
+        "from": 0.2415,
+        "to": 0.6366
+      }
+    ],
+    "basketball/passing/player/1PJxE9": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 0.6996,
+        "from": 0.0214,
+        "to": 0.3
+      }
+    ],
+    "basketball/passing/player/220Ad6": [
+      {
+        "use": "rebound-or-receive.high-pull-down",
+        "score": 0.8373,
+        "from": 0,
+        "to": 0.195
+      }
+    ],
+    "basketball/passing/player/2JvEV5": [
+      {
+        "use": "rebound-or-receive.high-pull-down",
+        "score": 0.7665,
+        "from": 0,
+        "to": 0.3444
+      }
+    ],
+    "basketball/passing/player/2ZSC1P": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 1.5755,
+        "from": 0.3487,
+        "to": 0.8064
+      }
+    ],
+    "basketball/passing/player/2zAZAJ": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 0.5868,
+        "from": 0.3333,
+        "to": 0.5556
+      }
+    ],
+    "basketball/passing/player/342Je8": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 1.2303,
+        "from": 0.2222,
+        "to": 0.8
+      }
+    ],
+    "basketball/passing/player/3b5sP4": [
+      {
+        "use": "rebound-or-receive.high-pull-down",
+        "score": 0.9303,
+        "from": 0.1556,
+        "to": 0.4
+      }
+    ],
+    "basketball/passing/player/3u811n": [
+      {
+        "use": "rebound-or-receive.high-pull-down",
+        "score": 0.8614,
+        "from": 0,
+        "to": 0.3407
+      }
+    ],
+    "basketball/passing/player/4TOqbW": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 1.1861,
+        "from": 0.2406,
+        "to": 0.6125
+      }
+    ],
+    "basketball/passing/player/4Y6235": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 0.8968,
+        "from": 0.022,
+        "to": 0.6167
+      }
+    ],
+    "basketball/passing/player/4ZRPFr": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 0.6926,
+        "from": 0.0218,
+        "to": 0.2833
+      }
+    ],
+    "basketball/passing/player/Io7R3": [
+      {
+        "use": "bounce-pass.downward-extension",
+        "score": 0.6209,
+        "from": 0.3713,
+        "to": 0.546
+      }
+    ],
+    "basketball/scenes/player/37FF1O": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.9411,
+        "from": 0.5556,
+        "to": 1.1556
+      }
+    ],
+    "basketball/scenes/player/6FA1F": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.4655,
+        "from": 0.6194,
+        "to": 1.2167
+      }
+    ],
+    "basketball/scenes/player/ay19S": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.8585,
+        "from": 1.1042,
+        "to": 1.3692
+      }
+    ],
+    "basketball/scenes/player/oM2VL": [
+      {
+        "use": "dribble.alternating-low-hands",
+        "score": 0.4727,
+        "from": 0.3762,
+        "to": 0.7967
+      }
+    ],
+    "basketball/shooting/player/1Hm5cQ": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.778,
+        "from": 0.0211,
+        "to": 0.3167
+      }
+    ],
+    "basketball/shooting/player/1m1E0s": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5491,
+        "from": 0,
+        "to": 0.0833
+      }
+    ],
+    "basketball/shooting/player/1sozT8": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.8319,
+        "from": 0,
+        "to": 0.1375
+      }
+    ],
+    "basketball/shooting/player/23SLlN": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5683,
+        "from": 0,
+        "to": 0.1
+      }
+    ],
+    "basketball/shooting/player/2AMxuc": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.9236,
+        "from": 0,
+        "to": 0.3167
+      }
+    ],
+    "basketball/shooting/player/2KTgD7": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.8095,
+        "from": 0,
+        "to": 0.2
+      }
+    ],
+    "basketball/shooting/player/2dRBbq": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5168,
+        "from": 2.9386,
+        "to": 3.5181
+      }
+    ],
+    "basketball/shooting/player/2hbDeD": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5085,
+        "from": 0,
+        "to": 0.1222
+      }
+    ],
+    "basketball/shooting/player/2ltw6F": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.6169,
+        "from": 0,
+        "to": 0.1167
+      }
+    ],
+    "basketball/shooting/player/34DyxN": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 1.002,
+        "from": 0,
+        "to": 0.5921
+      }
+    ],
+    "basketball/shooting/player/3FpYQR": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.8098,
+        "from": 0,
+        "to": 0.1375
+      }
+    ],
+    "basketball/shooting/player/3HWenl": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5143,
+        "from": 0,
+        "to": 0.1667
+      }
+    ],
+    "basketball/shooting/player/3RvYQU": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.6964,
+        "from": 0,
+        "to": 0.0875
+      }
+    ],
+    "basketball/shooting/player/3cWHzb": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.466,
+        "from": 0,
+        "to": 0.0833
+      }
+    ],
+    "basketball/shooting/player/4Yjocp": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5254,
+        "from": 0,
+        "to": 0.125
+      }
+    ],
+    "basketball/shooting/player/4Zrjbn": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.8648,
+        "from": 0,
+        "to": 0.1833
+      }
+    ],
+    "basketball/shooting/player/4gK7IQ": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.5331,
+        "from": 0,
+        "to": 0.0833
+      }
+    ],
+    "basketball/shooting/player/9VhBG": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.4916,
+        "from": 0,
+        "to": 0.1222
+      }
+    ],
+    "basketball/shooting/player/qnpRL": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.6424,
+        "from": 0,
+        "to": 0.1167
+      }
+    ],
+    "basketball/shooting/player/smq7o": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 1.0304,
+        "from": 0.0417,
+        "to": 0.25
+      }
+    ],
+    "basketball/shooting/player/wIlzT": [
+      {
+        "use": "set-shot.planted-lift",
+        "score": 0.6975,
+        "from": 0,
+        "to": 0.15
+      }
+    ]
+  }
+}

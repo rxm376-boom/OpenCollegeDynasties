@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/sportsdataverse/cfbfastR-data/blob/main/player_stats/csv/player_stats_2025.csv",
+  "season": 2025,
+  "sha256": "74326def56d36f3d5eb07747b6696a25951673b0b598f0971373dc914d0610e9",
+  "teamGames": 1686,
+  "completionRate": 0.615,
+  "passYardsPerCompletion": 11.753,
+  "rushYardsPerAttempt": 5.081,
+  "interceptionRate": 0.0226,
+  "passAttemptsMedian": 29.0,
+  "rushAttemptsMedian": 32.0
+}

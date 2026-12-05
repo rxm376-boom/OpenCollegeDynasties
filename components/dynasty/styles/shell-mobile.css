@@ -1,0 +1,93 @@
+/* The brand is the home control; mobile keeps only the school identity. */
+.header-brand {
+  display: none;
+}
+.game-brand:hover {
+  text-decoration: none !important;
+}
+@media (max-width: 760px) {
+  .header-identity .header-brand {
+    display: flex;
+    flex: 0 0 auto;
+    gap: var(--space-2);
+    min-height: 44px;
+  }
+  .header-brand > span {
+    flex: 0 0 auto;
+    max-width: none;
+  }
+  .header-identity .header-brand {
+    font-size: var(--text-body);
+  }
+  .header-identity .header-dynasty-name,
+  .header-desktop-title {
+    display: none;
+  }
+  .header-identity {
+    gap: var(--space-4);
+    overflow: visible;
+  }
+  .header-identity > .school-logo {
+    width: 30px;
+    height: 30px;
+  }
+  .header-right {
+    gap: var(--space-3);
+    max-width: none;
+  }
+  .header-right > .header-season {
+    display: grid;
+    gap: var(--space-1);
+    text-align: right;
+    font-size: var(--text-small);
+    line-height: 1.1;
+  }
+  /* the week reads first, like the sidebar's dateline */
+  .header-right > .header-season .muted {
+    color: var(--text);
+    font: 800 var(--text-heading) / 1 var(--font-display);
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  /* the phone header shows the week's date alone: "Aug 17" under "2026–27" */
+  .header-right .season-week-of {
+    display: none;
+  }
+  .header-right > .icon-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  /* sign in and the menu sit tight together against the right edge, leaving the week room */
+  .header-right > .icon-btn + .icon-btn {
+    margin-left: calc(-1 * var(--space-3));
+  }
+  .header-right > .icon-btn:last-child {
+    margin-right: calc(-1 * var(--space-2));
+  }
+}
+
+.player-statistics,
+.season-statistics,
+.game-statistics {
+  min-width: 0;
+  max-width: 100%;
+  margin: var(--space-6) 0;
+}
+.player-statistics {
+  border-block: 1px solid var(--border);
+  padding: var(--space-3) 0;
+}
+.game-statistics > .table-wrap {
+  margin-bottom: var(--space-4);
+}
+.season-statistics .section-heading {
+  flex-wrap: wrap;
+}
+.season-statistics .section-heading select {
+  max-width: 240px;
+}
+@media (max-width: 760px) {
+  .game-statistics h2 {
+    font-size: var(--text-title);
+  }
+}

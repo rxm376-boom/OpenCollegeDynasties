@@ -1,0 +1,190 @@
+/* Neutral platform chrome lets institutional identities carry the color. */
+.dynasty-app .feature-panel {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.dynasty-app .feature-panel .section-label,
+.dynasty-app .feature-panel .light,
+.dynasty-app .matchup-large small,
+.dynasty-app .versus {
+  color: var(--text-muted);
+}
+.dynasty-app .feature-panel .section-label span {
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+}
+.dynasty-app .feature-panel:after {
+  border-color: var(--border);
+}
+/* Grades read by color and by shape: A green, B light green and C yellow are filled; D orange
+   and F red are outlined. */
+.dynasty-app .rating {
+  flex: none;
+  background: var(--surface-strong);
+  color: var(--text);
+}
+.dynasty-app .rating-a {
+  background: var(--grade-a);
+  color: var(--grade-a-ink);
+}
+.dynasty-app .rating-b {
+  background: var(--grade-b);
+  color: var(--grade-b-ink);
+}
+.dynasty-app .rating-c {
+  background: var(--grade-c);
+  color: var(--grade-c-ink);
+}
+.dynasty-app .rating-d {
+  background: var(--grade-d-soft);
+  color: var(--grade-d);
+  box-shadow: inset 0 0 0 1.5px var(--grade-d);
+}
+.dynasty-app .rating-f {
+  background: var(--grade-f-soft);
+  color: var(--grade-f);
+  box-shadow: inset 0 0 0 1.5px var(--grade-f);
+}
+.dynasty-app input[type='checkbox'] {
+  accent-color: var(--text);
+}
+.dynasty-app button:focus-visible,
+.dynasty-app a:focus-visible,
+.dynasty-app input:focus,
+.dynasty-app select:focus {
+  outline-color: var(--text-muted);
+}
+.draft-recap {
+  margin-top: var(--space-5);
+}
+.coach-market small {
+  display: block;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  margin-top: var(--space-1);
+}
+.coach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin: var(--space-4) 0;
+}
+/* Staff cards: the role as the card's header, then the person (or the level) big beside the
+   grade, then the detail as tiles, any status as a flag, and the actions on the right. */
+.coach-card,
+.support-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.coach-card .section-heading,
+.support-card .section-heading {
+  margin-bottom: 0;
+}
+.coach-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.coach-hero b {
+  display: block;
+  font: 800 var(--text-headline) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.coach-hero small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.coach-card .action-row,
+.support-card .action-row {
+  margin-top: auto;
+}
+.coach-market {
+  display: grid;
+  gap: var(--space-2);
+  max-height: 340px;
+  overflow: auto;
+  margin: var(--space-3) 0 var(--space-4);
+}
+.coach-market > button {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  text-align: left;
+  padding: var(--space-3) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.coach-market > button.selected {
+  outline: 2px solid var(--surface-inverse);
+}
+.coach-market > button:disabled {
+  opacity: 0.6;
+}
+.coach-market > button > span:last-child {
+  text-align: right;
+  min-width: 90px;
+}
+
+.visit-panel {
+  margin: var(--space-5) 0;
+  padding: var(--space-4) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.visit-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+}
+.visit-list {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+.visit-list > div {
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+  font-size: var(--text-small);
+}
+.visit-list > div > b {
+  flex: 1;
+}
+.visit-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: flex-end;
+}
+.nil-standing {
+  font-size: var(--text-small);
+  margin: var(--space-2) 0;
+}
+.news-list.compact article {
+  padding: var(--space-3) var(--space-4);
+}
+.draft-board h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.draft-recap h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+@media (max-width: 760px) {
+  .coach-grid {
+    grid-template-columns: 1fr;
+  }
+}
+:root .dynasty-app .coach-market > button {
+  background: var(--bg);
+}

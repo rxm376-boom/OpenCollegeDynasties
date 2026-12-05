@@ -1,0 +1,418 @@
+.live-matchup {
+  position: absolute;
+  width: min(986px, calc(100% - 56px));
+  bottom: clamp(32px, 8.4vh, 64px);
+  left: 50%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 12px 18px color-mix(in srgb, var(--shade) 73%, transparent));
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  color: var(--text);
+  animation: live-matchup-in var(--motion-base) var(--ease-out) both;
+}
+
+.live-matchup,
+.court-hud > .live-matchup {
+  pointer-events: none;
+}
+
+@keyframes live-matchup-in {
+  from {
+    transform: translate(-50%, 10px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-matchup {
+    animation: none;
+  }
+}
+
+.live-matchup-context {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  height: 34px;
+  padding: 0 var(--space-5);
+  line-height: 1;
+  letter-spacing: 0.095em;
+  font-size: var(--text-small);
+  font-weight: 700;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  color: var(--text);
+}
+
+.live-matchup-context .live-matchup-venue {
+  margin-inline-start: auto;
+  color: var(--text-muted);
+  text-align: end;
+}
+
+.live-matchup-teams {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 82px minmax(0, 1fr);
+  min-height: 112px;
+  border: 1px solid var(--border);
+  border-top: 0;
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.live-matchup-teams:first-child {
+  border-top: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.live-matchup-team {
+  position: relative;
+  display: grid;
+  grid-template-columns: 83px minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: center;
+  min-width: 0;
+  padding: var(--space-2) var(--space-5) var(--space-2);
+}
+
+.live-matchup-team.is-home {
+  grid-column: 3;
+  grid-template-columns: minmax(0, 1fr) 83px;
+  text-align: right;
+}
+
+.is-home .live-matchup-copy {
+  order: -1;
+}
+
+.live-matchup-crest {
+  z-index: 1;
+  display: block;
+  width: 79px;
+  height: 79px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 6px color-mix(in srgb, var(--shade) 50%, transparent));
+}
+
+.live-matchup-copy {
+  z-index: 1;
+  min-width: 0;
+  padding-bottom: var(--space-half);
+}
+
+.live-matchup .live-matchup-name {
+  margin: 0;
+  color: var(--glare);
+  font-size: clamp(27px, 3.1vw, 42px);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.023em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  text-shadow: 0 2px 3px color-mix(in srgb, var(--shade) 38%, transparent);
+}
+
+.live-matchup .live-matchup-name[data-long] {
+  font-size: clamp(var(--text-small), 2.55vw, 34px);
+}
+
+.live-matchup-mascot {
+  margin: var(--space-1) 0 0;
+  color: color-mix(in srgb, var(--matchup-accent), var(--glare) 38%);
+  font-size: var(--text-small);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.095em;
+}
+
+.live-matchup-meeting {
+  position: absolute;
+  z-index: 2;
+  inset: 0 auto 0 50%;
+  translate: -50% 0;
+  display: grid;
+  width: 82px;
+  place-items: center;
+}
+
+.live-matchup-meeting span {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  font-size: var(--text-small);
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  line-height: 1;
+}
+
+.live-matchup[data-sport='football'] .live-matchup-context {
+  background: linear-gradient(90deg, var(--surface-raised), var(--bg) 46%, var(--brand-ink));
+}
+
+.live-matchup[data-sport='football'] .live-matchup-team {
+  background:
+    linear-gradient(var(--matchup-accent), var(--matchup-accent)) 0 bottom / 100% 4px no-repeat,
+    linear-gradient(
+      101deg,
+      color-mix(in srgb, var(--matchup-primary) var(--matchup-color-share), var(--bg)),
+      color-mix(in srgb, var(--matchup-primary) 26%, var(--bg)) 92%
+    );
+}
+
+.live-matchup[data-sport='football'] .live-matchup-team.is-home {
+  background:
+    linear-gradient(var(--matchup-accent), var(--matchup-accent)) 0 bottom / 100% 4px no-repeat,
+    linear-gradient(
+      259deg,
+      color-mix(in srgb, var(--matchup-primary) var(--matchup-color-share), var(--bg)),
+      color-mix(in srgb, var(--matchup-primary) 27%, var(--brand-ink)) 92%
+    );
+}
+
+.live-matchup[data-sport='football'] .live-matchup-team::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 4px 0;
+  width: 143px;
+  background: repeating-linear-gradient(
+    126deg,
+    transparent 0 15px,
+    var(--glass-line) 15px 16px,
+    transparent 16px 21px
+  );
+  mask-image: linear-gradient(to right, var(--shade) 32%, transparent 100%);
+}
+
+.live-matchup[data-sport='football'] .live-matchup-team.is-home::before {
+  inset: 0 0 4px auto;
+  transform: scaleX(-1);
+}
+
+.live-matchup[data-sport='football'] .live-matchup-meeting::before {
+  content: '';
+  position: absolute;
+  inset: 0 2px;
+  transform: skewX(-13deg);
+  background:
+    repeating-linear-gradient(
+        to bottom,
+        transparent 0 8px,
+        color-mix(in srgb, var(--glare) 14%, transparent) 8px 9px,
+        transparent 9px 17px
+      )
+      center / 15px 100% no-repeat,
+    var(--bg);
+  border: 1px solid var(--border);
+}
+
+.live-matchup[data-sport='football'] .live-matchup-meeting span {
+  width: 41px;
+  height: 29px;
+  padding-left: 0.07em;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  background: var(--surface-sunken);
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-context {
+  background: var(--surface-raised);
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-teams {
+  background: var(--bg);
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-team {
+  background:
+    linear-gradient(var(--matchup-accent), var(--matchup-accent)) 0 bottom / 100% 4px no-repeat,
+    radial-gradient(
+      ellipse at 20% 48%,
+      color-mix(in srgb, var(--matchup-accent) 30%, var(--bg)),
+      transparent 64%
+    ),
+    color-mix(in srgb, var(--matchup-primary) 52%, var(--brand-ink));
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-team.is-home {
+  background:
+    linear-gradient(var(--matchup-accent), var(--matchup-accent)) 0 bottom / 100% 4px no-repeat,
+    radial-gradient(
+      ellipse at 80% 48%,
+      color-mix(in srgb, var(--matchup-accent) 25%, var(--bg)),
+      transparent 64%
+    ),
+    color-mix(in srgb, var(--matchup-primary) 57%, var(--brand-ink));
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-teams::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  inset: 11px 13px 14px;
+  border: 1px solid color-mix(in srgb, var(--glare) 20%, transparent);
+  border-radius: var(--radius-pill);
+  opacity: 0.62;
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-team::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: 17px auto 20px -22px;
+  width: 133px;
+  border: 1px solid color-mix(in srgb, var(--glare) 13%, transparent);
+  border-radius: 50%;
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-team.is-home::after {
+  inset: 17px -22px 20px auto;
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-meeting {
+  width: 82px;
+  padding-bottom: var(--space-1);
+  background: linear-gradient(
+    90deg,
+    transparent calc(50% - 0.5px),
+    color-mix(in srgb, var(--glare) 23%, transparent) calc(50% - 0.5px) calc(50% + 0.5px),
+    transparent calc(50% + 0.5px)
+  );
+}
+
+.live-matchup[data-sport='basketball'] .live-matchup-meeting::before {
+  content: '';
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  top: calc(50% - 30px);
+  border: 1px solid var(--border-control);
+  border-radius: 50%;
+  background: var(--surface-sunken);
+  box-shadow:
+    0 0 0 4px var(--bg),
+    inset 0 0 0 3px var(--surface-raised);
+}
+
+@media (max-width: 1100px) {
+  .live-matchup {
+    width: min(866px, calc(100% - 42px));
+  }
+  .live-matchup-teams {
+    grid-template-columns: minmax(0, 1fr) 62px minmax(0, 1fr);
+    min-height: 94px;
+  }
+  .live-matchup-team {
+    grid-template-columns: 66px minmax(0, 1fr);
+    padding-inline: var(--space-4);
+    gap: var(--space-2);
+  }
+  .live-matchup-team.is-home {
+    grid-template-columns: minmax(0, 1fr) 66px;
+  }
+  .live-matchup-crest {
+    width: 64px;
+    height: 64px;
+  }
+  .live-matchup .live-matchup-name {
+    font-size: clamp(22px, 3.3vw, 35px);
+  }
+  .live-matchup-meeting,
+  .live-matchup[data-sport='basketball'] .live-matchup-meeting {
+    width: 62px;
+  }
+  .live-matchup[data-sport='basketball'] .live-matchup-meeting::before {
+    top: calc(50% - 29px);
+    width: 49px;
+    height: 49px;
+  }
+}
+
+@media (max-width: 760px), (max-height: 460px) {
+  .live-matchup {
+    width: min(740px, calc(100% - 32px));
+    bottom: 25px;
+  }
+  .live-matchup-context {
+    height: 25px;
+    padding-inline: var(--space-3);
+    font-size: var(--text-small);
+  }
+  .live-matchup-teams {
+    grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr);
+    min-height: 74px;
+  }
+  .live-matchup-team {
+    grid-template-columns: 49px minmax(0, 1fr);
+    padding-inline: var(--space-3);
+    gap: var(--space-2);
+  }
+  .live-matchup-team.is-home {
+    grid-template-columns: minmax(0, 1fr) 49px;
+  }
+  .live-matchup-crest {
+    width: 47px;
+    height: 47px;
+  }
+  .live-matchup .live-matchup-name {
+    font-size: clamp(var(--text-small), 3.45vw, 28px);
+  }
+  .live-matchup .live-matchup-name[data-long] {
+    font-size: clamp(var(--text-small), 2.75vw, 24px);
+  }
+  .live-matchup-mascot {
+    margin-top: var(--space-1);
+    font-size: var(--text-small);
+  }
+  .live-matchup-meeting,
+  .live-matchup[data-sport='basketball'] .live-matchup-meeting {
+    width: 48px;
+  }
+  .live-matchup-meeting span {
+    font-size: var(--text-small);
+  }
+  .live-matchup[data-sport='football'] .live-matchup-meeting span {
+    width: 32px;
+    height: 23px;
+  }
+  .live-matchup[data-sport='basketball'] .live-matchup-meeting::before {
+    top: calc(50% - 22px);
+    width: 39px;
+    height: 39px;
+  }
+  .live-matchup[data-sport='basketball'] .live-matchup-teams::before {
+    inset: 8px 8px 11px;
+  }
+  .live-matchup[data-sport='basketball'] .live-matchup-team::after {
+    width: 94px;
+    inset-block: 13px 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .live-matchup .live-matchup-name,
+  .live-matchup .live-matchup-name[data-long] {
+    font-size: clamp(var(--text-small), 3.65vw, 22px);
+  }
+  .live-matchup-team {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+  }
+  .live-matchup-team.is-home {
+    grid-template-columns: minmax(0, 1fr) 34px;
+  }
+  .live-matchup-crest {
+    width: 32px;
+    height: 32px;
+  }
+  .live-matchup-mascot {
+    letter-spacing: 0.055em;
+  }
+}

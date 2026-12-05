@@ -1,0 +1,1196 @@
+/* Main menu and the two single-player matchup stages share the broadcast palette. */
+:is(.console-menu, .dynasty-app:has(.settings-menu-screen)) {
+  --broadcast-glass: color-mix(in srgb, var(--shade) 82%, transparent);
+  --broadcast-edge: color-mix(in srgb, var(--glare) 45%, transparent);
+  --broadcast-gold: linear-gradient(
+    165deg,
+    var(--trophy-deep),
+    var(--trophy) 24%,
+    color-mix(in srgb, var(--glare) 65%, var(--trophy)) 46%,
+    var(--trophy) 70%,
+    var(--trophy-deep)
+  );
+}
+:is(.console-menu, .dynasty-app:has(.settings-menu-screen)) > .game-sidebar,
+:is(.console-menu, .dynasty-app:has(.settings-menu-screen)) > .game-main > .game-header {
+  display: none;
+}
+:is(.console-menu, .dynasty-app:has(.settings-menu-screen)) > .game-main {
+  margin: 0;
+}
+:is(.console-menu, .dynasty-app:has(.settings-menu-screen)) .game-content {
+  max-width: none;
+  min-height: 100svh;
+  margin: 0;
+  padding: 0;
+}
+.console-menu .game-content:has(.console-title) {
+  background: var(--shade);
+  color: var(--glare);
+}
+.console-menu {
+  --menu-tile-angle: 13deg;
+  --menu-tile-zoom: 1.035;
+  --menu-tile-height: clamp(148px, calc(35svh + 36px), 430px);
+  --menu-tile-overhang: calc(var(--menu-tile-height) * tan(var(--menu-tile-angle)) / 2);
+  --menu-gutter: calc(var(--menu-tile-overhang) + max(var(--space-5), 1.6vw));
+}
+.menu-stage {
+  position: relative;
+}
+.console-menu .menu-stage .menu-tools {
+  position: absolute;
+  z-index: 2;
+  top: max(var(--space-4), env(safe-area-inset-top));
+  /* The grid gutter also provides a fallback for browsers without CSS anchors. */
+  right: max(env(safe-area-inset-right), calc(var(--menu-gutter) - var(--menu-tile-overhang)));
+  right: max(env(safe-area-inset-right), anchor(--menu-right-edge right));
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.console-menu .menu-tools :is(.button, .menu-settings) {
+  min-height: var(--target);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  border-color: var(--glare);
+  text-decoration: none;
+}
+.console-menu
+  .menu-tools
+  :is(.button, .menu-settings):is(:hover, :focus-visible, :active, [aria-expanded='true']) {
+  border-color: var(--trophy);
+}
+.console-menu .menu-tools .menu-settings {
+  width: var(--target);
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+.console-menu .menu-tools .button svg {
+  color: var(--trophy);
+}
+.console-title {
+  position: relative;
+  display: grid;
+  align-items: center;
+  isolation: isolate;
+  height: clamp(
+    145px,
+    calc(100svh - var(--menu-tile-height) - var(--space-4) - var(--space-6)),
+    820px
+  );
+  padding-inline: var(--menu-gutter, 5vw);
+}
+.console-title::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -16%;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, var(--shade), transparent 22%),
+    url('/menu/main-stage.webp') center 46% / cover no-repeat;
+}
+.console-menu .console-title .menu-wordmark {
+  margin: var(--space-8) 0 0;
+}
+.console-menu .menu-wordmark h1 {
+  width: fit-content;
+  color: var(--glare);
+  font: italic 900 clamp(var(--text-display-xl), 8.5vw, 115px) / 0.86 var(--font-display);
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px var(--shade);
+}
+.menu-wordmark h1 span,
+.menu-wordmark h1 strong {
+  display: block;
+}
+.menu-wordmark h1 span {
+  font-size: max(var(--text-small), 0.77em);
+}
+.menu-wordmark h1 strong {
+  margin-top: var(--space-1);
+  color: var(--trophy);
+  font-weight: inherit;
+  padding-bottom: var(--space-3);
+  background: linear-gradient(178deg, transparent 42%, var(--trophy) 46% 73%, transparent 77%) left
+    bottom / 100% var(--space-2) no-repeat;
+}
+.console-menu .main-menu {
+  --menu-columns: 2;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--menu-columns), minmax(0, 1fr));
+  grid-auto-rows: var(--menu-tile-height);
+  gap: var(--space-3);
+  padding: var(--space-4) max(var(--menu-gutter), env(safe-area-inset-right)) var(--space-6)
+    max(var(--menu-gutter), env(safe-area-inset-left));
+}
+/* Align the tools with the corner of the last tile before hover zoom. */
+.menu-stage .main-menu[data-page='main']::after {
+  content: '';
+  position: absolute;
+  grid-column: -2 / -1;
+  grid-row: 1 / 2;
+  inset: 0;
+  transform: skewX(calc(-1 * var(--menu-tile-angle)));
+  anchor-name: --menu-right-edge;
+  pointer-events: none;
+}
+.console-menu .main-menu .menu-tile {
+  container-type: inline-size;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: var(--space-3) var(--space-4);
+  border: 2px solid var(--glare);
+  border-radius: 0;
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--school-primary, var(--glare)) 30%, var(--shade)),
+    var(--shade)
+  );
+  color: var(--glare);
+  text-align: center;
+  text-decoration: none;
+  transform: skewX(calc(-1 * var(--menu-tile-angle)));
+  box-shadow: var(--elev-2);
+  transition:
+    transform var(--motion-base) var(--ease-out),
+    border-color var(--motion-fast),
+    box-shadow var(--motion-fast);
+}
+.console-menu .menu-tile[data-cover]::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 calc(-1 * var(--menu-tile-overhang));
+  transform: skewX(var(--menu-tile-angle));
+  background:
+    linear-gradient(0deg, var(--shade), var(--scrim) 24%, transparent 65%),
+    var(--cover) var(--cover-position, center) / cover no-repeat;
+}
+.console-menu .menu-tile > * {
+  transform: skewX(var(--menu-tile-angle));
+}
+.console-menu .menu-tile .menu-tile-title {
+  max-width: 100%;
+  /* Give the italic glyphs room inside the two-line clipping box. */
+  padding-inline: 0.14em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  font: italic 900 clamp(var(--text-small), 9.5cqi, var(--text-display-xl)) / 1 var(--font-display);
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px var(--shade);
+}
+.console-menu .menu-tile .menu-tile-line {
+  min-block-size: 1lh;
+  color: var(--trophy);
+  opacity: 1;
+  font: 700 var(--text-small) / 1.15 var(--font-display);
+  text-transform: uppercase;
+}
+.console-menu .menu-tile .menu-tile-art {
+  display: grid;
+  place-items: center;
+  margin-block: auto;
+}
+.console-menu .menu-tile .menu-tile-art > * {
+  width: clamp(42px, 28cqi, 112px);
+  height: clamp(42px, 28cqi, 112px);
+  object-fit: contain;
+}
+.console-menu .main-menu .menu-tile:not(:disabled):is(:hover, :focus-visible, :active) {
+  z-index: 1;
+  border-color: var(--trophy);
+  box-shadow:
+    0 0 0 2px var(--trophy),
+    var(--shadow-menu-focus);
+  transform: skewX(calc(-1 * var(--menu-tile-angle))) scale(var(--menu-tile-zoom));
+}
+.console-menu .menu-tile-with-action {
+  min-width: 0;
+  position: relative;
+}
+.console-menu .menu-tile-with-action > .dynasty-card-delete {
+  z-index: 2;
+}
+@media (min-width: 761px) {
+  .console-menu .menu-tools {
+    transform: scale(1.5);
+    transform-origin: top right;
+  }
+  .console-menu
+    .main-menu:is(
+      [data-page='saves'],
+      :is([data-page='main'], [data-page='dynasty']):has(> :nth-child(3))
+    ) {
+    --menu-columns: 3;
+  }
+  .console-menu .main-menu:is([data-page='quick'], [data-page='settings']) {
+    --menu-columns: 3;
+  }
+}
+@media (max-width: 760px) {
+  .console-menu {
+    --menu-tile-angle: 6deg;
+    --menu-tile-zoom: 1;
+    --menu-tile-height: clamp(132px, 21svh, 204px);
+  }
+  .console-menu .menu-tile .menu-tile-line {
+    min-block-size: 2lh;
+  }
+}
+@media (min-width: 761px) and (max-height: 480px) {
+  .console-menu {
+    --menu-tile-height: clamp(132px, calc(43svh + 22px), 220px);
+  }
+}
+
+.console-menu [data-cover='dynasty'] {
+  --cover: url('/menu/dynasty-career.webp');
+  --cover-position: right 38%;
+}
+.console-menu [data-cover='quick'] {
+  --cover: url('/menu/quick-sports.webp');
+}
+.console-menu [data-cover='football'] {
+  --cover: url('/menu/submenus/football.webp');
+}
+.console-menu [data-cover='basketball'] {
+  --cover: url('/menu/submenus/basketball.webp');
+}
+.console-menu [data-cover='director'] {
+  --cover: url('/menu/submenus/director.webp');
+}
+.console-menu [data-cover='commissioner'] {
+  --cover: url('/menu/submenus/commissioner.webp');
+}
+.console-menu [data-cover='leagues'] {
+  --cover: url('/menu/submenus/leagues.webp');
+}
+.console-menu [data-cover='universes'] {
+  --cover: url('/menu/submenus/universes.webp');
+}
+.console-menu [data-cover='friends'] {
+  --cover: url('/menu/submenus/friends.webp');
+}
+.console-menu [data-cover='sound'] {
+  --cover: url('/menu/submenus/sound.webp');
+}
+.console-menu .console-match {
+  --mark-size: clamp(94px, 24svh, 225px);
+  position: relative;
+  min-height: 100svh;
+  margin: 0;
+  padding: var(--space-5) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: var(--space-3);
+  align-items: center;
+  background: var(--shade) var(--venue) center / cover no-repeat;
+  color: var(--glare);
+  font: italic 800 var(--text-heading) / 1 var(--font-display);
+}
+:is(.console-match, .quick-loading)[data-sport='football'] {
+  --jerseys: url('/menu/football-jerseys.svg');
+  --venue: url('/menu/football.webp');
+}
+:is(.console-match, .quick-loading)[data-sport='mbb'] {
+  --jerseys: url('/menu/basketball-jerseys.svg');
+  --venue: url('/menu/basketball.webp');
+}
+.console-menu .console-match .screen-back {
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  transform: skewX(-12deg);
+}
+.match-heading {
+  text-align: center;
+}
+.console-menu .match-heading h1 {
+  background: url('/menu/quick-play-title.webp') center / contain no-repeat;
+  width: clamp(210px, 32vw, 500px);
+  height: clamp(42px, 6vw, 82px);
+  color: transparent;
+  text-shadow: none;
+}
+.console-match .match-heading .page-frame-detail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--glare);
+  text-transform: uppercase;
+  gap: var(--space-2);
+  font: 800 var(--text-title) / 1.1 var(--font-display);
+}
+.match-heading .page-frame-detail::before,
+.match-heading .page-frame-detail::after,
+.console-match .versus-vs::before,
+.console-match .versus-vs::after {
+  content: '';
+  width: 4ch;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--trophy), transparent);
+}
+.console-match .versus-row {
+  width: min(67%, 1160px);
+  align-items: stretch;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: var(--space-5);
+}
+.console-match .versus-vs {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+  align-self: start;
+  margin-top: calc(var(--mark-size) * 0.6);
+  font-size: var(--text-display);
+  color: var(--glare);
+  text-transform: uppercase;
+}
+.console-match .versus-vs::before,
+.console-match .versus-vs::after {
+  width: 100%;
+}
+.console-match .versus-side {
+  gap: var(--space-2);
+}
+.console-match .versus-label {
+  justify-self: center;
+  transform: skewX(-15deg);
+  padding: var(--space-1) var(--space-6);
+  color: var(--shade);
+  background: var(--broadcast-gold);
+  font: italic 800 var(--text-heading) / 1 var(--font-display);
+}
+.console-match .versus-side .school-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  color: var(--glare);
+}
+.console-match .school-hero-body {
+  align-self: stretch;
+  grid-template-rows: auto 1fr auto;
+  width: 100%;
+  gap: var(--space-2);
+}
+:root:root .dynasty-app .console-match .school-hero-body > img.school-logo[src] {
+  width: min(var(--mark-size), 64%);
+  height: var(--mark-size);
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 2px var(--glare)) drop-shadow(0 4px 5px var(--shade));
+}
+.console-match .versus-side .school-hero-body h2 {
+  align-self: center;
+  margin: 0;
+  font: italic 800 clamp(var(--text-heading), 2.8vw, var(--text-display-xl)) / 1 var(--font-display);
+  text-shadow: 0 2px 4px var(--shade);
+}
+.console-menu .console-match .school-hero .school-hero-step {
+  position: absolute;
+  top: calc(var(--mark-size) / 2);
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 1;
+  color: var(--glare);
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+}
+.console-menu .console-match .school-hero .school-hero-step:last-child {
+  left: auto;
+  right: 0;
+}
+.console-match .school-hero-step svg {
+  display: none;
+}
+.console-match .school-hero-step::after {
+  content: '';
+  width: 0.65em;
+  height: 0.65em;
+  border: solid currentColor;
+  border-width: 0 0 4px 4px;
+  transform: rotate(45deg);
+}
+.console-match .school-hero-step:last-child::after {
+  transform: rotate(225deg);
+}
+.console-match .versus-all {
+  position: relative;
+}
+.console-match .versus-all svg {
+  display: none;
+}
+.console-match .versus-all::after {
+  content: '▾';
+  position: absolute;
+  right: var(--space-3);
+}
+.console-match .school-hero dl {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.console-match .school-hero dl div {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+}
+.console-match .school-hero dt {
+  color: var(--text-muted);
+}
+.console-match .school-hero dd {
+  font-size: var(--text-headline);
+  font-style: normal;
+  color: var(--text-on-color);
+}
+.console-menu .console-match .versus-all {
+  width: 96%;
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  border: 1px solid var(--broadcast-edge);
+  font-style: italic;
+}
+.console-match .versus-actions {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.console-menu .console-match .versus-go {
+  width: min(40%, 640px);
+  min-height: var(--control-height);
+  padding: var(--space-2) var(--space-6);
+  border: 2px solid var(--trophy);
+  background: var(--broadcast-gold);
+  color: var(--shade);
+  font: italic 800 clamp(var(--text-title), 4vw, var(--text-display-xl)) / 1.2 var(--font-display);
+  transform: skewX(-15deg);
+  box-shadow: var(--elev-2);
+}
+.console-menu :is(button, a):focus-visible {
+  outline: 3px solid var(--glare);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .console-match .versus-row {
+    width: 88%;
+    gap: var(--space-2);
+  }
+}
+@media (max-width: 600px) {
+  .console-menu .console-match {
+    --mark-size: clamp(82px, 25vw, 138px);
+    padding: var(--space-3);
+  }
+  .console-match .versus-row {
+    width: 100%;
+    gap: var(--space-1);
+  }
+  .console-match .versus-vs {
+    font-size: var(--text-body);
+  }
+  .console-match .versus-label {
+    padding-inline: var(--space-3);
+    font-size: var(--text-body);
+  }
+  .console-menu .console-match .versus-go {
+    width: 72%;
+  }
+}
+.console-menu .match-heading {
+  margin: 0;
+}
+.console-match {
+  isolation: isolate;
+}
+.console-match::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--team-left) 49%, var(--team-right) 51%);
+  mask: var(--jerseys) center / cover no-repeat;
+  mix-blend-mode: color;
+  pointer-events: none;
+}
+
+.console-menu .match-monogram {
+  display: grid;
+  place-items: center;
+  font:
+    italic 1000 calc(var(--mark-size) * 0.84) / 1 Georgia,
+    serif;
+  height: var(--mark-size);
+  color: var(--school-primary);
+  letter-spacing: -0.12em;
+  padding-right: 0.12em;
+  -webkit-text-stroke: 0.058em var(--school-secondary);
+  paint-order: stroke fill;
+  filter: drop-shadow(1px 1px 0 var(--glare)) drop-shadow(-1px -1px 0 var(--glare))
+    drop-shadow(0 3px 3px var(--shade));
+}
+.console-menu .match-monogram:is([data-letters='3'], [data-letters='4']) {
+  font-size: calc(var(--mark-size) * 0.5);
+}
+.console-menu .console-match .versus-go.primary:hover {
+  background: var(--broadcast-gold);
+  filter: brightness(1.08);
+}
+.console-menu
+  :is(
+    .console-match .school-hero,
+    .console-match .school-logo,
+    .console-match .versus-all,
+    .console-match .versus-go
+  ) {
+  border-radius: 0;
+}
+.console-menu .processing-inline {
+  justify-content: center;
+  color: var(--glare);
+}
+
+@media (max-width: 600px) {
+  .console-title::before {
+    background-image:
+      linear-gradient(to top, var(--shade), transparent 24%), url('/menu/main-stage-mobile.webp');
+    background-position:
+      center,
+      82% center;
+  }
+  .console-menu [data-cover='quick'] {
+    --cover-position: 16% center;
+  }
+}
+
+/* Console sheets rise from the bottom over the main-menu scene. */
+.overlay-backdrop:has(> .overlay-panel.console-menu-overlay) {
+  align-items: flex-end;
+  padding: max(var(--space-4), env(safe-area-inset-top)) 0 0;
+  background: color-mix(in srgb, var(--shade) 68%, transparent);
+  backdrop-filter: none;
+}
+.overlay-panel.is-sheet.console-menu-overlay {
+  width: 100%;
+  max-height: 100%;
+  border-top: 1px solid var(--broadcast-edge);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  background: var(--surface-raised);
+  color: var(--text);
+  animation: console-sheet-rise var(--motion-base) var(--ease-out);
+}
+@keyframes console-sheet-rise {
+  from {
+    transform: translateY(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .overlay-panel.is-sheet.console-menu-overlay {
+    animation: none;
+  }
+}
+.console-menu-overlay :is(.overlay-head, .overlay-content) {
+  padding-left: max(var(--space-5), env(safe-area-inset-left));
+  padding-right: max(var(--space-5), env(safe-area-inset-right));
+}
+.console-menu-overlay .overlay-content {
+  padding-bottom: calc(var(--space-5) + env(safe-area-inset-bottom));
+}
+.console-auth .overlay-content > * {
+  max-width: 440px;
+  margin-inline: auto;
+}
+.console-menu-overlay .overlay-head {
+  border-bottom-color: color-mix(in srgb, var(--trophy) 54%, transparent);
+}
+.console-menu-overlay .overlay-head h2 {
+  color: var(--glare);
+  font: italic 900 var(--text-title) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.console-menu-overlay .overlay-head .screen-back {
+  min-height: var(--target);
+  padding: var(--space-1) var(--space-3);
+  border-color: var(--broadcast-edge);
+  background: var(--surface);
+  color: var(--glare);
+}
+.overlay-panel.is-sheet.console-submenu {
+  --submenu-rows: 1;
+  --expanded-submenu-height: 70dvh;
+  /* The compact layout adds the header, padding and borders to its card stack. */
+  --compact-submenu-height: calc(
+    126px + var(--submenu-rows) * clamp(138px, 20vw, 200px) + env(safe-area-inset-bottom)
+  );
+  height: calc((var(--compact-submenu-height) + var(--expanded-submenu-height)) / 2);
+}
+.console-submenu .overlay-content {
+  padding: 0 0 env(safe-area-inset-bottom);
+}
+.console-submenu .section-title {
+  margin: 0 var(--menu-gutter);
+  color: var(--glare);
+  font-style: italic;
+}
+.console-auth button[type='submit'] {
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+.console-auth input {
+  min-height: var(--target);
+}
+.console-auth .overlay-content .text-muted-foreground {
+  color: var(--text-muted);
+}
+
+@media (max-height: 480px) {
+  .overlay-panel.is-sheet.console-submenu {
+    --expanded-submenu-height: 86dvh;
+  }
+}
+
+@media (min-width: 600px) and (max-height: 480px) {
+  .console-auth .overlay-content > form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+  .console-auth .overlay-content > form > * {
+    margin-block: 0;
+  }
+  .console-auth form > :is(p, button) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .overlay-panel.is-sheet.console-submenu {
+    --submenu-rows: 2;
+  }
+  .overlay-panel.is-sheet.console-submenu:has(
+      .main-menu[data-page='quick'],
+      .main-menu[data-page='dynasty']:only-child
+    ) {
+    height: auto;
+  }
+}
+
+/* Keep the venue behind the school sheet and give the cards their own scroll area. */
+.console-match .overlay-backdrop:has(.school-picker[data-card-sport]) {
+  background:
+    linear-gradient(var(--broadcast-glass), transparent 60%, var(--broadcast-glass)),
+    var(--venue) center / cover;
+  align-items: center;
+  padding: var(--space-5) var(--space-3);
+}
+.console-match .overlay-panel:has(.school-picker[data-card-sport]) {
+  width: min(1050px, 100%);
+  height: min(690px, 100%);
+  border: 1px solid var(--border-control);
+  border-top: 2px solid var(--glare);
+  border-radius: var(--radius-md);
+  text-align: start;
+  font: 700 var(--text-body) / 1.15 var(--font-display);
+}
+.console-match .overlay-head h2 {
+  align-items: flex-start;
+  flex-direction: column;
+  font: italic 800 var(--text-display-xl) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.console-match .overlay-head .quick-sport-label {
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  letter-spacing: 0.08em;
+}
+.console-match .school-picker-filters {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.6fr);
+  flex-shrink: 0;
+}
+.console-match .school-picker-filters :is(.search-control, input, select) {
+  min-width: 0;
+}
+.console-match .school-picker[data-card-sport] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 1100px) {
+  .console-match .school-picker[data-card-sport] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .console-match .school-picker[data-card-sport] {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+  .console-match .overlay-panel:has(.school-picker[data-card-sport]) {
+    height: 100%;
+  }
+  .console-match .overlay-head h2 {
+    font-size: var(--text-display);
+  }
+  .console-match .school-picker-filters {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+  .console-match .school-picker-filters :is(input, select) {
+    font: 700 var(--text-small) / 1 var(--font-display);
+  }
+  .console-match .school-picker-filters .search-control {
+    padding-inline: var(--space-2);
+    gap: var(--space-1);
+  }
+  .console-match .school-picker-filters input {
+    padding-inline: 0;
+  }
+  .console-match .school-picker-filters select {
+    padding-left: var(--space-2);
+  }
+}
+
+/* Settings destinations share their parent tile's artwork and console controls. */
+.settings-menu-screen {
+  min-height: 100svh;
+  padding: max(var(--space-6), env(safe-area-inset-top)) max(5vw, env(safe-area-inset-right))
+    max(var(--space-8), env(safe-area-inset-bottom)) max(5vw, env(safe-area-inset-left));
+  background-color: var(--shade);
+  background-image:
+    linear-gradient(0deg, var(--shade), transparent 85%),
+    linear-gradient(90deg, var(--shade), var(--scrim) 50%, transparent), var(--settings-art);
+  background-position:
+    center,
+    center,
+    right 30%;
+  background-size: cover, cover, cover;
+  color: var(--glare);
+}
+.settings-menu-screen[data-page='universes'] {
+  --settings-art: url('/menu/submenus/universes.webp');
+}
+.settings-menu-screen[data-page='friends'] {
+  --settings-art: url('/menu/submenus/friends.webp');
+}
+.settings-menu-inner {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+.settings-menu-screen .screen-back {
+  margin: 0;
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  transform: skewX(-10deg);
+}
+.settings-menu-screen .page-title {
+  margin: clamp(var(--space-8), 18vh, 180px) 0 var(--space-5);
+  align-items: end;
+  gap: var(--space-4);
+}
+.settings-menu-screen .page-title h1 {
+  margin: 0;
+  color: var(--glare);
+  font: italic 900 clamp(var(--text-display), 6vw, 90px) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.settings-menu-content {
+  display: grid;
+  gap: var(--space-4);
+}
+.settings-menu-content > :is(.section-card, .panel),
+.settings-menu-content > .universe-editor > :is(.section-card, .panel, .universe-alignment) {
+  margin: 0;
+  border: 1px solid var(--border-control);
+  border-top: 3px solid var(--trophy);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--surface-sunken) 92%, transparent);
+  padding: clamp(var(--space-4), 3vw, var(--space-8));
+}
+.settings-menu-content .universe-list {
+  margin: 0;
+}
+.dynasty-app .settings-menu-screen .universe-open {
+  background: linear-gradient(120deg, var(--surface-raised), var(--surface));
+  border: 2px solid var(--glare);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+}
+.dynasty-app
+  .settings-menu-screen
+  :is(.universe-open, .screen-back):enabled:is(:hover, :focus-visible, :active) {
+  border-color: var(--trophy);
+  background: var(--surface-raised);
+}
+.settings-menu-screen .friends-signin .primary,
+.settings-menu-screen .file-button {
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+.settings-menu-screen .friends-signin p {
+  margin-block: 0;
+}
+@media (max-width: 760px) {
+  .settings-menu-screen {
+    background-position:
+      center,
+      center,
+      58% top;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .settings-menu-screen .page-title {
+    margin-top: clamp(var(--space-8), 13svh, 110px);
+    flex-wrap: wrap;
+    align-items: start;
+  }
+}
+
+/* Keep the artwork at the top of the editor as the school and conference lists grow. */
+.settings-menu-screen:has(.universe-editor) {
+  background-image:
+    linear-gradient(180deg, var(--scrim), var(--shade) min(56svh, 480px)), var(--settings-art);
+  background-position: center top;
+  background-size:
+    auto,
+    max(100%, 760px) auto;
+  background-repeat: no-repeat;
+}
+.settings-menu-screen:has(.universe-editor) .page-title {
+  margin-block: var(--space-6) var(--space-4);
+  align-items: center;
+}
+.settings-menu-screen:has(.universe-editor) .page-title h1 {
+  font-size: clamp(var(--text-display), 5vw, 72px);
+  overflow-wrap: break-word;
+}
+.settings-menu-screen:has(.universe-editor) .page-frame-actions {
+  flex-wrap: wrap;
+}
+.settings-menu-screen:has(.universe-editor) .page-frame-actions > .primary {
+  background: var(--broadcast-gold);
+  border-color: var(--trophy);
+  color: var(--shade);
+}
+.settings-menu-content > .universe-editor {
+  display: grid;
+  gap: var(--space-4);
+}
+.settings-menu-content > .universe-editor > .tabs {
+  margin-bottom: 0;
+}
+.settings-menu-content > .universe-editor > :is(.universe-head, .universe-custom-schools) {
+  padding: var(--space-4);
+}
+.settings-menu-content > .universe-editor > .universe-head {
+  border-top-width: 1px;
+}
+.settings-menu-content .universe-custom-schools > .empty-state {
+  margin: 0;
+  padding: var(--space-2) 0 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.settings-menu-content .universe-school-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+}
+
+/* Quick Play uses the same venue and heading for both opponent modes. */
+.quick-heading {
+  display: grid;
+  width: 100%;
+  justify-items: center;
+  gap: var(--space-4);
+}
+.quick-heading > .screen-back {
+  justify-self: start;
+}
+.quick-heading > .page-title {
+  width: 100%;
+  justify-content: center;
+}
+.console-menu .quick-heading .tabs {
+  margin: 0;
+}
+.console-menu .quick-heading .tabs-list {
+  width: fit-content;
+  padding: var(--space-1);
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+}
+.console-menu .quick-heading .tabs-list button {
+  min-width: 104px;
+  color: var(--glare);
+}
+.console-menu .quick-heading .tabs-list button.selected {
+  color: var(--shade);
+  background: var(--broadcast-gold);
+}
+.console-menu .quick-heading .tabs-list button::before {
+  display: none;
+}
+.quick-online {
+  width: min(100%, 650px);
+  display: grid;
+  gap: var(--space-3);
+}
+.console-menu .quick-online .quick-rated {
+  margin: 0;
+  padding: clamp(var(--space-4), 4vw, var(--space-6));
+  border: 1px solid var(--broadcast-edge);
+  border-top: 2px solid var(--trophy);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  font: normal var(--text-body) / 1.35 var(--font-ui);
+}
+.console-menu .quick-online .section-heading {
+  margin-bottom: 0;
+}
+.console-menu .quick-online .section-heading h2 {
+  color: inherit;
+}
+.console-menu .quick-online .quick-rated-body {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+.quick-sign-in {
+  display: grid;
+  gap: var(--space-4);
+}
+.console-menu .quick-online .quick-find.primary,
+.console-menu .quick-lobby-actions button.primary {
+  border-color: var(--trophy);
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+.console-menu .quick-online .quick-find {
+  justify-content: center;
+  font-size: var(--text-heading);
+}
+.quick-online-links,
+.quick-lobby-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+}
+.quick-lobby-actions {
+  flex-direction: column;
+  align-items: center;
+}
+.quick-lobby-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  font: 700 var(--text-body) / 1.3 var(--font-display);
+}
+.quick-lobby-status time {
+  color: var(--trophy);
+  font-variant-numeric: tabular-nums;
+}
+.quick-lobby-cover .console-match {
+  min-height: 100dvh;
+}
+.console-match .versus-status {
+  margin-left: var(--space-2);
+  color: currentColor;
+}
+
+.console-menu .offline-setup {
+  --menu-tile-height: clamp(150px, 19svh, 198px);
+  --menu-tile-overhang: calc(var(--menu-tile-height) * tan(var(--menu-tile-angle)) / 2);
+  --setup-gutter: clamp(var(--space-4), 4vw, 72px);
+  min-height: 100svh;
+  padding: var(--space-4) max(var(--setup-gutter), env(safe-area-inset-right)) 0
+    max(var(--setup-gutter), env(safe-area-inset-left));
+  background:
+    linear-gradient(180deg, var(--broadcast-glass), var(--shade) min(75svh, 670px)),
+    url('/menu/dynasty-career.webp') center top / max(100%, 760px) auto no-repeat,
+    var(--shade);
+  color: var(--glare);
+}
+.offline-setup-head {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+.console-menu .offline-setup-head .screen-back {
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--broadcast-edge);
+  background: var(--broadcast-glass);
+  color: var(--glare);
+  transform: skewX(-12deg);
+}
+.offline-setup-head > .page-title {
+  width: 100%;
+  justify-content: center;
+}
+.console-menu .offline-setup-head .page-title {
+  margin: 0;
+  padding: 0;
+  min-height: auto;
+}
+.console-menu .offline-setup-head h1 {
+  color: var(--glare);
+  font: italic 900 clamp(38px, 6vw, 80px) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.console-menu .offline-setup-head .page-frame-detail {
+  margin: var(--space-1) 0 0;
+  color: var(--trophy);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-steps {
+  margin-block: var(--space-4) var(--space-5);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-steps button[aria-current='step'] {
+  border-bottom-color: var(--trophy);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-steps button[aria-current='step'] > span {
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+:is(.offline-setup, .league-setup) .setup-choices {
+  display: grid;
+  gap: var(--space-4);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-top {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+}
+.console-menu
+  :is(.offline-setup, .league-setup)
+  .setup-choices
+  :is(.section-card, .setup-universe) {
+  min-width: 0;
+  overflow: visible;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border);
+  border-top-color: var(--trophy);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  margin: 0;
+}
+.console-menu
+  :is(.offline-setup, .league-setup)
+  .setup-choices
+  :is(.section-heading, .setup-universe > h2) {
+  margin: 0 0 var(--space-2);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-choices h2 {
+  color: var(--glare);
+  font: italic 900 var(--text-title) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.console-menu :is(.offline-setup, .league-setup) .main-menu {
+  padding: var(--space-2) calc(var(--menu-tile-overhang) + var(--space-2)) var(--space-3);
+}
+.console-menu :is(.offline-setup, .league-setup) .menu-tile .menu-tile-title {
+  font-size: clamp(var(--text-small), 9.5cqi, 38px);
+}
+.console-menu :is(.offline-setup, .league-setup) .menu-tile .menu-tile-line {
+  min-block-size: 2lh;
+  text-wrap: balance;
+}
+.console-menu :is(.offline-setup, .league-setup) .menu-tile-line :is(.sport-features, .facts) {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-half);
+}
+.console-menu :is(.offline-setup, .league-setup) .menu-tile-line .facts b {
+  font: inherit;
+}
+.console-menu :is(.offline-setup, .league-setup) [data-page='universe'] .menu-tile-line {
+  text-transform: none;
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-grid .conference-pick {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-footer {
+  border-top-color: var(--broadcast-edge);
+  background: var(--shade);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-footer > .primary {
+  min-width: min(100%, 240px);
+  border-color: var(--trophy);
+  border-radius: var(--radius-sm);
+  background: var(--broadcast-gold);
+  color: var(--shade);
+  transform: skewX(-10deg);
+}
+.console-menu :is(.offline-setup, .league-setup) .setup-footer > .primary > svg {
+  transform: skewX(10deg);
+}
+@media (max-width: 760px) {
+  .console-menu :is(.offline-setup, .league-setup) .setup-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .console-menu
+    :is(.offline-setup, .league-setup)
+    .setup-choices
+    :is(.section-card, .setup-universe) {
+    padding-inline: var(--space-2);
+  }
+  .console-menu :is(.offline-setup, .league-setup) .setup-choices h2 {
+    margin-left: var(--space-2);
+  }
+  .console-menu :is(.offline-setup, .league-setup) .main-menu .menu-tile {
+    padding-inline: var(--space-2);
+  }
+  .console-menu :is(.offline-setup, .league-setup):has(.setup-choices) .setup-footer {
+    position: static;
+  }
+  :is(.offline-setup, .league-setup) .setup-universe-choices .action-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .console-menu :is(.offline-setup, .league-setup) .setup-universe-choices .action-row > * {
+    padding-inline: var(--space-2);
+    justify-content: center;
+    white-space: normal;
+    line-height: 1.12;
+  }
+  .console-menu :is(.offline-setup, .league-setup) .setup-footer > .primary {
+    width: calc(100% - var(--space-2));
+    margin-inline: auto;
+  }
+}

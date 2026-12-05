@@ -1,0 +1,166 @@
+/*
+ * Tabs: the one section switch, in three looks so stacked rows never read alike.
+ * Level 1 (.tabs): the screen's sections. Condensed caps; the pick sits on a slanted plate,
+ *   in the school's color in a dynasty.
+ * Level 2 (.tabs-sub): a segmented switch inside a section: a sunken track, the pick filled.
+ * Level 3 (.tabs-chips): round chips for a pick inside that (playoff rounds, years).
+ */
+.dynasty-app .tabs {
+  position: relative;
+  margin: 0 0 var(--space-6);
+}
+.dynasty-app .tabs-list {
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dynasty-app .tabs-list::-webkit-scrollbar {
+  display: none;
+}
+.dynasty-app .tabs-list > button {
+  position: relative;
+  isolation: isolate;
+  flex-shrink: 0;
+  min-height: var(--target);
+  padding: 0 var(--space-4);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+/* the plate behind a level 1 tab: slanted like the main menu rows */
+.dynasty-app .tabs-list > button::before {
+  content: '';
+  position: absolute;
+  inset: 4px 2px;
+  z-index: -1;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  transform: skewX(-12deg);
+  transition: background var(--motion-fast);
+}
+.dynasty-app .tabs-list > button:hover {
+  background: none;
+  color: var(--text);
+}
+.dynasty-app .tabs-list > button:hover::before {
+  background: var(--surface-sunken);
+}
+.dynasty-app .tabs-list > button.selected {
+  color: var(--text-on-inverse);
+}
+.dynasty-app .tabs-list > button.selected::before {
+  background: var(--surface-inverse);
+}
+.dynasty-app.is-themed .tabs:not(.tabs-sub, .tabs-chips) .tabs-list > button.selected {
+  color: var(--school-ink, var(--text-on-inverse));
+  text-shadow: var(--school-halo, none);
+}
+.dynasty-app.is-themed .tabs:not(.tabs-sub, .tabs-chips) .tabs-list > button.selected::before {
+  background: var(--school-primary, var(--surface-inverse));
+}
+.dynasty-app .tabs-list > button:focus-visible {
+  outline-offset: -2px;
+}
+
+/* Level 2: a segmented switch. */
+.dynasty-app .tabs-sub {
+  display: flex;
+  max-width: 100%;
+}
+.dynasty-app .tabs-sub .tabs-list {
+  gap: var(--space-half);
+  padding: var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+}
+.dynasty-app .tabs-sub .tabs-list > button {
+  min-height: var(--control-height-sm);
+  padding: 0 var(--control-pad-sm);
+  border-radius: var(--radius-pill);
+  font-size: var(--control-font-sm);
+}
+.dynasty-app :is(.tabs-sub, .tabs-chips) .tabs-list > button::before {
+  display: none;
+}
+.dynasty-app .tabs-sub .tabs-list > button:hover {
+  background: var(--surface);
+}
+.dynasty-app .tabs-sub .tabs-list > button.selected {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  box-shadow: var(--shadow-popover);
+}
+
+/* Level 3: round chips. */
+.dynasty-app .tabs-chips .tabs-list {
+  gap: var(--space-2);
+}
+.dynasty-app .tabs-chips .tabs-list > button {
+  min-height: var(--control-height-sm);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  font-family: inherit;
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dynasty-app .tabs-chips .tabs-list > button:hover {
+  border-color: var(--border-control);
+  background: var(--surface);
+}
+.dynasty-app .tabs-chips .tabs-list > button.selected {
+  border-color: var(--surface-inverse);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+
+/* Fades show there are more tabs to scroll to. */
+.dynasty-app .tabs::before,
+.dynasty-app .tabs::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 32px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--motion-fast);
+  z-index: 1;
+}
+.dynasty-app .tabs::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg), transparent);
+}
+.dynasty-app .tabs::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg), transparent);
+}
+.dynasty-app .tabs.fade-start::before,
+.dynasty-app .tabs.fade-end::after {
+  opacity: 1;
+}
+.dynasty-app .panel .tabs::before {
+  background: linear-gradient(to right, var(--surface), transparent);
+}
+.dynasty-app .panel .tabs::after {
+  background: linear-gradient(to left, var(--surface), transparent);
+}
+/* Desktop: a screen with many sections wraps its tabs onto a second row instead of hiding some. */
+@media (min-width: 761px) {
+  .dynasty-app .tabs.level-1 .tabs-list {
+    flex-wrap: wrap;
+    row-gap: var(--space-2);
+    overflow-x: visible;
+  }
+}

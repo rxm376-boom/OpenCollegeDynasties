@@ -1,0 +1,409 @@
+/* Decision-centered recruiting, roster planning and shared universe configuration. */
+
+.team-context {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.team-context .school-field {
+  width: 100%;
+  max-width: 360px;
+}
+.team-desk .page-title select {
+  width: auto;
+  min-width: 180px;
+}
+.football-depth-chart {
+  container-type: inline-size;
+}
+.football-depth-chart td.row-actions > .select {
+  width: auto;
+  min-width: var(--target);
+}
+.football-depth-chart th[scope='rowgroup'] {
+  position: static;
+}
+@container (max-width: 300px) {
+  .football-depth-chart .portrait-cell > .player-portrait {
+    display: none;
+  }
+}
+.position-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+  margin-top: var(--space-5);
+}
+.position-column {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+  min-width: 0;
+}
+.position-column > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface-sunken);
+  padding: var(--space-4);
+}
+.position-column > header h2 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+.position-column > header > span {
+  font-size: var(--text-small);
+}
+.position-outlook {
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg);
+  font-size: var(--text-small);
+  border-bottom: 1px solid var(--border);
+}
+.position-outlook small {
+  margin-top: var(--space-1);
+}
+.needs-players .position-outlook > b {
+  color: var(--warning);
+}
+.dynasty-app button.planning-player {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3);
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  font-size: var(--text-small);
+  background: transparent;
+  align-items: flex-start;
+  font-weight: 400;
+}
+.planning-player > div {
+  min-width: 0;
+  flex: 1;
+}
+.planning-player > span {
+  text-align: center;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: var(--space-1) var(--space-2);
+  align-items: center;
+}
+.planning-player .rating {
+  font-size: var(--text-small);
+  padding: var(--space-half) var(--space-1);
+}
+.planning-player small {
+  font-size: var(--text-small);
+  margin-top: var(--space-1);
+  white-space: normal;
+}
+.planning-player > span small {
+  font-size: var(--text-small);
+}
+.planning-player.departing {
+  background: var(--surface-sunken) !important;
+}
+.planning-player .risk-label {
+  color: var(--warning);
+}
+.entry-evaluation .recruit-stars {
+  font-size: var(--text-small);
+  letter-spacing: 0;
+}
+.position-incoming {
+  background: var(--surface-sunken);
+  padding: var(--space-1) var(--space-4) var(--space-3);
+}
+.position-incoming h3 {
+  font-size: var(--text-small);
+}
+.position-incoming > div {
+  padding: var(--space-2) 0;
+  border-top: 1px solid var(--border);
+  font-size: var(--text-small);
+}
+.position-incoming small {
+  margin-top: var(--space-1);
+}
+.dynasty-app .position-recruit {
+  justify-content: space-between;
+  width: calc(100% - var(--space-6));
+  margin: var(--space-3);
+}
+.roster-actions {
+  margin: var(--space-5) 0;
+}
+
+.world-settings > .section-heading {
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.world-settings > .section-heading select {
+  width: auto;
+  max-width: 65%;
+}
+.world-settings .panel {
+  margin: var(--space-4) 0;
+}
+.world-settings .panel h3 {
+  margin-top: 0;
+}
+
+.alignment-fields .division-editor {
+  max-height: 340px;
+  overflow: auto;
+}
+/* Setup's steps as a progress track: each step a slanted number and its name over a bar that
+   lights gold up to the step you're on. No fills. */
+.setup-steps {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 var(--space-6);
+}
+.dynasty-app .setup-steps button {
+  flex: 1;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-1) var(--space-3);
+  border: 0;
+  border-bottom: 5px solid var(--surface-strong);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text-muted);
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.setup-steps button > span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-sunken);
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  transform: skewX(-10deg);
+}
+.dynasty-app .setup-steps button.done,
+.dynasty-app .setup-steps button.selected {
+  border-bottom-color: var(--star);
+  color: var(--text);
+}
+.setup-steps button.done > span,
+.setup-steps button.selected > span {
+  background: var(--brand-ink);
+  color: var(--trophy);
+}
+/* Setup's first screen: the universe and the sports side by side on a wide screen */
+.setup-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  gap: var(--section-gap);
+  align-items: stretch;
+  margin-bottom: var(--section-gap);
+}
+.dynasty-app .setup-top > *,
+.dynasty-app .setup-top > .panel + .section-card {
+  margin: 0;
+}
+.setup-rules {
+  display: grid;
+  gap: var(--section-gap);
+  align-items: start;
+}
+.setup-rules .panel {
+  margin: 0;
+}
+/* Setup's Back and Continue stay on screen however long the step is. */
+.setup-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin: var(--space-6) 0 0;
+  padding: var(--space-3) 0 calc(var(--space-3) + env(safe-area-inset-bottom));
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+.setup-review {
+  margin: 0;
+}
+.setup-review > .field {
+  margin-bottom: var(--space-6);
+}
+/* the choices as one spec sheet per group: the dynasty, then each sport */
+.setup-review-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+}
+.setup-review-rules {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+.setup-review-groups h3,
+.setup-review-rules h3 {
+  margin: 0;
+  font: 700 var(--text-body) / 1.2 var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.dynasty-setup .setup-summary {
+  position: static;
+}
+.dynasty-setup .school-picker {
+  max-height: 440px;
+}
+.dynasty-setup .setup-summary > p {
+  font-size: var(--text-small);
+}
+@media (min-width: 1500px) {
+  .position-board {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1100px) {
+  .position-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .team-context .school-field {
+    max-width: 100%;
+  }
+  .team-desk .page-title {
+    gap: var(--space-3);
+    align-items: center;
+  }
+  .team-desk .page-title h1 {
+    font-size: var(--text-display);
+  }
+  .team-desk .page-title select {
+    min-width: 0;
+    max-width: 45%;
+    font-size: var(--text-small);
+  }
+  .position-board {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  .position-column > header {
+    padding: var(--space-3) var(--space-4);
+  }
+  .position-players {
+    max-height: 440px;
+    overflow: auto;
+  }
+  .planning-player > div > b {
+    font-size: var(--text-small);
+  }
+  .team-desk > .section-heading select {
+    max-width: 55%;
+  }
+  .world-settings > .section-heading select {
+    font-size: var(--text-small);
+    max-width: 62%;
+  }
+  .world-settings > .section-heading h2 {
+    font-size: var(--text-heading);
+  }
+  .setup-steps {
+    gap: var(--space-1);
+    margin: var(--space-3) 0 var(--space-5);
+  }
+  .dynasty-app .setup-steps button {
+    min-height: 48px;
+    gap: var(--space-2);
+    font-size: var(--text-body);
+  }
+  .setup-steps button > span {
+    width: 26px;
+    height: 26px;
+    font-size: var(--text-body);
+  }
+  .dynasty-setup .school-picker {
+    max-height: 300px;
+  }
+  .dynasty-setup .setup-summary {
+    padding: var(--space-5);
+  }
+}
+.settings-fieldset {
+  border: 0;
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.school-schedule-editor > .section-heading {
+  flex-wrap: wrap;
+}
+
+.dynasty-app .schedule-invitation-leg .stepper {
+  grid-template-columns: var(--target) minmax(0, 1fr) var(--target);
+}
+.schedule-invitation-leg .stepper input {
+  appearance: textfield;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-inline: 1px solid var(--border);
+  border-radius: 0;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-invitation-leg .stepper input::-webkit-inner-spin-button {
+  appearance: none;
+}
+
+.dynasty-app .scheduling-invitations .dense-table td small {
+  display: block;
+  margin-left: 0;
+}
+@media (max-width: 600px) {
+  .dynasty-app .schedule-invitation-leg .field-row {
+    grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+  }
+  .dynasty-app .scheduling-invitations .tabs-list {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: var(--space-1);
+  }
+  .dynasty-app .scheduling-invitations .tabs-list > button {
+    min-width: 0;
+    padding-inline: var(--space-1);
+  }
+  .dynasty-app .scheduling-invitations table {
+    table-layout: fixed;
+    white-space: normal;
+  }
+  .dynasty-app .scheduling-invitations th:last-child {
+    width: 5.25rem;
+  }
+  .dynasty-app .scheduling-invitations .row-actions > button {
+    display: block;
+    width: 100%;
+  }
+  .dynasty-app .scheduling-invitations .row-actions > button + button {
+    margin: var(--space-1) 0 0;
+  }
+}
+
+.dynasty-app .school-schedule-editor > .section-heading h2,
+.dynasty-app .schedule-invitation-leg > .section-heading h2 {
+  color: var(--text);
+}

@@ -1,0 +1,747 @@
+/* Athletic calendar, sport tags and the sport switch. */
+.sport-tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-pill);
+  padding: var(--space-half) var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sport-tag.sport-football {
+  background: var(--sport-football-soft);
+  color: var(--sport-football);
+}
+.sport-tag.sport-mbb {
+  background: var(--sport-mbb-soft);
+  color: var(--sport-mbb);
+}
+.sport-tag {
+  gap: var(--space-1);
+}
+.sport-tag.sport-school {
+  background: var(--sport-school-soft);
+  color: var(--text-muted);
+}
+
+/* Month title and navigation share the grid's edges. */
+.calendar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-inline-start: auto;
+}
+.calendar-bar h2 {
+  margin: 0;
+  font: 800 var(--text-headline) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.calendar-bar h2 span {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* The month grid. Wide screens put each day's games and deadlines in its square. */
+.calendar-grid {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.calendar-weekdays,
+.calendar-week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.calendar-weekdays span {
+  padding: var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.calendar-week.this-week {
+  background: var(--surface-sunken);
+}
+.calendar-day {
+  min-height: 112px;
+  min-width: 0;
+  padding: var(--space-1);
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-half);
+}
+.calendar-week .calendar-day:first-child {
+  border-left: 0;
+}
+.calendar-weekdays + .calendar-week .calendar-day {
+  border-top: 0;
+}
+.calendar-day.outside .calendar-daynum {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+.calendar-daynum,
+.dynasty-app button.calendar-daynum {
+  align-self: flex-start;
+  min-width: 28px;
+  min-height: 28px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0 var(--space-1);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--text-small);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+button.calendar-daynum {
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+}
+button.calendar-daynum:hover {
+  background: var(--surface-sunken);
+}
+.calendar-grid .calendar-day button.calendar-daynum[aria-pressed='true'] {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+
+/* Sim to a day: every later square picks its day, the picked one is ringed, and today's number
+   is the filled pill. While a sim runs, the days still ahead of it are tinted and today walks
+   across the grid; each result pops in as its day passes. */
+.calendar-day.can-sim {
+  cursor: pointer;
+  transition: background var(--motion-fast);
+}
+.calendar-day.can-sim:hover {
+  background: var(--surface-sunken);
+}
+.calendar-day.picked {
+  box-shadow: inset 0 0 0 3px var(--text);
+}
+.calendar-day.is-today {
+  box-shadow: inset 0 0 0 2px var(--text-muted);
+  transition: box-shadow var(--motion-fast);
+}
+.calendar-grid .calendar-day.is-today .calendar-daynum {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.calendar-day.in-run {
+  background: var(--surface-sunken);
+}
+.calendar-grid[data-watching] .calendar-day.is-today {
+  box-shadow: inset 0 0 0 3px var(--positive);
+}
+.calendar-matchup.fresh .calendar-matchup-result {
+  animation: calendar-result-in var(--motion-slow) var(--ease-spring);
+}
+@keyframes calendar-result-in {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+.calendar-sim-live {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--positive);
+  animation: calendar-live var(--motion-loop) ease-in-out infinite alternate;
+}
+@keyframes calendar-live {
+  to {
+    opacity: 0.35;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .calendar-sim-live,
+  .calendar-matchup.fresh .calendar-matchup-result {
+    animation: none;
+  }
+}
+
+/* Sim to a picked day. */
+.calendar-sim {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  min-height: var(--target);
+}
+.calendar-sim-where {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+}
+.calendar-sim-where b {
+  font-size: var(--text-body);
+}
+.calendar-sim-where > svg {
+  color: var(--warning);
+}
+.calendar-sim.running {
+  position: sticky;
+  top: var(--space-2);
+  z-index: 5;
+  box-shadow: var(--elev-2);
+}
+.calendar-sim small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+@media (max-width: 600px) {
+  /* one row on phones too: the day and its count stacked at the left, the buttons at the right */
+  .calendar-sim {
+    flex-wrap: nowrap;
+    padding: var(--space-2) var(--space-3);
+  }
+  .calendar-sim-where {
+    flex: 1;
+    min-width: 0;
+    gap: 0 var(--space-2);
+  }
+}
+.calendar-sim-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+}
+.calendar-dots {
+  display: none;
+}
+.calendar-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: var(--space-half);
+}
+.dynasty-app .calendar-chip {
+  display: block;
+  width: 100%;
+  min-height: 24px;
+  padding: var(--space-half) var(--space-2);
+  border: 0;
+  border-left: 3px solid var(--text-muted);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  border-radius: var(--radius-sm);
+  background: var(--sport-school-soft);
+  color: var(--text);
+  text-align: left;
+  font-size: var(--text-small);
+  line-height: 1.25;
+}
+.calendar-chip b,
+.calendar-chip small {
+  display: block;
+  overflow-wrap: break-word;
+}
+.calendar-chip small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.dynasty-app .calendar-chip:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.dynasty-app .calendar-chip.sport-football {
+  background: var(--sport-football-soft);
+  border-left-color: var(--sport-football);
+}
+.dynasty-app .calendar-chip.sport-mbb {
+  background: var(--sport-mbb-soft);
+  border-left-color: var(--sport-mbb);
+}
+/* A deadline carries the alarm mark in the warning color, so the whole title fits. */
+.dynasty-app .calendar-chip .calendar-chip-deadline {
+  flex: none;
+  color: var(--warning);
+}
+.calendar-chip.past b {
+  color: var(--text-muted);
+}
+
+/* The month's list: phones only, under the small grid. */
+.calendar-list {
+  display: none;
+}
+.calendar-empty {
+  margin-top: var(--space-3);
+}
+@media (min-width: 761px) {
+  .calendar-empty {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .calendar-bar {
+    padding: var(--space-2);
+    gap: var(--space-2);
+  }
+  .calendar-day {
+    min-height: 48px;
+    align-items: center;
+    border-left: 0;
+    padding: var(--space-half);
+  }
+  .calendar-events {
+    display: none;
+  }
+  .calendar-dots {
+    display: flex;
+    gap: var(--space-1);
+  }
+  .calendar-dots i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--text-muted);
+  }
+  .calendar-dots i.sport-football {
+    background: var(--sport-football);
+  }
+  .calendar-dots i.sport-mbb {
+    background: var(--sport-mbb);
+  }
+  .calendar-day.busy .calendar-daynum {
+    background: var(--surface-sunken);
+  }
+  .calendar-week.this-week .calendar-day.busy .calendar-daynum {
+    background: var(--surface);
+  }
+  .calendar-list {
+    display: block;
+    margin-top: var(--space-4);
+  }
+}
+.calendar-list {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.calendar-entry {
+  display: grid;
+  grid-template-columns: 76px auto 1fr auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--border);
+  min-height: var(--target);
+}
+.calendar-entry .calendar-what {
+  grid-column: 3;
+}
+.calendar-entry .icon-btn {
+  grid-column: 4;
+}
+.calendar-entry:first-child {
+  border-top: 0;
+}
+.calendar-entry.past {
+  color: var(--text-muted);
+}
+.calendar-entry.today {
+  background: var(--surface-sunken);
+}
+.calendar-date {
+  font-size: var(--text-small);
+  font-variant-numeric: tabular-nums;
+  display: grid;
+}
+.calendar-date b {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.calendar-what {
+  display: grid;
+  min-width: 0;
+}
+.calendar-what b {
+  font-size: var(--text-body);
+}
+.calendar-entry.kind-deadline .calendar-what b::after {
+  content: ' · deadline';
+  font-weight: 400;
+  color: var(--warning);
+  font-size: var(--text-small);
+}
+.calendar-what small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+@media (max-width: 600px) {
+  .calendar-entry {
+    grid-template-columns: 60px 1fr auto;
+  }
+  .calendar-entry .sport-tag {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+  }
+  .calendar-entry .calendar-what {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .calendar-entry .icon-btn {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+}
+
+.sport-switch button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+}
+/* On the sport's own color the mark takes the button's ink */
+.dynasty-app .sport-switch button.selected .sport-icon {
+  color: inherit;
+}
+.dynasty-app .sport-switch button.selected.sport-football {
+  background: var(--sport-football);
+  color: var(--text-on-sport);
+}
+.dynasty-app .sport-switch button.selected.sport-mbb {
+  background: var(--sport-mbb);
+  color: var(--text-on-sport);
+}
+.sport-due {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: var(--space-2);
+  border-radius: 50%;
+  background: var(--warning);
+  vertical-align: 1px;
+}
+@media (max-width: 760px) {
+  .dynasty-app .game-header .sport-switch {
+    display: none;
+  }
+  .sport-switch-row {
+    display: flex;
+    justify-content: center;
+    margin: 0 0 var(--space-4);
+  }
+  .sport-switch-row:empty {
+    display: none;
+  }
+}
+@media (min-width: 761px) {
+  .sport-switch-row {
+    display: none;
+  }
+}
+
+/* Sports as cards: a head in the sport's color with its mark and name, the line under it. A sport
+   that is off greys its head. */
+.sport-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-3);
+}
+.dynasty-app .sport-picker .sport-options button.sport-card {
+  --sport: var(--sport-school);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-content: start;
+  justify-items: stretch;
+  gap: 0;
+  min-height: 150px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+.dynasty-app .sport-picker .sport-options button.sport-card.sport-football {
+  --sport: var(--sport-football);
+}
+.dynasty-app .sport-picker .sport-options button.sport-card.sport-mbb {
+  --sport: var(--sport-mbb);
+}
+.dynasty-app .sport-picker .sport-card > b {
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  padding-right: calc(var(--space-5) + var(--space-6));
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--sport) 88%, var(--glare)),
+    var(--sport)
+  );
+  color: var(--text-on-sport);
+  font: 700 var(--text-title) / 1 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: filter var(--motion-fast);
+}
+.dynasty-app .sport-picker .sport-options .sport-card > b .sport-icon {
+  color: inherit;
+}
+.dynasty-app .sport-picker .sport-card > .sport-features {
+  display: grid;
+  align-self: start;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+}
+/* each feature on its own line, marked in the sport's color */
+.dynasty-app .sport-picker .sport-features > span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  font: 600 var(--text-body) / 1.2 var(--font-ui);
+}
+.dynasty-app .sport-picker .sport-features > span::before {
+  content: '';
+  flex: none;
+  width: var(--space-2);
+  height: var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--sport);
+}
+.dynasty-app .sport-picker .sport-card[aria-pressed='false'] > b {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+.league-sports {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-1);
+}
+
+/* On the Calendar every sport shows, so the switch is greyed out */
+.sport-switch.off {
+  opacity: 0.6;
+}
+.sport-switch.off button:disabled {
+  opacity: 1;
+}
+.sport-switch.off button:disabled {
+  cursor: default;
+}
+/* A chip's mark leads its first line; a long title wraps under it at the chip's full width, never
+   cut off. */
+.dynasty-app .calendar-chip b > :not(:last-child) {
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: var(--space-1);
+}
+.dynasty-app .calendar-chip b > span {
+  display: inline;
+}
+
+/* A game of the player's own: a matchup tile in the opponent's colors. Their logo sits on a light
+   disc, their second color runs along the bottom, and the result shows once played. */
+.dynasty-app .calendar-matchup {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 64px;
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background:
+    linear-gradient(var(--school-secondary), var(--school-secondary)) bottom / 100% 4px no-repeat,
+    linear-gradient(
+      160deg,
+      var(--school-primary),
+      color-mix(in srgb, var(--school-primary) 80%, var(--matchup-deep))
+    );
+  color: var(--school-ink);
+  text-shadow: var(--school-halo, none);
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  box-shadow: var(--elev-1);
+  cursor: pointer;
+  transition:
+    transform var(--motion-fast) ease,
+    box-shadow var(--motion-fast) ease;
+}
+.dynasty-app .calendar-matchup:hover:not(:disabled) {
+  background:
+    linear-gradient(var(--school-secondary), var(--school-secondary)) bottom / 100% 4px no-repeat,
+    linear-gradient(
+      160deg,
+      var(--school-primary),
+      color-mix(in srgb, var(--school-primary) 80%, var(--matchup-deep))
+    );
+  color: var(--school-ink);
+  transform: translateY(-1px);
+  box-shadow: var(--elev-2);
+}
+/* Tiles and chips keep full strength during a sim. */
+:root
+  .dynasty-app
+  :is(.calendar-grid, .calendar-list)
+  :is(.calendar-matchup, .calendar-chip):disabled {
+  opacity: 1;
+  cursor: default;
+}
+/* In the month grid a whole school name fits on a line beside a smaller logo disc. */
+.calendar-grid .calendar-matchup-logo {
+  width: 32px;
+  height: 32px;
+}
+.calendar-grid .calendar-matchup-logo .school-logo {
+  width: 24px;
+  height: 24px;
+}
+.calendar-grid .calendar-matchup-text b {
+  font-size: var(--text-small);
+}
+.dynasty-app .calendar-matchup.today {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+.calendar-matchup-logo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--logo-disc);
+  box-shadow: var(--elev-1);
+}
+.calendar-matchup-logo .school-logo {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+.calendar-matchup-text {
+  display: grid;
+  min-width: 0;
+  gap: 1px;
+  position: relative;
+}
+.calendar-matchup-text > * {
+  overflow-wrap: break-word;
+  color: inherit;
+}
+.calendar-matchup-site {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.calendar-matchup-text b {
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+.dynasty-app .calendar-matchup .calendar-matchup-text small {
+  color: inherit;
+  font-size: var(--text-small);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.calendar-matchup-rank {
+  font-style: normal;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  text-shadow: none;
+}
+/* The result: a light plate in the corner with a colored W or L and the score. */
+.calendar-matchup-result {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  text-shadow: none;
+  font-size: var(--text-small);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: var(--elev-1);
+}
+.calendar-matchup-result.w b {
+  color: var(--positive);
+}
+.calendar-matchup-result.l b {
+  color: var(--negative);
+}
+.calendar-matchup.result-w .calendar-matchup-text,
+.calendar-matchup.result-l .calendar-matchup-text {
+  padding-top: var(--space-4);
+}
+/* On a game day the tile fills the cell. */
+.calendar-day:has(.calendar-matchup) .calendar-events,
+.calendar-day:has(.calendar-matchup) .calendar-events li:only-child {
+  flex: 1;
+  display: grid;
+}
+.calendar-dots .school-logo {
+  width: 18px;
+  height: 18px;
+}
+@media (max-width: 760px) {
+  .calendar-day:has(.calendar-matchup) .calendar-events {
+    display: none;
+  }
+  .calendar-entry.is-game .calendar-what {
+    grid-column: 2 / -1;
+    grid-row: 1;
+  }
+}

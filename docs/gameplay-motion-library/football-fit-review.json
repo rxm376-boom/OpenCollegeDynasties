@@ -1,0 +1,549 @@
+{
+  "basis": "Two-player browser previews on the football rig. Each trial places the second actor with a fixed horizontal offset and a yaw. The reach-and-shed fits align a grip midpoint with a point in front of the pads. Gaps refer to sampled landmarks. Treat them as placement evidence and check collisions across different body sizes in gameplay.",
+  "trials": [
+    {
+      "id": "handoff-transfer-trial",
+      "status": "grips-meet-exit-needs-fit",
+      "observation": "Near-matching grip heights at the trial transfer. The receiver and giver converge during the follow-through, so offset, facing or the exit needs adjustment.",
+      "participants": [
+        {
+          "key": "football/body-15/player/sequence_0176",
+          "sampleSeconds": 0.3,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-02/player/sequence_0319",
+          "sampleSeconds": 0.26,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": -2.007
+        }
+      ],
+      "secondParticipantOffsetM": [1.138, 0, 1.946],
+      "samples": [
+        {
+          "relativeSeconds": -0.12,
+          "anchorGapM": 0.597,
+          "horizontalPelvisGapM": 1.647
+        },
+        {
+          "relativeSeconds": -0.06,
+          "anchorGapM": 0.328,
+          "horizontalPelvisGapM": 1.403
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.015,
+          "horizontalPelvisGapM": 1.127
+        },
+        {
+          "relativeSeconds": 0.06,
+          "anchorGapM": 0.133,
+          "horizontalPelvisGapM": 0.883
+        },
+        {
+          "relativeSeconds": 0.12,
+          "anchorGapM": 0.196,
+          "horizontalPelvisGapM": 0.673
+        },
+        {
+          "relativeSeconds": 0.18,
+          "anchorGapM": 0.285,
+          "horizontalPelvisGapM": 0.516
+        }
+      ]
+    },
+    {
+      "id": "upright-runner-with-low-dive",
+      "status": "promising-contact-candidate",
+      "observation": "The tuned trial maintains side and rear separation as the first player continues upright and the other dives low. Check body sizes, full entry and exit, and ball ownership before binding.",
+      "participants": [
+        {
+          "key": "football/body-06/player/sequence_0004_variant_13",
+          "sampleSeconds": 0.2,
+          "anchor": ["lhip"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-06/player/sequence_0005_variant_13",
+          "sampleSeconds": 0.2,
+          "anchor": ["lwrist", "rwrist"],
+          "yawRadians": 0.262
+        }
+      ],
+      "secondParticipantOffsetM": [-0.082, 0, -0.984],
+      "samples": [
+        {
+          "relativeSeconds": -0.12,
+          "anchorGapM": 0.074,
+          "horizontalPelvisGapM": 0.876
+        },
+        {
+          "relativeSeconds": -0.06,
+          "anchorGapM": 0.047,
+          "horizontalPelvisGapM": 0.78
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.044,
+          "horizontalPelvisGapM": 0.684
+        },
+        {
+          "relativeSeconds": 0.06,
+          "anchorGapM": 0.059,
+          "horizontalPelvisGapM": 0.662
+        },
+        {
+          "relativeSeconds": 0.12,
+          "anchorGapM": 0.103,
+          "horizontalPelvisGapM": 0.687
+        }
+      ]
+    },
+    {
+      "id": "turning-fall-with-dive",
+      "status": "approach-needs-fit",
+      "observation": "The early cue aligns the wrist landmark with the hip, with the shoulders already close. Check whether the shared movement stays coherent through the later fall.",
+      "participants": [
+        {
+          "key": "football/body-06/player/sequence_0020_variant_04",
+          "sampleSeconds": 0.133333,
+          "anchor": ["lhip"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-06/player/sequence_0021_variant_04",
+          "sampleSeconds": 0.133333,
+          "anchor": ["lwrist", "rwrist"],
+          "yawRadians": -0.524
+        }
+      ],
+      "secondParticipantOffsetM": [0.476, 0, -0.257],
+      "samples": [
+        {
+          "relativeSeconds": -0.12,
+          "anchorGapM": 0.255,
+          "horizontalPelvisGapM": 0.577
+        },
+        {
+          "relativeSeconds": -0.06,
+          "anchorGapM": 0.106,
+          "horizontalPelvisGapM": 0.545
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.002,
+          "horizontalPelvisGapM": 0.533
+        },
+        {
+          "relativeSeconds": 0.06,
+          "anchorGapM": 0.084,
+          "horizontalPelvisGapM": 0.54
+        },
+        {
+          "relativeSeconds": 0.12,
+          "anchorGapM": 0.211,
+          "horizontalPelvisGapM": 0.661
+        }
+      ]
+    },
+    {
+      "id": "low-fall-with-recovery",
+      "status": "recovery-candidate",
+      "observation": "The first player falls and the other bends low beside them. The wrist and hip heights differ and the follow-through needs a different contact anchor.",
+      "participants": [
+        {
+          "key": "football/body-06/player/sequence_0030_variant_09",
+          "sampleSeconds": 0.266667,
+          "anchor": ["lhip"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-06/player/sequence_0031_variant_09",
+          "sampleSeconds": 0.266667,
+          "anchor": ["lwrist", "rwrist"],
+          "yawRadians": -1.047
+        }
+      ],
+      "secondParticipantOffsetM": [0.674, 0, -0.364],
+      "samples": [
+        {
+          "relativeSeconds": -0.12,
+          "anchorGapM": 0.512,
+          "horizontalPelvisGapM": 0.914
+        },
+        {
+          "relativeSeconds": -0.06,
+          "anchorGapM": 0.328,
+          "horizontalPelvisGapM": 0.859
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.151,
+          "horizontalPelvisGapM": 0.842
+        },
+        {
+          "relativeSeconds": 0.06,
+          "anchorGapM": 0.204,
+          "horizontalPelvisGapM": 0.802
+        },
+        {
+          "relativeSeconds": 0.12,
+          "anchorGapM": 0.375,
+          "horizontalPelvisGapM": 0.942
+        }
+      ]
+    },
+    {
+      "id": "crossing-handoff",
+      "status": "preview-fit",
+      "observation": "At the transfer the grips meet within 3 mm. The receiver tucks and the giver turns out. The pelvis separation stays above 1.48 m during the remainder of the clips.",
+      "participants": [
+        {
+          "key": "football/body-15/player/sequence_0176",
+          "sampleSeconds": 0.3333,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-02/player/sequence_0323",
+          "sampleSeconds": 0.2667,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": -2.2689
+        }
+      ],
+      "secondParticipantOffsetM": [0.1071, 0, 2.3938],
+      "samples": [
+        {
+          "relativeSeconds": -0.1333,
+          "anchorGapM": 0.7716,
+          "horizontalPelvisGapM": 1.7464
+        },
+        {
+          "relativeSeconds": -0.0667,
+          "anchorGapM": 0.1584,
+          "horizontalPelvisGapM": 1.6293
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.0026,
+          "horizontalPelvisGapM": 1.5469
+        },
+        {
+          "relativeSeconds": 0.0667,
+          "anchorGapM": 0.111,
+          "horizontalPelvisGapM": 1.498
+        },
+        {
+          "relativeSeconds": 0.1333,
+          "anchorGapM": 0.3165,
+          "horizontalPelvisGapM": 1.4979
+        },
+        {
+          "relativeSeconds": 0.2,
+          "anchorGapM": 0.629,
+          "horizontalPelvisGapM": 1.5563
+        },
+        {
+          "relativeSeconds": 0.2667,
+          "anchorGapM": 1.0006,
+          "horizontalPelvisGapM": 1.6415
+        },
+        {
+          "relativeSeconds": 0.3333,
+          "anchorGapM": 1.5477,
+          "horizontalPelvisGapM": 1.7732
+        }
+      ],
+      "measurements": {
+        "minimumPostContactPelvisGapM": 1.4869,
+        "endPelvisGapM": 2.8579,
+        "contactHeightDifferenceM": 0.0026
+      }
+    },
+    {
+      "id": "crossing-handoff-alt",
+      "status": "preview-fit",
+      "observation": "The receiver passes the giver on a different approach and gathers the ball. The sampled grip gap is below 7 mm at the transfer.",
+      "participants": [
+        {
+          "key": "football/body-11/player/sequence_0051",
+          "sampleSeconds": 0.3333,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-01/player/sequence_0517",
+          "sampleSeconds": 0.5333,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0.5236
+        }
+      ],
+      "secondParticipantOffsetM": [0.0645, 0, 2.2228],
+      "samples": [
+        {
+          "relativeSeconds": -0.1333,
+          "anchorGapM": 0.5182,
+          "horizontalPelvisGapM": 2.2672
+        },
+        {
+          "relativeSeconds": -0.0667,
+          "anchorGapM": 0.1161,
+          "horizontalPelvisGapM": 2.065
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.0069,
+          "horizontalPelvisGapM": 1.8638
+        },
+        {
+          "relativeSeconds": 0.0667,
+          "anchorGapM": 0.1139,
+          "horizontalPelvisGapM": 1.7
+        },
+        {
+          "relativeSeconds": 0.1333,
+          "anchorGapM": 0.3178,
+          "horizontalPelvisGapM": 1.5408
+        },
+        {
+          "relativeSeconds": 0.2,
+          "anchorGapM": 0.5557,
+          "horizontalPelvisGapM": 1.3693
+        },
+        {
+          "relativeSeconds": 0.2667,
+          "anchorGapM": 0.7588,
+          "horizontalPelvisGapM": 1.3131
+        },
+        {
+          "relativeSeconds": 0.3333,
+          "anchorGapM": 1.0487,
+          "horizontalPelvisGapM": 1.3671
+        }
+      ],
+      "measurements": {
+        "minimumPostContactPelvisGapM": 1.3131,
+        "endPelvisGapM": 2.0384,
+        "contactHeightDifferenceM": 0.0069
+      }
+    },
+    {
+      "id": "short-block-and-shed",
+      "status": "preview-fit",
+      "observation": "An upright reach and recoil make a short pass of shoulder and chest contact before the players turn apart.",
+      "participants": [
+        {
+          "key": "football/body-09/player/sequence_0051_variant_01",
+          "sampleSeconds": 0.3,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-09/player/sequence_0050_variant_01",
+          "sampleSeconds": 0.2333,
+          "anchor": ["up_torso"],
+          "yawRadians": 1.2217
+        }
+      ],
+      "secondParticipantOffsetM": [-0.5826, 0, 1.4044],
+      "samples": [
+        {
+          "relativeSeconds": -0.1,
+          "anchorGapM": 0.2821,
+          "horizontalPelvisGapM": 1.0785
+        },
+        {
+          "relativeSeconds": -0.05,
+          "anchorGapM": 0.1987,
+          "horizontalPelvisGapM": 1.0441
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.16,
+          "horizontalPelvisGapM": 1.0199
+        },
+        {
+          "relativeSeconds": 0.05,
+          "anchorGapM": 0.1722,
+          "horizontalPelvisGapM": 1.0145
+        },
+        {
+          "relativeSeconds": 0.1,
+          "anchorGapM": 0.2402,
+          "horizontalPelvisGapM": 1.0373
+        },
+        {
+          "relativeSeconds": 0.15,
+          "anchorGapM": 0.3975,
+          "horizontalPelvisGapM": 1.0655
+        },
+        {
+          "relativeSeconds": 0.2,
+          "anchorGapM": 0.5754,
+          "horizontalPelvisGapM": 1.1157
+        },
+        {
+          "relativeSeconds": 0.25,
+          "anchorGapM": 0.7479,
+          "horizontalPelvisGapM": 1.1976
+        },
+        {
+          "relativeSeconds": 0.3,
+          "anchorGapM": 0.9209,
+          "horizontalPelvisGapM": 1.3195
+        },
+        {
+          "relativeSeconds": 0.35,
+          "anchorGapM": 0.9789,
+          "horizontalPelvisGapM": 1.4216
+        }
+      ],
+      "measurements": {
+        "minimumPostContactPelvisGapM": 1.0069,
+        "endPelvisGapM": 2.3217,
+        "contactHeightDifferenceM": 0.0022
+      }
+    },
+    {
+      "id": "short-block-and-shed-alt",
+      "status": "preview-fit",
+      "observation": "Alternate upright contact with a shorter reach setup and a sharp lateral run-out.",
+      "participants": [
+        {
+          "key": "football/body-06/player/sequence_0215_variant_02",
+          "sampleSeconds": 0.0667,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-06/player/sequence_0214_variant_02",
+          "sampleSeconds": 0.1667,
+          "anchor": ["up_torso"],
+          "yawRadians": 1.2217
+        }
+      ],
+      "secondParticipantOffsetM": [-0.7229, 0, 1.0468],
+      "samples": [
+        {
+          "relativeSeconds": -0.1,
+          "anchorGapM": 0.3393,
+          "horizontalPelvisGapM": 1.3245
+        },
+        {
+          "relativeSeconds": -0.05,
+          "anchorGapM": 0.241,
+          "horizontalPelvisGapM": 1.2647
+        },
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.1626,
+          "horizontalPelvisGapM": 1.1226
+        },
+        {
+          "relativeSeconds": 0.05,
+          "anchorGapM": 0.1729,
+          "horizontalPelvisGapM": 1.0532
+        },
+        {
+          "relativeSeconds": 0.1,
+          "anchorGapM": 0.2055,
+          "horizontalPelvisGapM": 1.0632
+        },
+        {
+          "relativeSeconds": 0.15,
+          "anchorGapM": 0.3138,
+          "horizontalPelvisGapM": 1.1393
+        },
+        {
+          "relativeSeconds": 0.2,
+          "anchorGapM": 0.4473,
+          "horizontalPelvisGapM": 1.2693
+        },
+        {
+          "relativeSeconds": 0.25,
+          "anchorGapM": 0.5379,
+          "horizontalPelvisGapM": 1.3987
+        },
+        {
+          "relativeSeconds": 0.3,
+          "anchorGapM": 0.5963,
+          "horizontalPelvisGapM": 1.504
+        },
+        {
+          "relativeSeconds": 0.35,
+          "anchorGapM": 0.6335,
+          "horizontalPelvisGapM": 1.5905
+        }
+      ],
+      "measurements": {
+        "minimumPostContactPelvisGapM": 1.0435,
+        "endPelvisGapM": 2.0799,
+        "contactHeightDifferenceM": 0.0291
+      }
+    },
+    {
+      "id": "sustained-drive",
+      "status": "preview-fit",
+      "observation": "The braced player gives ground over a 0.45-second preview while the advancing player keeps the grip midpoint near the front of the pads. Treat later movement as a separate exit clip.",
+      "participants": [
+        {
+          "key": "football/body-05/player/sequence_0091",
+          "sampleSeconds": 0.1,
+          "anchor": ["LFOOTBALL", "RFOOTBALL"],
+          "yawRadians": 0
+        },
+        {
+          "key": "football/body-17/player/sequence_0109_variant_07",
+          "sampleSeconds": 0.05,
+          "anchor": ["up_torso"],
+          "yawRadians": 3.1476
+        }
+      ],
+      "secondParticipantOffsetM": [0.1243, 0, 1.3238],
+      "samples": [
+        {
+          "relativeSeconds": 0,
+          "anchorGapM": 0.2927,
+          "horizontalPelvisGapM": 1.3876
+        },
+        {
+          "relativeSeconds": 0.075,
+          "anchorGapM": 0.2011,
+          "horizontalPelvisGapM": 1.2831
+        },
+        {
+          "relativeSeconds": 0.15,
+          "anchorGapM": 0.137,
+          "horizontalPelvisGapM": 1.2128
+        },
+        {
+          "relativeSeconds": 0.225,
+          "anchorGapM": 0.1552,
+          "horizontalPelvisGapM": 1.1902
+        },
+        {
+          "relativeSeconds": 0.3,
+          "anchorGapM": 0.1376,
+          "horizontalPelvisGapM": 1.1751
+        },
+        {
+          "relativeSeconds": 0.375,
+          "anchorGapM": 0.1067,
+          "horizontalPelvisGapM": 1.1329
+        },
+        {
+          "relativeSeconds": 0.45,
+          "anchorGapM": 0.1306,
+          "horizontalPelvisGapM": 1.1826
+        }
+      ],
+      "measurements": {
+        "meanGripToPadPointM": 0.0985,
+        "maxGripToPadPointM": 0.1916,
+        "minimumShoulderCenterGapM": 0.4945,
+        "previewSeconds": 0.45
+      }
+    }
+  ]
+}

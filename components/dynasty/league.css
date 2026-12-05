@@ -1,0 +1,827 @@
+/* Online leagues: hub, lobby and the in-season ready bar. */
+.league-page .game-brand span {
+  display: inline-grid;
+  place-items: center;
+}
+/* League pages have no sidebar, so the header carries the logo home on every screen size. */
+@media (min-width: 761px) {
+  .dynasty-app.league-page .game-header {
+    display: flex;
+  }
+  .dynasty-app.league-page .header-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: 44px;
+  }
+}
+.league-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: var(--space-8) var(--space-10) 60px;
+}
+.league-content .page-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+}
+.league-content .muted {
+  color: var(--text-muted);
+}
+.league-cards {
+  display: grid;
+  gap: var(--space-3);
+}
+.league-hub .league-tile {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.league-hub .league-tile:focus-within,
+.league-hub .league-tile:hover {
+  border-color: var(--trophy);
+}
+.dynasty-app .league-hub .league-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  color: var(--text);
+  text-decoration: none;
+}
+.league-tile-universe {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-tile-universe b {
+  flex: 1;
+  min-width: 0;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+.league-card > div {
+  display: grid;
+  gap: var(--space-half);
+  flex: 1;
+  min-width: 0;
+}
+.league-card > div > span {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-card > svg {
+  flex: none;
+  color: var(--trophy);
+}
+.league-code {
+  display: flex;
+  gap: var(--space-3);
+  max-width: 480px;
+}
+.dynasty-app .league-code input {
+  flex: 1;
+  min-width: 0;
+}
+.dynasty-app .league-code input {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+.league-form {
+  display: grid;
+  gap: var(--space-half);
+  max-width: 640px;
+  margin-bottom: var(--space-6);
+}
+.overlay-content > .league-form {
+  max-width: none;
+  margin-bottom: 0;
+}
+.league-form .action-row {
+  display: flex;
+  gap: var(--space-3);
+  justify-content: flex-end;
+  margin-top: var(--space-3);
+}
+.league-timers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: var(--space-4);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.league-timers > small {
+  grid-column: 1 / -1;
+}
+.league-form small {
+  display: block;
+  font-weight: 400;
+  margin-top: var(--space-2);
+}
+.league-visibility {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+.league-seat {
+  display: grid;
+  gap: var(--space-3);
+}
+.league-lobby {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+.league-side {
+  display: grid;
+  gap: var(--space-3);
+}
+.league-start-reason {
+  font-size: var(--text-body);
+}
+.league-members {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3) 0;
+  display: grid;
+  gap: var(--space-half);
+}
+.league-members li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-1);
+  border-bottom: 1px solid var(--border);
+}
+.league-members li.me {
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+  padding-left: var(--space-2);
+}
+.league-member-name {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.league-member-name small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.league-presence {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--surface-strong);
+  flex: none;
+}
+.league-presence.online {
+  background: var(--positive);
+}
+.league-ready {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  white-space: nowrap;
+}
+.league-ready.yes {
+  color: var(--positive);
+  font-weight: 700;
+}
+.league-working {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+.dynasty-app .text-link.danger {
+  color: var(--negative);
+}
+
+/* In-season turn bar: the clock, who is in, then chat and submit. */
+.league-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-3) var(--space-10);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  font-size: var(--text-small);
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-sticky);
+}
+.league-turn-clock {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 150px;
+}
+.league-turn-label,
+.league-turn-count {
+  font-size: var(--text-small);
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.league-turn-clock b {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-heading);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.dynasty-app .league-turn-members {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  background: transparent;
+}
+.league-turn-count b {
+  font-size: var(--text-body);
+  color: var(--text);
+  letter-spacing: 0;
+}
+.league-bar-logos {
+  display: inline-flex;
+}
+.league-bar-logos span {
+  margin-left: calc(var(--space-2) * -1);
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: 0 0 0 2px var(--surface);
+  opacity: 0.45;
+  display: inline-grid;
+}
+.league-bar-logos span:first-child {
+  margin-left: 0;
+}
+.league-bar-logos span.ready {
+  opacity: 1;
+  box-shadow: 0 0 0 2px var(--positive);
+}
+.league-turn-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+.dynasty-app .league-ready-button {
+  min-width: 140px;
+  gap: var(--space-2);
+}
+.dynasty-app .league-ready-button.yes {
+  color: var(--positive);
+  border-color: color-mix(in srgb, var(--positive) 45%, transparent);
+}
+/* What the date needs, sport by sport, and where the league stops next. */
+/* Today by sport: a chip each, a check when nothing is due, an alert and a count when it is. */
+.league-turn-due {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.dynasty-app .league-turn-due .sport-due {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 30px;
+  padding: var(--space-1) var(--space-3) var(--space-1) var(--space-2);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.dynasty-app .league-turn-due .sport-due svg {
+  color: var(--positive);
+}
+.dynasty-app .league-turn-due .sport-due.due {
+  background: var(--warning-soft);
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--warning);
+}
+.dynasty-app .league-turn-due .sport-due.due svg {
+  color: var(--warning);
+}
+.sport-due-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--warning);
+  color: var(--surface);
+  font-size: var(--text-small);
+}
+.league-turn-next {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-left: auto;
+}
+.dynasty-app .league-through-button {
+  font-size: var(--text-small);
+}
+.league-turn-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+/* Members advance together from the bar. They can coach their own games against CPU schools. */
+.league-mode .hub-tasks {
+  grid-template-columns: minmax(0, 1fr);
+}
+.league-mode .hub-tasks .week-advance,
+.league-mode .hub-tasks.quiet {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .league-content {
+    padding: var(--space-6) var(--space-4) var(--space-14);
+  }
+  .league-content .page-title {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+  .dynasty-app .league-content .page-title > .primary {
+    justify-self: stretch;
+    width: 100%;
+  }
+  .league-lobby,
+  .league-visibility {
+    grid-template-columns: 1fr;
+  }
+  .league-bar {
+    flex-wrap: wrap;
+    padding: var(--space-2) var(--space-4);
+    gap: var(--space-2) var(--space-3);
+  }
+  /* Phones: label and clock on one line, a slim action row, so the sticky bar stays short. */
+  .league-turn-clock {
+    min-width: 0;
+    flex: 1 1 auto;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    align-items: baseline;
+    column-gap: var(--space-2);
+    row-gap: var(--space-2);
+  }
+  .league-turn-clock b {
+    font-size: var(--text-body);
+  }
+  .league-turn-clock b svg {
+    display: none;
+  }
+  .dynasty-app .league-turn-members {
+    padding: var(--space-1) 0;
+  }
+  .league-turn-actions .league-bar-board,
+  .dynasty-app .league-ready-button {
+    min-height: 40px;
+    padding-block: var(--space-2);
+  }
+  .league-turn-actions {
+    flex: 1 1 100%;
+  }
+  .dynasty-app .league-ready-button {
+    flex: 1 1 auto;
+  }
+  .league-bar-logos span:nth-child(n + 6) {
+    display: none;
+  }
+}
+.dynasty-app .league-code input {
+  margin: 0;
+}
+.dynasty-app .league-code button {
+  flex: none;
+  white-space: nowrap;
+}
+.overlay-panel .league-settings {
+  flex-basis: 100%;
+}
+
+/* League message board */
+.league-board-panel {
+  grid-column: 1 / -1;
+}
+.league-board {
+  display: grid;
+  gap: var(--space-3);
+}
+.league-board ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+  max-height: 340px;
+  overflow-y: auto;
+  align-content: start;
+}
+.league-board li {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+}
+.league-board li.mine {
+  background: var(--surface-sunken);
+}
+.league-board-who {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+}
+.league-board-who small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-board-reported {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--negative);
+  font-size: var(--text-small);
+}
+.league-board-tools {
+  margin-left: auto;
+  display: inline-flex;
+  gap: var(--space-half);
+}
+.dynasty-app .league-board-tools button {
+  color: var(--text-muted);
+}
+.league-board-notice {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-board li p {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-small);
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+.league-board form {
+  display: flex;
+  gap: var(--space-2);
+}
+.league-board form input {
+  flex: 1;
+  min-width: 0;
+}
+.dynasty-app .league-bar-board {
+  position: relative;
+  gap: var(--space-1);
+}
+.dynasty-app .league-bar-board.unread::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--negative);
+}
+
+.league-reminders {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.league-reminders p {
+  margin: 0;
+}
+
+.league-base {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+.league-base-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.league-base-row p {
+  display: grid;
+  gap: var(--space-half);
+  min-width: 0;
+  margin: 0;
+}
+.league-base-row small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-base-row button {
+  flex-shrink: 0;
+}
+.league-loading {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  margin: 12vh auto 0;
+  max-width: 420px;
+  text-align: center;
+}
+.league-loading h1 {
+  margin: 0;
+}
+.league-loading p {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+}
+.invite-code {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+}
+.friends-me {
+  color: var(--text-muted);
+}
+.league-lobby.is-open .league-board-panel {
+  grid-column: auto;
+}
+
+.league-console {
+  min-height: 100svh;
+  background:
+    linear-gradient(180deg, var(--broadcast-glass), var(--shade) min(80svh, 740px)),
+    url('/menu/dynasty-career.webp') center top / max(100%, 850px) auto no-repeat,
+    var(--shade);
+  color: var(--glare);
+}
+.league-console .league-content {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 1580px;
+  padding: var(--space-4) clamp(var(--space-4), 4vw, 72px) var(--space-6);
+}
+.console-menu .league-setup {
+  --menu-tile-height: clamp(150px, 19svh, 198px);
+}
+.league-console .offline-setup-head .page-title {
+  flex-direction: column;
+}
+.league-console .page-frame-detail :is(.facts, .league-sports) {
+  justify-content: center;
+}
+.league-console :is(.section-card, .league-side, .league-board-panel, .lobby-stage) {
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-top-color: var(--trophy);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+}
+.league-console :is(h2, .section-label) {
+  margin: 0;
+  color: var(--glare);
+  font: italic 900 var(--text-title) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.league-console:has(.league-hub) {
+  background:
+    radial-gradient(110% 460px at 58% 0%, var(--surface-raised), transparent), var(--shade);
+}
+.league-hub .page-title {
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--broadcast-edge);
+}
+.league-hub .page-title h1 {
+  font: italic 900 clamp(34px, 5vw, 64px) / 1.05 var(--font-display);
+  text-transform: uppercase;
+}
+.league-hub .page-frame-actions {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.league-hub .page-frame-actions .primary {
+  border-color: var(--trophy);
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+.league-directory {
+  display: grid;
+  align-items: start;
+  gap: var(--space-4);
+}
+.league-hub .league-directory .section-card {
+  margin: 0;
+}
+.league-hub .league-card > div > b {
+  font: 800 var(--text-heading) / 1.2 var(--font-display);
+  overflow-wrap: break-word;
+}
+.league-list-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.league-list-meta .league-sports {
+  margin-top: 0;
+}
+.league-stage-tag {
+  padding: var(--space-half) var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  color: var(--text);
+  font: 700 var(--text-small) / 1.3 var(--font-ui);
+}
+.league-hub .league-card .facts {
+  margin-top: var(--space-2);
+}
+.league-hub .league-public .facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 116px), 1fr));
+  gap: var(--space-2) var(--space-3);
+}
+.league-hub .league-public .fact {
+  display: grid;
+  gap: 0;
+  white-space: normal;
+}
+.league-hub .league-mine .status-flag {
+  width: fit-content;
+  margin: 0;
+}
+@media (min-width: 1101px) {
+  .league-directory:has(.league-mine) {
+    grid-template-columns: minmax(325px, 1fr) minmax(0, 1.8fr);
+  }
+}
+@media (max-width: 760px) {
+  .league-hub .page-frame-actions {
+    margin-left: 0;
+  }
+}
+.league-console .league-code {
+  display: grid;
+}
+.league-console .league-settings-step {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: start;
+}
+.league-console .league-settings-step .section-card {
+  display: grid;
+  gap: var(--space-3);
+}
+.league-console .league-settings-step .league-timers {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+.league-console .league-settings-step .league-visibility {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.league-console .lobby-stage {
+  --text-on-inverse: var(--glare);
+  --text-on-inverse-muted: var(--text-muted);
+  margin: 0;
+}
+.league-console .league-seat-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.league-console .league-seat-name {
+  display: grid;
+  flex: 1 1 145px;
+}
+.league-console .league-seat-summary strong {
+  font: 800 var(--text-heading) / 1.1 var(--font-display);
+}
+.league-console .league-seat-summary small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.league-console .lobby-stage-head {
+  margin-bottom: var(--space-3);
+}
+.league-console .lobby-stage-head p {
+  margin: var(--space-2) 0 0;
+}
+.league-console .lobby-members-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.league-console .lobby-members-heading span {
+  color: var(--trophy);
+  font-weight: 700;
+}
+.league-console .lobby-ready-actions {
+  flex-wrap: wrap;
+  margin-top: var(--space-3);
+}
+.league-console :is(.lobby-ready-actions, .lobby-first-actions) .primary {
+  border-color: var(--trophy);
+  background: var(--broadcast-gold);
+  color: var(--shade);
+}
+.league-console .lobby-seat {
+  min-width: 0;
+}
+.league-console .lobby-seat small:not(.lobby-coach) {
+  white-space: nowrap;
+}
+.league-console .league-lobby.is-open {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 760px) {
+  .league-console .league-settings-step,
+  .league-console .league-lobby.is-open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .league-console .lobby-countdown {
+    display: grid;
+    justify-items: end;
+  }
+}
+
+.league-tile-universe > span {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.league-tile-universe > svg {
+  flex: none;
+}
+.league-directory-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0 var(--space-4);
+}
+.league-directory-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-4);
+}
+.dynasty-app .league-universe-preview {
+  width: min(100%, 920px);
+}
+.league-universe-preview .overlay-content > .facts {
+  padding-bottom: var(--space-2);
+}
+.league-universe-preview .league-universe-conference {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+}
+.league-universe-conference h4 {
+  margin: 0 0 var(--space-2);
+}
+.league-universe-conference .universe-school-grid {
+  margin-top: var(--space-3);
+}

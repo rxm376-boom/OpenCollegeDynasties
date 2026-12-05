@@ -1,0 +1,3153 @@
+{
+  "sport": "football",
+  "screened": 2968,
+  "method": "Skeletal pose and short time-window screening of one representative per moving player group. Scores order candidates within a clue. They are neither probabilities nor animation markers.",
+  "clues": {
+    "football/body-01/player/sequence_0025": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6696,
+        "from": 0.5044,
+        "to": 0.7456
+      }
+    ],
+    "football/body-01/player/sequence_0028": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6438,
+        "from": 0.2209,
+        "to": 0.6186
+      }
+    ],
+    "football/body-01/player/sequence_0075": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5031,
+        "from": 0.1096,
+        "to": 0.3947
+      }
+    ],
+    "football/body-01/player/sequence_0076": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5209,
+        "from": 0.9034,
+        "to": 1.0576
+      }
+    ],
+    "football/body-01/player/sequence_0079": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5822,
+        "from": 0.0848,
+        "to": 0.4455
+      }
+    ],
+    "football/body-01/player/sequence_0092": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.6255,
+        "from": 0,
+        "to": 0.1312
+      }
+    ],
+    "football/body-01/player/sequence_0093": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.6094,
+        "from": 0,
+        "to": 0.1312
+      }
+    ],
+    "football/body-01/player/sequence_0110": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.528,
+        "from": 3.4472,
+        "to": 4.015
+      }
+    ],
+    "football/body-01/player/sequence_0148": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6061,
+        "from": 0.5508,
+        "to": 0.9915
+      }
+    ],
+    "football/body-01/player/sequence_0155": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6458,
+        "from": 0,
+        "to": 0.3298
+      }
+    ],
+    "football/body-01/player/sequence_0157": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2867,
+        "from": 0,
+        "to": 0.3556
+      }
+    ],
+    "football/body-01/player/sequence_0161": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5004,
+        "from": 0.0439,
+        "to": 0.2417
+      }
+    ],
+    "football/body-01/player/sequence_0186": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4194,
+        "from": 1.0746,
+        "to": 1.3816
+      }
+    ],
+    "football/body-01/player/sequence_0188": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3372,
+        "from": 0.2444,
+        "to": 0.4667
+      }
+    ],
+    "football/body-01/player/sequence_0213": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3766,
+        "from": 0.2621,
+        "to": 0.6989
+      }
+    ],
+    "football/body-01/player/sequence_0216": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4429,
+        "from": 0.4,
+        "to": 0.6889
+      }
+    ],
+    "football/body-01/player/sequence_0256": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7185,
+        "from": 0.243,
+        "to": 0.5743
+      }
+    ],
+    "football/body-01/player/sequence_0258": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4283,
+        "from": 0.4222,
+        "to": 0.7333
+      }
+    ],
+    "football/body-01/player/sequence_0260": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4549,
+        "from": 0.3333,
+        "to": 0.8667
+      }
+    ],
+    "football/body-01/player/sequence_0261": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3588,
+        "from": 0.1333,
+        "to": 0.6889
+      }
+    ],
+    "football/body-01/player/sequence_0262": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5586,
+        "from": 0.0222,
+        "to": 0.2889
+      }
+    ],
+    "football/body-01/player/sequence_0263": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2526,
+        "from": 0.3556,
+        "to": 0.6444
+      }
+    ],
+    "football/body-01/player/sequence_0312": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4643,
+        "from": 0.5921,
+        "to": 1.0746
+      }
+    ],
+    "football/body-01/player/sequence_0327": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5053,
+        "from": 0.3076,
+        "to": 0.5493
+      }
+    ],
+    "football/body-01/player/sequence_0337": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5144,
+        "from": 0,
+        "to": 0.2625
+      }
+    ],
+    "football/body-01/player/sequence_0342": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6319,
+        "from": 0.1106,
+        "to": 0.6413
+      }
+    ],
+    "football/body-01/player/sequence_0345": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6129,
+        "from": 0,
+        "to": 0.2817
+      }
+    ],
+    "football/body-01/player/sequence_0360": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4686,
+        "from": 0,
+        "to": 0.3281
+      }
+    ],
+    "football/body-01/player/sequence_0393": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6389,
+        "from": 0.2,
+        "to": 0.4
+      }
+    ],
+    "football/body-01/player/sequence_0394": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3686,
+        "from": 0.1544,
+        "to": 0.6838
+      }
+    ],
+    "football/body-01/player/sequence_0400": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4024,
+        "from": 0.0667,
+        "to": 0.6667
+      }
+    ],
+    "football/body-01/player/sequence_0428": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5342,
+        "from": 0.81,
+        "to": 1.1383
+      }
+    ],
+    "football/body-01/player/sequence_0447": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4833,
+        "from": 0.3961,
+        "to": 0.9243
+      }
+    ],
+    "football/body-01/player/sequence_0450": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3861,
+        "from": 0.4139,
+        "to": 0.9933
+      }
+    ],
+    "football/body-01/player/sequence_0451": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5854,
+        "from": 0.5867,
+        "to": 1.1733
+      }
+    ],
+    "football/body-01/player/sequence_0452": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3781,
+        "from": 2.1867,
+        "to": 2.7789
+      }
+    ],
+    "football/body-01/player/sequence_0458": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.418,
+        "from": 1.1522,
+        "to": 1.7283
+      }
+    ],
+    "football/body-01/player/sequence_0469": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6229,
+        "from": 0.0444,
+        "to": 0.6444
+      }
+    ],
+    "football/body-01/player/sequence_0511": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.8339,
+        "from": 0.4798,
+        "to": 0.9378
+      }
+    ],
+    "football/body-01/player/sequence_0515": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3795,
+        "from": 0.6808,
+        "to": 0.9882
+      }
+    ],
+    "football/body-01/player/sequence_0517": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.8137,
+        "from": 0.4802,
+        "to": 0.9605
+      }
+    ],
+    "football/body-01/player/sequence_0528": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3861,
+        "from": 1.6563,
+        "to": 2.1163
+      }
+    ],
+    "football/body-01/player/sequence_0544": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5895,
+        "from": 0.215,
+        "to": 0.6092
+      }
+    ],
+    "football/body-01/player/sequence_0545": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6882,
+        "from": 0.1229,
+        "to": 0.7129
+      }
+    ],
+    "football/body-01/player/sequence_0547": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7258,
+        "from": 0.621,
+        "to": 1.0557
+      }
+    ],
+    "football/body-01/player/sequence_0550": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5583,
+        "from": 0,
+        "to": 0.2833
+      }
+    ],
+    "football/body-01/player/sequence_0552": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5613,
+        "from": 0.2426,
+        "to": 0.8382
+      }
+    ],
+    "football/body-01/player/sequence_0566": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5267,
+        "from": 0.0222,
+        "to": 0.4
+      }
+    ],
+    "football/body-01/player/sequence_0575": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6364,
+        "from": 0.1741,
+        "to": 0.4136
+      }
+    ],
+    "football/body-01/player/sequence_0577": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5003,
+        "from": 0.1333,
+        "to": 0.4
+      }
+    ],
+    "football/body-01/player/sequence_0599": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.657,
+        "from": 1.0189,
+        "to": 1.4619
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4552,
+        "from": 1.4176,
+        "to": 1.7942
+      }
+    ],
+    "football/body-01/player/sequence_0609": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5327,
+        "from": 2.7083,
+        "to": 3.2861
+      }
+    ],
+    "football/body-01/player/sequence_0626": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5439,
+        "from": 0.1766,
+        "to": 0.5739
+      }
+    ],
+    "football/body-01/player/sequence_0649": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6247,
+        "from": 0.2444,
+        "to": 0.8
+      }
+    ],
+    "football/body-01/player/sequence_0666": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.9598,
+        "from": 0.0874,
+        "to": 0.3496
+      }
+    ],
+    "football/body-01/player/sequence_0674": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5698,
+        "from": 0.0219,
+        "to": 0.2625
+      }
+    ],
+    "football/body-01/player/sequence_0689": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.5402,
+        "from": 0.7111,
+        "to": 0.8667
+      }
+    ],
+    "football/body-01/player/sequence_0696": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.8339,
+        "from": 0.5556,
+        "to": 0.8222
+      }
+    ],
+    "football/body-01/player/sequence_0697": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.739,
+        "from": 0.8772,
+        "to": 1.1184
+      }
+    ],
+    "football/body-01/player/sequence_0699": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.6978,
+        "from": 0.7778,
+        "to": 0.9111
+      }
+    ],
+    "football/body-01/player/sequence_0702": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.3538,
+        "from": 0.5897,
+        "to": 0.808
+      }
+    ],
+    "football/body-01/player/sequence_0703": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.5145,
+        "from": 0.6115,
+        "to": 0.7862
+      }
+    ],
+    "football/body-01/player/sequence_0705": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.3916,
+        "from": 0.8537,
+        "to": 1.007
+      }
+    ],
+    "football/body-01/player/sequence_0707": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.8339,
+        "from": 0.5556,
+        "to": 0.8222
+      }
+    ],
+    "football/body-01/player/sequence_0717": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5692,
+        "from": 0.6781,
+        "to": 1.05
+      }
+    ],
+    "football/body-01/player/sequence_0718": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.539,
+        "from": 0.2424,
+        "to": 0.7932
+      }
+    ],
+    "football/body-01/player/sequence_0719": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4931,
+        "from": 0.022,
+        "to": 0.6171
+      }
+    ],
+    "football/body-01/player/sequence_0722": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.562,
+        "from": 0.1778,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0008": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6011,
+        "from": 0.1935,
+        "to": 0.5161
+      }
+    ],
+    "football/body-02/player/sequence_0009": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3355,
+        "from": 0.2,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0016": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.42,
+        "from": 0.2444,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0021": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4848,
+        "from": 0.5556,
+        "to": 0.8
+      }
+    ],
+    "football/body-02/player/sequence_0022": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4359,
+        "from": 0.3312,
+        "to": 0.5963
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3625,
+        "from": 0.3754,
+        "to": 0.7729
+      }
+    ],
+    "football/body-02/player/sequence_0025": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.9576,
+        "from": 0.0667,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0027": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5517,
+        "from": 0.6313,
+        "to": 0.9361
+      }
+    ],
+    "football/body-02/player/sequence_0029": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3354,
+        "from": 0.4,
+        "to": 0.9778
+      }
+    ],
+    "football/body-02/player/sequence_0030": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3434,
+        "from": 0.4,
+        "to": 1
+      }
+    ],
+    "football/body-02/player/sequence_0032": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3459,
+        "from": 0.3918,
+        "to": 0.9796
+      }
+    ],
+    "football/body-02/player/sequence_0034": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3263,
+        "from": 0.8667,
+        "to": 1.1333
+      }
+    ],
+    "football/body-02/player/sequence_0040": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.7942,
+        "from": 0.1333,
+        "to": 0.3333
+      }
+    ],
+    "football/body-02/player/sequence_0044": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5902,
+        "from": 0.1333,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0045": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6154,
+        "from": 0.4,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0046": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3216,
+        "from": 0.5897,
+        "to": 1.1793
+      }
+    ],
+    "football/body-02/player/sequence_0047": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3203,
+        "from": 0.4889,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0048": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4009,
+        "from": 0.7333,
+        "to": 1.1333
+      }
+    ],
+    "football/body-02/player/sequence_0051": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4076,
+        "from": 0,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0060": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5944,
+        "from": 0.4667,
+        "to": 0.9333
+      }
+    ],
+    "football/body-02/player/sequence_0061": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4855,
+        "from": 0.0667,
+        "to": 0.5333
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4995,
+        "from": 0.2667,
+        "to": 0.8
+      }
+    ],
+    "football/body-02/player/sequence_0076": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5841,
+        "from": 0,
+        "to": 0.4
+      }
+    ],
+    "football/body-02/player/sequence_0079": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7587,
+        "from": 0,
+        "to": 0.3111
+      }
+    ],
+    "football/body-02/player/sequence_0082": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6313,
+        "from": 0.1111,
+        "to": 0.4
+      }
+    ],
+    "football/body-02/player/sequence_0092": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3484,
+        "from": 0.2177,
+        "to": 0.8054
+      }
+    ],
+    "football/body-02/player/sequence_0094": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4825,
+        "from": 0.1778,
+        "to": 0.6667
+      }
+    ],
+    "football/body-02/player/sequence_0095": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5968,
+        "from": 0.9778,
+        "to": 1.2667
+      }
+    ],
+    "football/body-02/player/sequence_0096": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.7614,
+        "from": 0.1556,
+        "to": 0.5333
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.339,
+        "from": 1.0222,
+        "to": 1.3333
+      }
+    ],
+    "football/body-02/player/sequence_0099": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4363,
+        "from": 0.2,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0100": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5493,
+        "from": 0.3734,
+        "to": 0.6151
+      }
+    ],
+    "football/body-02/player/sequence_0106": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4528,
+        "from": 0.2,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0107": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5877,
+        "from": 0.0889,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0118": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5232,
+        "from": 0.1556,
+        "to": 0.7111
+      }
+    ],
+    "football/body-02/player/sequence_0126": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6042,
+        "from": 0.1333,
+        "to": 0.5778
+      }
+    ],
+    "football/body-02/player/sequence_0127": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4346,
+        "from": 0.2444,
+        "to": 0.8
+      }
+    ],
+    "football/body-02/player/sequence_0130": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4919,
+        "from": 0.5031,
+        "to": 1.05
+      }
+    ],
+    "football/body-02/player/sequence_0138": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3972,
+        "from": 0.5682,
+        "to": 1.049
+      }
+    ],
+    "football/body-02/player/sequence_0141": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4673,
+        "from": 0.6444,
+        "to": 1
+      }
+    ],
+    "football/body-02/player/sequence_0143": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4777,
+        "from": 0.8,
+        "to": 1.0667
+      }
+    ],
+    "football/body-02/player/sequence_0144": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4381,
+        "from": 0.0215,
+        "to": 0.2151
+      }
+    ],
+    "football/body-02/player/sequence_0146": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5183,
+        "from": 0.8114,
+        "to": 1.1404
+      }
+    ],
+    "football/body-02/player/sequence_0147": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5229,
+        "from": 0.6748,
+        "to": 1.0014
+      }
+    ],
+    "football/body-02/player/sequence_0148": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5687,
+        "from": 0.5521,
+        "to": 1.06
+      }
+    ],
+    "football/body-02/player/sequence_0150": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4641,
+        "from": 0.1333,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0152": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6162,
+        "from": 0.2444,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0154": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3873,
+        "from": 0.5778,
+        "to": 1.0667
+      }
+    ],
+    "football/body-02/player/sequence_0155": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2919,
+        "from": 0.1532,
+        "to": 0.7443
+      }
+    ],
+    "football/body-02/player/sequence_0158": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4382,
+        "from": 0.1325,
+        "to": 0.5079
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4091,
+        "from": 0.7287,
+        "to": 1.2146
+      }
+    ],
+    "football/body-02/player/sequence_0159": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3792,
+        "from": 0.6115,
+        "to": 1.2011
+      }
+    ],
+    "football/body-02/player/sequence_0160": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.421,
+        "from": 0.8,
+        "to": 1.3333
+      }
+    ],
+    "football/body-02/player/sequence_0161": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4439,
+        "from": 0.6353,
+        "to": 1.2269
+      }
+    ],
+    "football/body-02/player/sequence_0162": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4879,
+        "from": 0.5897,
+        "to": 1.0046
+      }
+    ],
+    "football/body-02/player/sequence_0163": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3686,
+        "from": 0.4222,
+        "to": 0.9333
+      }
+    ],
+    "football/body-02/player/sequence_0164": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5086,
+        "from": 0.5521,
+        "to": 1.1483
+      }
+    ],
+    "football/body-02/player/sequence_0166": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3651,
+        "from": 0.6567,
+        "to": 1.1383
+      }
+    ],
+    "football/body-02/player/sequence_0167": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3823,
+        "from": 0.0444,
+        "to": 0.4
+      }
+    ],
+    "football/body-02/player/sequence_0170": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4842,
+        "from": 0.7896,
+        "to": 1.3159
+      }
+    ],
+    "football/body-02/player/sequence_0171": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.7057,
+        "from": 0.0667,
+        "to": 0.4
+      }
+    ],
+    "football/body-02/player/sequence_0174": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4323,
+        "from": 0.195,
+        "to": 0.52
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3624,
+        "from": 0.26,
+        "to": 0.715
+      }
+    ],
+    "football/body-02/player/sequence_0185": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6267,
+        "from": 0.3778,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0189": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3862,
+        "from": 0.3778,
+        "to": 0.8667
+      }
+    ],
+    "football/body-02/player/sequence_0190": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4142,
+        "from": 0.4,
+        "to": 0.8
+      }
+    ],
+    "football/body-02/player/sequence_0191": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4124,
+        "from": 0.4,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0208": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4049,
+        "from": 0.7778,
+        "to": 1.1333
+      }
+    ],
+    "football/body-02/player/sequence_0209": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5151,
+        "from": 0.2444,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0210": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4867,
+        "from": 0.2395,
+        "to": 0.5224
+      }
+    ],
+    "football/body-02/player/sequence_0212": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4006,
+        "from": 0.8,
+        "to": 0.9333
+      }
+    ],
+    "football/body-02/player/sequence_0213": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4714,
+        "from": 0.2,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0214": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4758,
+        "from": 0.2667,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0219": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4563,
+        "from": 0.1778,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0221": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.3715,
+        "from": 0.5111,
+        "to": 1.0222
+      }
+    ],
+    "football/body-02/player/sequence_0227": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5924,
+        "from": 0.1778,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0231": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6263,
+        "from": 0.2222,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0234": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3838,
+        "from": 0.8444,
+        "to": 0.9556
+      }
+    ],
+    "football/body-02/player/sequence_0235": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3673,
+        "from": 1.2,
+        "to": 1.7333
+      }
+    ],
+    "football/body-02/player/sequence_0237": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4929,
+        "from": 0.6,
+        "to": 0.7778
+      }
+    ],
+    "football/body-02/player/sequence_0238": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5131,
+        "from": 0.7862,
+        "to": 0.9172
+      }
+    ],
+    "football/body-02/player/sequence_0240": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.474,
+        "from": 0.0667,
+        "to": 0.3333
+      }
+    ],
+    "football/body-02/player/sequence_0241": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5624,
+        "from": 0.6966,
+        "to": 1.0014
+      }
+    ],
+    "football/body-02/player/sequence_0267": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3616,
+        "from": 0.7333,
+        "to": 0.8889
+      }
+    ],
+    "football/body-02/player/sequence_0269": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.768,
+        "from": 0.9778,
+        "to": 1.4
+      }
+    ],
+    "football/body-02/player/sequence_0270": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5616,
+        "from": 0.8444,
+        "to": 1.3333
+      }
+    ],
+    "football/body-02/player/sequence_0271": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.409,
+        "from": 0.81,
+        "to": 1.2697
+      }
+    ],
+    "football/body-02/player/sequence_0272": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6533,
+        "from": 0.5079,
+        "to": 1.1042
+      }
+    ],
+    "football/body-02/player/sequence_0273": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6104,
+        "from": 0.7729,
+        "to": 1.06
+      }
+    ],
+    "football/body-02/player/sequence_0277": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5501,
+        "from": 0.8667,
+        "to": 1.1333
+      }
+    ],
+    "football/body-02/player/sequence_0286": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.8479,
+        "from": 0.1111,
+        "to": 0.5111
+      }
+    ],
+    "football/body-02/player/sequence_0287": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4697,
+        "from": 0.0444,
+        "to": 0.4667
+      }
+    ],
+    "football/body-02/player/sequence_0288": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7832,
+        "from": 0,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0290": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5462,
+        "from": 0.9413,
+        "to": 1.4667
+      }
+    ],
+    "football/body-02/player/sequence_0291": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4925,
+        "from": 0.9851,
+        "to": 1.401
+      }
+    ],
+    "football/body-02/player/sequence_0293": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5336,
+        "from": 0.9333,
+        "to": 1.4444
+      }
+    ],
+    "football/body-02/player/sequence_0294": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5045,
+        "from": 0.3111,
+        "to": 0.6
+      }
+    ],
+    "football/body-02/player/sequence_0295": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4412,
+        "from": 0.7425,
+        "to": 1.1793
+      }
+    ],
+    "football/body-02/player/sequence_0297": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.576,
+        "from": 0.9894,
+        "to": 1.517
+      }
+    ],
+    "football/body-02/player/sequence_0298": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4676,
+        "from": 0.5778,
+        "to": 0.9778
+      }
+    ],
+    "football/body-02/player/sequence_0304": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3743,
+        "from": 1.2,
+        "to": 1.4667
+      }
+    ],
+    "football/body-02/player/sequence_0312": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5796,
+        "from": 0.4444,
+        "to": 0.7556
+      }
+    ],
+    "football/body-02/player/sequence_0317": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4085,
+        "from": 0.4767,
+        "to": 0.8017
+      }
+    ],
+    "football/body-02/player/sequence_0319": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6093,
+        "from": 0.2,
+        "to": 0.5111
+      }
+    ],
+    "football/body-02/player/sequence_0323": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.419,
+        "from": 0.2,
+        "to": 0.5333
+      }
+    ],
+    "football/body-02/player/sequence_0326": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6567,
+        "from": 0.6889,
+        "to": 0.9556
+      }
+    ],
+    "football/body-02/player/sequence_0331": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2744,
+        "from": 0.7237,
+        "to": 1.3158
+      }
+    ],
+    "football/body-02/player/sequence_0337": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6648,
+        "from": 0.2177,
+        "to": 0.8054
+      }
+    ],
+    "football/body-02/player/sequence_0338": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5574,
+        "from": 0.283,
+        "to": 0.6313
+      }
+    ],
+    "football/body-02/player/sequence_0339": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.5098,
+        "from": 0.2444,
+        "to": 0.6222
+      }
+    ],
+    "football/body-02/player/sequence_0340": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4744,
+        "from": 0.6444,
+        "to": 1
+      }
+    ],
+    "football/body-02/player/sequence_0341": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2883,
+        "from": 0.2222,
+        "to": 0.8
+      }
+    ],
+    "football/body-02/player/sequence_0342": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.467,
+        "from": 0.4,
+        "to": 1
+      }
+    ],
+    "football/body-02/player/sequence_0343": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4625,
+        "from": 0.6444,
+        "to": 0.9333
+      }
+    ],
+    "football/body-02/player/sequence_0344": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3537,
+        "from": 0.2889,
+        "to": 0.8222
+      }
+    ],
+    "football/body-02/player/sequence_0345": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4327,
+        "from": 0.3778,
+        "to": 0.9778
+      }
+    ],
+    "football/body-03/player/sequence_0000": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.807,
+        "from": 0.0221,
+        "to": 0.4204
+      }
+    ],
+    "football/body-03/player/sequence_0002": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5166,
+        "from": 0,
+        "to": 0.1763
+      }
+    ],
+    "football/body-03/player/sequence_0003": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3485,
+        "from": 0.0667,
+        "to": 0.1778
+      }
+    ],
+    "football/body-03/player/sequence_0004": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.8187,
+        "from": 0,
+        "to": 0.5026
+      }
+    ],
+    "football/body-03/player/sequence_0005": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6311,
+        "from": 1.1299,
+        "to": 1.4844
+      }
+    ],
+    "football/body-03/player/sequence_0006": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6698,
+        "from": 0,
+        "to": 0.5755
+      }
+    ],
+    "football/body-03/player/sequence_0007": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3548,
+        "from": 0.0221,
+        "to": 0.155
+      }
+    ],
+    "football/body-03/player/sequence_0015": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5784,
+        "from": 0.0222,
+        "to": 0.6217
+      }
+    ],
+    "football/body-03/player/sequence_0016": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3297,
+        "from": 0.5535,
+        "to": 1.0406
+      }
+    ],
+    "football/body-03/player/sequence_0018": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4578,
+        "from": 0.0437,
+        "to": 0.5678
+      }
+    ],
+    "football/body-03/player/sequence_0019": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4389,
+        "from": 0.0222,
+        "to": 0.6222
+      }
+    ],
+    "football/body-03/player/sequence_0023": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5596,
+        "from": 0.0222,
+        "to": 0.4444
+      }
+    ],
+    "football/body-03/player/sequence_0024": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5101,
+        "from": 0.044,
+        "to": 0.5721
+      }
+    ],
+    "football/body-03/player/sequence_0025": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4874,
+        "from": 0.0439,
+        "to": 0.6366
+      }
+    ],
+    "football/body-03/player/sequence_0028": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5037,
+        "from": 0.5268,
+        "to": 0.9
+      }
+    ],
+    "football/body-03/player/sequence_0029": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5766,
+        "from": 0.5031,
+        "to": 0.7656
+      }
+    ],
+    "football/body-03/player/sequence_0031": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2628,
+        "from": 0.7051,
+        "to": 0.9696
+      }
+    ],
+    "football/body-03/player/sequence_0032": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3418,
+        "from": 0.5482,
+        "to": 0.6578
+      }
+    ],
+    "football/body-03/player/sequence_0035": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4783,
+        "from": 0.0888,
+        "to": 0.4663
+      }
+    ],
+    "football/body-03/player/sequence_0036": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5341,
+        "from": 0.0439,
+        "to": 0.6363
+      }
+    ],
+    "football/body-03/player/sequence_0037": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4261,
+        "from": 0.5105,
+        "to": 0.9321
+      }
+    ],
+    "football/body-03/player/sequence_0039": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3529,
+        "from": 0.4599,
+        "to": 0.9197
+      }
+    ],
+    "football/body-03/player/sequence_0050": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3541,
+        "from": 0.0439,
+        "to": 0.3075
+      }
+    ],
+    "football/body-03/player/sequence_0052": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7552,
+        "from": 0,
+        "to": 0.5937
+      }
+    ],
+    "football/body-03/player/sequence_0057": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6322,
+        "from": 0.6889,
+        "to": 1.0444
+      }
+    ],
+    "football/body-03/player/sequence_0058": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6218,
+        "from": 0,
+        "to": 0.4
+      }
+    ],
+    "football/body-03/player/sequence_0059": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7644,
+        "from": 0.1111,
+        "to": 0.4667
+      }
+    ],
+    "football/body-03/player/sequence_0065": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3813,
+        "from": 0.1333,
+        "to": 0.6889
+      }
+    ],
+    "football/body-05/player/sequence_0002": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2764,
+        "from": 0.4667,
+        "to": 0.7333
+      }
+    ],
+    "football/body-05/player/sequence_0005": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.438,
+        "from": 0.1966,
+        "to": 0.6552
+      }
+    ],
+    "football/body-05/player/sequence_0010": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4315,
+        "from": 0.6115,
+        "to": 1.0701
+      }
+    ],
+    "football/body-05/player/sequence_0011": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7827,
+        "from": 0.131,
+        "to": 0.6333
+      }
+    ],
+    "football/body-05/player/sequence_0012": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2687,
+        "from": 0.6,
+        "to": 0.8667
+      }
+    ],
+    "football/body-05/player/sequence_0019": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4155,
+        "from": 0.2612,
+        "to": 0.849
+      }
+    ],
+    "football/body-05/player/sequence_0039": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5536,
+        "from": 1,
+        "to": 1.4667
+      }
+    ],
+    "football/body-05/player/sequence_0086": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4383,
+        "from": 0.065,
+        "to": 0.5633
+      }
+    ],
+    "football/body-05/player/sequence_0102": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5437,
+        "from": 0.0911,
+        "to": 0.6833
+      }
+    ],
+    "football/body-05/player/sequence_0103": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6138,
+        "from": 0.3284,
+        "to": 0.7224
+      }
+    ],
+    "football/body-05/player/sequence_0117": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3597,
+        "from": 0.325,
+        "to": 0.8017
+      }
+    ],
+    "football/body-05/player/sequence_0123": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5935,
+        "from": 0.3298,
+        "to": 0.8574
+      }
+    ],
+    "football/body-05/player/sequence_0138": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5609,
+        "from": 0.0645,
+        "to": 0.6022
+      }
+    ],
+    "football/body-05/player/sequence_0139": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6841,
+        "from": 0.2667,
+        "to": 0.4667
+      }
+    ],
+    "football/body-05/player/sequence_0140": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5062,
+        "from": 0.6222,
+        "to": 1
+      }
+    ],
+    "football/body-05/player/sequence_0141": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3135,
+        "from": 0.2444,
+        "to": 0.8444
+      }
+    ],
+    "football/body-05/player/sequence_0156": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3258,
+        "from": 0.5556,
+        "to": 0.8444
+      }
+    ],
+    "football/body-05/player/sequence_0158": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4856,
+        "from": 0.1556,
+        "to": 0.7333
+      }
+    ],
+    "football/body-05/player/sequence_0160": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3862,
+        "from": 0.5333,
+        "to": 0.6889
+      }
+    ],
+    "football/body-05/player/sequence_0176": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3617,
+        "from": 0.5778,
+        "to": 1.0444
+      }
+    ],
+    "football/body-05/player/sequence_0179": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.7641,
+        "from": 1.5556,
+        "to": 2.1333
+      }
+    ],
+    "football/body-05/player/sequence_0180": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6882,
+        "from": 0.4444,
+        "to": 0.8222
+      }
+    ],
+    "football/body-05/player/sequence_0189": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4214,
+        "from": 0.3333,
+        "to": 0.8444
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4529,
+        "from": 0.2667,
+        "to": 0.4667
+      }
+    ],
+    "football/body-05/player/sequence_0190": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2814,
+        "from": 0.3333,
+        "to": 0.9333
+      }
+    ],
+    "football/body-05/player/sequence_0193": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3315,
+        "from": 0.4667,
+        "to": 0.6
+      }
+    ],
+    "football/body-05/player/sequence_0198": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5084,
+        "from": 0.2817,
+        "to": 0.78
+      }
+    ],
+    "football/body-05/player/sequence_0200": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5447,
+        "from": 0.2,
+        "to": 0.4444
+      }
+    ],
+    "football/body-05/player/sequence_0207": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4474,
+        "from": 0,
+        "to": 0.2667
+      }
+    ],
+    "football/body-05/player/sequence_0215": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5783,
+        "from": 0.2667,
+        "to": 0.4444
+      }
+    ],
+    "football/body-05/player/sequence_0216": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.4344,
+        "from": 1.4667,
+        "to": 1.8222
+      }
+    ],
+    "football/body-05/player/sequence_0217": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4213,
+        "from": 0.26,
+        "to": 0.845
+      }
+    ],
+    "football/body-05/player/sequence_0219": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3143,
+        "from": 0.0645,
+        "to": 0.5806
+      }
+    ],
+    "football/body-06/player/sequence_0018_variant_14": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3961,
+        "from": 0,
+        "to": 0.5482
+      }
+    ],
+    "football/body-06/player/sequence_0043_variant_12": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.5,
+        "from": 1.0667,
+        "to": 1.4667
+      }
+    ],
+    "football/body-06/player/sequence_0052_variant_08": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4016,
+        "from": 0.154,
+        "to": 0.418
+      }
+    ],
+    "football/body-06/player/sequence_0062_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4191,
+        "from": 0.7207,
+        "to": 0.9391
+      }
+    ],
+    "football/body-06/player/sequence_0072_variant_08": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6103,
+        "from": 0.0219,
+        "to": 0.5921
+      }
+    ],
+    "football/body-06/player/sequence_0080_variant_12": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3878,
+        "from": 0,
+        "to": 0.3333
+      }
+    ],
+    "football/body-06/player/sequence_0096_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6382,
+        "from": 0.1333,
+        "to": 0.6444
+      }
+    ],
+    "football/body-06/player/sequence_0135_variant_12": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.7242,
+        "from": 0.6798,
+        "to": 1.0746
+      }
+    ],
+    "football/body-06/player/sequence_0152_variant_01": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3398,
+        "from": 0.5778,
+        "to": 1.1333
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5454,
+        "from": 0.7778,
+        "to": 1.3778
+      }
+    ],
+    "football/body-06/player/sequence_0210_variant_12": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4238,
+        "from": 0.1333,
+        "to": 0.5778
+      },
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.72,
+        "from": 0.9556,
+        "to": 1.2
+      }
+    ],
+    "football/body-06/player/sequence_0222_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.8982,
+        "from": 0,
+        "to": 0.4222
+      }
+    ],
+    "football/body-06/player/sequence_0254_variant_14": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4748,
+        "from": 0.3289,
+        "to": 0.7237
+      }
+    ],
+    "football/body-06/player/sequence_0258_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.455,
+        "from": 0.7333,
+        "to": 1.2
+      }
+    ],
+    "football/body-06/player/sequence_0266_variant_06": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6738,
+        "from": 1.1556,
+        "to": 1.3333
+      }
+    ],
+    "football/body-06/player/sequence_0288_variant_14": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.338,
+        "from": 0.0219,
+        "to": 0.5921
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.384,
+        "from": 0.3289,
+        "to": 0.8114
+      }
+    ],
+    "football/body-06/player/sequence_0316_variant_08": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4916,
+        "from": 0.4173,
+        "to": 0.7027
+      }
+    ],
+    "football/body-06/player/sequence_0324_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4205,
+        "from": 0.0667,
+        "to": 0.2222
+      }
+    ],
+    "football/body-06/player/sequence_0338_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4384,
+        "from": 0.0667,
+        "to": 0.4222
+      }
+    ],
+    "football/body-06/player/sequence_0344_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3736,
+        "from": 0.4,
+        "to": 0.6889
+      }
+    ],
+    "football/body-06/player/sequence_0358_variant_06": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4833,
+        "from": 0.7778,
+        "to": 1.3111
+      }
+    ],
+    "football/body-06/player/sequence_0370_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5272,
+        "from": 0,
+        "to": 0.2796
+      }
+    ],
+    "football/body-06/player/sequence_0386_variant_14": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.396,
+        "from": 0,
+        "to": 0.5556
+      }
+    ],
+    "football/body-07/player/sequence_0056_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4321,
+        "from": 0.0667,
+        "to": 0.4667
+      }
+    ],
+    "football/body-08/player/sequence_0008_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6396,
+        "from": 0.0444,
+        "to": 0.3111
+      }
+    ],
+    "football/body-08/player/sequence_0025_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4528,
+        "from": 0.1333,
+        "to": 0.4667
+      }
+    ],
+    "football/body-08/player/sequence_0090_variant_03": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6549,
+        "from": 1.0667,
+        "to": 1.2889
+      }
+    ],
+    "football/body-09/player/sequence_0018_variant_05": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6529,
+        "from": 0.3333,
+        "to": 0.8667
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4362,
+        "from": 0.3556,
+        "to": 0.5111
+      }
+    ],
+    "football/body-09/player/sequence_0060_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5626,
+        "from": 0.2667,
+        "to": 0.4667
+      }
+    ],
+    "football/body-09/player/sequence_0061_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6616,
+        "from": 0.3276,
+        "to": 0.8299
+      }
+    ],
+    "football/body-09/player/sequence_0072_variant_06": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4923,
+        "from": 0.0221,
+        "to": 0.6183
+      }
+    ],
+    "football/body-09/player/sequence_0075_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3773,
+        "from": 0.1959,
+        "to": 0.6748
+      }
+    ],
+    "football/body-09/player/sequence_0078_variant_03": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3642,
+        "from": 0.8667,
+        "to": 1.4667
+      }
+    ],
+    "football/body-10/player/sequence_0011_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5446,
+        "from": 0.2444,
+        "to": 0.6667
+      }
+    ],
+    "football/body-10/player/sequence_0020_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.42,
+        "from": 0.0667,
+        "to": 0.2222
+      }
+    ],
+    "football/body-10/player/sequence_0049_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2974,
+        "from": 0.3467,
+        "to": 0.4767
+      }
+    ],
+    "football/body-10/player/sequence_0061_variant_03": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6564,
+        "from": 0.7333,
+        "to": 1.0889
+      }
+    ],
+    "football/body-10/player/sequence_0104_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4553,
+        "from": 0.1111,
+        "to": 0.6
+      }
+    ],
+    "football/body-11/player/sequence_0006": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6866,
+        "from": 0.7556,
+        "to": 1.1111
+      }
+    ],
+    "football/body-11/player/sequence_0007": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7282,
+        "from": 0.3111,
+        "to": 0.7778
+      }
+    ],
+    "football/body-11/player/sequence_0011": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4293,
+        "from": 0.6,
+        "to": 1.1111
+      }
+    ],
+    "football/body-11/player/sequence_0013": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4055,
+        "from": 0.5333,
+        "to": 1.1333
+      }
+    ],
+    "football/body-11/player/sequence_0017": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3838,
+        "from": 0.7333,
+        "to": 1.1778
+      }
+    ],
+    "football/body-11/player/sequence_0022": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5016,
+        "from": 0.4444,
+        "to": 0.9778
+      }
+    ],
+    "football/body-11/player/sequence_0023": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3647,
+        "from": 0,
+        "to": 0.2222
+      }
+    ],
+    "football/body-11/player/sequence_0024": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4869,
+        "from": 0.4889,
+        "to": 0.9111
+      }
+    ],
+    "football/body-11/player/sequence_0025": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.451,
+        "from": 0.5333,
+        "to": 1.0667
+      }
+    ],
+    "football/body-11/player/sequence_0029": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4372,
+        "from": 0,
+        "to": 0.2
+      }
+    ],
+    "football/body-11/player/sequence_0030": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7359,
+        "from": 0.4159,
+        "to": 0.81
+      }
+    ],
+    "football/body-11/player/sequence_0039": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4996,
+        "from": 0.088,
+        "to": 0.594
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5934,
+        "from": 0.33,
+        "to": 0.792
+      }
+    ],
+    "football/body-11/player/sequence_0040": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.545,
+        "from": 0.0877,
+        "to": 0.6798
+      }
+    ],
+    "football/body-11/player/sequence_0041": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.615,
+        "from": 0.3294,
+        "to": 0.7247
+      }
+    ],
+    "football/body-11/player/sequence_0049": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4039,
+        "from": 0.6333,
+        "to": 0.808
+      }
+    ],
+    "football/body-11/player/sequence_0051": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6929,
+        "from": 0.0222,
+        "to": 0.6
+      }
+    ],
+    "football/body-11/player/sequence_0052": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5162,
+        "from": 0.546,
+        "to": 1.1356
+      }
+    ],
+    "football/body-11/player/sequence_0055": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6255,
+        "from": 0.4667,
+        "to": 0.9556
+      }
+    ],
+    "football/body-11/player/sequence_0074": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5742,
+        "from": 0.8444,
+        "to": 1.3333
+      }
+    ],
+    "football/body-11/player/sequence_0077": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4562,
+        "from": 0.6,
+        "to": 0.8
+      }
+    ],
+    "football/body-11/player/sequence_0080": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4153,
+        "from": 0.4667,
+        "to": 0.8222
+      }
+    ],
+    "football/body-11/player/sequence_0082": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3021,
+        "from": 0,
+        "to": 0.3514
+      }
+    ],
+    "football/body-11/player/sequence_0105": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6935,
+        "from": 0.4222,
+        "to": 0.6222
+      }
+    ],
+    "football/body-11/player/sequence_0106": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6503,
+        "from": 0.3556,
+        "to": 0.5333
+      }
+    ],
+    "football/body-11/player/sequence_0116": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3251,
+        "from": 0.1556,
+        "to": 0.4444
+      }
+    ],
+    "football/body-11/player/sequence_0125": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5262,
+        "from": 0.1778,
+        "to": 0.4444
+      }
+    ],
+    "football/body-12/player/sequence_0006": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2734,
+        "from": 3.4617,
+        "to": 4.03
+      }
+    ],
+    "football/body-12/player/sequence_0021": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5,
+        "from": 3.0222,
+        "to": 3.5911
+      }
+    ],
+    "football/body-12/player/sequence_0022": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6045,
+        "from": 4.8878,
+        "to": 5.4767
+      }
+    ],
+    "football/body-13/player/sequence_0118": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.3516,
+        "from": 0.1556,
+        "to": 0.5111
+      }
+    ],
+    "football/body-13/player/sequence_0176": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4906,
+        "from": 0.1739,
+        "to": 0.4348
+      }
+    ],
+    "football/body-15/player/sequence_0003": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6958,
+        "from": 0.0438,
+        "to": 0.4159
+      }
+    ],
+    "football/body-15/player/sequence_0010": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4204,
+        "from": 0,
+        "to": 0.6
+      }
+    ],
+    "football/body-15/player/sequence_0025": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.3992,
+        "from": 0.3556,
+        "to": 0.4667
+      }
+    ],
+    "football/body-15/player/sequence_0026": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4259,
+        "from": 0.4,
+        "to": 0.9333
+      }
+    ],
+    "football/body-15/player/sequence_0027": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.4954,
+        "from": 0.528,
+        "to": 0.616
+      }
+    ],
+    "football/body-15/player/sequence_0039": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3833,
+        "from": 0.4667,
+        "to": 0.9333
+      }
+    ],
+    "football/body-15/player/sequence_0045": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4412,
+        "from": 0.6115,
+        "to": 0.7644
+      }
+    ],
+    "football/body-15/player/sequence_0046": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4248,
+        "from": 0.2,
+        "to": 0.5778
+      }
+    ],
+    "football/body-15/player/sequence_0049": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.8586,
+        "from": 0.5333,
+        "to": 0.9333
+      }
+    ],
+    "football/body-15/player/sequence_0062": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4826,
+        "from": 0.2,
+        "to": 0.6667
+      }
+    ],
+    "football/body-15/player/sequence_0066": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6014,
+        "from": 0.5333,
+        "to": 0.8
+      }
+    ],
+    "football/body-15/player/sequence_0075": [
+      {
+        "use": "snap.low-backward-hand-path",
+        "score": 0.573,
+        "from": 0.9234,
+        "to": 1.1213
+      }
+    ],
+    "football/body-15/player/sequence_0078": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5241,
+        "from": 0.2,
+        "to": 0.7556
+      }
+    ],
+    "football/body-15/player/sequence_0092": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4053,
+        "from": 0.2,
+        "to": 0.6889
+      }
+    ],
+    "football/body-15/player/sequence_0093": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4889,
+        "from": 0.2222,
+        "to": 0.6667
+      }
+    ],
+    "football/body-15/player/sequence_0107": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3622,
+        "from": 0.4136,
+        "to": 1.0014
+      }
+    ],
+    "football/body-15/player/sequence_0124": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3973,
+        "from": 0.7111,
+        "to": 0.8444
+      }
+    ],
+    "football/body-15/player/sequence_0129": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4414,
+        "from": 0.1316,
+        "to": 0.5702
+      }
+    ],
+    "football/body-15/player/sequence_0130": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3793,
+        "from": 0.0655,
+        "to": 0.546
+      }
+    ],
+    "football/body-15/player/sequence_0131": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2892,
+        "from": 0.0667,
+        "to": 0.2444
+      }
+    ],
+    "football/body-15/player/sequence_0132": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.6351,
+        "from": 0,
+        "to": 0.1333
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5814,
+        "from": 0.3333,
+        "to": 0.8889
+      }
+    ],
+    "football/body-15/player/sequence_0165": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5197,
+        "from": 0.3033,
+        "to": 0.3683
+      }
+    ],
+    "football/body-15/player/sequence_0176": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.777,
+        "from": 0.3111,
+        "to": 0.5778
+      }
+    ],
+    "football/body-15/player/sequence_0189": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5973,
+        "from": 0.6444,
+        "to": 0.9556
+      }
+    ],
+    "football/body-15/player/sequence_0196": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4934,
+        "from": 0.4,
+        "to": 0.7333
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5964,
+        "from": 0.3778,
+        "to": 0.9778
+      }
+    ],
+    "football/body-15/player/sequence_0228": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4595,
+        "from": 0.6,
+        "to": 0.8222
+      }
+    ],
+    "football/body-15/player/sequence_0229": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.466,
+        "from": 0.6444,
+        "to": 0.8667
+      },
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6205,
+        "from": 0,
+        "to": 0.2667
+      }
+    ],
+    "football/body-15/player/sequence_0253": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5748,
+        "from": 0.2621,
+        "to": 0.5241
+      }
+    ],
+    "football/body-15/player/sequence_0282": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3544,
+        "from": 0.0667,
+        "to": 0.6222
+      }
+    ],
+    "football/body-15/player/sequence_0283": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3949,
+        "from": 0.394,
+        "to": 0.8537
+      }
+    ],
+    "football/body-15/player/sequence_0288": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2572,
+        "from": 0.1111,
+        "to": 0.6
+      }
+    ],
+    "football/body-15/player/sequence_0326": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3137,
+        "from": 0.0667,
+        "to": 0.6
+      }
+    ],
+    "football/body-16/player/sequence_0002_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6063,
+        "from": 0.3333,
+        "to": 0.5778
+      }
+    ],
+    "football/body-16/player/sequence_0003_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3233,
+        "from": 0.2667,
+        "to": 0.7333
+      }
+    ],
+    "football/body-16/player/sequence_0008_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5374,
+        "from": 0.3701,
+        "to": 0.5878
+      }
+    ],
+    "football/body-16/player/sequence_0015_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3799,
+        "from": 0,
+        "to": 0.2444
+      }
+    ],
+    "football/body-16/player/sequence_0016_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5619,
+        "from": 0,
+        "to": 0.5778
+      }
+    ],
+    "football/body-16/player/sequence_0022_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6537,
+        "from": 0.2,
+        "to": 0.6
+      }
+    ],
+    "football/body-16/player/sequence_0026_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6063,
+        "from": 0.4,
+        "to": 0.6444
+      }
+    ],
+    "football/body-16/player/sequence_0027_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3233,
+        "from": 0.3333,
+        "to": 0.8
+      }
+    ],
+    "football/body-16/player/sequence_0034_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4761,
+        "from": 0.2612,
+        "to": 0.5224
+      }
+    ],
+    "football/body-16/player/sequence_0036_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6538,
+        "from": 0.2177,
+        "to": 0.6095
+      }
+    ],
+    "football/body-16/player/sequence_0041_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4186,
+        "from": 0,
+        "to": 0.2222
+      }
+    ],
+    "football/body-16/player/sequence_0052_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4279,
+        "from": 0.3918,
+        "to": 0.9796
+      }
+    ],
+    "football/body-16/player/sequence_0053_variant_00": [
+      {
+        "use": "handoff-or-receive.gather",
+        "score": 0.4124,
+        "from": 0.2177,
+        "to": 0.566
+      }
+    ],
+    "football/body-16/player/sequence_0061_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3918,
+        "from": 0.1556,
+        "to": 0.7333
+      }
+    ],
+    "football/body-16/player/sequence_0062_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4234,
+        "from": 0,
+        "to": 0.566
+      }
+    ],
+    "football/body-16/player/sequence_0063_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5394,
+        "from": 0.6095,
+        "to": 0.8707
+      }
+    ],
+    "football/body-16/player/sequence_0071_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5855,
+        "from": 0.1778,
+        "to": 0.3333
+      }
+    ],
+    "football/body-16/player/sequence_0084_variant_00": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2448,
+        "from": 0.0653,
+        "to": 0.6531
+      }
+    ],
+    "football/body-17/player/sequence_0002_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.791,
+        "from": 0.2621,
+        "to": 0.5678
+      }
+    ],
+    "football/body-17/player/sequence_0006_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.715,
+        "from": 0.6667,
+        "to": 0.9111
+      }
+    ],
+    "football/body-17/player/sequence_0020_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7143,
+        "from": 0.7675,
+        "to": 1.3377
+      }
+    ],
+    "football/body-17/player/sequence_0022_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3161,
+        "from": 0,
+        "to": 0.4889
+      }
+    ],
+    "football/body-17/player/sequence_0026_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6223,
+        "from": 1.408,
+        "to": 1.87
+      }
+    ],
+    "football/body-17/player/sequence_0032_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.54,
+        "from": 0.131,
+        "to": 0.7207
+      }
+    ],
+    "football/body-17/player/sequence_0038_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6577,
+        "from": 0.131,
+        "to": 0.5897
+      }
+    ],
+    "football/body-17/player/sequence_0054_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5268,
+        "from": 0.4667,
+        "to": 0.6889
+      }
+    ],
+    "football/body-17/player/sequence_0056_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4034,
+        "from": 1.4,
+        "to": 1.6
+      }
+    ],
+    "football/body-17/player/sequence_0059_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.6948,
+        "from": 0.2444,
+        "to": 0.5778
+      }
+    ],
+    "football/body-17/player/sequence_0060_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5277,
+        "from": 0.1556,
+        "to": 0.4
+      }
+    ],
+    "football/body-17/player/sequence_0090_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3431,
+        "from": 0.8,
+        "to": 0.9778
+      }
+    ],
+    "football/body-17/player/sequence_0092_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3557,
+        "from": 0.2222,
+        "to": 0.6667
+      }
+    ],
+    "football/body-17/player/sequence_0096_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.494,
+        "from": 0.172,
+        "to": 0.4946
+      }
+    ],
+    "football/body-17/player/sequence_0104_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4762,
+        "from": 0.2,
+        "to": 0.6
+      }
+    ],
+    "football/body-17/player/sequence_0122_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.2751,
+        "from": 0.065,
+        "to": 0.65
+      }
+    ],
+    "football/body-17/player/sequence_0132_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5333,
+        "from": 0,
+        "to": 0.3556
+      }
+    ],
+    "football/body-17/player/sequence_0138_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4862,
+        "from": 0.2627,
+        "to": 0.4597
+      }
+    ],
+    "football/body-17/player/sequence_0142_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.531,
+        "from": 0,
+        "to": 0.4
+      }
+    ],
+    "football/body-17/player/sequence_0154_variant_01": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.3913,
+        "from": 0.0667,
+        "to": 0.3111
+      }
+    ],
+    "football/body-17/player/sequence_0166_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.4789,
+        "from": 0.0667,
+        "to": 0.6222
+      }
+    ],
+    "football/body-17/player/sequence_0178_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5746,
+        "from": 0.1556,
+        "to": 0.6444
+      }
+    ],
+    "football/body-17/player/sequence_0182_variant_05": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.5417,
+        "from": 0.4,
+        "to": 0.95
+      }
+    ],
+    "football/body-17/player/sequence_0186_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7193,
+        "from": 0.0444,
+        "to": 0.3333
+      }
+    ],
+    "football/body-17/player/sequence_0196_variant_04": [
+      {
+        "use": "handoff.side-pocket-extension",
+        "score": 0.7501,
+        "from": 0.131,
+        "to": 0.4149
+      }
+    ]
+  }
+}

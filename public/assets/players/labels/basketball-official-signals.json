@@ -1,0 +1,60 @@
+{
+  "labels": [
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "timeout-30",
+      "name": "Thirty-second timeout",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "timeout-full",
+      "name": "Full timeout with clasp and spread",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "cancel-score",
+      "name": "Cancel score with crossed arms and a horizontal sweep",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "traveling",
+      "name": "Traveling with circling fists",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "double-dribble",
+      "name": "Illegal dribble with alternating downward palms",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "three-point-attempt",
+      "name": "Signal a three-point attempt with one raised hand",
+      "category": "gesture",
+      "confidence": "authored"
+    },
+    {
+      "library": "official-signals",
+      "rig": "staff",
+      "clip": "made-three-pointer",
+      "name": "Signal a made three-pointer with both arms",
+      "category": "gesture",
+      "confidence": "authored"
+    }
+  ]
+}

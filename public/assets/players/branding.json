@@ -1,0 +1,48 @@
+{
+  "presentation": "College Dynasties and generic unbranded character equipment",
+  "tattoosEnabled": false,
+  "footwear": {
+    "basketball": ["black", "white", "school-accent"],
+    "football": ["standard", "taped", "kicker"]
+  },
+  "manufacturerEquipmentNames": "Replaced with neutral style identifiers",
+  "cleanup": {
+    "removedTattooAndObsoleteBrandedTextureFiles": 866,
+    "deduplicatedPngFiles": 234,
+    "deduplicatedPngBytes": 1566646,
+    "modelBytesRemovedBySharingTexturesAndRemovingDecals": 28541452,
+    "removedDecalPrimitives": 34,
+    "sharedTextureReferences": 414
+  },
+  "currentTextures": {
+    "football": {
+      "pngFiles": 744,
+      "pngBytes": 20068904
+    },
+    "basketball": {
+      "pngFiles": 979,
+      "pngBytes": 8695545
+    }
+  },
+  "preservation": {
+    "retainedPlayerAnimationFilesUnchanged": 109,
+    "retainedStaffClipsCompared": 645,
+    "retainedStaffSamplersCompared": 85546,
+    "retainedModelsCompared": 61,
+    "geometryAndSkinPayloadsUnchanged": true,
+    "scope": "High-detail pruning and staff-pack consolidation; later basketball root changes are documented in verification.json."
+  },
+  "detailPolicy": "high-only",
+  "staffSelection": {
+    "football": {
+      "refereeClips": 127,
+      "coachClips": 127,
+      "selection": "All referee and coach-compatible motions retained; lossless file consolidation only."
+    },
+    "basketball": {
+      "clipExports": 391,
+      "banks": ["bench", "celebrations", "coaches", "common", "locomotion", "scenes", "turning"],
+      "method": "Exclude player-action categories and clips with explicit player-action tags. Mixed scene motions have physical descriptions; actor suitability and specific officiating meanings remain contextual."
+    }
+  }
+}

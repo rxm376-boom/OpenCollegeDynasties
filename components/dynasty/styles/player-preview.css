@@ -1,0 +1,63 @@
+.player-preview {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  background: radial-gradient(
+    ellipse 29% 4% at 50% 94%,
+    color-mix(in srgb, var(--shade) 58%, transparent),
+    transparent
+  );
+}
+
+.player-preview canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.player-preview canvas:active {
+  cursor: grabbing;
+}
+.player-preview[data-preview-state='loading'] canvas {
+  opacity: 0;
+}
+
+.player-preview-placeholder,
+.player-preview-rotation {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-on-color);
+}
+.player-preview-placeholder {
+  inset: 0;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.player-preview-placeholder img {
+  max-height: 42%;
+  object-fit: contain;
+}
+.player-preview-rotation {
+  bottom: var(--space-3);
+  right: var(--space-3);
+  padding: var(--space-half);
+  gap: var(--space-1);
+  background: color-mix(in srgb, var(--shade) 72%, transparent);
+  border: 1px solid color-mix(in srgb, var(--glare) 26%, transparent);
+  border-radius: var(--radius-md);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.player-preview-rotation button {
+  display: grid;
+  place-items: center;
+  color: inherit;
+}
+.player-preview-rotation button:focus-visible,
+.player-preview-rotation button:hover {
+  color: var(--trophy);
+}

@@ -1,0 +1,550 @@
+{
+  "basis": "Each candidate phase was sampled in the viewer. Joins compare end and start landmark positions after independent translation and heading removal. In-game continuity also depends on velocity, orientation, travel, ball state and simulation timing.",
+  "sequences": [
+    {
+      "id": "overhead-pass",
+      "label": "Lift, extend and recover",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "preparation",
+          "key": "basketball/passing/player/1SfbY7",
+          "seconds": 0.4
+        },
+        {
+          "phase": "extension-and-recovery",
+          "key": "basketball/passing/player/38oZJi",
+          "seconds": 0.316667
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0,
+          "handRmsM": 0,
+          "footRmsM": 0
+        }
+      ],
+      "remainingCheck": "Check ball grip during overhead lift and pick the release sample."
+    },
+    {
+      "id": "high-reach",
+      "label": "Takeoff, high reach, airborne finish and landing",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "takeoff",
+          "key": "basketball/jumping/player/35lSSz",
+          "seconds": 0.516667
+        },
+        {
+          "phase": "reach",
+          "key": "basketball/jumping/player/27QKc0",
+          "seconds": 0.233333
+        },
+        {
+          "phase": "airborne-continuation",
+          "key": "basketball/jumping/player/27QKc1",
+          "seconds": 0.366667
+        },
+        {
+          "phase": "landing",
+          "key": "basketball/jumping/player/27QKc2",
+          "seconds": 0.766667
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0016314914699950504,
+          "handRmsM": 0.0026953254905484228,
+          "footRmsM": 0.002198414314909636
+        },
+        {
+          "bodyRmsM": 0.001151621972118741,
+          "handRmsM": 0.0023632439569371434,
+          "footRmsM": 0.0006621789788267447
+        },
+        {
+          "bodyRmsM": 0.001937397287600034,
+          "handRmsM": 0.00300935557885736,
+          "footRmsM": 0.002550865343368795
+        }
+      ],
+      "remainingCheck": "Decide whether to bind as rebound or contest after checking ball contact and timing."
+    },
+    {
+      "id": "one-hand-rim-finish",
+      "label": "Approach, lift, extension and landing",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "approach-and-takeoff",
+          "key": "basketball/dunking/player/2ZXx6s",
+          "seconds": 0.328571
+        },
+        {
+          "phase": "lift",
+          "key": "basketball/dunking/player/4fO8h",
+          "seconds": 0.314286
+        },
+        {
+          "phase": "extension",
+          "key": "basketball/dunking/player/4fO8i",
+          "seconds": 0.2
+        },
+        {
+          "phase": "landing",
+          "key": "basketball/dunking/player/4fO8j",
+          "seconds": 0.228571
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0010022503014051065,
+          "handRmsM": 0.0012353278916951728,
+          "footRmsM": 0.0017175572770652442
+        },
+        {
+          "bodyRmsM": 0.001128197456121923,
+          "handRmsM": 0.001130626153951928,
+          "footRmsM": 0.0020221404501171263
+        },
+        {
+          "bodyRmsM": 0.0011390249119312523,
+          "handRmsM": 0.0008960209260949347,
+          "footRmsM": 0.0022162408488248645
+        }
+      ],
+      "remainingCheck": "Check the ball and rim alignment on the court."
+    },
+    {
+      "id": "backward-fall",
+      "label": "Fall, roll and return to ready",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "fall",
+          "key": "basketball/collisions/player/1EwMnX",
+          "seconds": 0.316667
+        },
+        {
+          "phase": "roll",
+          "key": "basketball/collisions/player/xrRDm",
+          "seconds": 0.583333
+        },
+        {
+          "phase": "recovery",
+          "key": "basketball/collisions/player/xrRDn",
+          "seconds": 1.2
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0026043771808246293,
+          "handRmsM": 0.004566981771367174,
+          "footRmsM": 0.0032049807331714104
+        },
+        {
+          "bodyRmsM": 0.006727387587317973,
+          "handRmsM": 0.006396203053374699,
+          "footRmsM": 0.011369828208904477
+        }
+      ],
+      "remainingCheck": "Use as a reaction candidate. Verify root position and both players before assigning it to a paired contact."
+    },
+    {
+      "id": "airborne-shot-fragment",
+      "label": "Airborne connector and extension",
+      "status": "partial",
+      "phases": [
+        {
+          "phase": "airborne-connector",
+          "key": "basketball/shooting/player/3mXJSa",
+          "seconds": 0.05
+        },
+        {
+          "phase": "extension",
+          "key": "basketball/shooting/player/3mXJSb",
+          "seconds": 0.183333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0012204217167301958,
+          "handRmsM": 0.0013008670185688188,
+          "footRmsM": 0.002096549307791261
+        }
+      ],
+      "remainingCheck": "Still needs compatible takeoff and landing."
+    },
+    {
+      "id": "jump-contest",
+      "label": "Short takeoff and extended recovery",
+      "status": "needs-blend",
+      "phases": [
+        {
+          "phase": "takeoff",
+          "key": "basketball/jumping/player/1CLE3c",
+          "seconds": 0.15
+        },
+        {
+          "phase": "reach-and-recovery",
+          "key": "basketball/scenes/player/ALdsg",
+          "seconds": 1.083333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.08878835078995441,
+          "handRmsM": 0.14829807673061707,
+          "footRmsM": 0.0863149832763698
+        }
+      ],
+      "remainingCheck": "Check height and blend continuity. This is an alternative candidate to the single clip 4B11ZE."
+    },
+    {
+      "id": "stationary-shot",
+      "label": "Stationary routine, lift and extension, step-out",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "routine",
+          "key": "basketball/shooting/player/2dRvcL",
+          "seconds": 3.033333
+        },
+        {
+          "phase": "lift-and-extension",
+          "key": "basketball/shooting/player/34DyxN",
+          "seconds": 0.833333
+        },
+        {
+          "phase": "follow-through-and-exit",
+          "key": "basketball/shooting/player/1LgZo0",
+          "seconds": 1.983333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0014579713931807275,
+          "handRmsM": 0.00194828039563098,
+          "footRmsM": 0.0016720403703260355
+        },
+        {
+          "bodyRmsM": 0.0014901858105619043,
+          "handRmsM": 0.002462809675959641,
+          "footRmsM": 0.0016325432612950262
+        }
+      ],
+      "remainingCheck": "Fit the ball to the shooting hand and select the launch sample. Preview as a free-throw candidate without binding it exclusively to free throws."
+    },
+    {
+      "id": "high-receive-to-crouch",
+      "label": "High reach, gather, and crouch",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "reach",
+          "key": "basketball/passing/player/2zLT4B",
+          "seconds": 0.416667
+        },
+        {
+          "phase": "gather-and-settle",
+          "key": "basketball/passing/player/3b5sP4",
+          "seconds": 0.4
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002543839371894376,
+          "handRmsM": 0.004675136147750122,
+          "footRmsM": 0.001535635373387864
+        }
+      ],
+      "remainingCheck": "Check hand position for a rebound or high pass before choosing the action."
+    },
+    {
+      "id": "high-receive-to-step",
+      "label": "Turning high reach and running gather",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "reach-in-stride",
+          "key": "basketball/passing/player/7oG22",
+          "seconds": 0.383333
+        },
+        {
+          "phase": "gather-and-step",
+          "key": "basketball/passing/player/3u811n",
+          "seconds": 0.383333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002101550756782553,
+          "handRmsM": 0.0041436636567173096,
+          "footRmsM": 0.0013417155063574153
+        }
+      ],
+      "remainingCheck": "Check incoming angle and grip through the turn."
+    },
+    {
+      "id": "high-receive-in-stride",
+      "label": "Forward high reach and running gather",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "reach-in-stride",
+          "key": "basketball/passing/player/WBzoP",
+          "seconds": 0.383333
+        },
+        {
+          "phase": "gather-and-run",
+          "key": "basketball/passing/player/220Ad6",
+          "seconds": 0.433333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.001416236738684609,
+          "handRmsM": 0.0022981825427933187,
+          "footRmsM": 0.0019785856059316887
+        }
+      ],
+      "remainingCheck": "Check incoming ball speed and grip through the exit."
+    },
+    {
+      "id": "low-receive-to-ready",
+      "label": "Step and reach low, gather back to ready",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "low-reach",
+          "key": "basketball/passing/player/4ZRPFr",
+          "seconds": 0.283333
+        },
+        {
+          "phase": "gather-and-exit",
+          "key": "basketball/passing/player/14kH6M",
+          "seconds": 0.516667
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002047592203866126,
+          "handRmsM": 0.002917721114157399,
+          "footRmsM": 0.002571083429218129
+        }
+      ],
+      "remainingCheck": "Check the incoming ball height and choose a ready or pivot exit."
+    },
+    {
+      "id": "moving-bounce-release",
+      "label": "Downward pass extension and recovery",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "release",
+          "key": "basketball/passing/player/4TgmVt",
+          "seconds": 0.466667
+        },
+        {
+          "phase": "recovery",
+          "key": "basketball/passing/player/2t69JQ",
+          "seconds": 0.333333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.001622781947767486,
+          "handRmsM": 0.0030381324855904505,
+          "footRmsM": 0.0013746954208115154
+        }
+      ],
+      "remainingCheck": "A preview ball releases at 0.450 seconds. Use the measured bounce and recovery as a starting fit."
+    },
+    {
+      "id": "stepping-low-pass-release",
+      "label": "Downward pass extension and recovery",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "release",
+          "key": "basketball/passing/player/1PGoL2",
+          "seconds": 0.45
+        },
+        {
+          "phase": "recovery",
+          "key": "basketball/passing/player/1RPxmD",
+          "seconds": 0.95
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002338938363161091,
+          "handRmsM": 0.0047084493201052955,
+          "footRmsM": 0.0014133232114417482
+        }
+      ],
+      "remainingCheck": "Choose the release point for a stepping, downward pass in the engine."
+    },
+    {
+      "id": "alternate-running-bounce-release",
+      "label": "Downward pass extension and recovery",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "release",
+          "key": "basketball/passing/player/4TgmYJ",
+          "seconds": 0.433333
+        },
+        {
+          "phase": "recovery",
+          "key": "basketball/passing/player/2t6AWQ",
+          "seconds": 0.633333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002373526718478929,
+          "handRmsM": 0.003694881527194085,
+          "footRmsM": 0.0029198389510382296
+        }
+      ],
+      "remainingCheck": "Choose the release point for this alternate running, downward pass in the engine."
+    },
+    {
+      "id": "one-hand-layup-fit",
+      "label": "layup",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "entry",
+          "key": "basketball/shooting/player/2t2Q4U",
+          "seconds": 0.1
+        },
+        {
+          "phase": "release",
+          "key": "basketball/shooting/player/2t2Q4V",
+          "seconds": 0.166667
+        },
+        {
+          "phase": "exit",
+          "key": "basketball/shooting/player/4KKXVh",
+          "seconds": 0.383333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0011052328940092276,
+          "handRmsM": 0.0015416796035493299,
+          "footRmsM": 0.0012334072725584428
+        },
+        {
+          "bodyRmsM": 0.0013871064607063593,
+          "handRmsM": 0.0022100970566923087,
+          "footRmsM": 0.0015481826442639067
+        }
+      ],
+      "remainingCheck": "The ball leaves from the sampled right-hand grip before reaching the rim. The previous phase and recovery are close-pose matches. Position the published shot relative to the rim in gameplay."
+    },
+    {
+      "id": "one-hand-dunk-fit",
+      "label": "one hand dunk",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "entry",
+          "key": "basketball/dunking-alternate/player/4N6Xqc",
+          "seconds": 0.216667
+        },
+        {
+          "phase": "release",
+          "key": "basketball/dunking-alternate/player/4He3rz",
+          "seconds": 0.433333
+        },
+        {
+          "phase": "continuation",
+          "key": "basketball/dunking-alternate/player/4He3s0",
+          "seconds": 0.383333
+        },
+        {
+          "phase": "continuation",
+          "key": "basketball/dunking-alternate/player/4He3s1",
+          "seconds": 0.3
+        },
+        {
+          "phase": "exit",
+          "key": "basketball/dunking-alternate/player/4He3s2",
+          "seconds": 0.533333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.002038315705838189,
+          "handRmsM": 0.00237781696099593,
+          "footRmsM": 0.003547839624334769
+        },
+        {
+          "bodyRmsM": 0.0012891656862741429,
+          "handRmsM": 0.0019429464737866567,
+          "footRmsM": 0.0018974021713912296
+        },
+        {
+          "bodyRmsM": 0.0011431372766790974,
+          "handRmsM": 0.001590847258538611,
+          "footRmsM": 0.0017822694801853003
+        },
+        {
+          "bodyRmsM": 0.0011318076986249481,
+          "handRmsM": 0.0010293750531269181,
+          "footRmsM": 0.001987911341081421
+        }
+      ],
+      "remainingCheck": "The grip needs additional root lift to meet the competition rim at its normal height. This preview adds the stated lift at release and compares the downward path to the rim."
+    },
+    {
+      "id": "two-hand-dunk-fit",
+      "label": "two hand dunk",
+      "status": "close-join",
+      "phases": [
+        {
+          "phase": "entry",
+          "key": "basketball/dunking-alternate/player/1wc94R",
+          "seconds": 0.216667
+        },
+        {
+          "phase": "release",
+          "key": "basketball/dunking-alternate/player/435atW",
+          "seconds": 0.316667
+        },
+        {
+          "phase": "continuation",
+          "key": "basketball/dunking-alternate/player/435atX",
+          "seconds": 1.383333
+        },
+        {
+          "phase": "exit",
+          "key": "basketball/dunking-alternate/player/435atY",
+          "seconds": 0.383333
+        }
+      ],
+      "joins": [
+        {
+          "bodyRmsM": 0.0014745970636075498,
+          "handRmsM": 0.0019904831071878093,
+          "footRmsM": 0.0021536209044305137
+        },
+        {
+          "bodyRmsM": 0.0015052329553926081,
+          "handRmsM": 0.0014010281938633708,
+          "footRmsM": 0.0029480063602373378
+        },
+        {
+          "bodyRmsM": 0.001444372470429049,
+          "handRmsM": 0.0024305501434860296,
+          "footRmsM": 0.0013526553515215945
+        }
+      ],
+      "remainingCheck": "The grip needs additional root lift to meet the competition rim at its normal height. This preview adds the stated lift at release and compares the downward path to the rim."
+    }
+  ]
+}

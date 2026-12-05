@@ -1,0 +1,20 @@
+/* Global game presentation. Colors come from tokens.css. */
+:root {
+  background: var(--bg);
+}
+.dynasty-app button:disabled {
+  opacity: 0.6;
+}
+.dynasty-app img[src*='/logos/'] {
+  background: var(--logo-plate);
+  border-radius: var(--radius-md);
+  padding: var(--space-1);
+  object-fit: contain;
+}
+.dynasty-app input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+.dynasty-app button {
+  transition: border-color var(--motion-fast);
+}

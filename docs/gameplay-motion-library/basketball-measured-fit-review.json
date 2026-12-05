@@ -1,0 +1,4032 @@
+{
+  "method": "Candidate GLB animation tracks are evaluated on the high-detail player rig at 60 samples per second. These trials verify the stated pose, motion, or phase join in rig space.",
+  "trials": [
+    {
+      "id": "basketball-movement.idle",
+      "action": "movement.idle",
+      "measured": true,
+      "clips": [
+        "basketball/common/player/1BA9gh"
+      ],
+      "kind": "motion",
+      "usage": "Repeat the weight shift in place while waiting for the next action.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.9
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0,
+          0,
+          0
+        ],
+        "pathM": 0.0558,
+        "grossYawChangeDegrees": 0.064574,
+        "openingMps": 0.0636,
+        "closingMps": 0.0545,
+        "endpointDifference": {
+          "poseRmsM": 0.0012,
+          "maxLandmarkGapM": 0.002,
+          "maxAnkleGapM": 0.002
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.walk",
+      "action": "movement.walk",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/4a7SSL"
+      ],
+      "kind": "motion",
+      "usage": "Take the authored walking stride with its horizontal travel. Use a measured transition before playing a different step.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.35
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.0433,
+          -0.2496,
+          -1.2452
+        ],
+        "pathM": 1.2466,
+        "grossYawChangeDegrees": 6.189457,
+        "openingMps": 3.7523,
+        "closingMps": 3.0039,
+        "endpointDifference": {
+          "poseRmsM": 0.212,
+          "maxLandmarkGapM": 0.4314,
+          "maxAnkleGapM": 0.4314
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.jog",
+      "action": "movement.jog",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/3LG1A4"
+      ],
+      "kind": "motion",
+      "usage": "Supply world translation from the measured jogging stride.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.7
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0,
+          -0.0001,
+          0
+        ],
+        "pathM": 0.2065,
+        "grossYawChangeDegrees": 0.10143,
+        "openingMps": 0.1374,
+        "closingMps": 0.2263,
+        "estimatedForwardGroundSpeedMps": 3.6216,
+        "stanceVelocitySamples": 25,
+        "reviewedGroundSpeedMps": 2.33,
+        "endpointDifference": {
+          "poseRmsM": 0.0012,
+          "maxLandmarkGapM": 0.0015,
+          "maxAnkleGapM": 0.0014
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.run",
+      "action": "movement.run",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/38Az33"
+      ],
+      "kind": "motion",
+      "usage": "Supply world translation from the measured running stride.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.8167
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0,
+          -0.0001,
+          0
+        ],
+        "pathM": 0.1616,
+        "grossYawChangeDegrees": 0.097575,
+        "openingMps": 0.1106,
+        "closingMps": 0.08,
+        "estimatedForwardGroundSpeedMps": 2.7948,
+        "stanceVelocitySamples": 33,
+        "endpointDifference": {
+          "poseRmsM": 0.0014,
+          "maxLandmarkGapM": 0.0031,
+          "maxAnkleGapM": 0.0031
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.sprint",
+      "action": "movement.sprint",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/2tvIGf"
+      ],
+      "kind": "motion",
+      "usage": "Use the higher-cadence stride and move the actor using its ground-speed estimate.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.5167
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0,
+          0,
+          0.0001
+        ],
+        "pathM": 0.2402,
+        "grossYawChangeDegrees": 0.005295,
+        "openingMps": 0.3322,
+        "closingMps": 0.4092,
+        "estimatedForwardGroundSpeedMps": 6.3206,
+        "stanceVelocitySamples": 15,
+        "endpointDifference": {
+          "poseRmsM": 0.002,
+          "maxLandmarkGapM": 0.0042,
+          "maxAnkleGapM": 0.0042
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.brake",
+      "action": "movement.brake",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/4KKXVi"
+      ],
+      "kind": "motion",
+      "usage": "Take the root deceleration from the clip and arrive in the balanced standing pose.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.0333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.5859,
+          -0.1811,
+          -1.7836
+        ],
+        "pathM": 1.9006,
+        "grossYawChangeDegrees": -4.440981,
+        "openingMps": 2.8744,
+        "closingMps": 0.4821,
+        "endpointDifference": {
+          "poseRmsM": 0.2568,
+          "maxLandmarkGapM": 0.6423,
+          "maxAnkleGapM": 0.6423
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.backpedal",
+      "action": "movement.backpedal",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/2TFRqT"
+      ],
+      "kind": "motion",
+      "usage": "Use the measured reverse path with the torso facing the action.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.4333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.2192,
+          0.034,
+          0.9346
+        ],
+        "pathM": 0.9612,
+        "grossYawChangeDegrees": 12.653532,
+        "openingMps": 2.4018,
+        "closingMps": 1.7571,
+        "endpointDifference": {
+          "poseRmsM": 0.1799,
+          "maxLandmarkGapM": 0.3121,
+          "maxAnkleGapM": 0.3121
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.defensive-slide",
+      "action": "movement.defensive-slide",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/4BoFoj"
+      ],
+      "kind": "motion",
+      "usage": "Use a lateral stepping segment while facing the ball.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.4333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.2112,
+          -0.0082,
+          -0.1273
+        ],
+        "pathM": 0.2561,
+        "grossYawChangeDegrees": 10.513391,
+        "openingMps": 0.6645,
+        "closingMps": 0.4206,
+        "endpointDifference": {
+          "poseRmsM": 0.1025,
+          "maxLandmarkGapM": 0.1572,
+          "maxAnkleGapM": 0.1302
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.plant-cut",
+      "action": "movement.plant-cut",
+      "measured": true,
+      "clips": [
+        "basketball/scenes/player/XQLq2"
+      ],
+      "kind": "motion",
+      "usage": "Take the directional change from the entry-to-exit root path.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.1833
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          1.4775,
+          0.2527,
+          -1.3246
+        ],
+        "pathM": 2.4476,
+        "grossYawChangeDegrees": -12.988307,
+        "openingMps": 2.9832,
+        "closingMps": 1.5078,
+        "endpointDifference": {
+          "poseRmsM": 0.4273,
+          "maxLandmarkGapM": 0.7202,
+          "maxAnkleGapM": 0.7202
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.pivot",
+      "action": "movement.pivot",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1vQP3K"
+      ],
+      "kind": "motion",
+      "usage": "Use the tight measured stepping turn and bind the facing from its final stance.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.2667
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.0612,
+          0.0257,
+          -0.0319
+        ],
+        "pathM": 0.1762,
+        "grossYawChangeDegrees": 26.689543,
+        "openingMps": 1.0852,
+        "closingMps": 0.5371,
+        "endpointDifference": {
+          "poseRmsM": 0.3048,
+          "maxLandmarkGapM": 0.4981,
+          "maxAnkleGapM": 0.4981
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.burst",
+      "action": "movement.burst",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1HtMrj"
+      ],
+      "kind": "motion",
+      "usage": "Use the rising root speed in the opening strides.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.8667
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.6304,
+          -0.0244,
+          -1.3839
+        ],
+        "pathM": 2.0979,
+        "grossYawChangeDegrees": 11.252323,
+        "openingMps": 0.4249,
+        "closingMps": 3.4795,
+        "endpointDifference": {
+          "poseRmsM": 0.4994,
+          "maxLandmarkGapM": 0.8485,
+          "maxAnkleGapM": 0.5434
+        }
+      }
+    },
+    {
+      "id": "basketball-movement.jump-stop",
+      "action": "movement.jump-stop",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/2dtPFD"
+      ],
+      "kind": "landing",
+      "usage": "Use the measured two-foot support after the jump and stop after the gather.",
+      "measurements": {
+        "peakSeconds": 0,
+        "firstTouchSeconds": 0.0331,
+        "twoFootSupportSeconds": 0.0331,
+        "lowestAnkleClearanceAtPeakM": 0.1027,
+        "entrySpeedMps": 0.4351,
+        "exitSpeedMps": 0.4448,
+        "twoFootSupportRelativeM": [
+          0.6044,
+          0.038,
+          -0.0343
+        ]
+      }
+    },
+    {
+      "id": "basketball-off-ball.backdoor",
+      "action": "off-ball.backdoor",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/4BoFr9",
+        "basketball/locomotion/player/BJQIY"
+      ],
+      "kind": "route",
+      "usage": "After the perimeter step, steer the stride behind the defender toward the rim.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "perimeter step",
+            "trackTravelInBodyFrameM": [
+              -0.1032,
+              0.0765,
+              -0.1196
+            ],
+            "trackYawDegrees": -1.0268,
+            "windowSeconds": [
+              0,
+              0.3029
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -1.586,
+              -0.0168,
+              -1.4058
+            ],
+            "trackYawDegrees": 24.0473,
+            "windowSeconds": [
+              0.245,
+              0.8167
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.3029,
+            "entrySeconds": 0.245,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.063,
+            "rootOffsetM": [
+              -0.3835,
+              0.0274,
+              -0.0191
+            ],
+            "poseRmsM": 0.1329,
+            "maxLandmarkGapM": 0.2265,
+            "maxAnkleGapM": 0.1245
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          -90
+        ]
+      }
+    },
+    {
+      "id": "basketball-off-ball.curl",
+      "action": "off-ball.curl",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1sKmk5",
+        "basketball/cutting/player/oFlRk"
+      ],
+      "kind": "route",
+      "usage": "Orient the second phase around the screen toward the inside lane.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "curl",
+            "trackTravelInBodyFrameM": [
+              2.0927,
+              -0.1027,
+              0.7235
+            ],
+            "trackYawDegrees": 5.8144,
+            "windowSeconds": [
+              0,
+              0.75
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0,
+              -0.0001,
+              0
+            ],
+            "trackYawDegrees": 0.0418,
+            "windowSeconds": [
+              0,
+              0.9
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.75,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1498,
+            "rootOffsetM": [
+              -0.6963,
+              0.0195,
+              2.1019
+            ],
+            "poseRmsM": 0.0986,
+            "maxLandmarkGapM": 0.15,
+            "maxAnkleGapM": 0.1259
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          -65,
+          -95
+        ]
+      }
+    },
+    {
+      "id": "basketball-off-ball.flare",
+      "action": "off-ball.flare",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/4BoFr9",
+        "basketball/locomotion/player/BJQIY"
+      ],
+      "kind": "route",
+      "usage": "Open away from the ball and continue to the perimeter outlet.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "outside step",
+            "trackTravelInBodyFrameM": [
+              -0.1032,
+              0.0765,
+              -0.1196
+            ],
+            "trackYawDegrees": -1.0268,
+            "windowSeconds": [
+              0,
+              0.3029
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -1.586,
+              -0.0168,
+              -1.4058
+            ],
+            "trackYawDegrees": 24.0473,
+            "windowSeconds": [
+              0.245,
+              0.8167
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.3029,
+            "entrySeconds": 0.245,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.063,
+            "rootOffsetM": [
+              -0.3835,
+              0.0274,
+              -0.0191
+            ],
+            "poseRmsM": 0.1329,
+            "maxLandmarkGapM": 0.2265,
+            "maxAnkleGapM": 0.1245
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          70,
+          90
+        ]
+      }
+    },
+    {
+      "id": "basketball-off-ball.relocate",
+      "action": "off-ball.relocate",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/4KRc5V",
+        "basketball/shooting/player/4KKXVi"
+      ],
+      "kind": "route",
+      "usage": "Keep the slide and stop aligned to the perimeter relocation point.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "lateral move",
+            "trackTravelInBodyFrameM": [
+              -0.2698,
+              -0.0483,
+              -1.0401
+            ],
+            "trackYawDegrees": -9.4526,
+            "windowSeconds": [
+              0,
+              0.5061
+            ]
+          },
+          {
+            "role": "brake",
+            "trackTravelInBodyFrameM": [
+              -0.7159,
+              0.0777,
+              -0.9963
+            ],
+            "trackYawDegrees": 11.0488,
+            "windowSeconds": [
+              0.2333,
+              1.0333
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.5061,
+            "entrySeconds": 0.2333,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.0375,
+            "rootOffsetM": [
+              0.4268,
+              0.0283,
+              -0.0563
+            ],
+            "poseRmsM": 0.1147,
+            "maxLandmarkGapM": 0.2005,
+            "maxAnkleGapM": 0.1273
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          90,
+          90
+        ]
+      }
+    },
+    {
+      "id": "basketball-off-ball.give-and-go",
+      "action": "off-ball.give-and-go",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2aF47g",
+        "basketball/passing/player/QDtXh"
+      ],
+      "kind": "route",
+      "usage": "Use the moving pass form and its close-join running continuation. Direct the release to a teammate before cutting.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "deliver while moving",
+            "trackTravelInBodyFrameM": [
+              -0.3713,
+              -0.0115,
+              -0.5753
+            ],
+            "trackYawDegrees": -20.3847,
+            "windowSeconds": [
+              0,
+              0.1333
+            ]
+          },
+          {
+            "role": "run toward return lane",
+            "trackTravelInBodyFrameM": [
+              -0.9623,
+              -0.0391,
+              -0.566
+            ],
+            "trackYawDegrees": 18.3071,
+            "windowSeconds": [
+              0,
+              0.2333
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.1333,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.1,
+            "yawOffsetRadians": -0.0006,
+            "rootOffsetM": [
+              0.6254,
+              0,
+              -0.2787
+            ],
+            "poseRmsM": 0.0016,
+            "maxLandmarkGapM": 0.0021,
+            "maxAnkleGapM": 0.0021
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          -40
+        ]
+      }
+    },
+    {
+      "id": "basketball-stance.triple-threat",
+      "action": "stance.triple-threat",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/35V8lO"
+      ],
+      "kind": "pose",
+      "usage": "Hold the balanced low stance and locate the ball at the common grip.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.8
+        ],
+        "cue": "gripForwardM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.6998,
+          "meanShoulderAboveHipsM": 0.1495,
+          "leftKneeAboveAnklesM": 0.405,
+          "rightKneeAboveAnklesM": 0.3426,
+          "lowestGripAboveAnkleFloorM": 0.56,
+          "highestGripAboveAnkleFloorM": 0.642,
+          "gripForwardM": 0.2628,
+          "handGapM": 0.1041
+        },
+        "spec": {
+          "min": 0.2
+        }
+      }
+    },
+    {
+      "id": "basketball-stance.defensive-ready",
+      "action": "stance.defensive-ready",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/2c99Yh"
+      ],
+      "kind": "pose",
+      "usage": "Hold the bent-knee stance while facing the attacker.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.3
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9091,
+          "meanShoulderAboveHipsM": 0.2843,
+          "leftKneeAboveAnklesM": 0.4267,
+          "rightKneeAboveAnklesM": 0.4385,
+          "lowestGripAboveAnkleFloorM": 0.8179,
+          "highestGripAboveAnkleFloorM": 0.8482,
+          "gripForwardM": 0.3096,
+          "handGapM": 0.077
+        },
+        "spec": {
+          "min": 0.52,
+          "max": 0.94
+        }
+      }
+    },
+    {
+      "id": "basketball-stance.deny",
+      "action": "stance.deny",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18dt4U"
+      ],
+      "kind": "pose",
+      "usage": "Use the outer reach to occupy the lane between the passer and receiver.",
+      "measurements": {
+        "cueSeconds": 0.1167,
+        "validCueWindowSeconds": [
+          0.1167,
+          0.3333
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.7211,
+          "meanShoulderAboveHipsM": 0.3573,
+          "leftKneeAboveAnklesM": 0.3153,
+          "rightKneeAboveAnklesM": 0.435,
+          "lowestGripAboveAnkleFloorM": 0.9115,
+          "highestGripAboveAnkleFloorM": 0.981,
+          "gripForwardM": 0.8782,
+          "handGapM": 0.5664
+        },
+        "spec": {
+          "min": 0.95
+        }
+      }
+    },
+    {
+      "id": "basketball-stance.hands-up",
+      "action": "stance.hands-up",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18qVr2"
+      ],
+      "kind": "pose",
+      "usage": "Use the raised-hand window when closing out or showing a target.",
+      "measurements": {
+        "cueSeconds": 0.0833,
+        "validCueWindowSeconds": [
+          0.0833,
+          0.3333
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.8645,
+          "meanShoulderAboveHipsM": 0.4594,
+          "leftKneeAboveAnklesM": 0.3992,
+          "rightKneeAboveAnklesM": 0.3548,
+          "lowestGripAboveAnkleFloorM": 1.8203,
+          "highestGripAboveAnkleFloorM": 1.8384,
+          "gripForwardM": 0.6477,
+          "handGapM": 0.3789
+        },
+        "spec": {
+          "min": 1.75
+        }
+      }
+    },
+    {
+      "id": "basketball-stance.call-for-ball",
+      "action": "stance.call-for-ball",
+      "measured": true,
+      "clips": [
+        "basketball/common/player/UjYKB"
+      ],
+      "kind": "pose",
+      "usage": "Present hands above the torso before the incoming pass.",
+      "measurements": {
+        "cueSeconds": 0.083,
+        "validCueWindowSeconds": [
+          0.083,
+          0.2159
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 1.0163,
+          "meanShoulderAboveHipsM": 0.4305,
+          "leftKneeAboveAnklesM": 0.4558,
+          "rightKneeAboveAnklesM": 0.4539,
+          "lowestGripAboveAnkleFloorM": 1.5402,
+          "highestGripAboveAnkleFloorM": 1.5512,
+          "gripForwardM": 0.5403,
+          "handGapM": 0.1767
+        },
+        "spec": {
+          "min": 1.5
+        }
+      }
+    },
+    {
+      "id": "basketball-dribble.stationary",
+      "action": "dribble.stationary",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/2AmLey"
+      ],
+      "kind": "bounce",
+      "usage": "Cycle the measured hand bounce while staying in the stance.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.6333,
+        "floorTouchSeconds": 0.82,
+        "returnToHandSeconds": 0.9667,
+        "launchM": [
+          0.6908,
+          1.1035,
+          0.4647
+        ],
+        "launchVelocityMps": [
+          -1.1793,
+          -4.2409,
+          0.1848
+        ],
+        "bouncePointM": [
+          0.4706,
+          0.141,
+          0.4992
+        ],
+        "reboundVelocityMps": [
+          -1.1793,
+          4.4245,
+          0.1848
+        ],
+        "restitution": 0.7287,
+        "minimumShinDistanceM": 0.4495
+      }
+    },
+    {
+      "id": "basketball-dribble.traveling",
+      "action": "dribble.traveling",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/oFlRk"
+      ],
+      "kind": "bounce",
+      "usage": "Place the bounce at the sampled running stride and preserve the same return hand.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3333,
+        "floorTouchSeconds": 0.5633,
+        "returnToHandSeconds": 0.8333,
+        "launchM": [
+          0.4054,
+          1.1036,
+          0.276
+        ],
+        "launchVelocityMps": [
+          -0.0596,
+          -3.0571,
+          0.1328
+        ],
+        "bouncePointM": [
+          0.3917,
+          0.141,
+          0.3065
+        ],
+        "reboundVelocityMps": [
+          -0.0596,
+          3.8656,
+          0.1328
+        ],
+        "restitution": 0.7275,
+        "minimumShinDistanceM": 0.3315
+      }
+    },
+    {
+      "id": "basketball-dribble.protect",
+      "action": "dribble.protect",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/2AmLey"
+      ],
+      "kind": "bounce",
+      "usage": "Keep the ball release at the outer hand and orient the torso between the bounce and defender.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.6333,
+        "floorTouchSeconds": 0.82,
+        "returnToHandSeconds": 0.9667,
+        "launchM": [
+          0.6908,
+          1.1035,
+          0.4647
+        ],
+        "launchVelocityMps": [
+          -1.1793,
+          -4.2409,
+          0.1848
+        ],
+        "bouncePointM": [
+          0.4706,
+          0.141,
+          0.4992
+        ],
+        "reboundVelocityMps": [
+          -1.1793,
+          4.4245,
+          0.1848
+        ],
+        "restitution": 0.7287,
+        "minimumShinDistanceM": 0.4495
+      }
+    },
+    {
+      "id": "basketball-dribble.size-up",
+      "action": "dribble.size-up",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/4Irzoh"
+      ],
+      "kind": "bounce",
+      "usage": "Use the measured stationary bounce through the stance shift.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.5598,
+        "floorTouchSeconds": 0.7894,
+        "returnToHandSeconds": 1.1197,
+        "launchM": [
+          0.3289,
+          1.1532,
+          0.429
+        ],
+        "launchVelocityMps": [
+          -0.4129,
+          -3.284,
+          -0.1659
+        ],
+        "bouncePointM": [
+          0.2341,
+          0.141,
+          0.3909
+        ],
+        "reboundVelocityMps": [
+          -0.4129,
+          4.0633,
+          -0.1659
+        ],
+        "restitution": 0.734,
+        "minimumShinDistanceM": 0.4013
+      }
+    },
+    {
+      "id": "basketball-dribble.hesitation",
+      "action": "dribble.hesitation",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/4Irzoh"
+      ],
+      "kind": "bounce",
+      "usage": "Keep the ball in the measured stance-shift bounce before continuing the drive.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.5598,
+        "floorTouchSeconds": 0.7894,
+        "returnToHandSeconds": 1.1197,
+        "launchM": [
+          0.3289,
+          1.1532,
+          0.429
+        ],
+        "launchVelocityMps": [
+          -0.4129,
+          -3.284,
+          -0.1659
+        ],
+        "bouncePointM": [
+          0.2341,
+          0.141,
+          0.3909
+        ],
+        "reboundVelocityMps": [
+          -0.4129,
+          4.0633,
+          -0.1659
+        ],
+        "restitution": 0.734,
+        "minimumShinDistanceM": 0.4013
+      }
+    },
+    {
+      "id": "basketball-dribble.step-back",
+      "action": "dribble.step-back",
+      "measured": true,
+      "clips": [
+        "basketball/scenes/player/3PJfxC"
+      ],
+      "kind": "bounce",
+      "usage": "Keep the returning bounce aligned with the backward-moving feet.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.4333,
+        "floorTouchSeconds": 0.6203,
+        "returnToHandSeconds": 0.8,
+        "launchM": [
+          0.7169,
+          1.0852,
+          0.0759
+        ],
+        "launchVelocityMps": [
+          -1.9544,
+          -4.1319,
+          -0.0426
+        ],
+        "bouncePointM": [
+          0.3514,
+          0.141,
+          0.0679
+        ],
+        "reboundVelocityMps": [
+          -1.9544,
+          4.2902,
+          -0.0426
+        ],
+        "restitution": 0.7191,
+        "minimumShinDistanceM": 0.3857
+      }
+    },
+    {
+      "id": "basketball-dribble.spin",
+      "action": "dribble.spin",
+      "measured": true,
+      "clips": [
+        "basketball/turning/player/1vlZpk"
+      ],
+      "kind": "pivot",
+      "usage": "Turn about the sampled support foot while securing the ball during the gathered spin.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0,
+          0.4959
+        ],
+        "startBallCenterM": [
+          0.5543,
+          1.0912,
+          0.1319
+        ],
+        "endBallCenterM": [
+          0.7025,
+          1.1421,
+          -0.3786
+        ],
+        "displacementWhileHeldM": 0.5631,
+        "rotateDegrees": 315,
+        "supportFoot": "leftFoot",
+        "supportAnklePositionM": [
+          0.0105,
+          0.1008,
+          -0.2771
+        ],
+        "rootSamples": [
+          {
+            "seconds": 0,
+            "yawRadians": 0,
+            "rootOffsetM": [
+              -0.0368,
+              -0.0161,
+              -0.0495
+            ]
+          },
+          {
+            "seconds": 0.0826,
+            "yawRadians": 0.9162,
+            "rootOffsetM": [
+              0.2613,
+              -0.0014,
+              -0.0835
+            ]
+          },
+          {
+            "seconds": 0.1653,
+            "yawRadians": 1.8325,
+            "rootOffsetM": [
+              0.4296,
+              -0.0007,
+              -0.3523
+            ]
+          },
+          {
+            "seconds": 0.2479,
+            "yawRadians": 2.7487,
+            "rootOffsetM": [
+              0.3137,
+              -0.0019,
+              -0.6842
+            ]
+          },
+          {
+            "seconds": 0.3306,
+            "yawRadians": 3.665,
+            "rootOffsetM": [
+              -0.0657,
+              -0.002,
+              -0.8594
+            ]
+          },
+          {
+            "seconds": 0.4132,
+            "yawRadians": 4.5812,
+            "rootOffsetM": [
+              -0.598,
+              -0.0016,
+              -0.5941
+            ]
+          },
+          {
+            "seconds": 0.4959,
+            "yawRadians": 5.4974,
+            "rootOffsetM": [
+              -0.6801,
+              -0.0019,
+              0.0966
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-dribble.euro-step",
+      "action": "dribble.euro-step",
+      "measured": true,
+      "clips": [
+        "basketball/turning/player/1vlZpk",
+        "basketball/cutting/player/1nhYK8"
+      ],
+      "kind": "route",
+      "usage": "Use the two step windows in opposite lanes before releasing the finish.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "gather across first foot",
+            "trackTravelInBodyFrameM": [
+              -0.5161,
+              0.036,
+              -0.197
+            ],
+            "trackYawDegrees": -3.4489,
+            "windowSeconds": [
+              0,
+              0.4793
+            ]
+          },
+          {
+            "role": "power step opposite",
+            "trackTravelInBodyFrameM": [
+              0.4349,
+              -0.0003,
+              -0.0718
+            ],
+            "trackYawDegrees": -0.4607,
+            "windowSeconds": [
+              0.0167,
+              0.5
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.4793,
+            "entrySeconds": 0.0167,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -0.0594,
+            "rootOffsetM": [
+              0.2056,
+              -0.0199,
+              -0.5219
+            ],
+            "poseRmsM": 0.1333,
+            "maxLandmarkGapM": 0.2223,
+            "maxAnkleGapM": 0.0657
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          -30,
+          35
+        ]
+      }
+    },
+    {
+      "id": "basketball-dribble.hop-step",
+      "action": "dribble.hop-step",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/Jjxbs"
+      ],
+      "kind": "landing",
+      "usage": "Use the airborne gather window and the measured two-foot landing before the shot.",
+      "measurements": {
+        "peakSeconds": 0.7167,
+        "firstTouchSeconds": 0.8667,
+        "twoFootSupportSeconds": 0.8667,
+        "lowestAnkleClearanceAtPeakM": 0.29,
+        "entrySpeedMps": 3.8052,
+        "exitSpeedMps": 3.4614,
+        "twoFootSupportRelativeM": [
+          0.3808,
+          0.0673,
+          0.1206
+        ]
+      }
+    },
+    {
+      "id": "basketball-dribble.jab-step",
+      "action": "dribble.jab-step",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/3pnsHy"
+      ],
+      "kind": "hold",
+      "usage": "Carry the gather through the quick lead step before committing to a direction.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0,
+          0.1
+        ],
+        "startBallCenterM": [
+          0.3014,
+          1.1893,
+          0.3668
+        ],
+        "endBallCenterM": [
+          0.6505,
+          1.452,
+          0.461
+        ],
+        "displacementWhileHeldM": 0.1961
+      }
+    },
+    {
+      "id": "basketball-dribble.pick-up",
+      "action": "dribble.pick-up",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/14kH6M"
+      ],
+      "kind": "hold",
+      "usage": "Maintain the two-handed gather after the last bounce.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0.3391,
+          0.5167
+        ],
+        "startBallCenterM": [
+          0.6948,
+          0.7723,
+          0.2488
+        ],
+        "endBallCenterM": [
+          0.4734,
+          1.1036,
+          0.0993
+        ],
+        "displacementWhileHeldM": 0.0713
+      }
+    },
+    {
+      "id": "basketball-post.back-down",
+      "action": "post.back-down",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/3mZiqI",
+        "basketball/cutting/player/2c99Yh"
+      ],
+      "kind": "contact",
+      "usage": "Keep the post player facing away from the defender while stepping toward them.",
+      "measurements": {
+        "reach": "chest",
+        "target": "chest",
+        "contactSeconds": [
+          0.0657,
+          0.7333
+        ],
+        "secondActorYawRadians": -0.1608,
+        "secondActorRootOffsetM": [
+          -0.5857,
+          0.0131,
+          -0.0518
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.5205,
+            "pelvisGapM": 0.587,
+            "headGapM": 0.4794
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.522,
+            "pelvisGapM": 0.5882,
+            "headGapM": 0.4811
+          },
+          {
+            "timeFromContactSeconds": 0.035,
+            "handToTargetM": 0.522,
+            "pelvisGapM": 0.5892,
+            "headGapM": 0.4809
+          },
+          {
+            "timeFromContactSeconds": 0.07,
+            "handToTargetM": 0.5212,
+            "pelvisGapM": 0.5902,
+            "headGapM": 0.4797
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-post.drop-step",
+      "action": "post.drop-step",
+      "measured": true,
+      "clips": [
+        "basketball/turning/player/1vlZpk"
+      ],
+      "kind": "hold",
+      "usage": "Keep the two-hand gather during the loaded pivot and place the exit foot beside the defender.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0,
+          0.4959
+        ],
+        "startBallCenterM": [
+          0.5543,
+          1.0912,
+          0.1319
+        ],
+        "endBallCenterM": [
+          0.7025,
+          1.1421,
+          -0.3786
+        ],
+        "displacementWhileHeldM": 0.5631
+      }
+    },
+    {
+      "id": "basketball-post.up-and-under",
+      "action": "post.up-and-under",
+      "measured": true,
+      "clips": [
+        "basketball/turning/player/1vlZpk",
+        "basketball/shooting/player/1Hm5cQ"
+      ],
+      "kind": "gather-and-release",
+      "usage": "Continue from the held gather into a close side release under pressure.",
+      "measurements": {
+        "gather": {
+          "hand": "both",
+          "holdWindowSeconds": [
+            0,
+            0.4959
+          ],
+          "startBallCenterM": [
+            0.5543,
+            1.0912,
+            0.1319
+          ],
+          "endBallCenterM": [
+            0.7025,
+            1.1421,
+            -0.3786
+          ],
+          "displacementWhileHeldM": 0.5631
+        },
+        "delivery": {
+          "hand": "right",
+          "releaseSeconds": 0.1583,
+          "approachGripFrameDeltaM": [
+            0.0523,
+            0.2459,
+            -0.0417
+          ],
+          "launchM": [
+            0.635,
+            1.4173,
+            0.0765
+          ],
+          "launchVelocityMps": [
+            2.0389,
+            5.7429,
+            0.1633
+          ],
+          "destinationM": [
+            1.9807,
+            3.071,
+            0.1843
+          ],
+          "flightSeconds": 0.66,
+          "peakBallCenterY": 3.0983,
+          "departureBodyLandmarkClearanceM": 0.5691,
+          "lowerAnkleYAtReleaseM": 0.1355,
+          "rimEntryDownwardMps": 0.7317
+        },
+        "phases": [
+          {
+            "role": "hold",
+            "trackTravelInBodyFrameM": [
+              -0.3699,
+              0.058,
+              -0.0578
+            ],
+            "trackYawDegrees": 6.3226,
+            "windowSeconds": [
+              0,
+              0.2149
+            ]
+          },
+          {
+            "role": "release",
+            "trackTravelInBodyFrameM": [
+              0.0344,
+              -0.0115,
+              -0.3177
+            ],
+            "trackYawDegrees": -5.1011,
+            "windowSeconds": [
+              0.0158,
+              0.3167
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.2149,
+            "entrySeconds": 0.0158,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1298,
+            "rootOffsetM": [
+              0.0551,
+              0.0625,
+              -0.3677
+            ],
+            "poseRmsM": 0.1111,
+            "maxLandmarkGapM": 0.1679,
+            "maxAnkleGapM": 0.0993
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          0
+        ],
+        "gripGapAtJoinM": 0.0351
+      }
+    },
+    {
+      "id": "basketball-post.hook-step",
+      "action": "post.hook-step",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/21hiNN",
+        "basketball/shooting/player/3BD06P"
+      ],
+      "kind": "gather-and-release",
+      "usage": "Align the footwork into the offset one-arm hook release.",
+      "measurements": {
+        "gather": {
+          "hand": "both",
+          "holdWindowSeconds": [
+            0,
+            0.5833
+          ],
+          "startBallCenterM": [
+            0.1452,
+            2.1305,
+            0.0419
+          ],
+          "endBallCenterM": [
+            0.2213,
+            2.0223,
+            -0.1663
+          ],
+          "displacementWhileHeldM": 0
+        },
+        "delivery": {
+          "hand": "right",
+          "releaseSeconds": 0.1667,
+          "approachGripFrameDeltaM": [
+            0.232,
+            0.1717,
+            0.1114
+          ],
+          "launchM": [
+            0.2937,
+            2.2058,
+            0.387
+          ],
+          "launchVelocityMps": [
+            2.4433,
+            4.9005,
+            0.3448
+          ],
+          "destinationM": [
+            2.1751,
+            3.071,
+            0.6525
+          ],
+          "flightSeconds": 0.77,
+          "peakBallCenterY": 3.4298,
+          "departureBodyLandmarkClearanceM": 0.9684,
+          "lowerAnkleYAtReleaseM": 0.1645,
+          "rimEntryDownwardMps": 2.6532
+        },
+        "phases": [
+          {
+            "role": "hold",
+            "trackTravelInBodyFrameM": [
+              0,
+              0,
+              0
+            ],
+            "trackYawDegrees": 0,
+            "windowSeconds": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "release",
+            "trackTravelInBodyFrameM": [
+              -0.0176,
+              0.0789,
+              -0.002
+            ],
+            "trackYawDegrees": -2.8226,
+            "windowSeconds": [
+              0.0758,
+              0.1667
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0,
+            "entrySeconds": 0.0758,
+            "suggestedBlendSeconds": 0.12,
+            "yawOffsetRadians": 0.1878,
+            "rootOffsetM": [
+              -0.0041,
+              0.1354,
+              -0.0172
+            ],
+            "poseRmsM": 0.1498,
+            "maxLandmarkGapM": 0.1826,
+            "maxAnkleGapM": 0.1817
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          0
+        ],
+        "gripGapAtJoinM": 0.1914
+      }
+    },
+    {
+      "id": "basketball-restart.lane-ready",
+      "action": "restart.lane-ready",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/3mZiqI"
+      ],
+      "kind": "pose",
+      "usage": "Position each crouched player at a lane slot and face the rim.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.1667
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9212,
+          "meanShoulderAboveHipsM": 0.3793,
+          "leftKneeAboveAnklesM": 0.4154,
+          "rightKneeAboveAnklesM": 0.4292,
+          "lowestGripAboveAnkleFloorM": 0.8867,
+          "highestGripAboveAnkleFloorM": 0.8972,
+          "gripForwardM": 0.4317,
+          "handGapM": 0.0701
+        },
+        "spec": {
+          "min": 0.52,
+          "max": 0.94
+        }
+      }
+    },
+    {
+      "id": "basketball-reaction.foul-arms-up",
+      "action": "reaction.foul-arms-up",
+      "measured": true,
+      "clips": [
+        "basketball/celebrations/player/yI6FS"
+      ],
+      "kind": "pose",
+      "usage": "Use the open raised hands during the reaction.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.5
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 1.006,
+          "meanShoulderAboveHipsM": 0.4147,
+          "leftKneeAboveAnklesM": 0.4558,
+          "rightKneeAboveAnklesM": 0.4406,
+          "lowestGripAboveAnkleFloorM": 0.6414,
+          "highestGripAboveAnkleFloorM": 2.0682,
+          "gripForwardM": 0.161,
+          "handGapM": 1.5802
+        },
+        "spec": {
+          "min": 1.65
+        }
+      }
+    },
+    {
+      "id": "basketball-reaction.celebrate",
+      "action": "reaction.celebrate",
+      "measured": true,
+      "clips": [
+        "basketball/celebrations/player/yI6FS"
+      ],
+      "kind": "pose",
+      "usage": "Play the raised-arms clip after the point or stop.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.45
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 1.006,
+          "meanShoulderAboveHipsM": 0.4147,
+          "leftKneeAboveAnklesM": 0.4558,
+          "rightKneeAboveAnklesM": 0.4406,
+          "lowestGripAboveAnkleFloorM": 0.6414,
+          "highestGripAboveAnkleFloorM": 2.0682,
+          "gripForwardM": 0.161,
+          "handGapM": 1.5802
+        },
+        "spec": {
+          "min": 1.8
+        }
+      }
+    },
+    {
+      "id": "basketball-reaction.dejected",
+      "action": "reaction.dejected",
+      "measured": true,
+      "clips": [
+        "basketball/common/player/1BA9gh"
+      ],
+      "kind": "motion",
+      "usage": "Hold the quiet weight shift with arms lowered.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.9
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0,
+          0,
+          0
+        ],
+        "pathM": 0.0558,
+        "grossYawChangeDegrees": 0.064574,
+        "openingMps": 0.0636,
+        "closingMps": 0.0545,
+        "endpointDifference": {
+          "poseRmsM": 0.0012,
+          "maxLandmarkGapM": 0.002,
+          "maxAnkleGapM": 0.002
+        }
+      }
+    },
+    {
+      "id": "basketball-sideline.player-bench",
+      "action": "sideline.player-bench",
+      "measured": true,
+      "clips": [
+        "basketball/bench/player/1zQ0g"
+      ],
+      "kind": "pose",
+      "usage": "Align the seated pelvis and soles with the seat and the court.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.0167
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.4726,
+          "meanShoulderAboveHipsM": 0.4036,
+          "leftKneeAboveAnklesM": 0.4514,
+          "rightKneeAboveAnklesM": 0.4049,
+          "lowestGripAboveAnkleFloorM": 0.5086,
+          "highestGripAboveAnkleFloorM": 0.5337,
+          "gripForwardM": 0.4255,
+          "handGapM": 0.3134
+        },
+        "spec": {
+          "min": 0.25,
+          "max": 0.6
+        }
+      }
+    },
+    {
+      "id": "basketball-recovery.get-up",
+      "action": "recovery.get-up",
+      "measured": true,
+      "clips": [
+        "basketball/collisions/player/xrRDm",
+        "basketball/collisions/player/xrRDn"
+      ],
+      "kind": "join",
+      "usage": "Start the get-up from the matched end of the floor roll.",
+      "measurements": {
+        "exitSeconds": 0.5833,
+        "entrySeconds": 0,
+        "incomingYawOffsetRadians": 0.0098,
+        "incomingRootOffsetM": [
+          -0.1627,
+          -0.0003,
+          -0.0064
+        ],
+        "poseRmsM": 0.0075,
+        "maxLandmarkGapM": 0.0131,
+        "maxAnkleGapM": 0.0131
+      }
+    },
+    {
+      "id": "basketball-recovery.floor",
+      "action": "recovery.floor",
+      "measured": true,
+      "clips": [
+        "basketball/collisions/player/xrRDm"
+      ],
+      "kind": "pose",
+      "usage": "Enter the floor roll and keep its low pose until the matched get-up begins.",
+      "measurements": {
+        "cueSeconds": 0.1167,
+        "validCueWindowSeconds": [
+          0.1167,
+          0.5833
+        ],
+        "cue": "meanShoulderAboveHipsM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": -0.1689,
+          "meanShoulderAboveHipsM": 0.1498,
+          "leftKneeAboveAnklesM": 0.0853,
+          "rightKneeAboveAnklesM": 0.086,
+          "lowestGripAboveAnkleFloorM": 0.0626,
+          "highestGripAboveAnkleFloorM": 0.1258,
+          "gripForwardM": 0.1516,
+          "handGapM": 0.7497
+        },
+        "spec": {
+          "max": 0.16
+        }
+      }
+    },
+    {
+      "id": "basketball-pass.chest",
+      "action": "pass.chest",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2p3wS3"
+      ],
+      "kind": "delivery",
+      "usage": "Launch from both hands at chest height along the direction of the push.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.0833,
+        "approachGripFrameDeltaM": [
+          0.2172,
+          -0.0399,
+          0.0746
+        ],
+        "launchM": [
+          0.7374,
+          1.3886,
+          0.1206
+        ],
+        "launchVelocityMps": [
+          9.4583,
+          2.0601,
+          3.2466
+        ],
+        "destinationM": [
+          4.7099,
+          1.3886,
+          1.4842
+        ],
+        "flightSeconds": 0.42,
+        "peakBallCenterY": 1.6049,
+        "departureBodyLandmarkClearanceM": 1.1745,
+        "lowerAnkleYAtReleaseM": 0.1305
+      }
+    },
+    {
+      "id": "basketball-pass.overhead",
+      "action": "pass.overhead",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/1SfbY7"
+      ],
+      "kind": "delivery",
+      "usage": "Launch during the high forward extension before the arms descend.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.3833,
+        "approachGripFrameDeltaM": [
+          0.1923,
+          0.0662,
+          0.2739
+        ],
+        "launchM": [
+          0.4303,
+          2.1134,
+          0.136
+        ],
+        "launchVelocityMps": [
+          5.4434,
+          2.7958,
+          7.7537
+        ],
+        "destinationM": [
+          3.533,
+          2.1134,
+          4.5556
+        ],
+        "flightSeconds": 0.57,
+        "peakBallCenterY": 2.5118,
+        "departureBodyLandmarkClearanceM": 0.9402,
+        "lowerAnkleYAtReleaseM": 0.1607
+      }
+    },
+    {
+      "id": "basketball-pass.lob",
+      "action": "pass.lob",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/3reIqH"
+      ],
+      "kind": "delivery",
+      "usage": "Use a higher ball arc and aim at a receiver’s raised hands.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.2667,
+        "approachGripFrameDeltaM": [
+          0.3358,
+          -0.3725,
+          0.2741
+        ],
+        "launchM": [
+          0.5546,
+          2.0966,
+          0.3704
+        ],
+        "launchVelocityMps": [
+          4.63,
+          4.5012,
+          3.7799
+        ],
+        "destinationM": [
+          4.5827,
+          2.3,
+          3.6589
+        ],
+        "flightSeconds": 0.87,
+        "peakBallCenterY": 3.1292,
+        "departureBodyLandmarkClearanceM": 0.9582,
+        "lowerAnkleYAtReleaseM": 0.4036
+      }
+    },
+    {
+      "id": "basketball-pass.no-look",
+      "action": "pass.no-look",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2SyL7T"
+      ],
+      "kind": "delivery",
+      "usage": "Use a release whose ball direction is offset from the measured head direction.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1333,
+        "approachGripFrameDeltaM": [
+          0.031,
+          0.1593,
+          -0.0827
+        ],
+        "launchM": [
+          0.4417,
+          1.1238,
+          -0.2273
+        ],
+        "launchVelocityMps": [
+          3.126,
+          2.2563,
+          -8.3469
+        ],
+        "destinationM": [
+          1.8797,
+          1.1238,
+          -4.0669
+        ],
+        "flightSeconds": 0.46,
+        "peakBallCenterY": 1.3833,
+        "departureBodyLandmarkClearanceM": 0.8022,
+        "lowerAnkleYAtReleaseM": 0.1271,
+        "headAwayFromPassDegrees": 96.754
+      }
+    },
+    {
+      "id": "basketball-pass.outlet",
+      "action": "pass.outlet",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2aF47g"
+      ],
+      "kind": "delivery",
+      "usage": "Use this long delivery after the rebound has settled.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.1333,
+        "approachGripFrameDeltaM": [
+          0.5079,
+          -0.0388,
+          0.1037
+        ],
+        "launchM": [
+          1.1666,
+          1.6017,
+          0.2052
+        ],
+        "launchVelocityMps": [
+          11.7575,
+          3.6787,
+          2.4004
+        ],
+        "destinationM": [
+          9.9847,
+          1.6017,
+          2.0055
+        ],
+        "flightSeconds": 0.75,
+        "peakBallCenterY": 2.2915,
+        "departureBodyLandmarkClearanceM": 1.2297,
+        "lowerAnkleYAtReleaseM": 0.1654
+      }
+    },
+    {
+      "id": "basketball-pass.post-entry",
+      "action": "pass.post-entry",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2p3wS3"
+      ],
+      "kind": "delivery",
+      "usage": "Aim the measured delivery toward the post player’s exposed receiving side.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.0833,
+        "approachGripFrameDeltaM": [
+          0.2172,
+          -0.0399,
+          0.0746
+        ],
+        "launchM": [
+          0.7374,
+          1.3886,
+          0.1206
+        ],
+        "launchVelocityMps": [
+          8.5575,
+          2.0601,
+          2.9374
+        ],
+        "destinationM": [
+          4.3316,
+          1.3886,
+          1.3543
+        ],
+        "flightSeconds": 0.42,
+        "peakBallCenterY": 1.6049,
+        "departureBodyLandmarkClearanceM": 1.1272,
+        "lowerAnkleYAtReleaseM": 0.1305
+      }
+    },
+    {
+      "id": "basketball-pass.inbound",
+      "action": "pass.inbound",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2p3wS3"
+      ],
+      "kind": "delivery",
+      "usage": "Align this standing delivery outside the baseline or sideline.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.0833,
+        "approachGripFrameDeltaM": [
+          0.2172,
+          -0.0399,
+          0.0746
+        ],
+        "launchM": [
+          0.7374,
+          1.3886,
+          0.1206
+        ],
+        "launchVelocityMps": [
+          8.8792,
+          2.4034,
+          3.0479
+        ],
+        "destinationM": [
+          5.0882,
+          1.3886,
+          1.614
+        ],
+        "flightSeconds": 0.49,
+        "peakBallCenterY": 1.683,
+        "departureBodyLandmarkClearanceM": 1.1439,
+        "lowerAnkleYAtReleaseM": 0.1305
+      }
+    },
+    {
+      "id": "basketball-pass.alley-oop",
+      "action": "pass.alley-oop",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/3reIqH"
+      ],
+      "kind": "delivery",
+      "usage": "Deliver a lob into the airborne target’s window near the rim.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.2667,
+        "approachGripFrameDeltaM": [
+          0.3358,
+          -0.3725,
+          0.2741
+        ],
+        "launchM": [
+          0.5546,
+          2.0966,
+          0.3704
+        ],
+        "launchVelocityMps": [
+          4.6819,
+          5.4783,
+          3.8223
+        ],
+        "destinationM": [
+          4.8151,
+          3.02,
+          3.8486
+        ],
+        "flightSeconds": 0.91,
+        "peakBallCenterY": 3.6262,
+        "departureBodyLandmarkClearanceM": 0.9849,
+        "lowerAnkleYAtReleaseM": 0.4036
+      }
+    },
+    {
+      "id": "basketball-receive.chest",
+      "action": "receive.chest",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/QDrZG"
+      ],
+      "kind": "receive",
+      "usage": "Meet the ball in front of the chest and carry the anchor into the ready pose.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.0667,
+        "catchM": [
+          1.0548,
+          1.2768,
+          -0.1217
+        ],
+        "catchHeightAboveHipsM": 0.2367,
+        "handGapM": 0.0612,
+        "lowerAnkleClearanceM": 0.1055,
+        "approachStartM": [
+          3.892,
+          1.7808,
+          -0.4442
+        ],
+        "approachVelocityMps": [
+          -15.7621,
+          -1.9171,
+          1.7918
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8906,
+        "gripTravelNext70MsM": 0.3171
+      }
+    },
+    {
+      "id": "basketball-receive.high",
+      "action": "receive.high",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2zLT4B"
+      ],
+      "kind": "receive",
+      "usage": "Meet the ball above the shoulders and bring it down with the grip.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.1603,
+        "catchM": [
+          0.6701,
+          2.147,
+          0.0718
+        ],
+        "catchHeightAboveHipsM": 0.9837,
+        "handGapM": 0.4096,
+        "lowerAnkleClearanceM": 0.0663,
+        "approachStartM": [
+          3.5046,
+          2.651,
+          0.4171
+        ],
+        "approachVelocityMps": [
+          -15.7472,
+          -1.9171,
+          -1.9185
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.9697,
+        "gripTravelNext70MsM": 0.3824
+      }
+    },
+    {
+      "id": "basketball-receive.catch-and-shoot",
+      "action": "receive.catch-and-shoot",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/3b5sP4",
+        "basketball/shooting/player/smq7o"
+      ],
+      "kind": "gather-and-release",
+      "usage": "Complete the catch with both hands, carry the grip across the join and shoot.",
+      "measurements": {
+        "gather": {
+          "hand": "both",
+          "lane": "front",
+          "catchSeconds": 0.1667,
+          "catchM": [
+            0.5665,
+            2.3159,
+            -0.0359
+          ],
+          "catchHeightAboveHipsM": 0.8048,
+          "handGapM": 0.118,
+          "lowerAnkleClearanceM": 0.4116,
+          "approachStartM": [
+            3.3829,
+            2.8199,
+            0.4348
+          ],
+          "approachVelocityMps": [
+            -15.6466,
+            -1.9171,
+            -2.6148
+          ],
+          "approachSeconds": 0.18,
+          "approachBodyLandmarkClearanceM": 0.9324,
+          "gripTravelNext70MsM": 0.3598
+        },
+        "delivery": {
+          "hand": "right",
+          "releaseSeconds": 0.2,
+          "approachGripFrameDeltaM": [
+            -0.0608,
+            0.5946,
+            -0.0384
+          ],
+          "launchM": [
+            0.6065,
+            1.5338,
+            0.1068
+          ],
+          "launchVelocityMps": [
+            4.3273,
+            6.3755,
+            -0.2859
+          ],
+          "destinationM": [
+            4.8473,
+            3.071,
+            -0.1733
+          ],
+          "flightSeconds": 0.98,
+          "peakBallCenterY": 3.6055,
+          "departureBodyLandmarkClearanceM": 0.8323,
+          "lowerAnkleYAtReleaseM": 0.1534,
+          "rimEntryDownwardMps": 3.2383
+        },
+        "phases": [
+          {
+            "role": "receive",
+            "trackTravelInBodyFrameM": [
+              0.0958,
+              -0.8822,
+              0.1204
+            ],
+            "trackYawDegrees": 5.2165,
+            "windowSeconds": [
+              0,
+              0.3667
+            ]
+          },
+          {
+            "role": "release",
+            "trackTravelInBodyFrameM": [
+              0.023,
+              0.0997,
+              -0.0273
+            ],
+            "trackYawDegrees": 5.3085,
+            "windowSeconds": [
+              0.1167,
+              0.25
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.3667,
+            "entrySeconds": 0.1167,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.0271,
+            "rootOffsetM": [
+              -0.1256,
+              -0.0117,
+              0.0706
+            ],
+            "poseRmsM": 0.1169,
+            "maxLandmarkGapM": 0.1611,
+            "maxAnkleGapM": 0.1315
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          0
+        ],
+        "gripGapAtJoinM": 0.1186
+      }
+    },
+    {
+      "id": "basketball-receive.alley-oop",
+      "action": "receive.alley-oop",
+      "measured": true,
+      "clips": [
+        "basketball/dunking/player/Vwh69"
+      ],
+      "kind": "receive",
+      "usage": "Fit the incoming path to the high airborne grip. Align the approach with the rim placement.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.1667,
+        "catchM": [
+          0.2948,
+          2.2101,
+          -0.0807
+        ],
+        "catchHeightAboveHipsM": 1.0682,
+        "handGapM": 0.2986,
+        "lowerAnkleClearanceM": 0.0092,
+        "approachStartM": [
+          3.0274,
+          2.7141,
+          0.7478
+        ],
+        "approachVelocityMps": [
+          -15.1811,
+          -1.9171,
+          -4.6032
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8198,
+        "gripTravelNext70MsM": 0.0712
+      }
+    },
+    {
+      "id": "basketball-finish.alley-oop-dunk",
+      "action": "finish.alley-oop-dunk",
+      "measured": true,
+      "clips": [
+        "basketball/dunking-alternate/player/435atW"
+      ],
+      "kind": "redirect",
+      "usage": "Bring the descending lob into the airborne two-hand grip, add the measured lift and follow with the descending rim path.",
+      "measurements": {
+        "hand": "both",
+        "redirectSeconds": 0.2692,
+        "contactM": [
+          0.104,
+          3.191,
+          0.0992
+        ],
+        "rootLiftAtContactM": 0.4566,
+        "incomingStartM": [
+          0.6612,
+          3.831,
+          -0.3363
+        ],
+        "incomingVelocityMps": [
+          -2.6535,
+          -2.0176,
+          2.0739
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          0.9969,
+          -0.2854,
+          -0.0792
+        ],
+        "destinationM": [
+          0.2336,
+          3.071,
+          0.0889
+        ],
+        "outgoingSeconds": 0.13
+      }
+    },
+    {
+      "id": "basketball-shot.free-throw-routine",
+      "action": "shot.free-throw-routine",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/18uDHw",
+        "basketball/shooting/player/2dRvcL",
+        "basketball/shooting/player/34DyxN"
+      ],
+      "kind": "sequence",
+      "usage": "Play the standing setup and pre-shot gather into the separately fitted release.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "settle",
+            "seconds": 2.483333
+          },
+          {
+            "role": "prepare",
+            "seconds": 3.033333
+          },
+          {
+            "role": "lift",
+            "seconds": 0.833333
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 2.4833,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0022,
+            "incomingRootOffsetM": [
+              -0.0158,
+              0,
+              -0.0336
+            ],
+            "poseRmsM": 0.001,
+            "maxLandmarkGapM": 0.0016,
+            "maxAnkleGapM": 0.0016
+          },
+          {
+            "exitSeconds": 3.0333,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0002,
+            "incomingRootOffsetM": [
+              0.0349,
+              0.0001,
+              0.04
+            ],
+            "poseRmsM": 0.0016,
+            "maxLandmarkGapM": 0.0022,
+            "maxAnkleGapM": 0.0018
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-shot.set",
+      "action": "shot.set",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/34DyxN"
+      ],
+      "kind": "delivery",
+      "usage": "Use the suspended ball trajectory from the upright set release to the rim.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3667,
+        "approachGripFrameDeltaM": [
+          -0.0834,
+          0.2479,
+          -0.015
+        ],
+        "launchM": [
+          0.6479,
+          1.6886,
+          -0.0075
+        ],
+        "launchVelocityMps": [
+          4.9177,
+          6.1149,
+          -0.5412
+        ],
+        "destinationM": [
+          5.3197,
+          3.071,
+          -0.5216
+        ],
+        "flightSeconds": 0.95,
+        "peakBallCenterY": 3.5944,
+        "departureBodyLandmarkClearanceM": 0.8611,
+        "lowerAnkleYAtReleaseM": 0.1372,
+        "rimEntryDownwardMps": 3.2046
+      }
+    },
+    {
+      "id": "basketball-shot.jump",
+      "action": "shot.jump",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/2Emyxi"
+      ],
+      "kind": "delivery",
+      "usage": "Select the airborne release and attach it to the independently aimed shot path.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1833,
+        "approachGripFrameDeltaM": [
+          0.122,
+          0.0974,
+          0.0904
+        ],
+        "launchM": [
+          0.1896,
+          2.3064,
+          0.1362
+        ],
+        "launchVelocityMps": [
+          5.0944,
+          5.4241,
+          0.3492
+        ],
+        "destinationM": [
+          4.9783,
+          3.071,
+          0.4644
+        ],
+        "flightSeconds": 0.94,
+        "peakBallCenterY": 3.8059,
+        "departureBodyLandmarkClearanceM": 0.9078,
+        "lowerAnkleYAtReleaseM": 0.2686,
+        "rimEntryDownwardMps": 3.7973
+      }
+    },
+    {
+      "id": "basketball-shot.three",
+      "action": "shot.three",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/2Emyxi"
+      ],
+      "kind": "delivery",
+      "usage": "Use an airborne shooting release at the three-point station with the longer rim path.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1833,
+        "approachGripFrameDeltaM": [
+          0.122,
+          0.0974,
+          0.0904
+        ],
+        "launchM": [
+          0.1896,
+          2.3064,
+          0.1362
+        ],
+        "launchVelocityMps": [
+          6.4001,
+          5.9206,
+          0.4387
+        ],
+        "destinationM": [
+          6.9736,
+          3.071,
+          0.6012
+        ],
+        "flightSeconds": 1.06,
+        "peakBallCenterY": 4.093,
+        "departureBodyLandmarkClearanceM": 0.9634,
+        "lowerAnkleYAtReleaseM": 0.2686,
+        "rimEntryDownwardMps": 4.478
+      }
+    },
+    {
+      "id": "basketball-shot.pull-up",
+      "action": "shot.pull-up",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/1Hm5cQ"
+      ],
+      "kind": "delivery",
+      "usage": "Use the forward stepping entry and launch as the player rises.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.2058,
+        "approachGripFrameDeltaM": [
+          -0.0407,
+          0.288,
+          -0.0693
+        ],
+        "launchM": [
+          0.5918,
+          1.5876,
+          0.03
+        ],
+        "launchVelocityMps": [
+          4.4257,
+          6.0628,
+          0.4075
+        ],
+        "destinationM": [
+          4.5749,
+          3.071,
+          0.3968
+        ],
+        "flightSeconds": 0.9,
+        "peakBallCenterY": 3.461,
+        "departureBodyLandmarkClearanceM": 0.701,
+        "lowerAnkleYAtReleaseM": 0.153,
+        "rimEntryDownwardMps": 2.7662
+      }
+    },
+    {
+      "id": "basketball-shot.fadeaway",
+      "action": "shot.fadeaway",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/3p8oyN"
+      ],
+      "kind": "delivery",
+      "usage": "Launch from the grip while the character preserves its backward drift.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.0833,
+        "approachGripFrameDeltaM": [
+          -0.1914,
+          0.0903,
+          0.0654
+        ],
+        "launchM": [
+          0.2769,
+          2.4681,
+          -0.0612
+        ],
+        "launchVelocityMps": [
+          4.4063,
+          5.1679,
+          -0.667
+        ],
+        "destinationM": [
+          4.3307,
+          3.071,
+          -0.6748
+        ],
+        "flightSeconds": 0.92,
+        "peakBallCenterY": 3.8293,
+        "departureBodyLandmarkClearanceM": 1.0809,
+        "lowerAnkleYAtReleaseM": 0.2664,
+        "rimEntryDownwardMps": 3.8573
+      }
+    },
+    {
+      "id": "basketball-shot.floater",
+      "action": "shot.floater",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/3mXJSb"
+      ],
+      "kind": "delivery",
+      "usage": "Give the running one-hand release a high arc from the lane.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1833,
+        "approachGripFrameDeltaM": [
+          0.0616,
+          -0.0646,
+          -0.1286
+        ],
+        "launchM": [
+          0.3386,
+          2.1959,
+          -0.1729
+        ],
+        "launchVelocityMps": [
+          3.3325,
+          5.162,
+          0.0761
+        ],
+        "destinationM": [
+          3.1378,
+          3.071,
+          -0.109
+        ],
+        "flightSeconds": 0.84,
+        "peakBallCenterY": 3.554,
+        "departureBodyLandmarkClearanceM": 0.9366,
+        "lowerAnkleYAtReleaseM": 0.1799,
+        "rimEntryDownwardMps": 3.0784
+      }
+    },
+    {
+      "id": "basketball-shot.hook",
+      "action": "shot.hook",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/3BD06P"
+      ],
+      "kind": "delivery",
+      "usage": "Use the high one-hand release displaced laterally from the torso and aim toward the rim.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1667,
+        "approachGripFrameDeltaM": [
+          0.232,
+          0.1717,
+          0.1114
+        ],
+        "launchM": [
+          0.2937,
+          2.2058,
+          0.387
+        ],
+        "launchVelocityMps": [
+          2.4433,
+          4.9005,
+          0.3448
+        ],
+        "destinationM": [
+          2.1751,
+          3.071,
+          0.6525
+        ],
+        "flightSeconds": 0.77,
+        "peakBallCenterY": 3.4298,
+        "departureBodyLandmarkClearanceM": 0.9684,
+        "lowerAnkleYAtReleaseM": 0.1645,
+        "rimEntryDownwardMps": 2.6532
+      }
+    },
+    {
+      "id": "basketball-shot.pump-fake",
+      "action": "shot.pump-fake",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/smq7o"
+      ],
+      "kind": "hold",
+      "usage": "Keep ball ownership through the short rise with no release.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0,
+          0.25
+        ],
+        "startBallCenterM": [
+          0.314,
+          0.7948,
+          0.2489
+        ],
+        "endBallCenterM": [
+          0.2852,
+          1.8716,
+          0.0733
+        ],
+        "displacementWhileHeldM": 0.0487
+      }
+    },
+    {
+      "id": "basketball-finish.reverse-layup",
+      "action": "finish.reverse-layup",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/1eZxCn"
+      ],
+      "kind": "delivery",
+      "usage": "Orient the reach relative to the far side of the rim and use the airborne finish.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1833,
+        "approachGripFrameDeltaM": [
+          0.1043,
+          -0.0492,
+          0.0515
+        ],
+        "launchM": [
+          0.2297,
+          2.4219,
+          0.063
+        ],
+        "launchVelocityMps": [
+          1.6957,
+          3.9059,
+          -0.0508
+        ],
+        "destinationM": [
+          1.1793,
+          3.071,
+          0.0346
+        ],
+        "flightSeconds": 0.56,
+        "peakBallCenterY": 3.1995,
+        "departureBodyLandmarkClearanceM": 0.892,
+        "lowerAnkleYAtReleaseM": 0.2052,
+        "rimEntryDownwardMps": 1.5877
+      }
+    },
+    {
+      "id": "basketball-finish.finger-roll",
+      "action": "finish.finger-roll",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/1UBk7k"
+      ],
+      "kind": "delivery",
+      "usage": "Use the one-hand upper release close to the rim.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.1667,
+        "approachGripFrameDeltaM": [
+          0.0917,
+          0.1861,
+          0.2421
+        ],
+        "launchM": [
+          0.2522,
+          2.2274,
+          0.2584
+        ],
+        "launchVelocityMps": [
+          1.648,
+          4.3239,
+          0.6717
+        ],
+        "destinationM": [
+          1.2246,
+          3.071,
+          0.6547
+        ],
+        "flightSeconds": 0.59,
+        "peakBallCenterY": 3.1802,
+        "departureBodyLandmarkClearanceM": 0.9194,
+        "lowerAnkleYAtReleaseM": 0.1542,
+        "rimEntryDownwardMps": 1.464
+      }
+    },
+    {
+      "id": "basketball-finish.tip-in",
+      "action": "finish.tip-in",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/19tnGf"
+      ],
+      "kind": "redirect",
+      "usage": "Add the stated root lift to reach the live ball near the rim. Tap it back toward the cylinder.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.05,
+        "contactM": [
+          -0.0498,
+          2.681,
+          0.0575
+        ],
+        "rootLiftAtContactM": 0.1218,
+        "incomingStartM": [
+          0.6032,
+          3.321,
+          -0.2142
+        ],
+        "incomingVelocityMps": [
+          -3.1094,
+          -2.0176,
+          1.2938
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          1.3714,
+          2.913,
+          0.4723
+        ],
+        "destinationM": [
+          0.485,
+          3.071,
+          0.2417
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "basketball-finish.putback",
+      "action": "finish.putback",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/3wQJjx"
+      ],
+      "kind": "delivery",
+      "usage": "Use the high reach after retrieving the rebound at the rim.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.2106,
+        "approachGripFrameDeltaM": [
+          0.1172,
+          -0.1035,
+          0.2586
+        ],
+        "launchM": [
+          0.394,
+          2.2333,
+          0.1091
+        ],
+        "launchVelocityMps": [
+          1.1372,
+          4.2208,
+          0.3217
+        ],
+        "destinationM": [
+          1.0194,
+          3.071,
+          0.286
+        ],
+        "flightSeconds": 0.55,
+        "peakBallCenterY": 3.1413,
+        "departureBodyLandmarkClearanceM": 0.7818,
+        "lowerAnkleYAtReleaseM": 0.234,
+        "rimEntryDownwardMps": 1.1747
+      }
+    },
+    {
+      "id": "basketball-rebound.jump",
+      "action": "rebound.jump",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/35lSSz",
+        "basketball/jumping/player/27QKc0",
+        "basketball/jumping/player/27QKc1",
+        "basketball/jumping/player/27QKc2"
+      ],
+      "kind": "sequence",
+      "usage": "Use the close-join sequence to rise and land after a rebound attempt.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "takeoff",
+            "seconds": 0.516667
+          },
+          {
+            "role": "reach",
+            "seconds": 0.233333
+          },
+          {
+            "role": "airborne continuation",
+            "seconds": 0.366667
+          },
+          {
+            "role": "land",
+            "seconds": 0.766667
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.5167,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0006,
+            "incomingRootOffsetM": [
+              0.3088,
+              -0.0003,
+              0.5117
+            ],
+            "poseRmsM": 0.0019,
+            "maxLandmarkGapM": 0.0037,
+            "maxAnkleGapM": 0.0027
+          },
+          {
+            "exitSeconds": 0.2333,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0008,
+            "incomingRootOffsetM": [
+              0,
+              0,
+              0
+            ],
+            "poseRmsM": 0.0013,
+            "maxLandmarkGapM": 0.0031,
+            "maxAnkleGapM": 0.0007
+          },
+          {
+            "exitSeconds": 0.3667,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0023,
+            "incomingRootOffsetM": [
+              0,
+              0,
+              0
+            ],
+            "poseRmsM": 0.0022,
+            "maxLandmarkGapM": 0.004,
+            "maxAnkleGapM": 0.0027
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-rebound.tip",
+      "action": "rebound.tip",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/19tnGf"
+      ],
+      "kind": "redirect",
+      "usage": "Contact the descending rebound with the high hand and redirect it away without retaining ownership.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.05,
+        "contactM": [
+          -0.0498,
+          2.5592,
+          0.0575
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          0.6032,
+          3.1992,
+          -0.2142
+        ],
+        "incomingVelocityMps": [
+          -3.1094,
+          -2.0176,
+          1.2938
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          1.1779,
+          2.4771,
+          1.4795
+        ],
+        "destinationM": [
+          0.4096,
+          2.7792,
+          0.6345
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "basketball-rebound.secure",
+      "action": "rebound.secure",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/1UKiPo"
+      ],
+      "kind": "receive",
+      "usage": "Meet the rebound with both hands and retain the grip window after contact.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.3379,
+        "catchM": [
+          0.7532,
+          1.365,
+          0.2769
+        ],
+        "catchHeightAboveHipsM": 0.5017,
+        "handGapM": 0.0993,
+        "lowerAnkleClearanceM": 0.0021,
+        "approachStartM": [
+          3.5274,
+          1.869,
+          0.9534
+        ],
+        "approachVelocityMps": [
+          -15.4121,
+          -1.9171,
+          -3.7579
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.6478,
+        "gripTravelNext70MsM": 0.1331
+      }
+    },
+    {
+      "id": "basketball-rebound.outlet",
+      "action": "rebound.outlet",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/2aF47g"
+      ],
+      "kind": "delivery",
+      "usage": "Use the fitted launch after securing the rebound and locating the outlet.",
+      "measurements": {
+        "hand": "both",
+        "releaseSeconds": 0.1333,
+        "approachGripFrameDeltaM": [
+          0.5079,
+          -0.0388,
+          0.1037
+        ],
+        "launchM": [
+          1.1666,
+          1.6017,
+          0.2052
+        ],
+        "launchVelocityMps": [
+          11.7575,
+          3.6787,
+          2.4004
+        ],
+        "destinationM": [
+          9.9847,
+          1.6017,
+          2.0055
+        ],
+        "flightSeconds": 0.75,
+        "peakBallCenterY": 2.2915,
+        "departureBodyLandmarkClearanceM": 1.2297,
+        "lowerAnkleYAtReleaseM": 0.1654
+      }
+    },
+    {
+      "id": "basketball-restart.tip-off",
+      "action": "restart.tip-off",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/35lSSz",
+        "basketball/jumping/player/27QKc0",
+        "basketball/jumping/player/27QKc1",
+        "basketball/jumping/player/27QKc2"
+      ],
+      "kind": "sequence",
+      "usage": "Mirror the aligned takeoff for the second jumper and present the tip at the high reach.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "takeoff",
+            "seconds": 0.516667
+          },
+          {
+            "role": "reach",
+            "seconds": 0.233333
+          },
+          {
+            "role": "airborne continuation",
+            "seconds": 0.366667
+          },
+          {
+            "role": "land",
+            "seconds": 0.766667
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.5167,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0006,
+            "incomingRootOffsetM": [
+              0.3088,
+              -0.0003,
+              0.5117
+            ],
+            "poseRmsM": 0.0019,
+            "maxLandmarkGapM": 0.0037,
+            "maxAnkleGapM": 0.0027
+          },
+          {
+            "exitSeconds": 0.2333,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0008,
+            "incomingRootOffsetM": [
+              0,
+              0,
+              0
+            ],
+            "poseRmsM": 0.0013,
+            "maxLandmarkGapM": 0.0031,
+            "maxAnkleGapM": 0.0007
+          },
+          {
+            "exitSeconds": 0.3667,
+            "entrySeconds": 0,
+            "incomingYawOffsetRadians": 0.0023,
+            "incomingRootOffsetM": [
+              0,
+              0,
+              0
+            ],
+            "poseRmsM": 0.0022,
+            "maxLandmarkGapM": 0.004,
+            "maxAnkleGapM": 0.0027
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-defense.contest",
+      "action": "defense.contest",
+      "measured": true,
+      "clips": [
+        "basketball/scenes/player/4B11ZE"
+      ],
+      "kind": "pose",
+      "usage": "Use the high hand window when challenging the shot.",
+      "measurements": {
+        "cueSeconds": 0.1833,
+        "validCueWindowSeconds": [
+          0.1833,
+          0.6667
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9681,
+          "meanShoulderAboveHipsM": 0.4364,
+          "leftKneeAboveAnklesM": 0.3981,
+          "rightKneeAboveAnklesM": 0.5005,
+          "lowestGripAboveAnkleFloorM": 2.0893,
+          "highestGripAboveAnkleFloorM": 2.1031,
+          "gripForwardM": 0.3517,
+          "handGapM": 0.155
+        },
+        "spec": {
+          "min": 2.05
+        }
+      }
+    },
+    {
+      "id": "basketball-defense.block",
+      "action": "defense.block",
+      "measured": true,
+      "clips": [
+        "basketball/jumping/player/19tnGf"
+      ],
+      "kind": "redirect",
+      "usage": "Intercept the ball at the raised right hand and send it away from the shot path.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.05,
+        "contactM": [
+          -0.0498,
+          2.5592,
+          0.0575
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          0.6032,
+          3.1992,
+          -0.2142
+        ],
+        "incomingVelocityMps": [
+          -3.1094,
+          -2.0176,
+          1.2938
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          1.1925,
+          1.1437,
+          1.404
+        ],
+        "destinationM": [
+          0.4152,
+          2.2592,
+          0.605
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "basketball-defense.chase-block",
+      "action": "defense.chase-block",
+      "measured": true,
+      "clips": [
+        "basketball/scenes/player/4B11ZE"
+      ],
+      "kind": "redirect",
+      "usage": "Enter from behind the shooter and redirect the ball at the top of the reach.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.55,
+        "contactM": [
+          0.9359,
+          2.4916,
+          -0.653
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          1.5053,
+          3.1316,
+          -1.0725
+        ],
+        "incomingVelocityMps": [
+          -2.7114,
+          -2.0176,
+          1.9977
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          1.5189,
+          1.0412,
+          1.5914
+        ],
+        "destinationM": [
+          1.5283,
+          2.1516,
+          -0.0323
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "basketball-defense.deflection",
+      "action": "defense.deflection",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18dt4U"
+      ],
+      "kind": "redirect",
+      "usage": "Intercept the pass at the outer hand and keep the ball live.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.25,
+        "contactM": [
+          0.917,
+          1.3645,
+          1.3962
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          1.4636,
+          2.0045,
+          0.9474
+        ],
+        "incomingVelocityMps": [
+          -2.603,
+          -2.0176,
+          2.137
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          1.6372,
+          2.0155,
+          1.8668
+        ],
+        "destinationM": [
+          1.5555,
+          1.4045,
+          2.1242
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "basketball-contact.shooting-foul",
+      "action": "contact.shooting-foul",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18dt4U",
+        "basketball/scenes/player/25YJoj"
+      ],
+      "kind": "contact",
+      "usage": "Bring the defender to the shoulder before the shooter moves into the fall.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "leftShoulder",
+        "contactSeconds": [
+          0.2667,
+          4.8167
+        ],
+        "secondActorYawRadians": 1.7164,
+        "secondActorRootOffsetM": [
+          0.8534,
+          0.2725,
+          -0.0946
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.2918,
+            "pelvisGapM": 1.6132,
+            "headGapM": 0.8074
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0016,
+            "pelvisGapM": 1.4199,
+            "headGapM": 0.6155
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.1353,
+            "pelvisGapM": 1.3052,
+            "headGapM": 0.5141
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.1806,
+            "pelvisGapM": 1.2513,
+            "headGapM": 0.4723
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-contact.and-one-landing",
+      "action": "contact.and-one-landing",
+      "measured": true,
+      "clips": [
+        "basketball/shooting/player/2dtPFD"
+      ],
+      "kind": "landing",
+      "usage": "Finish the released shot through the measured landing and maintain the ball’s independent path.",
+      "measurements": {
+        "peakSeconds": 0,
+        "firstTouchSeconds": 0.0331,
+        "twoFootSupportSeconds": 0.0331,
+        "lowestAnkleClearanceAtPeakM": 0.1027,
+        "entrySpeedMps": 0.4351,
+        "exitSpeedMps": 0.4448,
+        "twoFootSupportRelativeM": [
+          0.6044,
+          0.038,
+          -0.0343
+        ]
+      }
+    },
+    {
+      "id": "basketball-contact.stumble",
+      "action": "contact.stumble",
+      "measured": true,
+      "clips": [
+        "basketball/collisions/player/3OEs5n"
+      ],
+      "kind": "motion",
+      "usage": "Use the backward displacement into the open-arm balance reaction.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.4
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.0446,
+          -0.0508,
+          1.505
+        ],
+        "pathM": 1.5313,
+        "grossYawChangeDegrees": 11.111061,
+        "openingMps": 1.4913,
+        "closingMps": 0.3239,
+        "endpointDifference": {
+          "poseRmsM": 0.1513,
+          "maxLandmarkGapM": 0.27,
+          "maxAnkleGapM": 0.27
+        }
+      }
+    },
+    {
+      "id": "basketball-defense.closeout",
+      "action": "defense.closeout",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18qVr2"
+      ],
+      "kind": "motion",
+      "usage": "Use the approach into the raised hand and measured slowdown.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.3333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.1369,
+          0.763,
+          -0.1743
+        ],
+        "pathM": 0.2492,
+        "grossYawChangeDegrees": -9.215841,
+        "openingMps": 0.9216,
+        "closingMps": 0.495,
+        "endpointDifference": {
+          "poseRmsM": 0.6201,
+          "maxLandmarkGapM": 1.0075,
+          "maxAnkleGapM": 0.4059
+        }
+      }
+    },
+    {
+      "id": "basketball-defense.steal",
+      "action": "defense.steal",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/B1x3o"
+      ],
+      "kind": "pose",
+      "usage": "Use a forward reach at the ball window and bring the new possession back to a hand.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.1
+        ],
+        "cue": "gripForwardM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.7262,
+          "meanShoulderAboveHipsM": 0.2195,
+          "leftKneeAboveAnklesM": 0.202,
+          "rightKneeAboveAnklesM": 0.3737,
+          "lowestGripAboveAnkleFloorM": 0.6828,
+          "highestGripAboveAnkleFloorM": 0.7478,
+          "gripForwardM": 0.8645,
+          "handGapM": 0.8239
+        },
+        "spec": {
+          "min": 0.35
+        }
+      }
+    },
+    {
+      "id": "basketball-loose-ball.scoop",
+      "action": "loose-ball.scoop",
+      "measured": true,
+      "clips": [
+        "basketball/scenes/player/8fZkK"
+      ],
+      "kind": "ground-ball",
+      "usage": "Place the loose ball under the low reach.",
+      "measurements": {
+        "takeSeconds": 1.7667,
+        "grip": "right",
+        "floorY": 0.048,
+        "ballBeforePickupM": [
+          3.0628,
+          0.168,
+          0.4934
+        ],
+        "contactGripM": [
+          3.0628,
+          0.1668,
+          0.4934
+        ],
+        "gripGapAtPickupM": 0.0013,
+        "grip45msLaterM": [
+          3.0141,
+          0.2193,
+          0.5108
+        ]
+      }
+    },
+    {
+      "id": "basketball-loose-ball.dive",
+      "action": "loose-ball.dive",
+      "measured": true,
+      "clips": [
+        "basketball/collisions/player/7LNYb"
+      ],
+      "kind": "ground-ball",
+      "usage": "Align the forward fall with a reachable ball on the floor.",
+      "measurements": {
+        "takeSeconds": 0.2752,
+        "grip": "right",
+        "floorY": 0.0591,
+        "ballBeforePickupM": [
+          1.635,
+          0.1791,
+          -0.604
+        ],
+        "contactGripM": [
+          1.635,
+          0.1649,
+          -0.604
+        ],
+        "gripGapAtPickupM": 0.0143,
+        "grip45msLaterM": [
+          2.042,
+          0.1317,
+          -0.5812
+        ]
+      }
+    },
+    {
+      "id": "basketball-screen.set",
+      "action": "screen.set",
+      "measured": true,
+      "clips": [
+        "basketball/cutting/player/1mzhRE"
+      ],
+      "kind": "pose",
+      "usage": "Place the planted stance at the screen station, with the handler passing outside the body.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.6167
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9131,
+          "meanShoulderAboveHipsM": 0.4054,
+          "leftKneeAboveAnklesM": 0.4205,
+          "rightKneeAboveAnklesM": 0.4398,
+          "lowestGripAboveAnkleFloorM": 0.6372,
+          "highestGripAboveAnkleFloorM": 0.6521,
+          "gripForwardM": 0.1763,
+          "handGapM": 0.0536
+        },
+        "spec": {
+          "max": 1.29
+        }
+      }
+    },
+    {
+      "id": "basketball-screen.fight-over",
+      "action": "screen.fight-over",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1sKmk5",
+        "basketball/cutting/player/oFlRk"
+      ],
+      "kind": "route",
+      "usage": "Use the outside stepping arc to recover toward the dribbler.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "steer over the screen",
+            "trackTravelInBodyFrameM": [
+              2.0927,
+              -0.1027,
+              0.7235
+            ],
+            "trackYawDegrees": 5.8144,
+            "windowSeconds": [
+              0,
+              0.75
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0,
+              -0.0001,
+              0
+            ],
+            "trackYawDegrees": 0.0418,
+            "windowSeconds": [
+              0,
+              0.9
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.75,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1498,
+            "rootOffsetM": [
+              -0.6963,
+              0.0195,
+              2.1019
+            ],
+            "poseRmsM": 0.0986,
+            "maxLandmarkGapM": 0.15,
+            "maxAnkleGapM": 0.1259
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          55,
+          0
+        ]
+      }
+    },
+    {
+      "id": "basketball-screen.go-under",
+      "action": "screen.go-under",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1sKmk5",
+        "basketball/cutting/player/oFlRk"
+      ],
+      "kind": "route",
+      "usage": "Take the lower stepping path behind the screener with body clearance.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "low step below the screen",
+            "trackTravelInBodyFrameM": [
+              2.0927,
+              -0.1027,
+              0.7235
+            ],
+            "trackYawDegrees": 5.8144,
+            "windowSeconds": [
+              0,
+              0.75
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0,
+              -0.0001,
+              0
+            ],
+            "trackYawDegrees": 0.0418,
+            "windowSeconds": [
+              0,
+              0.9
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.75,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1498,
+            "rootOffsetM": [
+              -0.6963,
+              0.0195,
+              2.1019
+            ],
+            "poseRmsM": 0.0986,
+            "maxLandmarkGapM": 0.15,
+            "maxAnkleGapM": 0.1259
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          -52,
+          0
+        ]
+      }
+    },
+    {
+      "id": "basketball-screen.hedge-recover",
+      "action": "screen.hedge-recover",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/4KRc5V",
+        "basketball/shooting/player/4KKXVi"
+      ],
+      "kind": "route",
+      "usage": "Use the lateral hedge and steer the braking step back toward the original assignment.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "hedge toward handler",
+            "trackTravelInBodyFrameM": [
+              -0.2698,
+              -0.0483,
+              -1.0401
+            ],
+            "trackYawDegrees": -9.4526,
+            "windowSeconds": [
+              0,
+              0.5061
+            ]
+          },
+          {
+            "role": "recover to the screener",
+            "trackTravelInBodyFrameM": [
+              -0.7159,
+              0.0777,
+              -0.9963
+            ],
+            "trackYawDegrees": 11.0488,
+            "windowSeconds": [
+              0.2333,
+              1.0333
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.5061,
+            "entrySeconds": 0.2333,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.0375,
+            "rootOffsetM": [
+              0.4268,
+              0.0283,
+              -0.0563
+            ],
+            "poseRmsM": 0.1147,
+            "maxLandmarkGapM": 0.2005,
+            "maxAnkleGapM": 0.1273
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          60,
+          -45
+        ]
+      }
+    },
+    {
+      "id": "basketball-screen.roll-or-pop",
+      "action": "screen.roll-or-pop",
+      "measured": true,
+      "clips": [
+        "basketball/locomotion/player/1sKmk5",
+        "basketball/cutting/player/oFlRk"
+      ],
+      "kind": "route",
+      "usage": "Place the turn near the planted stance. Choose the roll lane or the pop destination as the second phase’s target.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "open hips from the screen",
+            "trackTravelInBodyFrameM": [
+              2.0927,
+              -0.1027,
+              0.7235
+            ],
+            "trackYawDegrees": 5.8144,
+            "windowSeconds": [
+              0,
+              0.75
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0,
+              -0.0001,
+              0
+            ],
+            "trackYawDegrees": 0.0418,
+            "windowSeconds": [
+              0,
+              0.9
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.75,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1498,
+            "rootOffsetM": [
+              -0.6963,
+              0.0195,
+              2.1019
+            ],
+            "poseRmsM": 0.0986,
+            "maxLandmarkGapM": 0.15,
+            "maxAnkleGapM": 0.1259
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          -60,
+          -70
+        ]
+      }
+    },
+    {
+      "id": "basketball-post.front-deny",
+      "action": "post.front-deny",
+      "measured": true,
+      "clips": [
+        "basketball/steals/player/18dt4U",
+        "basketball/cutting/player/3mZiqI"
+      ],
+      "kind": "contact",
+      "usage": "Position the defender between the passer and the post player with the arm outside the shoulder line.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "leftShoulder",
+        "contactSeconds": [
+          0.2667,
+          1.1667
+        ],
+        "secondActorYawRadians": 3.2683,
+        "secondActorRootOffsetM": [
+          0.8913,
+          0.0065,
+          1.2674
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.3149,
+            "pelvisGapM": 1.0888,
+            "headGapM": 0.7713
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0832,
+            "pelvisGapM": 0.9186,
+            "headGapM": 0.55
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.1871,
+            "pelvisGapM": 0.824,
+            "headGapM": 0.4311
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.2352,
+            "pelvisGapM": 0.7818,
+            "headGapM": 0.3791
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-recovery.help-up",
+      "action": "recovery.help-up",
+      "measured": true,
+      "clips": [
+        "basketball/passing/player/4ZRPFr",
+        "basketball/collisions/player/2z6X7Z"
+      ],
+      "kind": "contact",
+      "usage": "Align the teammate’s low reaching hand with the rising player’s grip.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightHand",
+        "contactSeconds": [
+          0.1333,
+          1.05
+        ],
+        "secondActorYawRadians": 2.7301,
+        "secondActorRootOffsetM": [
+          0.9112,
+          -0.023,
+          0.3418
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.3388,
+            "pelvisGapM": 1.0276,
+            "headGapM": 0.7597
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0855,
+            "pelvisGapM": 0.9864,
+            "headGapM": 0.696
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0781,
+            "pelvisGapM": 0.9606,
+            "headGapM": 0.6367
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.1275,
+            "pelvisGapM": 0.9421,
+            "headGapM": 0.6094
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-reaction.high-five",
+      "action": "reaction.high-five",
+      "measured": true,
+      "clips": [
+        "basketball/celebrations/player/yI6FS",
+        "basketball/celebrations/player/yI6FS"
+      ],
+      "kind": "contact",
+      "usage": "Align the raised hands at the high-five cue.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightHand",
+        "contactSeconds": [
+          0.8667,
+          0.8667
+        ],
+        "secondActorYawRadians": 3.1416,
+        "secondActorRootOffsetM": [
+          0.2266,
+          0,
+          0.6633
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0088,
+            "pelvisGapM": 0.8166,
+            "headGapM": 0.7734
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0,
+            "pelvisGapM": 0.8114,
+            "headGapM": 0.7685
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0007,
+            "pelvisGapM": 0.8098,
+            "headGapM": 0.7676
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0032,
+            "pelvisGapM": 0.8066,
+            "headGapM": 0.7655
+          }
+        ]
+      }
+    },
+    {
+      "id": "basketball-reaction.chest-bump",
+      "action": "reaction.chest-bump",
+      "measured": true,
+      "clips": [
+        "basketball/celebrations/player/yI6FS",
+        "basketball/celebrations/player/yI6FS"
+      ],
+      "kind": "contact",
+      "usage": "Keep the opposed chest landmarks separated by the torso depth allowance at the cue.",
+      "measurements": {
+        "reach": "chest",
+        "target": "chest",
+        "contactSeconds": [
+          0.2667,
+          0.2667
+        ],
+        "secondActorYawRadians": 3.1416,
+        "secondActorRootOffsetM": [
+          0.336,
+          0,
+          -0.0669
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.3563,
+            "pelvisGapM": 0.3825,
+            "headGapM": 0.2981
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.35,
+            "pelvisGapM": 0.3837,
+            "headGapM": 0.312
+          },
+          {
+            "timeFromContactSeconds": 0.03,
+            "handToTargetM": 0.3459,
+            "pelvisGapM": 0.382,
+            "headGapM": 0.3178
+          },
+          {
+            "timeFromContactSeconds": 0.06,
+            "handToTargetM": 0.3462,
+            "pelvisGapM": 0.3782,
+            "headGapM": 0.3234
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": []
+}

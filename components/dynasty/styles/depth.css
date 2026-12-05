@@ -1,0 +1,431 @@
+/*
+ * Depth: every surface sits on one of four levels from tokens.css. Set in (tables, stat tiles),
+ * card (each section), featured (the matchup, the one thing to act on), floating (bars, sheets,
+ * menus). Looks only: nothing here adds, hides or moves content. Screens that import their own
+ * stylesheet (Home hub) load after this file, so their rules here carry one more class.
+ */
+
+/* Cards: a soft lift instead of a grey outline. */
+.dynasty-app .panel,
+.dynasty-app .section-card {
+  border-color: transparent;
+  box-shadow: var(--elev-1);
+}
+
+/*
+ * Inside a card the eye goes header, then content. The card's first heading is set in the
+ * school's color with a rule under it; rows inside are set into the card as tiles, not lines.
+ */
+.dynasty-app :is(.panel, .section-card) > h2:first-child,
+.dynasty-app :is(.panel, .section-card) > .section-heading:first-child {
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+/* The card's header names it in the school's color (its accent, picked to read on the page and
+   on cards), with the rule under it; no bar beside it. */
+.dynasty-app :is(.panel, .section-card) > h2:first-child,
+.dynasty-app :is(.panel, .section-card) > .section-heading:first-child h2 {
+  color: var(--school-accent, var(--text));
+}
+.dynasty-app :is(.panel, .section-card) :is(.service-list, .plain-list, .hoops-plain) {
+  gap: var(--space-2);
+}
+.dynasty-app :is(.panel, .section-card) :is(.service-list, .plain-list, .hoops-plain) > li {
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--surface-sunken) 60%, var(--surface));
+}
+.dynasty-app :is(.panel, .section-card) .service-list > li > div:first-child > b {
+  font-size: var(--text-body);
+}
+.dynasty-app.is-themed .hub-card,
+.dynasty-app .hub-grid .hub-card {
+  box-shadow:
+    inset 0 4px 0 var(--school-primary, var(--surface-inverse)),
+    var(--elev-1);
+}
+
+/* Featured: the matchup lifts above the surrounding cards. */
+.dynasty-app .feature-panel {
+  box-shadow: var(--elev-2);
+}
+.dynasty-app.is-themed .feature-panel {
+  box-shadow:
+    inset 0 -6px 0 var(--school-secondary, var(--surface-strong)),
+    var(--elev-2);
+}
+/* A table standing on the stage is a plate of its own; inside a card it is set in. */
+.dynasty-app .table-wrap {
+  border-color: transparent;
+  box-shadow: var(--elev-1);
+}
+.dynasty-app :is(.panel, .section-card, .overlay-panel) .table-wrap {
+  border-color: color-mix(in srgb, var(--border) 70%, transparent);
+  box-shadow: var(--elev-well);
+}
+
+/*
+ * Plates on the stage: each card, table and strip is lit from above (a sheen of --glare fading
+ * down its first rows and a bright top edge) with tight corners, so it reads as a solid plate
+ * standing on the stage rather than a box drawn on a page.
+ */
+.dynasty-app.is-themed .game-content :is(.panel, .section-card, .table-wrap, .resource-strip) {
+  border-radius: var(--radius-sm);
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--glare) 7%, transparent),
+    transparent 140px
+  );
+}
+.dynasty-app.is-themed .game-content :is(.panel, .section-card, .resource-strip) {
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--glare) 10%, transparent),
+    var(--elev-1);
+}
+/* The featured plate (the picked row's panel) carries a hatched spine down its left edge. */
+.dynasty-app.is-themed .game-content .list-detail-panel {
+  padding-left: calc(var(--card-pad) + var(--space-3));
+}
+.dynasty-app.is-themed .game-content .list-detail-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--space-3);
+  background: repeating-linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--text) 22%, transparent) 0 2px,
+      transparent 2px 6px
+    )
+    var(--surface-raised);
+  border-right: 1px solid var(--border);
+}
+
+.dynasty-app .hub-card .hub-game {
+  border-color: transparent;
+  box-shadow: var(--elev-1);
+}
+.dynasty-app .hub-card .hub-scoreboard li.mine .hub-game {
+  box-shadow:
+    inset 4px 0 0 var(--school-primary, var(--text)),
+    var(--elev-1);
+}
+
+/* Shell: the header and sidebar float above the page. */
+.dynasty-app .game-header {
+  position: relative;
+  z-index: 5;
+  box-shadow: var(--elev-1);
+}
+.dynasty-app.is-themed .game-header {
+  box-shadow:
+    inset 0 -4px 0 var(--school-primary, var(--border)),
+    var(--elev-1);
+}
+.dynasty-app .game-sidebar {
+  box-shadow: var(--elev-2);
+}
+.dynasty-app.is-themed .game-sidebar {
+  box-shadow:
+    inset -4px 0 0 var(--school-primary, var(--border)),
+    var(--elev-2);
+}
+.dynasty-app .game-sidebar nav button.selected,
+.dynasty-app .sidebar-school {
+  box-shadow: var(--elev-1);
+}
+.dynasty-app.is-themed .sidebar-school {
+  box-shadow:
+    inset 0 -5px 0 var(--school-secondary, var(--surface-strong)),
+    var(--elev-1);
+}
+
+/* Main buttons glow faintly in the school's color. */
+.dynasty-app.is-themed button.primary:not(:disabled) {
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--school-accent, var(--text)) 32%, transparent);
+}
+
+/* Phones: the tab bar is a frosted bar docked to the bottom and both side edges. */
+@media (max-width: 760px) {
+  .dynasty-app .mobile-nav {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: var(--space-1) max(var(--space-1), env(safe-area-inset-right))
+      max(var(--space-1), env(safe-area-inset-bottom))
+      max(var(--space-1), env(safe-area-inset-left));
+    border: 0;
+    border-radius: 0;
+    background: var(--glass);
+    backdrop-filter: var(--glass-blur);
+    box-shadow:
+      0 -1px 0 var(--glass-line),
+      var(--elev-3);
+  }
+  .dynasty-app .mobile-nav button {
+    border-radius: var(--radius-lg);
+  }
+  .dynasty-app .mobile-nav button.selected {
+    background: var(--surface-raised);
+    box-shadow: var(--elev-1);
+  }
+  .dynasty-app.is-themed .mobile-nav button.selected {
+    box-shadow:
+      inset 0 3px 0 var(--school-accent, var(--text)),
+      var(--elev-1);
+  }
+}
+
+/* Without blur support, frosted surfaces fall back to solid ones that look the same at rest. */
+@supports not (backdrop-filter: blur(1px)) {
+  .dynasty-app .mobile-nav {
+    background: var(--surface-raised);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .dynasty-app .mobile-nav {
+    background: var(--surface-raised);
+    backdrop-filter: none;
+  }
+}
+
+/* Cards rise in one after another when a screen opens (backwards fill: no transform stays). */
+.game-content > .panel,
+.game-content > section.panel {
+  animation: tile-in var(--motion-slow) var(--ease-out) backwards;
+}
+.game-content > .panel:nth-of-type(2) {
+  animation-delay: var(--motion-stagger);
+}
+.game-content > .panel:nth-of-type(n + 3) {
+  animation-delay: calc(var(--motion-stagger) * 2);
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-content > .panel {
+    animation: none;
+  }
+}
+
+/* Readout (ui.tsx): a fact table in the tables' game look, turned on its side. The plate is
+   raised (--elev-1) with rounded corners; each label sits in a sunken cell (display face,
+   uppercase, muted; never a black fill) with the school's color along its edge, and its value
+   reads beside it, big, in the display face on the raised surface, every value on the same
+   surface so a value never takes a label's shading; rows are ruled off. Two aligned columns: every label starts at one edge, every value at the next, right after
+   the longest label; a note sits under its value. Where its box is wide the lines flow into two
+   pairs a row, split by a rule, each pair keeping its labels and values in their own aligned
+   columns, so a short fact never takes a whole row; a narrow box keeps one pair a row. Checked
+   in a browser by tests/design-layout.test.cjs. */
+.dynasty-app .readout-box {
+  container-type: inline-size;
+  margin: var(--space-3) 0;
+}
+.dynasty-app .readout {
+  display: grid;
+  grid-template-columns: fit-content(50%) minmax(min-content, 1fr);
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  box-shadow: var(--elev-1);
+}
+.dynasty-app .readout > div {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  min-width: 0;
+  border-top: 1px solid var(--border);
+}
+.dynasty-app .readout > div:first-child {
+  border-top: 0;
+}
+.dynasty-app .readout dt {
+  grid-column: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  padding: var(--space-3);
+  background: var(--surface-sunken);
+  box-shadow: inset -3px 0 0 var(--school-accent, var(--surface-strong));
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.2 var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dynasty-app .readout dd {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  gap: var(--space-half) var(--space-2);
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  color: var(--text);
+  font: 800 var(--text-title) / 1.1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  /* a number never breaks inside itself ($150,000 stays whole); the label wraps instead */
+  overflow-wrap: break-word;
+}
+/* Pips (ui.tsx): a level out of a few, one slanted pip a level, filled in the school's accent */
+.dynasty-app .pips {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.dynasty-app .pips > i {
+  width: var(--space-5);
+  height: var(--space-3);
+  border: 2px solid var(--border-control);
+  border-radius: var(--space-half);
+  transform: skewX(-18deg);
+}
+.dynasty-app .graphic-hero-stat .pips {
+  gap: var(--space-2);
+}
+.dynasty-app .graphic-hero-stat .pips > i {
+  width: var(--space-8);
+  height: var(--space-5);
+}
+.dynasty-app .level-effect {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.dynasty-app .pips > i.on {
+  border-color: var(--school-accent, var(--text));
+  background: var(--school-accent, var(--text));
+}
+/* Change (ui.tsx): a value a choice changes, now in muted text, an arrow, then the new value */
+.dynasty-app .readout-change {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.dynasty-app .readout-change > span {
+  color: var(--text-muted);
+  font-size: var(--text-body);
+}
+.dynasty-app .readout-change > svg {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+@container (min-width: 600px) {
+  .dynasty-app .readout {
+    grid-template-columns:
+      fit-content(24%) minmax(min-content, 1fr)
+      fit-content(24%) minmax(min-content, 1fr);
+  }
+  .dynasty-app .readout > div {
+    grid-column: span 2;
+  }
+  .dynasty-app .readout > div:nth-child(2) {
+    border-top: 0;
+  }
+  /* the right-hand pair is its own column, ruled off from the left */
+  .dynasty-app .readout > div:nth-child(even) {
+    border-left: 1px solid var(--border);
+  }
+}
+/* a note qualifies its value, so it sits on its own line under the value */
+.dynasty-app .readout dd > small {
+  flex-basis: 100%;
+  color: var(--text-muted);
+  font: 400 var(--text-small) / 1.3 var(--font-ui);
+}
+.dynasty-app .readout .positive dd {
+  color: var(--positive);
+}
+.dynasty-app .readout .negative dd {
+  color: var(--negative);
+}
+/* a line can name a school that opens its page: the logo and name, plain, never a button box */
+.dynasty-app .readout dt > .school-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+  font: 700 var(--text-small) / 1.3 var(--font-ui);
+  text-transform: none;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+.dynasty-app .readout dt > .school-link:hover {
+  text-decoration: underline;
+}
+
+/* StatusFlag (ui.tsx): a status mark with a few words. */
+.dynasty-app .status-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  font: 700 var(--text-small) / 1.3 var(--font-ui);
+}
+.dynasty-app .status-flag svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+.dynasty-app .status-flag.warning {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+.dynasty-app .status-flag.negative {
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+.dynasty-app .status-flag.positive {
+  background: var(--positive-soft);
+  color: var(--positive);
+}
+
+/* a value that is several names: one per line */
+.dynasty-app .readout-list {
+  display: grid;
+  gap: var(--space-1);
+  font: 700 var(--text-body) / 1.3 var(--font-ui);
+}
+/* Facts (ui.tsx): a list row's short facts, each its own piece: muted label, bold value. */
+.dynasty-app .school-list {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-4);
+}
+.dynasty-app .readout dd .school-list {
+  font: 600 var(--text-body) / 1.3 var(--font-ui);
+}
+.dynasty-app .facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+  /* a narrow header shrinks its facts rather than pushing them past the card's edge */
+  min-width: 0;
+}
+.dynasty-app .fact {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1);
+  max-width: 100%;
+  white-space: nowrap;
+}
+.dynasty-app .fact > small {
+  color: var(--text-muted);
+  font: 600 var(--text-small) / 1.3 var(--font-ui);
+}
+.dynasty-app .fact > b {
+  color: var(--text);
+  font: 700 var(--text-small) / 1.3 var(--font-ui);
+}

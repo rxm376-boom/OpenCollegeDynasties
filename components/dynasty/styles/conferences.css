@@ -1,0 +1,812 @@
+/* Native conference builder: visible memberships first, contextual editors second. */
+.alignment-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  margin: var(--space-4) 0;
+}
+
+.alignment-toolbar select {
+  width: auto;
+  max-width: 190px;
+}
+
+.alignment-board-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+  margin: var(--space-3) 0;
+}
+.alignment-board-summary strong {
+  color: var(--warning);
+}
+.alignment-help {
+  margin: var(--space-2) 0 var(--space-4);
+}
+.alignment-jump {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+  margin: var(--space-4) 0 var(--space-5);
+  padding-bottom: var(--space-1);
+}
+.alignment-jump button {
+  white-space: nowrap;
+}
+.alignment-jump small {
+  display: inline;
+  color: var(--text-muted);
+}
+.alignment-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+.alignment-conference {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--conference-accent);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  scroll-margin-top: 80px;
+}
+.alignment-conference > header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-3) var(--space-2);
+}
+.alignment-conference > header > div {
+  flex: 1;
+  min-width: 0;
+}
+.alignment-conference h2 {
+  font-size: var(--text-heading);
+  margin: var(--space-half) 0;
+  overflow-wrap: break-word;
+}
+.alignment-conference > header small {
+  font-size: var(--text-small);
+  letter-spacing: 1px;
+}
+.alignment-conference .icon-btn {
+  padding: var(--space-1);
+  border: 0;
+}
+.conference-mark {
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 2px color-mix(in srgb, var(--shade) 30%, transparent));
+}
+.alignment-conf-summary {
+  padding: 0 var(--space-3) var(--space-3);
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  align-items: center;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+
+.alignment-members {
+  border-top: 1px solid var(--border);
+  padding: var(--space-1) var(--space-2) var(--space-2);
+}
+.alignment-school {
+  display: flex !important;
+  align-items: center;
+  gap: var(--space-2) !important;
+  width: 100%;
+  border: 0 !important;
+  border-bottom: 1px solid var(--border) !important;
+  border-radius: 0 !important;
+  text-align: left;
+  padding: var(--space-2) var(--space-1) !important;
+  font-size: var(--text-small) !important;
+  background: transparent !important;
+  font-weight: 400 !important;
+}
+.alignment-school > span {
+  flex: 1;
+  min-width: 0;
+}
+.alignment-school b {
+  font-size: var(--text-small);
+}
+.alignment-school small {
+  font-size: var(--text-small);
+  display: inline;
+  margin-left: var(--space-1);
+}
+.alignment-school strong {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-sm);
+  padding: var(--space-half) var(--space-1);
+}
+.alignment-school > svg {
+  color: var(--text-muted);
+}
+.alignment-school[draggable='true'] {
+  cursor: grab !important;
+}
+.alignment-school:hover {
+  background: var(--surface-sunken) !important;
+}
+.alignment-division h3 {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-1) var(--space-2);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--conference-accent);
+  margin: var(--space-1) 0;
+}
+.alignment-empty {
+  font-size: var(--text-small);
+  padding: var(--space-5) var(--space-3);
+  border: 1px dashed var(--border-control);
+  border-radius: var(--radius-md);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.is-unassigned {
+  background: var(--warning-soft);
+}
+.alignment-selected,
+.alignment-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.alignment-selected img {
+  width: 45px;
+  height: 45px;
+}
+.alignment-selected h3 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+.alignment-selected p {
+  font-size: var(--text-small);
+  margin: var(--space-1) 0;
+}
+.alignment-selected > div {
+  flex: 1;
+}
+.alignment-destinations,
+.alignment-preset-list {
+  display: grid;
+  gap: var(--space-2);
+}
+.alignment-destinations > button,
+.alignment-preset-list > button {
+  justify-content: space-between;
+  text-align: left;
+  padding: var(--space-3);
+}
+.alignment-destinations > button > span {
+  flex: 1;
+}
+.alignment-destinations small {
+  margin-top: var(--space-1);
+  font-size: var(--text-small);
+}
+.alignment-move-path {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin: var(--space-4) 0;
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+.alignment-move-path > span {
+  flex: 1;
+}
+.alignment-move-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+.alignment-move-preview > section {
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  min-width: 0;
+  background: var(--surface);
+}
+.alignment-move-preview h3 {
+  margin: 0 0 var(--space-3);
+}
+.preview-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.preview-members > span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-small);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-1);
+  background: var(--surface-raised);
+}
+.preview-members img {
+  width: 18px;
+  height: 18px;
+}
+.preview-members .incoming-school {
+  background: var(--surface-sunken);
+  border-color: var(--border-control);
+  color: var(--text);
+  font-weight: 700;
+}
+.alignment-confirm {
+  width: 100%;
+  margin-top: var(--space-3);
+}
+.alignment-apply-bar {
+  position: sticky;
+  bottom: 10px;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  padding: var(--space-3);
+  border-radius: var(--radius-lg);
+  margin-top: var(--space-5);
+  font-size: var(--text-small);
+}
+.alignment-apply-bar > span {
+  margin-right: auto;
+}
+.dynasty-setup .setup-rules {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.dynasty-setup .setup-settings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: var(--section-gap);
+  align-items: start;
+}
+.dynasty-setup .setup-settings > .section-card {
+  margin: 0;
+}
+.dynasty-setup .setup-settings > .section-card:has(.rules-table) {
+  grid-column: 1 / -1;
+}
+.dynasty-setup .setup-rules .universe-alignment > h2 {
+  font-size: var(--text-title);
+}
+.setup-rules > .universe-alignment > .section-heading p {
+  max-width: 700px;
+}
+
+.footprint-map {
+  margin-top: var(--space-5);
+  min-width: 0;
+}
+.footprint-map svg {
+  width: 100%;
+  max-height: 560px;
+  display: block;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: grab;
+}
+.footprint-map .section-heading {
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.map-actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.map-school-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.grade-editor-list {
+  max-height: 450px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin: var(--space-4) 0;
+}
+.grade-editor-list > label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+.grade-editor-list > label > span {
+  flex: 1;
+}
+.grade-editor-list select {
+  max-width: 170px;
+  margin: 0;
+}
+.native-playoff-game > .bracket-team {
+  padding: var(--space-3) var(--space-2);
+}
+.native-playoff-game > small {
+  margin-bottom: var(--space-2);
+}
+@media (max-width: 1100px) {
+  .alignment-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .alignment-toolbar {
+    gap: var(--space-2);
+  }
+
+  .alignment-toolbar select {
+    max-width: 48%;
+    font-size: var(--text-small);
+  }
+
+  .alignment-board {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+  .alignment-conference h2 {
+    font-size: var(--text-title);
+  }
+  .alignment-conference > header {
+    padding: var(--space-4) var(--space-3) var(--space-2);
+  }
+  .alignment-members {
+    padding: var(--space-1) var(--space-3) var(--space-3);
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .alignment-school {
+    padding: var(--space-3) var(--space-1) !important;
+    min-height: 43px;
+  }
+  .alignment-school b {
+    font-size: var(--text-small);
+  }
+  .alignment-school small {
+    font-size: var(--text-small);
+  }
+  .alignment-school strong {
+    font-size: var(--text-small);
+  }
+  .alignment-jump {
+    margin: var(--space-3) 0;
+  }
+  .alignment-board-summary {
+    font-size: var(--text-small);
+  }
+
+  .alignment-move-preview {
+    grid-template-columns: 1fr;
+  }
+  .alignment-move-path {
+    gap: var(--space-2);
+    padding: var(--space-3);
+    font-size: var(--text-small);
+  }
+  .alignment-move-path .school-logo,
+  .alignment-move-path .conference-mark {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  .alignment-selected h3 {
+    font-size: var(--text-title);
+  }
+  .alignment-apply-bar {
+    bottom: 75px;
+    flex-wrap: wrap;
+  }
+  .alignment-apply-bar > span {
+    width: 100%;
+    font-size: var(--text-small);
+  }
+
+  .dynasty-setup .setup-rules {
+    grid-template-columns: 1fr;
+  }
+
+  .data-center > .section-heading {
+    align-items: flex-start;
+    gap: var(--space-3);
+    font-size: var(--text-small);
+    flex-wrap: wrap;
+  }
+
+  .grade-editor-list select {
+    max-width: 45%;
+    font-size: var(--text-small);
+  }
+  .grade-editor-list > label {
+    font-size: var(--text-small);
+  }
+  .schedule-center > .section-heading {
+    font-size: var(--text-small);
+    gap: var(--space-3);
+  }
+  .schedule-center > .section-heading button {
+    max-width: 55%;
+  }
+
+  .footprint-map {
+    padding: var(--space-3);
+  }
+  .map-school-list {
+    max-height: 220px;
+    overflow: auto;
+  }
+
+  .overlay-panel input[type='color'] {
+    height: 44px;
+  }
+}
+
+.alignment-move-path > .conference-mark {
+  flex: 0 0 40px;
+}
+.alignment-move-path > .school-logo {
+  flex: 0 0 40px;
+}
+@media (max-width: 600px) {
+  .alignment-move-path > .conference-mark,
+  .alignment-move-path > .school-logo {
+    flex-basis: 30px;
+  }
+}
+.alignment-confirm {
+  position: sticky;
+  bottom: 0;
+  box-shadow: var(--elev-dock);
+}
+
+.alignment-destinations > button > .conference-mark {
+  flex: 0 0 32px;
+}
+.alignment-destinations > button > span:not(.conference-mark) {
+  flex: 1;
+}
+
+.save-recovery {
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border);
+}
+.save-recovery h3 {
+  margin: 0 0 var(--space-2);
+}
+.save-recovery p {
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+.save-recovery button {
+  margin: var(--space-2) var(--space-2) 0 0;
+}
+.management-hub {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-5);
+  margin: var(--space-6) 0;
+}
+.management-hub .panel {
+  margin: 0;
+}
+.dynasty-app .management-task {
+  display: flex;
+  text-align: left;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 100%;
+  padding: var(--space-4) 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+}
+.management-task span {
+  flex: 1;
+}
+.management-task small {
+  display: block;
+  font-weight: 400;
+  margin-top: var(--space-2);
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.management-task svg {
+  flex-shrink: 0;
+}
+.recruiting-plan {
+  margin: var(--space-5) 0;
+  padding: var(--space-5);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-lg);
+}
+.recruiting-plan p,
+.signing-reason {
+  font-size: var(--text-small);
+  line-height: 1.6;
+}
+@media (max-width: 600px) {
+  .management-hub {
+    grid-template-columns: 1fr;
+  }
+  .management-hub {
+    gap: var(--space-3);
+  }
+  .management-task small {
+    font-size: var(--text-small);
+  }
+}
+
+/* Constrain grid children so the conference jump strip scrolls inside the page. */
+.game-main,
+.game-content,
+.dynasty-setup,
+.dynasty-setup > form,
+.setup-rules,
+.universe-alignment,
+.alignment-workspace {
+  min-width: 0;
+  max-width: 100%;
+}
+.setup-rules > * {
+  min-width: 0;
+}
+.alignment-toolbar,
+.alignment-jump,
+.alignment-board {
+  min-width: 0;
+  max-width: 100%;
+}
+.alignment-jump {
+  width: 100%;
+  overscroll-behavior-x: contain;
+}
+.alignment-jump button {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .dynasty-setup .setup-rules {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .alignment-toolbar {
+    align-items: stretch;
+  }
+  .alignment-toolbar select {
+    min-width: 0;
+    flex: 1 1 45%;
+    max-width: 100%;
+  }
+  .alignment-toolbar button {
+    flex: 1 1 auto;
+  }
+  .alignment-board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .alignment-school {
+    min-height: 48px;
+    font-size: var(--text-body) !important;
+  }
+  .alignment-school b {
+    font-size: var(--text-body);
+  }
+  .alignment-school small {
+    font-size: var(--text-small);
+  }
+  .setup-rules input,
+  .setup-rules select,
+  .dynasty-setup input,
+  .dynasty-setup select {
+    font-size: var(--text-heading);
+  }
+  .alignment-conf-summary {
+    flex-wrap: wrap;
+  }
+}
+
+/* Conference selection stays explicit on phones; desktop retains its scroll strip. */
+.recruiting-desk,
+.team-desk,
+.school-page,
+.world-settings,
+.media-center,
+.data-center,
+.schedule-center,
+.playoff-center {
+  min-width: 0;
+  max-width: 100%;
+}
+.recruit-mobile-conference {
+  display: none !important;
+}
+.recruit-conference-bar {
+  min-width: 0;
+  max-width: 100%;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.recruit-conference-bar::-webkit-scrollbar {
+  display: block;
+  height: 5px;
+}
+.recruit-conference-bar::-webkit-scrollbar-thumb {
+  background: var(--border-control);
+  border-radius: var(--radius-sm);
+}
+.recruit-conference-bar button {
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.world-navigation,
+.round-tabs {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.world-navigation button,
+.round-tabs button {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .recruit-conference-bar {
+    display: none;
+  }
+  .recruit-mobile-conference {
+    display: block !important;
+    margin: 0 0 var(--space-4) !important;
+    font-size: var(--text-small) !important;
+  }
+  .recruit-mobile-conference select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: var(--text-heading);
+    min-height: 46px;
+    margin-top: var(--space-2);
+  }
+  .header-identity {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .header-identity span {
+    flex: 1;
+    min-width: 0;
+  }
+  .header-identity > button,
+  .header-identity > img {
+    flex-shrink: 0;
+  }
+  .header-right {
+    flex-shrink: 0;
+    gap: var(--space-2);
+  }
+  .header-right > span {
+    font-size: var(--text-small);
+  }
+  .world-navigation {
+    gap: var(--space-5);
+  }
+  .table-wrap {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+/* Keep the conference shortcuts reachable without widening the document. */
+.alignment-scroll-hint {
+  display: none;
+}
+.alignment-jump {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-control) var(--surface-sunken);
+  scroll-padding-inline: 4px;
+}
+.alignment-jump::-webkit-scrollbar {
+  height: 5px;
+}
+.alignment-jump::-webkit-scrollbar-thumb {
+  background: var(--border-control);
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 760px) {
+  .alignment-scroll-hint {
+    display: block;
+    font-size: var(--text-small);
+    color: var(--text-muted);
+    margin: var(--space-3) 0 var(--space-1) !important;
+  }
+  .alignment-jump {
+    margin-top: var(--space-1);
+  }
+  .dynasty-app input,
+  .dynasty-app select,
+  .dynasty-app textarea {
+    font-size: var(--text-heading);
+  }
+  .world-navigation button,
+  .round-tabs button {
+    min-height: 44px;
+  }
+}
+
+.physical-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-4) 0;
+}
+.physical-grid > div {
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  min-width: 0;
+}
+.physical-grid dt {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.physical-grid dd {
+  font-size: var(--text-headline);
+  margin: var(--space-1) 0 0;
+  overflow-wrap: break-word;
+}
+.physical-grid dd small {
+  display: inline;
+  font-size: var(--text-body);
+}
+
+.physical-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+}
+.physical-sources a {
+  text-decoration: underline;
+}
+
+/* The apply bar floats only while changes are staged; otherwise it sits at the end. */
+.alignment-apply-bar:not(.is-dirty) {
+  position: static;
+  backdrop-filter: none;
+}
+.alignment-apply-bar.is-dirty {
+  box-shadow: var(--shadow-popover);
+}

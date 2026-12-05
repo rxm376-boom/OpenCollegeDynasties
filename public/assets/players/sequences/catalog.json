@@ -1,0 +1,39 @@
+{
+  "sequences": [
+    {
+      "id": "football-between-plays",
+      "sport": "football",
+      "durationSeconds": 11.45,
+      "actors": 22,
+      "file": "football-between-plays.json"
+    },
+    {
+      "id": "football-bench-transition",
+      "sport": "football",
+      "durationSeconds": 8.59609,
+      "actors": 1,
+      "file": "football-bench-transition.json"
+    },
+    {
+      "id": "basketball-bench-transition",
+      "sport": "basketball",
+      "durationSeconds": 8.45193,
+      "actors": 1,
+      "file": "basketball-bench-transition.json"
+    },
+    {
+      "id": "football-pregame-intro",
+      "sport": "football",
+      "durationSeconds": 11.3,
+      "actors": 22,
+      "file": "football-pregame-intro.json"
+    },
+    {
+      "id": "basketball-pregame-intro",
+      "sport": "basketball",
+      "durationSeconds": 8.75,
+      "actors": 10,
+      "file": "basketball-pregame-intro.json"
+    }
+  ]
+}

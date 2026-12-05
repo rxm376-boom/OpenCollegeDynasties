@@ -1,0 +1,418 @@
+/* The studio is a full-viewport Sheet. The dialog continues to own focus, Escape and restoration. */
+.overlay-backdrop:has(> .overlay-panel > .overlay-content > .player-studio) {
+  padding: 0;
+}
+.overlay-panel.is-sheet:has(> .overlay-content > .player-studio) {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: 100dvh;
+  border: 0;
+  border-radius: 0;
+  animation: none;
+}
+.overlay-panel:has(> .overlay-content > .player-studio) > :is(.overlay-head, .overlay-actions) {
+  display: none;
+}
+.overlay-content:has(> .player-studio) {
+  padding: 0;
+  overflow: hidden;
+}
+.player-studio {
+  --school-ink: var(--brand-ink);
+  --school-accent: var(--trophy);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  height: 100%;
+  isolation: isolate;
+  color: var(--text);
+  background: linear-gradient(120deg, var(--brand-ink), var(--bg) 55%);
+}
+.studio-header,
+.player-studio > .tabs,
+.studio-footer {
+  padding-inline: max(var(--space-6), calc((100vw - 1540px) / 2), env(safe-area-inset-left))
+    max(var(--space-6), calc((100vw - 1540px) / 2), env(safe-area-inset-right));
+}
+.studio-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding-block: max(var(--space-6), env(safe-area-inset-top)) var(--space-4);
+  border-top: var(--space-1) solid var(--trophy);
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--school-primary) 24%, var(--brand-ink)),
+    var(--bg) 64%
+  );
+}
+.studio-player-name {
+  flex: 1;
+  min-width: 0;
+}
+.studio-breadcrumb,
+.studio-header :is(b, small),
+.player-studio legend {
+  font-family: var(--font-display);
+}
+.studio-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.studio-breadcrumb .named-sport,
+.studio-breadcrumb .sport-icon {
+  color: var(--trophy);
+}
+.overlay-panel .studio-header h2 {
+  margin: var(--space-1) 0 0;
+  color: var(--text);
+  font: italic 800 clamp(var(--text-headline), 4.8vw, var(--text-hero)) / 0.97 var(--font-display);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+.studio-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.studio-identity > div {
+  display: grid;
+}
+.studio-identity b {
+  font-size: var(--text-title);
+  line-height: 1.1;
+}
+.studio-identity span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.studio-compact-ability {
+  display: none;
+}
+.studio-ability {
+  display: grid;
+  justify-items: center;
+  min-width: var(--space-14);
+  padding-inline-start: var(--space-6);
+  border-inline-start: 1px solid var(--border);
+}
+.studio-ability small {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.studio-ability b {
+  font-size: var(--text-headline);
+  line-height: 1;
+  color: var(--trophy);
+}
+.dynasty-app .player-studio > .tabs {
+  --school-primary: var(--trophy);
+  --school-halo: none;
+  margin: 0;
+  border-block: 1px solid var(--border);
+  background: var(--bg);
+}
+.dynasty-app .player-studio .tabs-list > button {
+  min-height: calc(var(--target) + var(--space-2));
+}
+.dynasty-app .player-studio .tabs.level-1 .tabs-list > button.selected {
+  color: var(--brand-ink);
+  text-shadow: none;
+}
+.dynasty-app .player-studio .tabs.level-1 .tabs-list > button.selected::before {
+  background: var(--trophy);
+}
+.studio-main {
+  display: grid;
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+  min-height: 0;
+}
+.studio-fields {
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-6) var(--space-6) var(--space-8)
+    max(var(--space-6), calc((100vw - 1540px) / 2), env(safe-area-inset-left));
+  scrollbar-color: var(--border-control) var(--bg);
+  scrollbar-width: thin;
+}
+.player-studio-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 0;
+  min-width: 0;
+  border-inline-start: 1px solid var(--border);
+  background:
+    radial-gradient(
+      ellipse at 57% 33%,
+      color-mix(in srgb, var(--school-primary) 16%, var(--border-control)),
+      transparent 68%
+    ),
+    linear-gradient(
+      152deg,
+      var(--surface-sunken) 9%,
+      var(--surface-strong) 45%,
+      var(--brand-ink) 90%
+    );
+}
+.player-studio-stage::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: '';
+  background: repeating-linear-gradient(
+    117deg,
+    transparent 0 20%,
+    color-mix(in srgb, var(--glare) 3%, transparent) 20.1% 25%
+  );
+  pointer-events: none;
+}
+.studio-preview-message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  font-family: var(--font-display);
+}
+.player-studio .studio-section {
+  border: 0;
+  padding: 0;
+  margin: 0 0 var(--space-6);
+  min-width: 0;
+}
+.player-studio legend {
+  margin: 0;
+  padding: 0 0 var(--space-2);
+  font-size: var(--text-heading);
+  font-weight: 800;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.studio-rows {
+  border-top: var(--space-half) solid var(--border-control);
+}
+.player-studio .studio-rows > .field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--border);
+  font: 600 var(--text-body) / 1.2 var(--font-display);
+}
+.player-studio .studio-rows > .field:nth-child(even) {
+  background: var(--surface);
+}
+.player-studio .studio-rows > .field:focus-within {
+  box-shadow: inset var(--space-1) 0 var(--trophy);
+}
+.player-studio .field :is(input, select, .stepper) {
+  min-width: 0;
+  width: 100%;
+  min-height: var(--control-height);
+  margin: 0;
+  border-color: var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg);
+  color: var(--text);
+  font: 600 var(--text-small) / 1.15 var(--font-display);
+  text-transform: none;
+}
+.player-studio .field .stepper {
+  grid-template-columns: var(--target) minmax(0, 1fr) var(--target);
+}
+.player-studio .stepper output {
+  padding-inline: var(--space-1);
+  font-size: var(--text-body);
+}
+.player-studio :is(input, select, button):focus-visible {
+  outline: var(--space-half) solid var(--trophy);
+  outline-offset: var(--space-half);
+}
+.studio-style-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--target);
+  align-items: center;
+  gap: var(--space-2);
+}
+.studio-style-control .icon-btn {
+  width: var(--target);
+  height: var(--target);
+}
+.studio-appearance > .field {
+  margin-bottom: var(--space-4);
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.2 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.player-studio .studio-appearance > .field select {
+  height: calc(var(--target) + var(--space-2));
+  margin-top: var(--space-2);
+  padding-inline-start: var(--space-4);
+  border-inline-start: var(--space-1) solid var(--trophy);
+  color: var(--text);
+  background-color: var(--surface-strong);
+  font-size: var(--text-title);
+}
+.player-studio .field .stepper input {
+  appearance: textfield;
+  min-height: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-inline: 1px solid var(--border);
+  border-radius: 0;
+  font-size: var(--text-body);
+  font-weight: 800;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.studio-color-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.studio-color-label i {
+  width: var(--space-4);
+  height: var(--space-4);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+}
+.player-studio .stepper input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.studio-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3) max(var(--space-3), env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.player-studio .studio-footer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font: 700 var(--text-small) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.player-studio .studio-save {
+  margin-inline-start: auto;
+  min-width: clamp(9rem, 18vw, 18rem);
+  color: var(--brand-ink);
+  background: var(--trophy);
+  border-color: var(--trophy);
+}
+.player-studio .studio-save:not(:disabled):hover {
+  background: color-mix(in srgb, var(--trophy) 78%, var(--glare));
+}
+@media (max-width: 760px) {
+  .studio-header {
+    gap: var(--space-3);
+    padding-block: max(var(--space-3), env(safe-area-inset-top)) var(--space-3);
+  }
+  .studio-main {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .studio-fields {
+    padding: var(--space-4);
+  }
+}
+@media (max-width: 600px) and (orientation: portrait) {
+  .studio-main {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 35%) minmax(0, 1fr);
+  }
+  .player-studio-stage {
+    grid-row: 1;
+    border-inline: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .studio-fields {
+    grid-row: 2;
+    padding: var(--space-3) var(--space-4);
+  }
+  .studio-header,
+  .player-studio > .tabs,
+  .studio-footer {
+    padding-inline: max(var(--space-3), env(safe-area-inset-left))
+      max(var(--space-3), env(safe-area-inset-right));
+  }
+  .dynasty-app .player-studio > .tabs .tabs-list > button {
+    padding-inline: var(--space-3);
+    font-size: var(--text-small);
+  }
+  .player-studio .studio-rows > .field:has(.studio-style-control) {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.2fr);
+  }
+  .studio-header h2 {
+    font-size: var(--text-headline);
+  }
+  .studio-identity {
+    gap: var(--space-1);
+  }
+  .studio-identity .school-logo {
+    width: var(--space-6);
+    height: var(--space-6);
+  }
+  .studio-identity b {
+    max-width: 7em;
+    font-size: var(--text-small);
+  }
+  .studio-ability {
+    display: none;
+  }
+  .studio-identity .studio-compact-ability {
+    display: inline;
+    color: var(--trophy);
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+  .studio-footer {
+    gap: var(--space-2);
+  }
+  .studio-action-suffix {
+    display: none;
+  }
+  .player-studio .studio-rows > .field:has(.stepper) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  }
+  .player-studio .studio-save {
+    min-width: 0;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .studio-header {
+    padding-block: max(var(--space-1), env(safe-area-inset-top)) var(--space-1);
+  }
+  .overlay-panel .studio-header h2 {
+    font-size: var(--text-title);
+  }
+  .studio-player-name {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .studio-breadcrumb {
+    font-size: var(--text-small);
+  }
+  .studio-footer {
+    padding-block: var(--space-1);
+  }
+}

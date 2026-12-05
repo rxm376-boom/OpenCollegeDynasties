@@ -1,0 +1,440 @@
+/* Basketball screens: school marks, schedules, rotation, brackets and awards. */
+
+.hoops-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: var(--radius-pill);
+  background: var(--school-primary);
+  color: var(--school-secondary);
+  border: 1px solid var(--border);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1;
+  overflow: hidden;
+}
+.school-picker button span.hoops-mark,
+.setup-summary .hoops-mark {
+  flex: none;
+}
+.hoops-team {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.hoops-team > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hoops-team.own > span:last-child {
+  font-weight: 700;
+}
+.hoops-week li > span:nth-child(2) {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.hoops-week li > span:nth-child(2) .hoops-team {
+  font: 800 var(--text-title) / 1.1 var(--font-display);
+  text-transform: uppercase;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hoops-seed {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.hoops-box {
+  display: grid;
+  gap: var(--space-4);
+}
+
+/* Home */
+.hoops-status {
+  font-size: var(--text-body);
+  font-weight: 700;
+  margin: var(--space-3) 0;
+}
+.hoops-week {
+  list-style: none;
+  margin: var(--space-4) 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+.hoops-week li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+}
+.hoops-week li > span:first-child {
+  font-size: var(--text-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.hoops-plain {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+}
+.hoops-plain small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+
+/* Schedules */
+
+/* Team */
+.hoops-rotation-plan {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--section-gap);
+}
+.hoops-rotation-plan > .section-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+  flex-wrap: wrap;
+}
+.hoops-rotation-plan h3 {
+  margin: 0 0 var(--space-2);
+  font: 700 var(--text-title) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.hoops-rotation-plan table {
+  table-layout: fixed;
+}
+.hoops-rotation-plan th,
+.hoops-rotation-plan td {
+  padding-inline: var(--space-2);
+}
+.hoops-rotation-plan th:nth-child(2) {
+  width: 3em;
+}
+.hoops-rotation-plan th:nth-child(3) {
+  width: 4em;
+}
+.hoops-rotation-plan th:last-child {
+  width: calc(3 * var(--target) + var(--space-5));
+}
+.hoops-rotation-plan .rotation-player-details {
+  display: none;
+}
+@media (max-width: 600px) {
+  .hoops-rotation-plan .rotation-player-details {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-1);
+  }
+}
+.hoops-rotation-plan .select {
+  width: 100%;
+  min-width: 0;
+}
+.dynasty-app .hoops-rotation-plan .stepper {
+  grid-template-columns: repeat(3, var(--target));
+}
+.hoops-rotation-plan .stepper input {
+  appearance: textfield;
+  min-height: 0;
+  height: 100%;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  border-inline: 1px solid var(--border);
+  border-radius: 0;
+  padding: 0;
+  text-align: center;
+  font: 700 var(--text-heading) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.hoops-rotation-plan .stepper input::-webkit-inner-spin-button {
+  appearance: none;
+}
+@media (max-width: 1100px) {
+  .hoops-rotation-plan {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.hoops-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-4);
+  font-weight: 700;
+}
+.hoops-field .action-row {
+  margin-top: 0;
+}
+
+/* Brackets */
+
+/* Awards */
+.hoops-awards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.hoops-awards h3 {
+  margin: var(--space-1) 0;
+}
+
+/* Portraits */
+.hoops-portrait {
+  flex: none;
+  border-radius: var(--radius-md);
+  vertical-align: middle;
+}
+.hoops-player {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Program: coach, money, facilities, retention, summer planning */
+.hoops-callout {
+  border-color: var(--border-control);
+}
+.hoops-callout h3 {
+  margin-top: 0;
+}
+.hoops-candidates {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hoops-candidates li {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--text-small);
+}
+.hoops-candidates li > span:first-child {
+  display: grid;
+}
+.hoops-candidates small {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.hoops-candidates button {
+  min-height: 44px;
+}
+.hoops-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+.hoops-field-label {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-small);
+}
+.recruit-window-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+.recruit-window-bar:empty {
+  display: none;
+}
+.dynasty-app .recruit-window-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-md);
+}
+.recruit-window-icon {
+  flex: none;
+  color: var(--school-accent, var(--text));
+}
+.recruit-window-title {
+  flex: 1;
+  min-width: min(7rem, 100%);
+}
+.recruit-window-title h3 {
+  margin: 0;
+  font: var(--text-heading) / 1.1 var(--font-display);
+  text-transform: uppercase;
+}
+.recruit-window-title small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+@media (max-width: 600px) {
+  .dynasty-app .recruit-window-item {
+    flex-wrap: nowrap;
+    padding: var(--space-2) var(--space-3);
+  }
+  .recruit-window-title {
+    min-width: 0;
+  }
+  .recruit-window-icon {
+    display: none;
+  }
+}
+.dynasty-app .hoops-money-field {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+  font-size: var(--text-small);
+}
+.hoops-money-input {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.dynasty-app .hoops-money-field input {
+  width: 96px;
+  min-height: 44px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.hoops-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 44px;
+  font-size: var(--text-small);
+}
+.hoops-visits li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+}
+@media (max-width: 760px) {
+  .hoops-candidates li {
+    grid-template-columns: 1fr auto;
+  }
+  .hoops-candidates li > button {
+    grid-column: 1 / -1;
+  }
+  .hoops-week li {
+    grid-template-columns: 36px minmax(0, 1fr) auto;
+  }
+  .hoops-week li > b {
+    font-size: var(--text-small);
+    text-align: right;
+  }
+  .hoops-week li > button {
+    grid-column: 2 / -1;
+    justify-self: start;
+  }
+}
+.hoops-recruit {
+  display: grid;
+  gap: var(--space-3);
+}
+.hoops-recruit h4 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-small);
+}
+.hoops-staff {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-3);
+}
+.hoops-staff > div {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+}
+.hoops-staff small {
+  color: var(--text-muted);
+}
+
+/* The picked prospect's offer, under his detail in the list+detail panel */
+.hoops-offer {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+.dynasty-app .hoops-offer .hoops-money-input input {
+  width: 140px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.dynasty-app .hoops-offer .hoops-money-input {
+  display: flex;
+  align-items: center;
+}
+
+/* a ranked opponent's poll number reads on the school-colored stage */
+.hoops-feature .hoops-week .hoops-team small {
+  color: inherit;
+  opacity: 0.85;
+}
+.hoops-week li > b {
+  font: 800 var(--text-body) / 1.1 var(--font-display);
+}
+
+/* Home's games card fills its stage: the week's games scale with the card and spread down it.
+   Checked in a browser by tests/design-layout.test.cjs. */
+.hoops-feature {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+}
+.hoops-feature .hoops-week {
+  flex: 1;
+  align-content: space-evenly;
+  gap: clamp(var(--space-3), 2.5cqi, var(--space-8));
+  margin: var(--space-4) 0 0;
+}
+.hoops-feature .hoops-week li {
+  grid-template-columns: clamp(44px, 9cqi, 120px) minmax(0, 1fr) auto auto;
+  gap: clamp(var(--space-3), 2cqi, var(--space-6));
+}
+.hoops-feature .hoops-week li > span:first-child {
+  font: 800 clamp(var(--text-small), 2.6cqi, 34px) / 1 var(--font-display);
+}
+.hoops-feature .hoops-week li > span:nth-child(2) {
+  gap: clamp(var(--space-2), 1.6cqi, var(--space-5));
+  font: 700 clamp(var(--text-small), 2.2cqi, 28px) / 1 var(--font-display);
+  text-transform: uppercase;
+}
+.hoops-feature .hoops-week li > span:nth-child(2) .hoops-team {
+  gap: clamp(var(--space-2), 1.4cqi, var(--space-5));
+  font-size: clamp(22px, 5.4cqi, 72px);
+}
+.hoops-feature .hoops-week .school-logo {
+  width: clamp(32px, 7cqi, 96px);
+  height: clamp(32px, 7cqi, 96px);
+}
+.hoops-feature .hoops-week .hoops-team small {
+  font-size: max(var(--text-small), 0.5em);
+}
+.hoops-feature .hoops-week li > b {
+  font-size: clamp(var(--text-small), 3.2cqi, 44px);
+}

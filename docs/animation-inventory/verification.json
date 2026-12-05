@@ -1,0 +1,367 @@
+{
+  "scope": "No visual confirmation; metadata coverage, numerical invariants and standard GLTFLoader/AnimationMixer playback.",
+  "sports": {
+    "football": {
+      "exports": 4424,
+      "exactMotionGroups": 3246,
+      "similarMotionGroups": 77,
+      "measuredSamples": 433130,
+      "allClipKeysPresent": true,
+      "allTracksBoundToMeasurementRig": true
+    },
+    "basketball": {
+      "exports": 2562,
+      "exactMotionGroups": 2314,
+      "similarMotionGroups": 29,
+      "measuredSamples": 167702,
+      "allClipKeysPresent": true,
+      "allTracksBoundToMeasurementRig": true
+    }
+  },
+  "standardLoaderCases": [
+    {
+      "sport": "football",
+      "library": "body-01",
+      "role": "player",
+      "key": "football/body-01/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.798912187475729e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-02",
+      "role": "player",
+      "key": "football/body-02/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.258522157626095e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-03",
+      "role": "player",
+      "key": "football/body-03/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.994420539035315e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-04",
+      "role": "player",
+      "key": "football/body-04/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.340095199657115e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-05",
+      "role": "player",
+      "key": "football/body-05/player/sequence_0000",
+      "maxWorldPositionErrorM": 6.801789158786638e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-06",
+      "role": "player",
+      "key": "football/body-06/player/sequence_0000_variant_02",
+      "maxWorldPositionErrorM": 7.731965392004293e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-07",
+      "role": "player",
+      "key": "football/body-07/player/sequence_0000_variant_04",
+      "maxWorldPositionErrorM": 7.27608305700463e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-08",
+      "role": "player",
+      "key": "football/body-08/player/sequence_0000_variant_00",
+      "maxWorldPositionErrorM": 6.922018532705945e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-09",
+      "role": "player",
+      "key": "football/body-09/player/sequence_0000_variant_02",
+      "maxWorldPositionErrorM": 6.839654446523258e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-10",
+      "role": "player",
+      "key": "football/body-10/player/sequence_0000_variant_00",
+      "maxWorldPositionErrorM": 7.017542562929547e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-11",
+      "role": "player",
+      "key": "football/body-11/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.985936630306653e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-12",
+      "role": "player",
+      "key": "football/body-12/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.409450332747022e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-13",
+      "role": "player",
+      "key": "football/body-13/player/sequence_0000",
+      "maxWorldPositionErrorM": 6.936395022810103e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-14",
+      "role": "player",
+      "key": "football/body-14/player/sequence_0000_variant_00",
+      "maxWorldPositionErrorM": 7.154070442360853e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-15",
+      "role": "player",
+      "key": "football/body-15/player/sequence_0000",
+      "maxWorldPositionErrorM": 7.297921159523145e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-16",
+      "role": "player",
+      "key": "football/body-16/player/sequence_0000_variant_01",
+      "maxWorldPositionErrorM": 7.598368968922741e-7
+    },
+    {
+      "sport": "football",
+      "library": "body-17",
+      "role": "player",
+      "key": "football/body-17/player/sequence_0000_variant_00",
+      "maxWorldPositionErrorM": 7.460866272399665e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-01",
+      "role": "hands",
+      "key": "football/hands-01/hands/sequence_0000",
+      "maxWorldPositionErrorM": 5.302774508311953e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-02",
+      "role": "hands",
+      "key": "football/hands-02/hands/sequence_0000",
+      "maxWorldPositionErrorM": 5.596164060324984e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-03",
+      "role": "hands",
+      "key": "football/hands-03/hands/sequence_0000",
+      "maxWorldPositionErrorM": 5.596164060324984e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-04",
+      "role": "hands",
+      "key": "football/hands-04/hands/sequence_0000",
+      "maxWorldPositionErrorM": 7.676475603384278e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-05",
+      "role": "hands",
+      "key": "football/hands-05/hands/sequence_0000",
+      "maxWorldPositionErrorM": 5.302774508311953e-7
+    },
+    {
+      "sport": "football",
+      "library": "hands-06",
+      "role": "hands",
+      "key": "football/hands-06/hands/sequence_0000",
+      "maxWorldPositionErrorM": 6.760354145404268e-7
+    },
+    {
+      "sport": "football",
+      "library": "referee",
+      "role": "referee",
+      "key": "football/referee/referee/referee_20_0000",
+      "maxWorldPositionErrorM": 7.241997383547838e-7
+    },
+    {
+      "sport": "football",
+      "library": "coach",
+      "role": "coach",
+      "key": "football/coach/coach/coach_20_0000",
+      "maxWorldPositionErrorM": 7.241997383547838e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "bench",
+      "role": "player",
+      "key": "basketball/bench/player/1zQ0f",
+      "maxWorldPositionErrorM": 7.029700468482713e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "celebrations",
+      "role": "player",
+      "key": "basketball/celebrations/player/1HXn4m",
+      "maxWorldPositionErrorM": 7.21073086588461e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "coaches",
+      "role": "player",
+      "key": "basketball/coaches/player/AFSUf",
+      "maxWorldPositionErrorM": 7.365295239810219e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "collisions",
+      "role": "player",
+      "key": "basketball/collisions/player/1EwMnX",
+      "maxWorldPositionErrorM": 7.161384801922814e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "common",
+      "role": "player",
+      "key": "basketball/common/player/17hfXZ",
+      "maxWorldPositionErrorM": 6.443526637875897e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "cutting",
+      "role": "player",
+      "key": "basketball/cutting/player/16mAsh",
+      "maxWorldPositionErrorM": 7.687844840998728e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "dunking",
+      "role": "player",
+      "key": "basketball/dunking/player/10x91X",
+      "maxWorldPositionErrorM": 7.403997057791019e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "dunking-alternate",
+      "role": "player",
+      "key": "basketball/dunking-alternate/player/1O0yQQ",
+      "maxWorldPositionErrorM": 6.912562638485681e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "jumping",
+      "role": "player",
+      "key": "basketball/jumping/player/11U0jr",
+      "maxWorldPositionErrorM": 7.903110058948609e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "locomotion",
+      "role": "player",
+      "key": "basketball/locomotion/player/129tYI",
+      "maxWorldPositionErrorM": 7.070199804816708e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "passing",
+      "role": "player",
+      "key": "basketball/passing/player/10SOEU",
+      "maxWorldPositionErrorM": 6.828412244485269e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "scenes",
+      "role": "player",
+      "key": "basketball/scenes/player/102RfS",
+      "maxWorldPositionErrorM": 8.135086943862264e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "shooting",
+      "role": "player",
+      "key": "basketball/shooting/player/11OWZu",
+      "maxWorldPositionErrorM": 6.885893471155555e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "contextual",
+      "role": "player",
+      "key": "basketball/contextual/player/19QY7A",
+      "maxWorldPositionErrorM": 6.857498446623117e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "steals",
+      "role": "player",
+      "key": "basketball/steals/player/16tUXy",
+      "maxWorldPositionErrorM": 7.359269219372563e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "turning",
+      "role": "player",
+      "key": "basketball/turning/player/1uWEIk",
+      "maxWorldPositionErrorM": 7.376318636357932e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "bench",
+      "role": "staff",
+      "key": "basketball/bench/staff/1zQ0f",
+      "maxWorldPositionErrorM": 7.004429493079202e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "celebrations",
+      "role": "staff",
+      "key": "basketball/celebrations/staff/1HXn4m",
+      "maxWorldPositionErrorM": 7.702442800236941e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "coaches",
+      "role": "staff",
+      "key": "basketball/coaches/staff/AFSUf",
+      "maxWorldPositionErrorM": 7.370138908060433e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "common",
+      "role": "staff",
+      "key": "basketball/common/staff/17hfXZ",
+      "maxWorldPositionErrorM": 5.93895565226877e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "locomotion",
+      "role": "staff",
+      "key": "basketball/locomotion/staff/129tYI",
+      "maxWorldPositionErrorM": 7.079771904672426e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "scenes",
+      "role": "staff",
+      "key": "basketball/scenes/staff/102RfS",
+      "maxWorldPositionErrorM": 8.03465188755454e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "turning",
+      "role": "staff",
+      "key": "basketball/turning/staff/1uWEIk",
+      "maxWorldPositionErrorM": 7.3220869538538e-7
+    },
+    {
+      "sport": "basketball",
+      "library": "official-signals",
+      "role": "staff",
+      "key": "basketball/official-signals/staff/timeout-30",
+      "maxWorldPositionErrorM": 7.279139975223408e-7
+    }
+  ],
+  "passed": true
+}

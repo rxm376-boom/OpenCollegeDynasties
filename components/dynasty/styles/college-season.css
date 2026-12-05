@@ -1,0 +1,317 @@
+/* College season: rankings, awards and the postseason. */
+.dynasty-app .rank-badge {
+  display: inline-block;
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  padding: var(--space-half) var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  color: var(--text);
+  margin: var(--space-1) 0;
+}
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.award-card h3 {
+  font: var(--text-title) var(--font-display);
+  margin: var(--space-2) 0 var(--space-half);
+}
+.award-card p {
+  margin: var(--space-1) 0;
+  font-size: var(--text-small);
+}
+.finalists {
+  margin: var(--space-3) 0 0;
+  padding-left: var(--space-5);
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.finalists li {
+  margin: var(--space-1) 0;
+}
+.award-race {
+  list-style: decimal;
+  padding-left: var(--space-6);
+  font-size: var(--text-small);
+}
+.award-race li {
+  margin: var(--space-3) 0;
+}
+.award-race small {
+  display: block;
+  color: var(--text-muted);
+  margin-top: var(--space-half);
+}
+.dynasty-app .name-link.inline {
+  display: inline !important;
+  font-size: inherit;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.section-title {
+  font-size: var(--text-title);
+  margin: var(--space-3) 0 var(--space-4);
+}
+.plain-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-small);
+}
+.plain-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  border-top: 1px solid var(--border);
+  padding: var(--space-2) 0;
+}
+.plain-list li span {
+  color: var(--text-muted);
+}
+.plain-list li b {
+  text-align: right;
+  font-weight: 500;
+}
+.native-playoff-game.user-game {
+  border-color: var(--border-control);
+}
+.bracket-team em {
+  font-style: normal;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin-left: auto;
+}
+@media (max-width: 760px) {
+  .award-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.tree-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+/* School trees (football, a basketball-only department, the conference): one row per branch,
+   its name and progress, then three tiers left to right. Options are cards bought outright. */
+.tree-summary {
+  margin-bottom: var(--space-4);
+}
+.tree-board {
+  display: grid;
+  gap: var(--space-4);
+}
+.dynasty-app .tree-branch {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+.tree-branch-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: start;
+}
+.tree-branch-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--school-primary, var(--surface-inverse));
+  color: var(--school-ink, var(--text-on-inverse));
+  box-shadow: var(--elev-1);
+}
+.tree-branch-name h2 {
+  margin: 0;
+}
+.tree-branch-name p {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+.tree-branch-progress {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: var(--space-1);
+}
+.tree-branch-progress small {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.tree-tiers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.tree-tier {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.tree-tier-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 28px;
+}
+.tree-tier-head b {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.tree-tier-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--surface-sunken);
+  color: var(--text);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.tree-tier.owned .tree-tier-mark {
+  background: var(--positive);
+  color: var(--surface);
+}
+.tree-tier.open .tree-tier-mark {
+  background: var(--school-primary, var(--surface-inverse));
+  color: var(--school-ink, var(--text-on-inverse));
+}
+.tree-price {
+  margin-left: auto;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.tree-price.short {
+  background: var(--negative-soft);
+  color: var(--negative);
+}
+.tree-need {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.tree-options {
+  display: grid;
+  gap: var(--space-2);
+}
+.dynasty-app .tree-option {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  width: 100%;
+  justify-items: stretch;
+  justify-content: stretch;
+  min-height: 104px;
+  padding: var(--space-3);
+  font-family: var(--font-ui);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  box-shadow: var(--elev-1);
+}
+.dynasty-app button.tree-option:hover:not(:disabled) {
+  border-color: var(--school-accent, var(--border-control));
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--elev-2);
+}
+.dynasty-app .tree-option:disabled {
+  opacity: 1;
+  cursor: default;
+  box-shadow: none;
+  background: var(--surface-sunken);
+}
+.tree-option b {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-body);
+}
+.tree-option > span:not(.tree-option-foot) {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+.tree-option-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: auto;
+  padding-top: var(--space-1);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--school-accent, var(--text));
+}
+.tree-option:disabled .tree-option-foot {
+  color: var(--text-muted);
+}
+.dynasty-app .tree-option.owned {
+  border-color: var(--positive);
+  background: var(--positive-soft);
+}
+.tree-option.owned b svg,
+.tree-option.owned .tree-option-foot {
+  color: var(--positive);
+}
+.tree-option.owned .tree-option-foot .text-link {
+  margin-left: auto;
+}
+.tree-option.closed b {
+  color: var(--text-muted);
+}
+@media (max-width: 1100px) {
+  .dynasty-app .tree-branch {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tree-branch-progress {
+    grid-column: auto;
+  }
+  .tree-branch-head {
+    grid-template-columns: auto minmax(0, 1fr) 120px;
+  }
+}
+@media (max-width: 760px) {
+  .tree-tiers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tree-branch-head {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .tree-branch-progress {
+    grid-column: 1 / -1;
+  }
+  .dynasty-app .tree-option {
+    min-height: 0;
+  }
+}

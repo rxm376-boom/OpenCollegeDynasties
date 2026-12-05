@@ -1,0 +1,447 @@
+{
+  "id": "basketball-bench-transition",
+  "sport": "basketball",
+  "durationSeconds": 8.45193,
+  "coordinateSystem": "meters; Y up; a yaw of zero faces negative Z",
+  "actors": [
+    {
+      "id": "outgoing-player",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          0,
+          4.25
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "jog-to-the-sideline",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0,
+          "seconds": 1.08584,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0,
+            4.25
+          ],
+          "toXZ": [
+            0,
+            1.72
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0,
+          "loop": true,
+          "rate": 1
+        },
+        {
+          "cue": "walk-into-bench-aisle",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 1.08584,
+          "seconds": 0.53333,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0,
+            1.72
+          ],
+          "toXZ": [
+            0,
+            0.92
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.6
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 1.61917,
+          "seconds": 0.43581,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0,
+            0.92
+          ],
+          "toXZ": [
+            0.22,
+            0.46
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.44611,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.52
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 2.05498,
+          "seconds": 0.40171,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0.22,
+            0.46
+          ],
+          "toXZ": [
+            0.69,
+            0.46
+          ],
+          "facingFrom": -0.44611,
+          "facingTo": -1.5708,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.52
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 2.45669,
+          "seconds": 0.46658,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0.69,
+            0.46
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": -1.5708,
+          "facingTo": -2.64517,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.52
+        },
+        {
+          "cue": "settle-before-seat",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 2.92327,
+          "seconds": 0.32,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": -2.64517,
+          "facingTo": -3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "sit-at-bench",
+          "key": "basketball/bench/player/4dDRQF",
+          "file": "animations/player/bench-part-01.glb",
+          "clip": "4dDRQF",
+          "clock": 3.24327,
+          "seconds": 1.19,
+          "clipSeconds": [
+            6.51,
+            7.7
+          ],
+          "sourceFacing": -1.45208,
+          "sourcePelvisXZ": [
+            0.5844,
+            -0.09082
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            0.75155,
+            0.69722
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "native",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "seated-hold",
+          "key": "basketball/bench/player/4dDRQF",
+          "file": "animations/player/bench-part-01.glb",
+          "clip": "4dDRQF",
+          "clock": 4.43327,
+          "seconds": 1.33,
+          "clipSeconds": [
+            7.7,
+            7.7
+          ],
+          "sourceFacing": -1.53596,
+          "sourcePelvisXZ": [
+            0.36683,
+            0.13499
+          ],
+          "fromXZ": [
+            0.75155,
+            0.69722
+          ],
+          "toXZ": [
+            0.75155,
+            0.69722
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "rise-from-bench",
+          "key": "basketball/bench/player/4dDRQF",
+          "file": "animations/player/bench-part-01.glb",
+          "clip": "4dDRQF",
+          "clock": 5.76327,
+          "seconds": 0.99,
+          "clipSeconds": [
+            6.51,
+            7.7
+          ],
+          "sourceFacing": -1.45208,
+          "sourcePelvisXZ": [
+            0.36683,
+            0.13499
+          ],
+          "fromXZ": [
+            0.75155,
+            0.69722
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "native",
+          "blendSeconds": 0.19,
+          "reverse": true
+        },
+        {
+          "cue": "return-to-sideline",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 6.75327,
+          "seconds": 1.21866,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            1.78,
+            2.5
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.63055,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.58
+        },
+        {
+          "cue": "hold-at-sideline",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 7.97193,
+          "seconds": 0.48,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            1.78,
+            2.5
+          ],
+          "toXZ": [
+            1.78,
+            2.5
+          ],
+          "facingFrom": -2.65263,
+          "facingTo": -2.65263,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "seconds": 0,
+      "position": [
+        5.25,
+        2.7,
+        7.3
+      ],
+      "lookAt": [
+        0.38,
+        0.84,
+        2.2
+      ],
+      "fov": 38
+    },
+    {
+      "seconds": 2.48,
+      "position": [
+        4.1,
+        2.38,
+        4.25
+      ],
+      "lookAt": [
+        0.59,
+        0.88,
+        1
+      ],
+      "fov": 38
+    },
+    {
+      "seconds": 4.68327,
+      "position": [
+        3.3,
+        1.85,
+        3.6
+      ],
+      "lookAt": [
+        0.9,
+        0.82,
+        0.75
+      ],
+      "fov": 37
+    },
+    {
+      "seconds": 7.17327,
+      "position": [
+        4.35,
+        2.4,
+        5.35
+      ],
+      "lookAt": [
+        1.38,
+        1,
+        1.86
+      ],
+      "fov": 38
+    }
+  ],
+  "beats": [
+    {
+      "seconds": 0,
+      "cue": "jog-to-bench"
+    },
+    {
+      "seconds": 4.43327,
+      "cue": "seated"
+    },
+    {
+      "seconds": 6.75327,
+      "cue": "standing"
+    },
+    {
+      "seconds": 7.97193,
+      "cue": "sideline-ready"
+    }
+  ],
+  "layout": "bench-aisle",
+  "bench": {
+    "positionXZ": [
+      0.751554395770351,
+      0.56722
+    ],
+    "heightM": 0.453,
+    "widthM": 1.15,
+    "depthM": 0.48,
+    "facing": 3.141592653589793
+  },
+  "fit": {
+    "standingDockXZ": [
+      0.95,
+      0.94
+    ],
+    "seatedPelvisXZ": [
+      0.751554395770351,
+      0.697220830079708
+    ]
+  }
+}

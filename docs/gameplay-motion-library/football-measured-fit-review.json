@@ -1,0 +1,4141 @@
+{
+  "method": "Candidate GLB animation tracks are evaluated on the high-detail player rig at 60 samples per second. These trials verify the stated pose, motion, or phase join in rig space.",
+  "trials": [
+    {
+      "id": "football-setup.huddle",
+      "action": "setup.huddle",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0014"
+      ],
+      "kind": "huddle",
+      "usage": "Orient the upright idle toward the huddle and retain the tested actor spacing.",
+      "measurements": {
+        "stanceSampleSeconds": 0.25,
+        "whileHoldingWindowSeconds": [
+          0,
+          2
+        ],
+        "minSpacingM": 0.8903,
+        "shoulderWidthWithAllowanceM": 0.6546,
+        "placements": [
+          {
+            "relativePositionM": [
+              0,
+              0,
+              1.58
+            ],
+            "facingYawRadians": 0
+          },
+          {
+            "relativePositionM": [
+              0.8542,
+              0,
+              1.3292
+            ],
+            "facingYawRadians": 0.5712
+          },
+          {
+            "relativePositionM": [
+              1.4372,
+              0,
+              0.6564
+            ],
+            "facingYawRadians": 1.1424
+          },
+          {
+            "relativePositionM": [
+              1.5639,
+              0,
+              -0.2249
+            ],
+            "facingYawRadians": 1.7136
+          },
+          {
+            "relativePositionM": [
+              1.1941,
+              0,
+              -1.0347
+            ],
+            "facingYawRadians": 2.2848
+          },
+          {
+            "relativePositionM": [
+              0.4451,
+              0,
+              -1.516
+            ],
+            "facingYawRadians": 2.856
+          },
+          {
+            "relativePositionM": [
+              -0.4451,
+              0,
+              -1.516
+            ],
+            "facingYawRadians": 3.4272
+          },
+          {
+            "relativePositionM": [
+              -1.1941,
+              0,
+              -1.0347
+            ],
+            "facingYawRadians": 3.9984
+          },
+          {
+            "relativePositionM": [
+              -1.5639,
+              0,
+              -0.2249
+            ],
+            "facingYawRadians": 4.5696
+          },
+          {
+            "relativePositionM": [
+              -1.4372,
+              0,
+              0.6564
+            ],
+            "facingYawRadians": 5.1408
+          },
+          {
+            "relativePositionM": [
+              -0.8542,
+              0,
+              1.3292
+            ],
+            "facingYawRadians": 5.712
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-setup.release-huddle",
+      "action": "setup.release-huddle",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0025",
+        "football/body-05/player/sequence_0013"
+      ],
+      "kind": "route",
+      "usage": "Turn outward once the huddle breaks and fan the matched walking or running exit toward each alignment.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "turn and step clear",
+            "trackTravelInBodyFrameM": [
+              -1.1669,
+              -0.207,
+              -4.7561
+            ],
+            "trackYawDegrees": -12.4287,
+            "windowSeconds": [
+              0,
+              1.2
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -0.8889,
+              0.0116,
+              -2.7352
+            ],
+            "trackYawDegrees": 10.0412,
+            "windowSeconds": [
+              0.1472,
+              0.8667
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.2,
+            "entrySeconds": 0.1472,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -0.0444,
+            "rootOffsetM": [
+              1.7121,
+              0.0016,
+              3.9841
+            ],
+            "poseRmsM": 0.109,
+            "maxLandmarkGapM": 0.2181,
+            "maxAnkleGapM": 0.1049
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "id": "football-setup.quarterback-under-center",
+      "action": "setup.quarterback-under-center",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0093",
+        "football/body-01/player/sequence_0154"
+      ],
+      "kind": "snap",
+      "usage": "Fit both hands behind the center at the short-snap station.",
+      "measurements": {
+        "releaseSeconds": 0.1148,
+        "receiveSeconds": 0.6,
+        "receiverYawRadians": -0.1278,
+        "receiverRootOffsetM": [
+          -0.1532,
+          0.0083,
+          -1.1264
+        ],
+        "launchM": [
+          -0.0425,
+          1.6316,
+          0.1045
+        ],
+        "launchVelocityMps": [
+          0.3051,
+          3.0076,
+          -5.4782
+        ],
+        "receiveM": [
+          0.0063,
+          1.9873,
+          -0.772
+        ],
+        "flightSeconds": 0.16,
+        "depthM": 1.16,
+        "kneeClearanceM": 0.4974,
+        "hipClearanceM": 0.3241
+      }
+    },
+    {
+      "id": "football-setup.center-three-point",
+      "action": "setup.center-three-point",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0053"
+      ],
+      "kind": "pose",
+      "usage": "Align the low hand over the ball station before the snap.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          2.2667
+        ],
+        "cue": "lowestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.6273,
+          "meanShoulderAboveHipsM": -0.0909,
+          "leftKneeAboveAnklesM": 0.3906,
+          "rightKneeAboveAnklesM": 0.2188,
+          "lowestGripAboveAnkleFloorM": -0.1941,
+          "highestGripAboveAnkleFloorM": 0.3733,
+          "gripForwardM": 0.6592,
+          "handGapM": 0.9289
+        },
+        "spec": {
+          "max": 0.3
+        }
+      }
+    },
+    {
+      "id": "football-setup.linemen-two-point",
+      "action": "setup.linemen-two-point",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0030"
+      ],
+      "kind": "pose",
+      "usage": "Hold the planted two-point stance at the line and face the opponent.",
+      "measurements": {
+        "cueSeconds": 0.1833,
+        "validCueWindowSeconds": [
+          0,
+          0.9167
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9107,
+          "meanShoulderAboveHipsM": 0.3709,
+          "leftKneeAboveAnklesM": 0.393,
+          "rightKneeAboveAnklesM": 0.4016,
+          "lowestGripAboveAnkleFloorM": 1.0793,
+          "highestGripAboveAnkleFloorM": 1.1204,
+          "gripForwardM": 0.4984,
+          "handGapM": 0.0481
+        },
+        "spec": {
+          "min": 0.58,
+          "max": 0.92
+        }
+      }
+    },
+    {
+      "id": "football-setup.quarterback-shotgun",
+      "action": "setup.quarterback-shotgun",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0356"
+      ],
+      "kind": "pose",
+      "usage": "Set the feet at the shotgun depth and use the ready hand cue for snap anticipation.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.0667
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 1.0118,
+          "meanShoulderAboveHipsM": 0.4917,
+          "leftKneeAboveAnklesM": 0.4132,
+          "rightKneeAboveAnklesM": 0.4225,
+          "lowestGripAboveAnkleFloorM": 1.6277,
+          "highestGripAboveAnkleFloorM": 1.8197,
+          "gripForwardM": 0.3582,
+          "handGapM": 0.3878
+        },
+        "spec": {
+          "min": 0.9
+        }
+      }
+    },
+    {
+      "id": "football-setup.receiver-release",
+      "action": "setup.receiver-release",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0089"
+      ],
+      "kind": "motion",
+      "usage": "Place the receiver on the line and take the forward acceleration from the clip.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6417
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.0877,
+          -0.0103,
+          -2.9339
+        ],
+        "pathM": 2.9654,
+        "grossYawChangeDegrees": -1.125324,
+        "openingMps": 2.1116,
+        "closingMps": 5.7562,
+        "endpointDifference": {
+          "poseRmsM": 0.5068,
+          "maxLandmarkGapM": 0.739,
+          "maxAnkleGapM": 0.5832
+        }
+      }
+    },
+    {
+      "id": "football-setup.running-back",
+      "action": "setup.running-back",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0000"
+      ],
+      "kind": "motion",
+      "usage": "Use the ready stepping loop at the running-back alignment.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.0667
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          -0.0827,
+          0.0144,
+          -0.0203
+        ],
+        "pathM": 6.6329,
+        "grossYawChangeDegrees": -0.212849,
+        "openingMps": 3.8303,
+        "closingMps": 2.1202,
+        "estimatedForwardGroundSpeedMps": -0.1532,
+        "stanceVelocitySamples": 41,
+        "endpointDifference": {
+          "poseRmsM": 0.0336,
+          "maxLandmarkGapM": 0.0706,
+          "maxAnkleGapM": 0.0706
+        }
+      }
+    },
+    {
+      "id": "football-setup.linebacker",
+      "action": "setup.linebacker",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0093"
+      ],
+      "kind": "pose",
+      "usage": "Hold the wide stance and orient the hips toward the offense.",
+      "measurements": {
+        "cueSeconds": 0.2,
+        "validCueWindowSeconds": [
+          0,
+          2
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.8614,
+          "meanShoulderAboveHipsM": 0.1471,
+          "leftKneeAboveAnklesM": 0.3726,
+          "rightKneeAboveAnklesM": 0.3841,
+          "lowestGripAboveAnkleFloorM": 0.4339,
+          "highestGripAboveAnkleFloorM": 0.5794,
+          "gripForwardM": 0.2053,
+          "handGapM": 0.864
+        },
+        "spec": {
+          "min": 0.6,
+          "max": 0.99
+        }
+      }
+    },
+    {
+      "id": "football-setup.defensive-back-press",
+      "action": "setup.defensive-back-press",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0048"
+      ],
+      "kind": "pose",
+      "usage": "Hold the first contact-ready pose at the receiver alignment.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.8667
+        ],
+        "cue": "gripForwardM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9335,
+          "meanShoulderAboveHipsM": 0.2429,
+          "leftKneeAboveAnklesM": 0.3702,
+          "rightKneeAboveAnklesM": 0.4862,
+          "lowestGripAboveAnkleFloorM": 0.9894,
+          "highestGripAboveAnkleFloorM": 1.0789,
+          "gripForwardM": 1.108,
+          "handGapM": 0.6587
+        },
+        "spec": {
+          "min": 0.23
+        }
+      }
+    },
+    {
+      "id": "football-setup.kneeling-holder",
+      "action": "setup.kneeling-holder",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0249"
+      ],
+      "kind": "pose",
+      "usage": "Keep the initial kneeling pose at the spot. The holder fit supplies the receive and ball rotation.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.5
+        ],
+        "cue": "rightKneeAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.3381,
+          "meanShoulderAboveHipsM": 0.1759,
+          "leftKneeAboveAnklesM": 0.4126,
+          "rightKneeAboveAnklesM": -0.0667,
+          "lowestGripAboveAnkleFloorM": 0.1942,
+          "highestGripAboveAnkleFloorM": 0.2681,
+          "gripForwardM": 1.093,
+          "handGapM": 0.2718
+        },
+        "spec": {
+          "max": 0.16
+        }
+      }
+    },
+    {
+      "id": "football-setup.signals",
+      "action": "setup.signals",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0250"
+      ],
+      "kind": "pose",
+      "usage": "Place the selected raised-hand gesture at the cadence cue.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9508,
+          "meanShoulderAboveHipsM": 0.4474,
+          "leftKneeAboveAnklesM": 0.4029,
+          "rightKneeAboveAnklesM": 0.4057,
+          "lowestGripAboveAnkleFloorM": 1.0076,
+          "highestGripAboveAnkleFloorM": 1.8709,
+          "gripForwardM": 0.5051,
+          "handGapM": 0.8883
+        },
+        "spec": {
+          "min": 1.32
+        }
+      }
+    },
+    {
+      "id": "football-movement.idle",
+      "action": "movement.idle",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0014"
+      ],
+      "kind": "motion",
+      "usage": "Repeat in place while waiting for the next movement or stance.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          2
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0,
+          0,
+          0
+        ],
+        "pathM": 0,
+        "grossYawChangeDegrees": 0,
+        "openingMps": 0,
+        "closingMps": 0,
+        "endpointDifference": {
+          "poseRmsM": 0,
+          "maxLandmarkGapM": 0,
+          "maxAnkleGapM": 0
+        }
+      }
+    },
+    {
+      "id": "football-movement.walk",
+      "action": "movement.walk",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0760"
+      ],
+      "kind": "motion",
+      "usage": "Apply the speed calibrated against the visible shoe sole.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.5333
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0.0055,
+          -0.0076,
+          -0.0003
+        ],
+        "pathM": 0.2133,
+        "grossYawChangeDegrees": -0.838517,
+        "openingMps": 0.5325,
+        "closingMps": 0.1574,
+        "estimatedForwardGroundSpeedMps": 3.1276,
+        "stanceVelocitySamples": 31,
+        "reviewedGroundSpeedMps": 2.25,
+        "endpointDifference": {
+          "poseRmsM": 0.0332,
+          "maxLandmarkGapM": 0.0584,
+          "maxAnkleGapM": 0.0584
+        }
+      }
+    },
+    {
+      "id": "football-movement.jog",
+      "action": "movement.jog",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0016"
+      ],
+      "kind": "motion",
+      "usage": "Set world translation from the jogging support-foot speed.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.5333
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0.0037,
+          0.0029,
+          0.0004
+        ],
+        "pathM": 0.0508,
+        "grossYawChangeDegrees": -3.189743,
+        "openingMps": 0.0998,
+        "closingMps": 0.0233,
+        "estimatedForwardGroundSpeedMps": 3.0093,
+        "stanceVelocitySamples": 16,
+        "reviewedGroundSpeedMps": 2.2,
+        "endpointDifference": {
+          "poseRmsM": 0.0451,
+          "maxLandmarkGapM": 0.0713,
+          "maxAnkleGapM": 0.0713
+        }
+      }
+    },
+    {
+      "id": "football-movement.run",
+      "action": "movement.run",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0432"
+      ],
+      "kind": "motion",
+      "usage": "Use the supported running stride and apply the calibrated sole speed.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.5333
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          -0.0001,
+          0.0142,
+          0.0001
+        ],
+        "pathM": 0.0667,
+        "grossYawChangeDegrees": -3.507846,
+        "openingMps": 0.0792,
+        "closingMps": 0.0337,
+        "loopBlendSeconds": 0.08,
+        "estimatedForwardGroundSpeedMps": 4.9603,
+        "stanceVelocitySamples": 12,
+        "reviewedGroundSpeedMps": 5.55,
+        "endpointDifference": {
+          "poseRmsM": 0.0815,
+          "maxLandmarkGapM": 0.1474,
+          "maxAnkleGapM": 0.1312
+        }
+      }
+    },
+    {
+      "id": "football-movement.burst",
+      "action": "movement.burst",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0089"
+      ],
+      "kind": "motion",
+      "usage": "Enter in the low ready pose and use the opening root movement.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6417
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.0877,
+          -0.0103,
+          -2.9339
+        ],
+        "pathM": 2.9654,
+        "grossYawChangeDegrees": -1.125324,
+        "openingMps": 2.1116,
+        "closingMps": 5.7562,
+        "endpointDifference": {
+          "poseRmsM": 0.5068,
+          "maxLandmarkGapM": 0.739,
+          "maxAnkleGapM": 0.5832
+        }
+      }
+    },
+    {
+      "id": "football-movement.brake",
+      "action": "movement.brake",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0047"
+      ],
+      "kind": "motion",
+      "usage": "Enter at the lead step and follow the measured slowdown to standing.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.7333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          1.1088,
+          -0.0098,
+          0.3072
+        ],
+        "pathM": 1.153,
+        "grossYawChangeDegrees": -0.299432,
+        "openingMps": 2.9659,
+        "closingMps": 0,
+        "endpointDifference": {
+          "poseRmsM": 0.0837,
+          "maxLandmarkGapM": 0.1531,
+          "maxAnkleGapM": 0.1531
+        }
+      }
+    },
+    {
+      "id": "football-movement.backpedal",
+      "action": "movement.backpedal",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0090"
+      ],
+      "kind": "motion",
+      "usage": "Keep the shoulders facing the action while the body travels backward.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.1019,
+          -0.052,
+          1.1913
+        ],
+        "pathM": 1.245,
+        "grossYawChangeDegrees": -3.921633,
+        "openingMps": 2.3174,
+        "closingMps": 1.667,
+        "endpointDifference": {
+          "poseRmsM": 0.2779,
+          "maxLandmarkGapM": 0.5649,
+          "maxAnkleGapM": 0.5649
+        }
+      }
+    },
+    {
+      "id": "football-movement.shuffle",
+      "action": "movement.shuffle",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0188"
+      ],
+      "kind": "motion",
+      "usage": "Align the hips toward play and use the lateral displacement across it.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.1333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          4.4414,
+          -0.042,
+          -2.1226
+        ],
+        "pathM": 4.9452,
+        "grossYawChangeDegrees": 3.500531,
+        "openingMps": 5.8008,
+        "closingMps": 3.2516,
+        "endpointDifference": {
+          "poseRmsM": 0.2082,
+          "maxLandmarkGapM": 0.3105,
+          "maxAnkleGapM": 0.3105
+        }
+      }
+    },
+    {
+      "id": "football-movement.crossover-turn",
+      "action": "movement.crossover-turn",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0230_variant_12"
+      ],
+      "kind": "motion",
+      "usage": "Seed the lead foot from the incoming run and carry the heading through the turn.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.5333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -2.8523,
+          0.0388,
+          -5.5433
+        ],
+        "pathM": 6.6488,
+        "grossYawChangeDegrees": 51.83254,
+        "openingMps": 4.5817,
+        "closingMps": 3.9642,
+        "endpointDifference": {
+          "poseRmsM": 0.1395,
+          "maxLandmarkGapM": 0.2611,
+          "maxAnkleGapM": 0.2611
+        }
+      }
+    },
+    {
+      "id": "football-movement.plant-cut",
+      "action": "movement.plant-cut",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0230_variant_12"
+      ],
+      "kind": "motion",
+      "usage": "Assign the direction change from the recorded pelvis rotation and root path.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.5333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -2.8523,
+          0.0388,
+          -5.5433
+        ],
+        "pathM": 6.6488,
+        "grossYawChangeDegrees": 51.83254,
+        "openingMps": 4.5817,
+        "closingMps": 3.9642,
+        "endpointDifference": {
+          "poseRmsM": 0.1395,
+          "maxLandmarkGapM": 0.2611,
+          "maxAnkleGapM": 0.2611
+        }
+      }
+    },
+    {
+      "id": "football-movement.spin",
+      "action": "movement.spin",
+      "measured": true,
+      "clips": [
+        "football/body-10/player/sequence_0044_variant_06"
+      ],
+      "kind": "motion",
+      "usage": "Use the natural turn and exit it on the forward-facing recovery pose.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.5333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.6964,
+          -0.0002,
+          2.0962
+        ],
+        "pathM": 2.9901,
+        "grossYawChangeDegrees": -343.855624,
+        "openingMps": 1.5937,
+        "closingMps": 0.3542,
+        "endpointDifference": {
+          "poseRmsM": 0.1236,
+          "maxLandmarkGapM": 0.2524,
+          "maxAnkleGapM": 0.2524
+        }
+      }
+    },
+    {
+      "id": "football-movement.sprint",
+      "action": "movement.sprint",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0103"
+      ],
+      "kind": "motion",
+      "usage": "Use the higher-cadence stride and apply the calibrated sole speed.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.5333
+        ],
+        "travel": "external",
+        "translationInEntryFrameM": [
+          0.0046,
+          0.0161,
+          0.0002
+        ],
+        "pathM": 0.1661,
+        "grossYawChangeDegrees": -1.565646,
+        "openingMps": 0.0891,
+        "closingMps": 0.1883,
+        "loopBlendSeconds": 0.08,
+        "estimatedForwardGroundSpeedMps": 6.6912,
+        "stanceVelocitySamples": 13,
+        "reviewedGroundSpeedMps": 7.15,
+        "endpointDifference": {
+          "poseRmsM": 0.0861,
+          "maxLandmarkGapM": 0.1648,
+          "maxAnkleGapM": 0.1648
+        }
+      }
+    },
+    {
+      "id": "football-movement.stumble",
+      "action": "movement.stumble",
+      "measured": true,
+      "clips": [
+        "football/body-08/player/sequence_0002_variant_05"
+      ],
+      "kind": "pose",
+      "usage": "Play the low off-balance portion with the recovery attached.",
+      "measurements": {
+        "cueSeconds": 1.1,
+        "validCueWindowSeconds": [
+          1.1,
+          1.7333
+        ],
+        "cue": "hipAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.538,
+          "meanShoulderAboveHipsM": -0.1034,
+          "leftKneeAboveAnklesM": -0.0154,
+          "rightKneeAboveAnklesM": 0.1115,
+          "lowestGripAboveAnkleFloorM": -0.006,
+          "highestGripAboveAnkleFloorM": 0.5449,
+          "gripForwardM": 0.6843,
+          "handGapM": 1.1112
+        },
+        "spec": {
+          "max": 0.56
+        }
+      }
+    },
+    {
+      "id": "football-route.straight",
+      "action": "route.straight",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0025",
+        "football/body-05/player/sequence_0013"
+      ],
+      "kind": "route",
+      "usage": "Use the matched near-forward exit from the release into the straight stride.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "release",
+            "trackTravelInBodyFrameM": [
+              -1.1669,
+              -0.207,
+              -4.7561
+            ],
+            "trackYawDegrees": -12.4287,
+            "windowSeconds": [
+              0,
+              1.2
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -0.8889,
+              0.0116,
+              -2.7352
+            ],
+            "trackYawDegrees": 10.0412,
+            "windowSeconds": [
+              0.1472,
+              0.8667
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.2,
+            "entrySeconds": 0.1472,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -0.0444,
+            "rootOffsetM": [
+              1.7121,
+              0.0016,
+              3.9841
+            ],
+            "poseRmsM": 0.109,
+            "maxLandmarkGapM": 0.2181,
+            "maxAnkleGapM": 0.1049
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "football-route.break-in",
+      "action": "route.break-in",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0150_variant_01",
+        "football/body-10/player/sequence_0011_variant_01"
+      ],
+      "kind": "route",
+      "usage": "Orient the cut inside relative to the formation.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -0.7465,
+              0.1104,
+              -5.0317
+            ],
+            "trackYawDegrees": 4.7617,
+            "windowSeconds": [
+              0,
+              1.1
+            ]
+          },
+          {
+            "role": "inside break",
+            "trackTravelInBodyFrameM": [
+              -3.3119,
+              -0.0513,
+              -2.4605
+            ],
+            "trackYawDegrees": 114.5477,
+            "windowSeconds": [
+              0,
+              1.8
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.1,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1945,
+            "rootOffsetM": [
+              -0.329,
+              0.0837,
+              5.0725
+            ],
+            "poseRmsM": 0.0989,
+            "maxLandmarkGapM": 0.19,
+            "maxAnkleGapM": 0.054
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          -45
+        ]
+      }
+    },
+    {
+      "id": "football-route.break-out",
+      "action": "route.break-out",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0279",
+        "football/body-17/player/sequence_0137_variant_09"
+      ],
+      "kind": "route",
+      "usage": "Orient the complementary cut toward the sideline.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              -0.978,
+              0.027,
+              -3.7469
+            ],
+            "trackYawDegrees": -25.8861,
+            "windowSeconds": [
+              0,
+              0.7
+            ]
+          },
+          {
+            "role": "outside break",
+            "trackTravelInBodyFrameM": [
+              0.102,
+              0.1038,
+              -4.1151
+            ],
+            "trackYawDegrees": -28.5571,
+            "windowSeconds": [
+              0.05,
+              0.9333
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.7,
+            "entrySeconds": 0.05,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 5.4955,
+            "rootOffsetM": [
+              0.5547,
+              -0.0408,
+              3.5899
+            ],
+            "poseRmsM": 0.0984,
+            "maxLandmarkGapM": 0.153,
+            "maxAnkleGapM": 0.063
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          70
+        ]
+      }
+    },
+    {
+      "id": "football-route.stop-and-return",
+      "action": "route.stop-and-return",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0200_variant_13",
+        "football/body-01/player/sequence_0049",
+        "football/body-02/player/sequence_0298"
+      ],
+      "kind": "route",
+      "usage": "Decelerate at the route marker and turn to show the chest toward the passer.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0.3225,
+              -0.1018,
+              -3.0673
+            ],
+            "trackYawDegrees": -37.084,
+            "windowSeconds": [
+              0,
+              0.6
+            ]
+          },
+          {
+            "role": "brake",
+            "trackTravelInBodyFrameM": [
+              -0.2347,
+              -0.002,
+              -0.432
+            ],
+            "trackYawDegrees": -34.3339,
+            "windowSeconds": [
+              0.6333,
+              1.4667
+            ]
+          },
+          {
+            "role": "turn to show",
+            "trackTravelInBodyFrameM": [
+              2.9461,
+              -0.0897,
+              3.4199
+            ],
+            "trackYawDegrees": -130.6932,
+            "windowSeconds": [
+              0.1,
+              1.4
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.6,
+            "entrySeconds": 0.6333,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -0.0245,
+            "rootOffsetM": [
+              0.9444,
+              -0.1416,
+              2.4409
+            ],
+            "poseRmsM": 0.1496,
+            "maxLandmarkGapM": 0.2614,
+            "maxAnkleGapM": 0.1834
+          },
+          {
+            "exitSeconds": 1.4667,
+            "entrySeconds": 0.1,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -0.6638,
+            "rootOffsetM": [
+              -0.2524,
+              0.0868,
+              1.2955
+            ],
+            "poseRmsM": 0.1379,
+            "maxLandmarkGapM": 0.2212,
+            "maxAnkleGapM": 0.1862
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          0,
+          160
+        ]
+      }
+    },
+    {
+      "id": "football-route.double-move",
+      "action": "route.double-move",
+      "measured": true,
+      "clips": [
+        "football/body-17/player/sequence_0164_variant_04",
+        "football/body-17/player/sequence_0118_variant_04"
+      ],
+      "kind": "route",
+      "usage": "Keep the first break short and release upfield out of the second.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "first break",
+            "trackTravelInBodyFrameM": [
+              -0.7861,
+              -0.0591,
+              -4.5436
+            ],
+            "trackYawDegrees": -21.531,
+            "windowSeconds": [
+              0,
+              1.0693
+            ]
+          },
+          {
+            "role": "second break",
+            "trackTravelInBodyFrameM": [
+              1.1203,
+              0.0916,
+              -5.0459
+            ],
+            "trackYawDegrees": 61.5674,
+            "windowSeconds": [
+              0.0492,
+              1.0667
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.0693,
+            "entrySeconds": 0.0492,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 5.5517,
+            "rootOffsetM": [
+              -0.1453,
+              -0.0207,
+              4.3773
+            ],
+            "poseRmsM": 0.0879,
+            "maxLandmarkGapM": 0.1461,
+            "maxAnkleGapM": 0.0164
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          65,
+          -35
+        ]
+      }
+    },
+    {
+      "id": "football-route.wheel-or-option",
+      "action": "route.wheel-or-option",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0191",
+        "football/body-13/player/sequence_0004"
+      ],
+      "kind": "route",
+      "usage": "Place the first arc toward the boundary before turning upfield.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "arc or option break",
+            "trackTravelInBodyFrameM": [
+              0.6741,
+              0.0271,
+              -3.1624
+            ],
+            "trackYawDegrees": -25.8976,
+            "windowSeconds": [
+              0,
+              1.1
+            ]
+          },
+          {
+            "role": "stride",
+            "trackTravelInBodyFrameM": [
+              0.0044,
+              -0.0081,
+              0.0042
+            ],
+            "trackYawDegrees": -18.6904,
+            "windowSeconds": [
+              0.2167,
+              0.5333
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.1,
+            "entrySeconds": 0.2167,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 5.2122,
+            "rootOffsetM": [
+              -0.5919,
+              -0.0872,
+              3.1961
+            ],
+            "poseRmsM": 0.1263,
+            "maxLandmarkGapM": 0.1894,
+            "maxAnkleGapM": 0.1894
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          55,
+          0
+        ]
+      }
+    },
+    {
+      "id": "football-coverage.close-and-break",
+      "action": "coverage.close-and-break",
+      "measured": true,
+      "clips": [
+        "football/body-15/player/sequence_0216",
+        "football/body-15/player/sequence_0010"
+      ],
+      "kind": "route",
+      "usage": "Preserve the facing of the initial coverage step before breaking toward the ball.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "backward coverage",
+            "trackTravelInBodyFrameM": [
+              0.0363,
+              0.05,
+              1.1114
+            ],
+            "trackYawDegrees": 10.2724,
+            "windowSeconds": [
+              0,
+              0.5833
+            ]
+          },
+          {
+            "role": "break to ball",
+            "trackTravelInBodyFrameM": [
+              -3.2443,
+              -0.0217,
+              -1.9479
+            ],
+            "trackYawDegrees": 60.5729,
+            "windowSeconds": [
+              0.0833,
+              1.2
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 0.5833,
+            "entrySeconds": 0.0833,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": -5.7562,
+            "rootOffsetM": [
+              -0.6034,
+              -0.0223,
+              -1.1396
+            ],
+            "poseRmsM": 0.1054,
+            "maxLandmarkGapM": 0.2022,
+            "maxAnkleGapM": 0.0469
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          -40
+        ]
+      }
+    },
+    {
+      "id": "football-pass.dropback",
+      "action": "pass.dropback",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "motion",
+      "usage": "Use the clip translation to reach pocket depth. The arms start in a forward ready position.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.2115,
+          0.0554,
+          0.6687
+        ],
+        "pathM": 0.708,
+        "grossYawChangeDegrees": -9.476046,
+        "openingMps": 2.4547,
+        "closingMps": 0,
+        "endpointDifference": {
+          "poseRmsM": 0.1378,
+          "maxLandmarkGapM": 0.3186,
+          "maxAnkleGapM": 0.3186
+        }
+      }
+    },
+    {
+      "id": "football-pass.set-pocket",
+      "action": "pass.set-pocket",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0011"
+      ],
+      "kind": "hold",
+      "usage": "Use the two-hand ball position during the set. End before the throw starts.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0.4,
+          0.8
+        ],
+        "startBallCenterM": [
+          -1.5405,
+          2.6801,
+          0.966
+        ],
+        "endBallCenterM": [
+          -3.7507,
+          2.501,
+          1.7714
+        ],
+        "displacementWhileHeldM": 2.1009
+      }
+    },
+    {
+      "id": "football-pass.pump-fake",
+      "action": "pass.pump-fake",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0011"
+      ],
+      "kind": "hold",
+      "usage": "Keep the ball on the right grip through the compact throw feint and retain possession.",
+      "measurements": {
+        "hand": "right",
+        "holdWindowSeconds": [
+          0,
+          0.8
+        ],
+        "startBallCenterM": [
+          -0.0076,
+          2.3205,
+          0.37
+        ],
+        "endBallCenterM": [
+          -3.8446,
+          2.4553,
+          1.8298
+        ],
+        "displacementWhileHeldM": 4.3878
+      }
+    },
+    {
+      "id": "football-pass.planted-overarm",
+      "action": "pass.planted-overarm",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0033"
+      ],
+      "kind": "delivery",
+      "usage": "Use the right grip exit after setting the feet.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3644,
+        "approachGripFrameDeltaM": [
+          1.2667,
+          -0.0583,
+          0.2603
+        ],
+        "launchM": [
+          1.7439,
+          2.964,
+          0.6301
+        ],
+        "launchVelocityMps": [
+          18.0439,
+          3.7278,
+          3.7084
+        ],
+        "destinationM": [
+          15.4573,
+          2.964,
+          3.4485
+        ],
+        "flightSeconds": 0.76,
+        "peakBallCenterY": 3.6723,
+        "departureBodyLandmarkClearanceM": 1.4963,
+        "lowerAnkleYAtReleaseM": 1.3525
+      }
+    },
+    {
+      "id": "football-pass.compact-release",
+      "action": "pass.compact-release",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0040"
+      ],
+      "kind": "delivery",
+      "usage": "Use the shorter arm path for a quick delivery.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3614,
+        "approachGripFrameDeltaM": [
+          0.5331,
+          -0.2367,
+          -0.8275
+        ],
+        "launchM": [
+          0.2079,
+          2.8437,
+          -0.8413
+        ],
+        "launchVelocityMps": [
+          9.2176,
+          2.3053,
+          -14.3094
+        ],
+        "destinationM": [
+          4.5402,
+          2.8437,
+          -7.5667
+        ],
+        "flightSeconds": 0.47,
+        "peakBallCenterY": 3.1146,
+        "departureBodyLandmarkClearanceM": 1.4098,
+        "lowerAnkleYAtReleaseM": 1.3401
+      }
+    },
+    {
+      "id": "football-pass.on-the-run",
+      "action": "pass.on-the-run",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0027"
+      ],
+      "kind": "delivery",
+      "usage": "Keep the root running through the release.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3833,
+        "approachGripFrameDeltaM": [
+          0.8217,
+          -0.1365,
+          1.0611
+        ],
+        "launchM": [
+          0.9788,
+          3.0984,
+          2.8961
+        ],
+        "launchVelocityMps": [
+          11.8276,
+          4.3164,
+          15.2742
+        ],
+        "destinationM": [
+          11.3871,
+          3.0984,
+          16.3373
+        ],
+        "flightSeconds": 0.88,
+        "peakBallCenterY": 4.048,
+        "departureBodyLandmarkClearanceM": 1.4482,
+        "lowerAnkleYAtReleaseM": 1.4703
+      }
+    },
+    {
+      "id": "football-pass.turning-release",
+      "action": "pass.turning-release",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0063"
+      ],
+      "kind": "delivery",
+      "usage": "Use the release grip as the torso turns toward the target.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.5333,
+        "approachGripFrameDeltaM": [
+          -0.0336,
+          -0.2708,
+          0.538
+        ],
+        "launchM": [
+          1.2076,
+          3.0671,
+          1.9538
+        ],
+        "launchVelocityMps": [
+          -1.1869,
+          4.1202,
+          19.0106
+        ],
+        "destinationM": [
+          0.2107,
+          3.0671,
+          17.9227
+        ],
+        "flightSeconds": 0.84,
+        "peakBallCenterY": 3.9323,
+        "departureBodyLandmarkClearanceM": 0.8899,
+        "lowerAnkleYAtReleaseM": 1.7622
+      }
+    },
+    {
+      "id": "football-pass.rollout-or-boot",
+      "action": "pass.rollout-or-boot",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0059"
+      ],
+      "kind": "delivery",
+      "usage": "Use the same moving release at the end of a rollout path. The running path determines the start of the throw.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.6667,
+        "approachGripFrameDeltaM": [
+          0.3315,
+          -0.1756,
+          0.8771
+        ],
+        "launchM": [
+          1.0354,
+          3.0485,
+          3.8175
+        ],
+        "launchVelocityMps": [
+          6.6992,
+          4.6597,
+          17.7235
+        ],
+        "destinationM": [
+          7.3997,
+          3.0485,
+          20.6549
+        ],
+        "flightSeconds": 0.95,
+        "peakBallCenterY": 4.1552,
+        "departureBodyLandmarkClearanceM": 0.954,
+        "lowerAnkleYAtReleaseM": 1.5739
+      }
+    },
+    {
+      "id": "football-pass.throwaway",
+      "action": "pass.throwaway",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0040"
+      ],
+      "kind": "delivery",
+      "usage": "Aim outside the boundary and retain the compact delivery in the escape direction.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.3614,
+        "approachGripFrameDeltaM": [
+          0.5331,
+          -0.2367,
+          -0.8275
+        ],
+        "launchM": [
+          0.2079,
+          2.8437,
+          -0.8413
+        ],
+        "launchVelocityMps": [
+          10.8307,
+          4.905,
+          -16.8136
+        ],
+        "destinationM": [
+          11.0386,
+          2.8437,
+          -17.6549
+        ],
+        "flightSeconds": 1,
+        "peakBallCenterY": 4.0699,
+        "departureBodyLandmarkClearanceM": 1.5502,
+        "lowerAnkleYAtReleaseM": 1.3401
+      }
+    },
+    {
+      "id": "football-receive.chest",
+      "action": "receive.chest",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0311"
+      ],
+      "kind": "receive",
+      "usage": "Meet the ball in front of the chest, then follow the hand midpoint into possession.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.1,
+        "catchM": [
+          0.118,
+          2.7934,
+          0.5213
+        ],
+        "catchHeightAboveHipsM": 0.5205,
+        "handGapM": 0.17,
+        "lowerAnkleClearanceM": 0.032,
+        "approachStartM": [
+          -0.2232,
+          3.2974,
+          3.3563
+        ],
+        "approachVelocityMps": [
+          1.8954,
+          -1.9171,
+          -15.75
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.7542,
+        "gripTravelNext70MsM": 0.1977
+      }
+    },
+    {
+      "id": "football-receive.overhead",
+      "action": "receive.overhead",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0334"
+      ],
+      "kind": "receive",
+      "usage": "Lead the high ball into the two-hand reach.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.4,
+        "catchM": [
+          0.0524,
+          3.0204,
+          0.2542
+        ],
+        "catchHeightAboveHipsM": 0.8647,
+        "handGapM": 0.2107,
+        "lowerAnkleClearanceM": 0.0008,
+        "approachStartM": [
+          -0.6097,
+          3.5244,
+          3.0319
+        ],
+        "approachVelocityMps": [
+          3.678,
+          -1.9171,
+          -15.4314
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.6491,
+        "gripTravelNext70MsM": 0
+      }
+    },
+    {
+      "id": "football-receive.low",
+      "action": "receive.low",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0337"
+      ],
+      "kind": "receive",
+      "usage": "Use the front low reach while the ball is still airborne.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.2626,
+        "catchM": [
+          -0.2232,
+          1.9527,
+          2.0075
+        ],
+        "catchHeightAboveHipsM": -0.1746,
+        "handGapM": 0.337,
+        "lowerAnkleClearanceM": 0.0076,
+        "approachStartM": [
+          -1.2262,
+          2.4567,
+          4.681
+        ],
+        "approachVelocityMps": [
+          5.5726,
+          -1.9171,
+          -14.8526
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8543,
+        "gripTravelNext70MsM": 0.302
+      }
+    },
+    {
+      "id": "football-receive.turning",
+      "action": "receive.turning",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0227"
+      ],
+      "kind": "receive",
+      "usage": "Synchronize the receiving grip with the turned shoulders.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.4,
+        "catchM": [
+          0.2114,
+          3.1643,
+          0.2456
+        ],
+        "catchHeightAboveHipsM": 0.906,
+        "handGapM": 0.245,
+        "lowerAnkleClearanceM": 0.0211,
+        "approachStartM": [
+          0.1384,
+          3.6683,
+          3.1001
+        ],
+        "approachVelocityMps": [
+          0.4054,
+          -1.9171,
+          -15.8584
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8646,
+        "gripTravelNext70MsM": 0.2884
+      }
+    },
+    {
+      "id": "football-receive.over-shoulder",
+      "action": "receive.over-shoulder",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0152"
+      ],
+      "kind": "receive",
+      "usage": "Bring the ball in high from behind the runner’s shoulder.",
+      "measurements": {
+        "hand": "both",
+        "lane": "rear",
+        "catchSeconds": 0.4667,
+        "catchM": [
+          -2.2818,
+          3.5937,
+          0.4786
+        ],
+        "catchHeightAboveHipsM": 1.1311,
+        "handGapM": 0.2762,
+        "lowerAnkleClearanceM": 0.2116,
+        "approachStartM": [
+          -3.4383,
+          5.8337,
+          3.5323
+        ],
+        "approachVelocityMps": [
+          6.4249,
+          -11.5615,
+          -16.9649
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.7251,
+        "gripTravelNext70MsM": 0.4375
+      }
+    },
+    {
+      "id": "football-receive.jump-contested",
+      "action": "receive.jump-contested",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0107"
+      ],
+      "kind": "receive",
+      "usage": "Use the elevated grip for the receiver. Select a defender reach toward that point at the same cue.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.4833,
+        "catchM": [
+          -0.7462,
+          3.6646,
+          0.2299
+        ],
+        "catchHeightAboveHipsM": 1.0274,
+        "handGapM": 0.2299,
+        "lowerAnkleClearanceM": 0.3833,
+        "approachStartM": [
+          -3.2107,
+          4.1686,
+          1.6721
+        ],
+        "approachVelocityMps": [
+          13.6918,
+          -1.9171,
+          -8.0118
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8383,
+        "gripTravelNext70MsM": 0.0911
+      }
+    },
+    {
+      "id": "football-receive.dive",
+      "action": "receive.dive",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0209"
+      ],
+      "kind": "receive",
+      "usage": "Meet the ball in front of the body during the dive.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.6097,
+        "catchM": [
+          -0.2419,
+          1.6206,
+          6.4443
+        ],
+        "catchHeightAboveHipsM": -0.0479,
+        "handGapM": 0.373,
+        "lowerAnkleClearanceM": 0.4434,
+        "approachStartM": [
+          -1.0681,
+          2.1246,
+          9.1776
+        ],
+        "approachVelocityMps": [
+          4.5902,
+          -1.9171,
+          -15.185
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.8351,
+        "gripTravelNext70MsM": 0.3526
+      }
+    },
+    {
+      "id": "football-receive.sideline",
+      "action": "receive.sideline",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0231"
+      ],
+      "kind": "receive",
+      "usage": "Orient the front reach toward the field and place the following low foot just inside the boundary.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.6833,
+        "catchM": [
+          -0.4389,
+          3.0379,
+          0.0608
+        ],
+        "catchHeightAboveHipsM": 0.7175,
+        "handGapM": 0.221,
+        "lowerAnkleClearanceM": 0.0928,
+        "approachStartM": [
+          -0.9031,
+          3.5419,
+          2.8783
+        ],
+        "approachVelocityMps": [
+          2.5788,
+          -1.9171,
+          -15.6526
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.72,
+        "gripTravelNext70MsM": 0.3503
+      }
+    },
+    {
+      "id": "football-receive.one-hand",
+      "action": "receive.one-hand",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0264"
+      ],
+      "kind": "receive",
+      "usage": "Bring the ball onto the extended right grip with the left grip visibly apart.",
+      "measurements": {
+        "hand": "right",
+        "lane": "front",
+        "catchSeconds": 0.3,
+        "catchM": [
+          -0.8069,
+          2.4054,
+          1.4161
+        ],
+        "catchHeightAboveHipsM": 0.1982,
+        "handGapM": 0.9928,
+        "lowerAnkleClearanceM": 0.0166,
+        "approachStartM": [
+          -2.2919,
+          2.9094,
+          3.855
+        ],
+        "approachVelocityMps": [
+          8.2499,
+          -1.9171,
+          -13.5497
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 1.051,
+        "gripTravelNext70MsM": 0.4904
+      }
+    },
+    {
+      "id": "football-receive.tip-swat",
+      "action": "receive.tip-swat",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0107"
+      ],
+      "kind": "redirect",
+      "usage": "Use the raised right hand to redirect the airborne ball without taking ownership.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.4,
+        "contactM": [
+          -0.7222,
+          3.6483,
+          0.3385
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          -0.8036,
+          4.2883,
+          1.0411
+        ],
+        "incomingVelocityMps": [
+          0.3878,
+          -2.0176,
+          -3.3454
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          -1.0814,
+          2.8104,
+          0.9666
+        ],
+        "destinationM": [
+          -1.144,
+          3.9983,
+          0.7155
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "football-receive.tuck",
+      "action": "receive.tuck",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0231"
+      ],
+      "kind": "hold",
+      "usage": "Use the continuous two-hand pocket near the torso after securing the catch.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0.7,
+          0.9833
+        ],
+        "startBallCenterM": [
+          -0.4451,
+          2.9581,
+          0.0895
+        ],
+        "endBallCenterM": [
+          -0.4757,
+          2.0488,
+          -0.3896
+        ],
+        "displacementWhileHeldM": 0.4036
+      }
+    },
+    {
+      "id": "football-exchange.handoff-fake",
+      "action": "exchange.handoff-fake",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0011"
+      ],
+      "kind": "hold",
+      "usage": "Show the ball briefly while the quarterback keeps it anchored at the grips.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0.4,
+          0.8
+        ],
+        "startBallCenterM": [
+          -1.5405,
+          2.6801,
+          0.966
+        ],
+        "endBallCenterM": [
+          -3.7507,
+          2.501,
+          1.7714
+        ],
+        "displacementWhileHeldM": 2.1009
+      }
+    },
+    {
+      "id": "football-exchange.short-snap",
+      "action": "exchange.short-snap",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0093",
+        "football/body-01/player/sequence_0154"
+      ],
+      "kind": "snap",
+      "usage": "Send the snap rearward from the right grip to the quarterback’s hands.",
+      "measurements": {
+        "releaseSeconds": 0.1148,
+        "receiveSeconds": 0.6,
+        "receiverYawRadians": -0.1278,
+        "receiverRootOffsetM": [
+          -0.1532,
+          0.0083,
+          -1.1264
+        ],
+        "launchM": [
+          -0.0425,
+          1.6316,
+          0.1045
+        ],
+        "launchVelocityMps": [
+          0.3051,
+          3.0076,
+          -5.4782
+        ],
+        "receiveM": [
+          0.0063,
+          1.9873,
+          -0.772
+        ],
+        "flightSeconds": 0.16,
+        "depthM": 1.16,
+        "kneeClearanceM": 0.4974,
+        "hipClearanceM": 0.3241
+      }
+    },
+    {
+      "id": "football-exchange.receive-snap",
+      "action": "exchange.receive-snap",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0093",
+        "football/body-02/player/sequence_0311"
+      ],
+      "kind": "snap",
+      "usage": "Align the lowered starting grip at the shotgun station and take possession as the ball arrives.",
+      "measurements": {
+        "releaseSeconds": 0.1148,
+        "receiveSeconds": 0.1333,
+        "receiverYawRadians": 0.0566,
+        "receiverRootOffsetM": [
+          -0.5236,
+          -0.0528,
+          -4.6288
+        ],
+        "launchM": [
+          -0.0425,
+          1.6316,
+          0.1045
+        ],
+        "launchVelocityMps": [
+          -1.0299,
+          5.2801,
+          -12.4821
+        ],
+        "receiveM": [
+          -0.3927,
+          2.8599,
+          -4.1394
+        ],
+        "flightSeconds": 0.34,
+        "depthM": 4.57,
+        "kneeClearanceM": 0.4974,
+        "hipClearanceM": 0.4249
+      }
+    },
+    {
+      "id": "football-exchange.lateral-pitch",
+      "action": "exchange.lateral-pitch",
+      "measured": true,
+      "clips": [
+        "football/body-11/player/sequence_0051"
+      ],
+      "kind": "delivery",
+      "usage": "Use the underhand push. Align it across or backward relative to the run.",
+      "measurements": {
+        "hand": "right",
+        "releaseSeconds": 0.9833,
+        "approachGripFrameDeltaM": [
+          0.2693,
+          0.2269,
+          -0.2284
+        ],
+        "launchM": [
+          -1.9642,
+          1.9909,
+          0.5366
+        ],
+        "launchVelocityMps": [
+          6.2068,
+          2.1092,
+          -5.2657
+        ],
+        "destinationM": [
+          0.7047,
+          1.9909,
+          -1.7277
+        ],
+        "flightSeconds": 0.43,
+        "peakBallCenterY": 2.2176,
+        "departureBodyLandmarkClearanceM": 0.867,
+        "lowerAnkleYAtReleaseM": 1.3189
+      }
+    },
+    {
+      "id": "football-exchange.option-keep",
+      "action": "exchange.option-keep",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0011"
+      ],
+      "kind": "hold",
+      "usage": "Carry through the exchange decision without changing the animation ball anchor.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0.4,
+          0.8
+        ],
+        "startBallCenterM": [
+          -1.5405,
+          2.6801,
+          0.966
+        ],
+        "endBallCenterM": [
+          -3.7507,
+          2.501,
+          1.7714
+        ],
+        "displacementWhileHeldM": 2.1009
+      }
+    },
+    {
+      "id": "football-carry.open-field",
+      "action": "carry.open-field",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0047"
+      ],
+      "kind": "hold",
+      "usage": "Carry from the secured near-torso grip and supply run translation for an in-place stride.",
+      "measurements": {
+        "hand": "right",
+        "holdWindowSeconds": [
+          0,
+          0.5333
+        ],
+        "startBallCenterM": [
+          -0.2467,
+          2.5429,
+          0.3193
+        ],
+        "endBallCenterM": [
+          -0.2503,
+          2.5438,
+          0.3193
+        ],
+        "displacementWhileHeldM": 0.0022
+      }
+    },
+    {
+      "id": "football-carry.two-hand-protect",
+      "action": "carry.two-hand-protect",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0004_variant_13"
+      ],
+      "kind": "hold",
+      "usage": "Keep the ball between the two hands near the body.",
+      "measurements": {
+        "hand": "both",
+        "holdWindowSeconds": [
+          0,
+          1.6667
+        ],
+        "startBallCenterM": [
+          -0.0866,
+          2.4218,
+          0.2371
+        ],
+        "endBallCenterM": [
+          0.9022,
+          2.3676,
+          8.4933
+        ],
+        "displacementWhileHeldM": 8.2355
+      }
+    },
+    {
+      "id": "football-carry.kneel",
+      "action": "carry.kneel",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0353"
+      ],
+      "kind": "pose",
+      "usage": "Hold the kneeling finish at the down point.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1.6
+        ],
+        "cue": "rightKneeAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.3634,
+          "meanShoulderAboveHipsM": 0.2412,
+          "leftKneeAboveAnklesM": 0.4396,
+          "rightKneeAboveAnklesM": -0.0024,
+          "lowestGripAboveAnkleFloorM": -0.0028,
+          "highestGripAboveAnkleFloorM": 0.173,
+          "gripForwardM": 0.6539,
+          "handGapM": 0.6206
+        },
+        "spec": {
+          "max": 0.16
+        }
+      }
+    },
+    {
+      "id": "football-carry.hurdle",
+      "action": "carry.hurdle",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0367"
+      ],
+      "kind": "pose",
+      "usage": "Use the leading knee window and reserve clear landing space.",
+      "measurements": {
+        "cueSeconds": 0.2943,
+        "validCueWindowSeconds": [
+          0.2943,
+          0.5069
+        ],
+        "cue": "rightKneeAboveAnklesM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.7306,
+          "meanShoulderAboveHipsM": 0.2775,
+          "leftKneeAboveAnklesM": 0.3447,
+          "rightKneeAboveAnklesM": 0.6339,
+          "lowestGripAboveAnkleFloorM": 1.3021,
+          "highestGripAboveAnkleFloorM": 1.352,
+          "gripForwardM": 0.6179,
+          "handGapM": 0.9618
+        },
+        "spec": {
+          "min": 0.58
+        }
+      }
+    },
+    {
+      "id": "football-carry.spin",
+      "action": "carry.spin",
+      "measured": true,
+      "clips": [
+        "football/body-10/player/sequence_0044_variant_06"
+      ],
+      "kind": "hold",
+      "usage": "Keep the ball on the upper arm and hand throughout the body turn.",
+      "measurements": {
+        "hand": "right",
+        "holdWindowSeconds": [
+          0.5,
+          0.7667
+        ],
+        "startBallCenterM": [
+          -0.5741,
+          2.5542,
+          -1.1636
+        ],
+        "endBallCenterM": [
+          -0.5422,
+          2.02,
+          -1.4256
+        ],
+        "displacementWhileHeldM": 1.1543
+      }
+    },
+    {
+      "id": "football-carry.juke",
+      "action": "carry.juke",
+      "measured": true,
+      "clips": [
+        "football/body-17/player/sequence_0164_variant_04",
+        "football/body-17/player/sequence_0118_variant_04"
+      ],
+      "kind": "route",
+      "usage": "Turn across the defender’s path and keep the protected ball anchor over the foot change.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "sell the first step",
+            "trackTravelInBodyFrameM": [
+              -0.7861,
+              -0.0591,
+              -4.5436
+            ],
+            "trackYawDegrees": -21.531,
+            "windowSeconds": [
+              0,
+              1.0693
+            ]
+          },
+          {
+            "role": "cut away",
+            "trackTravelInBodyFrameM": [
+              1.1203,
+              0.0916,
+              -5.0459
+            ],
+            "trackYawDegrees": 61.5674,
+            "windowSeconds": [
+              0.0492,
+              1.0667
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.0693,
+            "entrySeconds": 0.0492,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 5.5517,
+            "rootOffsetM": [
+              -0.1453,
+              -0.0207,
+              4.3773
+            ],
+            "poseRmsM": 0.0879,
+            "maxLandmarkGapM": 0.1461,
+            "maxAnkleGapM": 0.0164
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          45,
+          -45
+        ]
+      }
+    },
+    {
+      "id": "football-carry.slide-or-give-up",
+      "action": "carry.slide-or-give-up",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0376_variant_12"
+      ],
+      "kind": "slide",
+      "usage": "Use the feet-first, low-hip section of the fall as the give-up slide.",
+      "measurements": {
+        "feetFirstPoseSeconds": 1.05,
+        "sequenceWindowSeconds": [
+          0.71,
+          2.2
+        ],
+        "feetForwardM": [
+          1.005,
+          1.0181
+        ],
+        "pelvisHeightAboveAnkleFloorM": 0.0927,
+        "nearbyRootTravelM": [
+          0.1248,
+          -0.1295,
+          0.3265
+        ]
+      }
+    },
+    {
+      "id": "football-carry.truck",
+      "action": "carry.truck",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "contact",
+      "usage": "Bring the forward shoulder across during the carrier drive and supply the balance-loss reaction.",
+      "measurements": {
+        "reach": "rightShoulder",
+        "target": "chest",
+        "contactSeconds": [
+          0.5333,
+          0.35
+        ],
+        "secondActorYawRadians": -2.8401,
+        "secondActorRootOffsetM": [
+          -0.1373,
+          0.0256,
+          1.1456
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0757,
+            "pelvisGapM": 0.9435,
+            "headGapM": 0.2903
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0025,
+            "pelvisGapM": 0.8562,
+            "headGapM": 0.3124
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0025,
+            "pelvisGapM": 0.8562,
+            "headGapM": 0.3124
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0025,
+            "pelvisGapM": 0.8562,
+            "headGapM": 0.3124
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-carry.truck-alternate-1",
+      "action": "carry.truck",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0000",
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "contact",
+      "usage": "Bring the forward shoulder across during the carrier drive and supply the balance-loss reaction.",
+      "measurements": {
+        "reach": "rightShoulder",
+        "target": "chest",
+        "contactSeconds": [
+          0.35,
+          0
+        ],
+        "secondActorYawRadians": 3.4599,
+        "secondActorRootOffsetM": [
+          -0.3927,
+          0.0089,
+          1.629
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1712,
+            "pelvisGapM": 0.9449,
+            "headGapM": 0.3626
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0326,
+            "pelvisGapM": 0.7985,
+            "headGapM": 0.3648
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0394,
+            "pelvisGapM": 0.793,
+            "headGapM": 0.3291
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0483,
+            "pelvisGapM": 0.7908,
+            "headGapM": 0.3111
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-carry.truck-alternate-2",
+      "action": "carry.truck",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0031_variant_09",
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "contact",
+      "usage": "Bring the forward shoulder across during the carrier drive and supply the balance-loss reaction.",
+      "measurements": {
+        "reach": "rightShoulder",
+        "target": "chest",
+        "contactSeconds": [
+          1.751,
+          0.1833
+        ],
+        "secondActorYawRadians": -2.265,
+        "secondActorRootOffsetM": [
+          1.4056,
+          0.0008,
+          3.9663
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0976,
+            "pelvisGapM": 0.7559,
+            "headGapM": 0.3709
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0569,
+            "pelvisGapM": 0.7913,
+            "headGapM": 0.3605
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0516,
+            "pelvisGapM": 0.7724,
+            "headGapM": 0.3731
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.075,
+            "pelvisGapM": 0.8125,
+            "headGapM": 0.348
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-carry.truck-alternate-3",
+      "action": "carry.truck",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0195",
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "contact",
+      "usage": "Bring the forward shoulder across during the carrier drive and supply the balance-loss reaction.",
+      "measurements": {
+        "reach": "rightShoulder",
+        "target": "chest",
+        "contactSeconds": [
+          0.55,
+          0.2
+        ],
+        "secondActorYawRadians": -2.6828,
+        "secondActorRootOffsetM": [
+          0.6128,
+          -0.0043,
+          0.2385
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0982,
+            "pelvisGapM": 0.8581,
+            "headGapM": 0.3482
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0027,
+            "pelvisGapM": 0.9216,
+            "headGapM": 0.3679
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0686,
+            "pelvisGapM": 0.9479,
+            "headGapM": 0.3918
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.1048,
+            "pelvisGapM": 0.9606,
+            "headGapM": 0.4036
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-carry.dive-for-line",
+      "action": "carry.dive-for-line",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0194"
+      ],
+      "kind": "hold",
+      "usage": "Carry the ball with the diving arm and use its grip position to place the ball at the line.",
+      "measurements": {
+        "hand": "right",
+        "holdWindowSeconds": [
+          0.2139,
+          0.3948
+        ],
+        "startBallCenterM": [
+          -0.4298,
+          2.1001,
+          1.7165
+        ],
+        "endBallCenterM": [
+          -0.4672,
+          1.8305,
+          3.294
+        ],
+        "displacementWhileHeldM": 1.4621
+      }
+    },
+    {
+      "id": "football-loose-ball.scoop",
+      "action": "loose-ball.scoop",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0567"
+      ],
+      "kind": "ground-ball",
+      "usage": "Place the ground ball under the low right grip and attach it after the pickup.",
+      "measurements": {
+        "takeSeconds": 0.2631,
+        "grip": "right",
+        "floorY": 1.2355,
+        "ballBeforePickupM": [
+          -0.0088,
+          1.3455,
+          0.5972
+        ],
+        "contactGripM": [
+          -0.0088,
+          1.3631,
+          0.5972
+        ],
+        "gripGapAtPickupM": 0.0177,
+        "grip45msLaterM": [
+          -0.0025,
+          1.4279,
+          0.5871
+        ]
+      }
+    },
+    {
+      "id": "football-loose-ball.dive-and-cover",
+      "action": "loose-ball.dive-and-cover",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0565"
+      ],
+      "kind": "ground-ball",
+      "usage": "Align the falling reach with a live ball on the turf and keep the anchor through cover.",
+      "measurements": {
+        "takeSeconds": 0.8667,
+        "grip": "right",
+        "floorY": 1.1386,
+        "ballBeforePickupM": [
+          -1.4307,
+          1.2486,
+          4.3335
+        ],
+        "contactGripM": [
+          -1.4307,
+          1.2428,
+          4.3335
+        ],
+        "gripGapAtPickupM": 0.0058,
+        "grip45msLaterM": [
+          -1.3986,
+          1.3055,
+          4.353
+        ]
+      }
+    },
+    {
+      "id": "football-coverage.man-trail",
+      "action": "coverage.man-trail",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "motion",
+      "usage": "Use the backpedal while facing the receiver before turning to trail.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.2115,
+          0.0554,
+          0.6687
+        ],
+        "pathM": 0.708,
+        "grossYawChangeDegrees": -9.476046,
+        "openingMps": 2.4547,
+        "closingMps": 0,
+        "endpointDifference": {
+          "poseRmsM": 0.1378,
+          "maxLandmarkGapM": 0.3186,
+          "maxAnkleGapM": 0.3186
+        }
+      }
+    },
+    {
+      "id": "football-coverage.zone-drop",
+      "action": "coverage.zone-drop",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0090"
+      ],
+      "kind": "motion",
+      "usage": "Face the quarterback and align the reverse travel with the assigned drop point.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.6
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.1019,
+          -0.052,
+          1.1913
+        ],
+        "pathM": 1.245,
+        "grossYawChangeDegrees": -3.921633,
+        "openingMps": 2.3174,
+        "closingMps": 1.667,
+        "endpointDifference": {
+          "poseRmsM": 0.2779,
+          "maxLandmarkGapM": 0.5649,
+          "maxAnkleGapM": 0.5649
+        }
+      }
+    },
+    {
+      "id": "football-coverage.press-release",
+      "action": "coverage.press-release",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0048",
+        "football/body-13/player/sequence_0081"
+      ],
+      "kind": "contact",
+      "usage": "Start with the contact-ready alignment and close the chuck to the shoulder landmark.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightShoulder",
+        "contactSeconds": [
+          0.0654,
+          1.9
+        ],
+        "secondActorYawRadians": -2.9212,
+        "secondActorRootOffsetM": [
+          -0.4246,
+          0.0044,
+          1.0323
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1497,
+            "pelvisGapM": 1.342,
+            "headGapM": 0.6873
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0882,
+            "pelvisGapM": 1.4173,
+            "headGapM": 0.7167
+          },
+          {
+            "timeFromContactSeconds": 0.035,
+            "handToTargetM": 0.102,
+            "pelvisGapM": 1.4658,
+            "headGapM": 0.7344
+          },
+          {
+            "timeFromContactSeconds": 0.07,
+            "handToTargetM": 0.1454,
+            "pelvisGapM": 1.5176,
+            "headGapM": 0.7588
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-block.pass-set",
+      "action": "block.pass-set",
+      "measured": true,
+      "clips": [
+        "football/body-15/player/sequence_0080"
+      ],
+      "kind": "motion",
+      "usage": "Back up into the pass-protection station with hands forward.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          0.7333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.3278,
+          0.0728,
+          0.2
+        ],
+        "pathM": 0.4545,
+        "grossYawChangeDegrees": -6.948402,
+        "openingMps": 0.5592,
+        "closingMps": 0.3475,
+        "endpointDifference": {
+          "poseRmsM": 0.2909,
+          "maxLandmarkGapM": 0.4771,
+          "maxAnkleGapM": 0.4771
+        }
+      }
+    },
+    {
+      "id": "football-block.reach-engage",
+      "action": "block.reach-engage",
+      "measured": true,
+      "clips": [
+        "football/body-15/player/sequence_0220",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "contact",
+      "usage": "Bring the first hand to the opponent’s chest with both stances facing through contact.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          0.363,
+          0.0667
+        ],
+        "secondActorYawRadians": -2.6822,
+        "secondActorRootOffsetM": [
+          -0.7097,
+          0.081,
+          1.7573
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1908,
+            "pelvisGapM": 1.2227,
+            "headGapM": 0.6652
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0687,
+            "pelvisGapM": 1.1579,
+            "headGapM": 0.6084
+          },
+          {
+            "timeFromContactSeconds": 0.035,
+            "handToTargetM": 0.1401,
+            "pelvisGapM": 1.1045,
+            "headGapM": 0.5594
+          },
+          {
+            "timeFromContactSeconds": 0.07,
+            "handToTargetM": 0.2455,
+            "pelvisGapM": 1.0412,
+            "headGapM": 0.5079
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-block.double-team",
+      "action": "block.double-team",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-05/player/sequence_0105",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "double-contact",
+      "usage": "Place the second blocker on the opposite shoulder at the same contact time.",
+      "measurements": {
+        "contactSeconds": [
+          0.5333,
+          0.0667,
+          0.5
+        ],
+        "secondActor": {
+          "yawRadians": 0.8445,
+          "rootOffsetM": [
+            0.5272,
+            -0.0171,
+            0.6596
+          ]
+        },
+        "targetActor": {
+          "yawRadians": -2.4282,
+          "rootOffsetM": [
+            0.578,
+            0.0368,
+            1.9818
+          ]
+        },
+        "hipSpacingBetweenAttackersM": [
+          0.7174,
+          0.7337,
+          0.758
+        ],
+        "primaryContact": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1429,
+            "pelvisGapM": 1.3673,
+            "headGapM": 0.6686
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0662,
+            "pelvisGapM": 1.3071,
+            "headGapM": 0.675
+          },
+          {
+            "timeFromContactSeconds": 0.0275,
+            "handToTargetM": 0.0636,
+            "pelvisGapM": 1.3198,
+            "headGapM": 0.696
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.067,
+            "pelvisGapM": 1.3273,
+            "headGapM": 0.7078
+          }
+        ],
+        "secondContact": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0753,
+            "pelvisGapM": 1.4162,
+            "headGapM": 0.737
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0283,
+            "pelvisGapM": 1.3389,
+            "headGapM": 0.7029
+          },
+          {
+            "timeFromContactSeconds": 0.0275,
+            "handToTargetM": 0.0509,
+            "pelvisGapM": 1.2819,
+            "headGapM": 0.6864
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.0768,
+            "pelvisGapM": 1.2485,
+            "headGapM": 0.6757
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-block.cut",
+      "action": "block.cut",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0005_variant_13",
+        "football/body-13/player/sequence_0030"
+      ],
+      "kind": "contact",
+      "usage": "Align the falling blocker’s low reach against the target’s front leg.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "leftKnee",
+        "contactSeconds": [
+          0.5782,
+          0.8
+        ],
+        "secondActorYawRadians": 2.6366,
+        "secondActorRootOffsetM": [
+          -0.6184,
+          -0.1468,
+          4.4634
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.573,
+            "pelvisGapM": 1.3606,
+            "headGapM": 1.0984
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.103,
+            "pelvisGapM": 1.1113,
+            "headGapM": 1.0435
+          },
+          {
+            "timeFromContactSeconds": 0.0235,
+            "handToTargetM": 0.0719,
+            "pelvisGapM": 1.0303,
+            "headGapM": 1.0518
+          },
+          {
+            "timeFromContactSeconds": 0.047,
+            "handToTargetM": 0.2502,
+            "pelvisGapM": 0.9537,
+            "headGapM": 1.0756
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-block.pancake",
+      "action": "block.pancake",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-05/player/sequence_0173"
+      ],
+      "kind": "contact",
+      "usage": "Place the push against the start of the backward fall.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          0.5333,
+          0.45
+        ],
+        "secondActorYawRadians": -2.758,
+        "secondActorRootOffsetM": [
+          1.0469,
+          0.1236,
+          3.2523
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.3181,
+            "pelvisGapM": 1.3278,
+            "headGapM": 0.706
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0178,
+            "pelvisGapM": 1.1058,
+            "headGapM": 0.6471
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.1544,
+            "pelvisGapM": 1.0594,
+            "headGapM": 0.7076
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.2323,
+            "pelvisGapM": 1.0429,
+            "headGapM": 0.7464
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-block.pull-and-lead",
+      "action": "block.pull-and-lead",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0000",
+        "football/body-13/player/sequence_0030"
+      ],
+      "kind": "contact",
+      "usage": "Use this moving approach before the leading blocker engages the defender.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          0.4,
+          1.9667
+        ],
+        "secondActorYawRadians": -2.7741,
+        "secondActorRootOffsetM": [
+          -0.3173,
+          0.0053,
+          2.2292
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.2192,
+            "pelvisGapM": 1.3997,
+            "headGapM": 0.6313
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0769,
+            "pelvisGapM": 1.2774,
+            "headGapM": 0.5175
+          },
+          {
+            "timeFromContactSeconds": 0.035,
+            "handToTargetM": 0.0815,
+            "pelvisGapM": 1.2127,
+            "headGapM": 0.4423
+          },
+          {
+            "timeFromContactSeconds": 0.07,
+            "handToTargetM": 0.114,
+            "pelvisGapM": 1.1478,
+            "headGapM": 0.3818
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-rush.bull",
+      "action": "rush.bull",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "contact",
+      "usage": "Place the rusher’s extension into the blocker’s set before the push.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          0.4833,
+          0.4833
+        ],
+        "secondActorYawRadians": -2.8456,
+        "secondActorRootOffsetM": [
+          -0.6456,
+          0.0368,
+          2.0705
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1234,
+            "pelvisGapM": 1.3422,
+            "headGapM": 0.6147
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0791,
+            "pelvisGapM": 1.2447,
+            "headGapM": 0.5508
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.1159,
+            "pelvisGapM": 1.1457,
+            "headGapM": 0.4943
+          },
+          {
+            "timeFromContactSeconds": 0.11,
+            "handToTargetM": 0.118,
+            "pelvisGapM": 1.1491,
+            "headGapM": 0.4758
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-rush.speed",
+      "action": "rush.speed",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0150_variant_01",
+        "football/body-10/player/sequence_0011_variant_01"
+      ],
+      "kind": "route",
+      "usage": "Wrap the turn around the outside shoulder of the blocker.",
+      "measurements": {
+        "phases": [
+          {
+            "role": "fast approach",
+            "trackTravelInBodyFrameM": [
+              -0.7465,
+              0.1104,
+              -5.0317
+            ],
+            "trackYawDegrees": 4.7617,
+            "windowSeconds": [
+              0,
+              1.1
+            ]
+          },
+          {
+            "role": "curve around blocker",
+            "trackTravelInBodyFrameM": [
+              -3.3119,
+              -0.0513,
+              -2.4605
+            ],
+            "trackYawDegrees": 114.5477,
+            "windowSeconds": [
+              0,
+              1.8
+            ]
+          }
+        ],
+        "joins": [
+          {
+            "exitSeconds": 1.1,
+            "entrySeconds": 0,
+            "suggestedBlendSeconds": 0.17,
+            "yawOffsetRadians": 0.1945,
+            "rootOffsetM": [
+              -0.329,
+              0.0837,
+              5.0725
+            ],
+            "poseRmsM": 0.0989,
+            "maxLandmarkGapM": 0.19,
+            "maxAnkleGapM": 0.054
+          }
+        ],
+        "headingsRelativeToStartDegrees": [
+          0,
+          45
+        ]
+      }
+    },
+    {
+      "id": "football-rush.rip",
+      "action": "rush.rip",
+      "measured": true,
+      "clips": [
+        "football/body-11/player/sequence_0085",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "contact",
+      "usage": "Choose the side entry where the ascending hand meets the blocker’s arm.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightElbow",
+        "contactSeconds": [
+          0.7,
+          0.6
+        ],
+        "secondActorYawRadians": 2.1303,
+        "secondActorRootOffsetM": [
+          -1.384,
+          0.002,
+          2.0838
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.2114,
+            "pelvisGapM": 1.3072,
+            "headGapM": 1.0135
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0584,
+            "pelvisGapM": 1.2887,
+            "headGapM": 1.1181
+          },
+          {
+            "timeFromContactSeconds": 0.035,
+            "handToTargetM": 0.1244,
+            "pelvisGapM": 1.2743,
+            "headGapM": 1.1785
+          },
+          {
+            "timeFromContactSeconds": 0.07,
+            "handToTargetM": 0.2732,
+            "pelvisGapM": 1.2782,
+            "headGapM": 1.2191
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-rush.swim",
+      "action": "rush.swim",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0335",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "over-reach",
+      "usage": "Route the rising arm over the blocker’s outer shoulder.",
+      "measurements": {
+        "armClearanceSeconds": 0.3311,
+        "blockerSampleSeconds": 0,
+        "blockerYawRadians": 7.3005,
+        "blockerRootOffsetM": [
+          -0.0543,
+          0.0125,
+          1.4039
+        ],
+        "gripClearanceAboveShoulderM": 0.8438,
+        "pelvisClearanceM": 0.8054
+      }
+    },
+    {
+      "id": "football-rush.club",
+      "action": "rush.club",
+      "measured": true,
+      "clips": [
+        "football/body-15/player/sequence_0220",
+        "football/body-15/player/sequence_0202"
+      ],
+      "kind": "contact",
+      "usage": "Align the outside forearm sweep with the blocker’s shoulder.",
+      "measurements": {
+        "reach": "rightElbow",
+        "target": "leftShoulder",
+        "contactSeconds": [
+          0.3465,
+          0.0667
+        ],
+        "secondActorYawRadians": -4.0276,
+        "secondActorRootOffsetM": [
+          -0.9938,
+          0.081,
+          1.5923
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.2718,
+            "pelvisGapM": 1.1429,
+            "headGapM": 0.3816
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.1533,
+            "pelvisGapM": 1.0454,
+            "headGapM": 0.2999
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.1463,
+            "pelvisGapM": 0.9997,
+            "headGapM": 0.2754
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.168,
+            "pelvisGapM": 0.9771,
+            "headGapM": 0.2643
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-rush.spin",
+      "action": "rush.spin",
+      "measured": true,
+      "clips": [
+        "football/body-10/player/sequence_0044_variant_06"
+      ],
+      "kind": "motion",
+      "usage": "Use the full turn near the outside shoulder and align the exit along the rush lane.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          1.5333
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0.6964,
+          -0.0002,
+          2.0962
+        ],
+        "pathM": 2.9901,
+        "grossYawChangeDegrees": -343.855624,
+        "openingMps": 1.5937,
+        "closingMps": 0.3542,
+        "endpointDifference": {
+          "poseRmsM": 0.1236,
+          "maxLandmarkGapM": 0.2524,
+          "maxAnkleGapM": 0.2524
+        }
+      }
+    },
+    {
+      "id": "football-carry.stiff-arm",
+      "action": "carry.stiff-arm",
+      "measured": true,
+      "clips": [
+        "football/body-17/player/sequence_0184_variant_04",
+        "football/body-05/player/sequence_0104"
+      ],
+      "kind": "contact",
+      "usage": "Use the outer hand against the closing defender. The ball stays with the other arm.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          1.1068,
+          0.3333
+        ],
+        "secondActorYawRadians": 1.0587,
+        "secondActorRootOffsetM": [
+          1.3628,
+          -0.0184,
+          5.1416
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.2319,
+            "pelvisGapM": 0.7275,
+            "headGapM": 0.2765
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0118,
+            "pelvisGapM": 0.8657,
+            "headGapM": 0.519
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.1236,
+            "pelvisGapM": 0.9537,
+            "headGapM": 0.6571
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.1898,
+            "pelvisGapM": 0.9892,
+            "headGapM": 0.7339
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-tackle.front-hit",
+      "action": "tackle.front-hit",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0020_variant_04",
+        "football/body-06/player/sequence_0021_variant_04"
+      ],
+      "kind": "contact",
+      "usage": "Synchronize the front reach and the opponent’s falling response at the contact window.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "chest",
+        "contactSeconds": [
+          0.7109,
+          0.4167
+        ],
+        "secondActorYawRadians": -1.9982,
+        "secondActorRootOffsetM": [
+          -0.5053,
+          -0.0572,
+          1.9394
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0577,
+            "pelvisGapM": 0.4946,
+            "headGapM": 0.6728
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0007,
+            "pelvisGapM": 0.5313,
+            "headGapM": 0.7143
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0478,
+            "pelvisGapM": 0.5542,
+            "headGapM": 0.7463
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0684,
+            "pelvisGapM": 0.5637,
+            "headGapM": 0.7571
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-tackle.sack",
+      "action": "tackle.sack",
+      "measured": true,
+      "clips": [
+        "football/body-03/player/sequence_0059",
+        "football/body-17/player/sequence_0080_variant_00",
+        "football/body-17/player/sequence_0081_variant_00"
+      ],
+      "kind": "interrupted-contact",
+      "usage": "Interrupt the quarterback during the windup. Align the paired sack reaction before the fitted release and retain the ball anchor through the bridge.",
+      "measurements": {
+        "interruptWindupAtSeconds": 0.1333,
+        "uninterruptedReleaseSeconds": 0.6667,
+        "quarterbackWindupYawRadians": 2.5611,
+        "quarterbackWindupRootOffsetM": [
+          -0.3454,
+          0.0432,
+          1.8804
+        ],
+        "reactionEntrySeconds": 0.0667,
+        "defenderContactSeconds": 0.0667,
+        "reactionYawRadians": 8.3889,
+        "reactionRootOffsetM": [
+          -0.215,
+          0,
+          1.0629
+        ],
+        "suggestedBlendSeconds": 0.15,
+        "poseRmsM": 0.1285,
+        "maxLandmarkGapM": 0.2252,
+        "maxAnkleGapM": 0.2252,
+        "contactWindow": {
+          "gripHeightErrorM": 0.1819,
+          "pelvisGapAtContactM": 0.9225,
+          "handToTargetNextSampleM": 0.257
+        }
+      }
+    },
+    {
+      "id": "football-tackle.shove-out",
+      "action": "tackle.shove-out",
+      "measured": true,
+      "clips": [
+        "football/body-09/player/sequence_0051_variant_01",
+        "football/body-09/player/sequence_0050_variant_01"
+      ],
+      "kind": "contact",
+      "usage": "Use the lateral contact at a boundary station and follow the receiver’s outward step.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "leftShoulder",
+        "contactSeconds": [
+          0.8333,
+          1.0833
+        ],
+        "secondActorYawRadians": -4.4757,
+        "secondActorRootOffsetM": [
+          -3.4592,
+          0.0069,
+          1.5933
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0144,
+            "pelvisGapM": 1.0257,
+            "headGapM": 0.6564
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0037,
+            "pelvisGapM": 0.9758,
+            "headGapM": 0.5347
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0128,
+            "pelvisGapM": 0.9255,
+            "headGapM": 0.449
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0251,
+            "pelvisGapM": 0.8907,
+            "headGapM": 0.412
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-tackle.gang-or-pile",
+      "action": "tackle.gang-or-pile",
+      "measured": true,
+      "clips": [
+        "football/body-06/player/sequence_0020_variant_04",
+        "football/body-05/player/sequence_0091",
+        "football/body-06/player/sequence_0021_variant_04"
+      ],
+      "kind": "double-contact",
+      "usage": "Sync both defenders to the target’s fall, checking defender and carrier spacing at contact.",
+      "measurements": {
+        "contactSeconds": [
+          0.6613,
+          0.0833,
+          0.55
+        ],
+        "secondActor": {
+          "yawRadians": 3.0679,
+          "rootOffsetM": [
+            -1.4596,
+            -0.1931,
+            2.6237
+          ]
+        },
+        "targetActor": {
+          "yawRadians": -1.854,
+          "rootOffsetM": [
+            0.103,
+            -0.0572,
+            1.4599
+          ]
+        },
+        "hipSpacingBetweenAttackersM": [
+          1.1847,
+          1.1059,
+          1.0503
+        ],
+        "primaryContact": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0731,
+            "pelvisGapM": 0.5132,
+            "headGapM": 0.6382
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0304,
+            "pelvisGapM": 0.5337,
+            "headGapM": 0.6726
+          },
+          {
+            "timeFromContactSeconds": 0.0275,
+            "handToTargetM": 0.0191,
+            "pelvisGapM": 0.534,
+            "headGapM": 0.7056
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.0438,
+            "pelvisGapM": 0.5342,
+            "headGapM": 0.7247
+          }
+        ],
+        "secondContact": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.257,
+            "pelvisGapM": 0.8263,
+            "headGapM": 0.7658
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.1384,
+            "pelvisGapM": 0.6519,
+            "headGapM": 0.8405
+          },
+          {
+            "timeFromContactSeconds": 0.0275,
+            "handToTargetM": 0.1789,
+            "pelvisGapM": 0.574,
+            "headGapM": 0.9317
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.2255,
+            "pelvisGapM": 0.5488,
+            "headGapM": 0.985
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-tackle.strip",
+      "action": "tackle.strip",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0091",
+        "football/body-13/player/sequence_0047"
+      ],
+      "kind": "contact",
+      "usage": "Use the defender’s hand at the carrier’s ball anchor. Detach the ball at the shared contact cue.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightGrip",
+        "contactSeconds": [
+          0.5333,
+          0.2667
+        ],
+        "secondActorYawRadians": -5.1722,
+        "secondActorRootOffsetM": [
+          -0.544,
+          0.042,
+          1.6224
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.0849,
+            "pelvisGapM": 0.803,
+            "headGapM": 0.5613
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0013,
+            "pelvisGapM": 0.7252,
+            "headGapM": 0.5292
+          },
+          {
+            "timeFromContactSeconds": 0.0275,
+            "handToTargetM": 0.007,
+            "pelvisGapM": 0.7233,
+            "headGapM": 0.5293
+          },
+          {
+            "timeFromContactSeconds": 0.055,
+            "handToTargetM": 0.0083,
+            "pelvisGapM": 0.7206,
+            "headGapM": 0.5331
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-kick.return-catch",
+      "action": "kick.return-catch",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0095"
+      ],
+      "kind": "receive",
+      "usage": "Use the raised two-hand reach at the returner’s landing point.",
+      "measurements": {
+        "hand": "both",
+        "lane": "front",
+        "catchSeconds": 0.7,
+        "catchM": [
+          0.3102,
+          3.5797,
+          0.1799
+        ],
+        "catchHeightAboveHipsM": 0.9295,
+        "handGapM": 0.2452,
+        "lowerAnkleClearanceM": 0.4296,
+        "approachStartM": [
+          0.8739,
+          4.0837,
+          2.9792
+        ],
+        "approachVelocityMps": [
+          -3.1313,
+          -1.9171,
+          -15.5515
+        ],
+        "approachSeconds": 0.18,
+        "approachBodyLandmarkClearanceM": 0.7891,
+        "gripTravelNext70MsM": 0.2384
+      }
+    },
+    {
+      "id": "football-kick.block-attempt",
+      "action": "kick.block-attempt",
+      "measured": true,
+      "clips": [
+        "football/body-02/player/sequence_0107"
+      ],
+      "kind": "redirect",
+      "usage": "Select the extended hand as the interception target for a low kick path.",
+      "measurements": {
+        "hand": "right",
+        "redirectSeconds": 0.4,
+        "contactM": [
+          -0.7222,
+          3.6483,
+          0.3385
+        ],
+        "rootLiftAtContactM": 0,
+        "incomingStartM": [
+          -0.8036,
+          4.2883,
+          1.0411
+        ],
+        "incomingVelocityMps": [
+          0.3878,
+          -2.0176,
+          -3.3454
+        ],
+        "incomingSeconds": 0.21,
+        "outgoingVelocityMps": [
+          -2.0036,
+          2.2719,
+          0.1908
+        ],
+        "destinationM": [
+          -1.5036,
+          3.7883,
+          0.4129
+        ],
+        "outgoingSeconds": 0.39
+      }
+    },
+    {
+      "id": "football-kick.down-or-touchback",
+      "action": "kick.down-or-touchback",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0567"
+      ],
+      "kind": "ground-ball",
+      "usage": "Use the low touch at the dead-ball spot after the kick.",
+      "measurements": {
+        "takeSeconds": 0.2631,
+        "grip": "right",
+        "floorY": 1.2355,
+        "ballBeforePickupM": [
+          -0.0088,
+          1.3455,
+          0.5972
+        ],
+        "contactGripM": [
+          -0.0088,
+          1.3631,
+          0.5972
+        ],
+        "gripGapAtPickupM": 0.0177,
+        "grip45msLaterM": [
+          -0.0025,
+          1.4279,
+          0.5871
+        ]
+      }
+    },
+    {
+      "id": "football-kick.fair-catch-signal",
+      "action": "kick.fair-catch-signal",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0250"
+      ],
+      "kind": "pose",
+      "usage": "Place the raised-arm gesture at the returner’s signal cue.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9508,
+          "meanShoulderAboveHipsM": 0.4474,
+          "leftKneeAboveAnklesM": 0.4029,
+          "rightKneeAboveAnklesM": 0.4057,
+          "lowestGripAboveAnkleFloorM": 1.0076,
+          "highestGripAboveAnkleFloorM": 1.8709,
+          "gripForwardM": 0.5051,
+          "handGapM": 0.8883
+        },
+        "spec": {
+          "min": 1.6
+        }
+      }
+    },
+    {
+      "id": "football-recovery.ground-pose",
+      "action": "recovery.ground-pose",
+      "measured": true,
+      "clips": [
+        "football/body-04/player/sequence_0000"
+      ],
+      "kind": "pose",
+      "usage": "Use the grounded hold while waiting to begin a recovery motion.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          0.1667
+        ],
+        "cue": "meanShoulderAboveHipsM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.256,
+          "meanShoulderAboveHipsM": -0.0765,
+          "leftKneeAboveAnklesM": 0.0433,
+          "rightKneeAboveAnklesM": 0.0146,
+          "lowestGripAboveAnkleFloorM": 0.0526,
+          "highestGripAboveAnkleFloorM": 0.1022,
+          "gripForwardM": 0.6594,
+          "handGapM": 0.8947
+        },
+        "spec": {
+          "max": 0.25
+        }
+      }
+    },
+    {
+      "id": "football-recovery.get-up",
+      "action": "recovery.get-up",
+      "measured": true,
+      "clips": [
+        "football/body-01/player/sequence_0005"
+      ],
+      "kind": "motion",
+      "usage": "Use the grounded portion through its rise. Align the entry with the end of the fall.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          3.9198
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          -0.0056,
+          -0.0925,
+          -4.2406
+        ],
+        "pathM": 6.288,
+        "grossYawChangeDegrees": 528.247029,
+        "openingMps": 2.2813,
+        "closingMps": 0.1965,
+        "endpointDifference": {
+          "poseRmsM": 0.3206,
+          "maxLandmarkGapM": 0.5247,
+          "maxAnkleGapM": 0.5247
+        }
+      }
+    },
+    {
+      "id": "football-recovery.help-up",
+      "action": "recovery.help-up",
+      "measured": true,
+      "clips": [
+        "football/body-05/player/sequence_0195",
+        "football/body-04/player/sequence_0042"
+      ],
+      "kind": "contact",
+      "usage": "Place the helper’s low grip at the teammate’s rising hand.",
+      "measurements": {
+        "reach": "rightHand",
+        "target": "rightHand",
+        "contactSeconds": [
+          0.6,
+          0.7667
+        ],
+        "secondActorYawRadians": -2.5907,
+        "secondActorRootOffsetM": [
+          1.0337,
+          -0.019,
+          1.9776
+        ],
+        "samples": [
+          {
+            "timeFromContactSeconds": -0.05,
+            "handToTargetM": 0.1391,
+            "pelvisGapM": 1.4655,
+            "headGapM": 0.4269
+          },
+          {
+            "timeFromContactSeconds": 0,
+            "handToTargetM": 0.0086,
+            "pelvisGapM": 1.2399,
+            "headGapM": 0.4812
+          },
+          {
+            "timeFromContactSeconds": 0.025,
+            "handToTargetM": 0.0472,
+            "pelvisGapM": 1.1029,
+            "headGapM": 0.5807
+          },
+          {
+            "timeFromContactSeconds": 0.05,
+            "handToTargetM": 0.0838,
+            "pelvisGapM": 1.0362,
+            "headGapM": 0.6314
+          }
+        ]
+      }
+    },
+    {
+      "id": "football-reaction.celebrate",
+      "action": "reaction.celebrate",
+      "measured": true,
+      "clips": [
+        "football/body-13/player/sequence_0250"
+      ],
+      "kind": "pose",
+      "usage": "Play the raised-arm gesture as a scoring reaction.",
+      "measurements": {
+        "cueSeconds": 0,
+        "validCueWindowSeconds": [
+          0,
+          1
+        ],
+        "cue": "highestGripAboveAnkleFloorM",
+        "measuredAtCue": {
+          "hipAboveAnklesM": 0.9508,
+          "meanShoulderAboveHipsM": 0.4474,
+          "leftKneeAboveAnklesM": 0.4029,
+          "rightKneeAboveAnklesM": 0.4057,
+          "lowestGripAboveAnkleFloorM": 1.0076,
+          "highestGripAboveAnkleFloorM": 1.8709,
+          "gripForwardM": 0.5051,
+          "handGapM": 0.8883
+        },
+        "spec": {
+          "min": 1.6
+        }
+      }
+    },
+    {
+      "id": "football-reaction.dejected",
+      "action": "reaction.dejected",
+      "measured": true,
+      "clips": [
+        "football/body-12/player/sequence_0028"
+      ],
+      "kind": "motion",
+      "usage": "Hold the hands-on-hips reaction during the reset.",
+      "measurements": {
+        "windowSeconds": [
+          0,
+          3.8
+        ],
+        "travel": "clip",
+        "translationInEntryFrameM": [
+          0,
+          0,
+          -0.0007
+        ],
+        "pathM": 0.1545,
+        "grossYawChangeDegrees": -0.107888,
+        "openingMps": 0.0426,
+        "closingMps": 0.0241,
+        "endpointDifference": {
+          "poseRmsM": 0.0013,
+          "maxLandmarkGapM": 0.0023,
+          "maxAnkleGapM": 0.0005
+        }
+      }
+    }
+  ],
+  "unresolved": []
+}

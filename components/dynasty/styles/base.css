@@ -1,0 +1,2394 @@
+.dynasty-app {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font: var(--text-body) / 1.5 var(--font-ui);
+  letter-spacing: -0.01em;
+}
+.dynasty-app * {
+  box-sizing: border-box;
+}
+.dynasty-app button,
+.dynasty-app input,
+.dynasty-app select {
+  font: inherit;
+}
+.dynasty-app button,
+.dynasty-app a {
+  touch-action: manipulation;
+}
+.dynasty-app a {
+  color: inherit;
+  text-decoration: none;
+}
+.dynasty-app a:hover {
+  text-decoration: underline;
+}
+.dynasty-app input,
+.dynasty-app select {
+  min-width: 0;
+  width: 100%;
+  padding: var(--space-3) var(--space-3);
+  border: 1px solid var(--border-control);
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  outline: none;
+  min-height: 43px;
+}
+/* The system select (ui.tsx Select): no browser chrome, the same chevron on every device. */
+.dynasty-app select.select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: var(--space-8);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--text-muted) 50%),
+    linear-gradient(135deg, var(--text-muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - var(--space-3) - 9px) 52%,
+    calc(100% - var(--space-3) - 4px) 52%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.dynasty-app select.select:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.dynasty-app input:focus,
+.dynasty-app select:focus,
+.dynasty-app button:focus-visible,
+.dynasty-app a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.dynasty-app label {
+  display: block;
+  font-size: var(--text-small);
+  font-weight: 600;
+  margin: var(--space-4) 0;
+}
+.dynasty-app label input,
+.dynasty-app label select {
+  margin-top: var(--space-2);
+}
+.dynasty-app h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-display-xl);
+  line-height: 1.07;
+  letter-spacing: -0.04em;
+  margin: var(--space-2) 0 var(--space-3);
+}
+.dynasty-app h2 {
+  font-size: var(--text-title);
+  line-height: 1.25;
+  font-weight: 600;
+  margin: 0 0 var(--space-2);
+  letter-spacing: -0.025em;
+}
+.dynasty-app h3 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  margin: var(--space-4) 0 var(--space-2);
+}
+.dynasty-app p {
+  margin: var(--space-2) 0 var(--space-4);
+}
+.dynasty-app small {
+  display: block;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.dynasty-app .eyebrow {
+  font-size: var(--text-small);
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.dynasty-app .muted {
+  color: var(--text-muted);
+}
+.dynasty-app .fine-print {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.dynasty-app .fine-print a {
+  text-decoration: underline;
+}
+.dynasty-app .positive {
+  color: var(--positive);
+}
+.dynasty-app .loss {
+  color: var(--negative);
+}
+.dynasty-app .school-logo {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.dynasty-app .mobile-only {
+  display: none;
+}
+.game-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  /* blocks that run edge to edge (the school header) pull out by this much */
+  --sidebar-pad: 22px;
+  width: 224px;
+  background: var(--surface-raised);
+  border-right: 1px solid var(--border);
+  /* the bottom buttons sit as far from the bottom edge as from the sides */
+  padding: var(--space-8) var(--sidebar-pad) var(--sidebar-pad);
+  display: flex;
+  flex-direction: column;
+  z-index: var(--layer-nav);
+}
+.game-brand {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-2);
+  font-size: var(--text-heading);
+  font-weight: 800;
+}
+/* The shield's plate is as tall as both lines of the name, edge to edge. */
+.game-brand > span {
+  flex: none;
+  width: calc(2em + var(--space-1));
+  height: calc(2em + var(--space-1));
+  align-self: center;
+  background: var(--surface-inverse);
+  border-radius: var(--radius-md);
+  color: var(--surface-sunken);
+  display: grid;
+  place-items: center;
+}
+.game-brand > span svg {
+  width: 60%;
+  height: 60%;
+}
+.game-brand b {
+  font-weight: 400;
+}
+/* The name sits on two lines of the same size beside the shield, in the sidebar and the phone
+   header alike. */
+.game-brand .brand-wordmark {
+  display: grid;
+  gap: var(--space-1);
+  line-height: 1;
+}
+.game-brand .brand-wordmark b {
+  font-size: inherit;
+}
+.game-sidebar > .game-brand + :not(.sidebar-bottom) {
+  margin-top: var(--space-8);
+}
+.sidebar-school {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-block: 1px solid var(--border);
+  padding: var(--space-6) 0;
+  gap: var(--space-2);
+}
+.sidebar-school b {
+  font-size: var(--text-heading);
+}
+.sidebar-school span {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  text-align: center;
+}
+.game-sidebar nav {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-2);
+}
+.game-sidebar nav button {
+  justify-content: flex-start;
+  border: 0;
+  background: transparent;
+  padding: var(--space-3) var(--space-4);
+  color: var(--text-muted);
+}
+.game-sidebar nav button.selected {
+  background: var(--surface-sunken);
+  color: var(--surface-inverse);
+}
+/* Sign In (signed out only) above the Dynasty Menu: two full-width buttons on the bottom edge. */
+.sidebar-bottom {
+  margin-top: auto;
+  display: grid;
+  gap: var(--space-2);
+  padding-top: var(--space-5);
+}
+.game-main {
+  margin-left: 224px;
+}
+.game-header {
+  height: 70px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface-raised);
+  gap: var(--space-4);
+}
+.header-identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+  min-width: 0;
+}
+.header-identity span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 370px;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  white-space: nowrap;
+  font-size: var(--text-small);
+}
+.dynasty-app button.icon-btn {
+  padding: var(--space-2);
+  border: 0;
+  background: transparent;
+}
+.game-content {
+  max-width: 1320px;
+  margin: auto;
+  padding: var(--space-8) var(--space-10) var(--space-10);
+  min-height: calc(100vh - 140px);
+}
+.game-footer {
+  border-top: 1px solid var(--border);
+  padding: var(--space-5) var(--space-10);
+  font-size: var(--text-small);
+  letter-spacing: 1px;
+  display: flex;
+  gap: var(--space-5);
+  color: var(--text-muted);
+}
+.game-footer span {
+  font-size: var(--text-small);
+  letter-spacing: 0;
+}
+.game-footer a {
+  margin-left: auto;
+  letter-spacing: 0;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+.section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-6) 0 var(--space-3);
+}
+.section-heading h2,
+.section-heading h3,
+.section-heading p {
+  margin: 0;
+}
+.panel > .section-heading:first-child {
+  margin-top: 0;
+}
+/* A sort or view select beside a heading keeps to its content; the heading keeps its line. */
+.section-heading > select {
+  width: auto;
+  max-width: 260px;
+}
+.section-title {
+  margin-top: var(--space-6) !important;
+}
+.action-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-top: var(--space-5);
+}
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+.rating {
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 700;
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+  display: inline-flex;
+  flex-shrink: 0;
+  /* one width for every letter, so A, A+ and B- badges are the same size wherever they sit */
+  box-sizing: content-box;
+  inline-size: 1.75em;
+  justify-content: center;
+  white-space: nowrap;
+}
+/* the step back inside a sheet that walks through steps: a quiet text-link above the step */
+.sheet-step-back {
+  margin-bottom: var(--space-5);
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: var(--space-6);
+}
+.feature-panel {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6) var(--space-8);
+  min-height: 286px;
+  position: relative;
+  overflow: hidden;
+}
+.feature-panel:after {
+  display: none;
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 1px solid color-mix(in srgb, var(--surface) 5%, transparent);
+  transform: rotate(30deg);
+  right: -30px;
+  bottom: -80px;
+  pointer-events: none;
+}
+.feature-panel .section-label {
+  color: var(--text-muted);
+}
+.feature-panel .section-label span {
+  font-size: var(--text-small);
+  background: color-mix(in srgb, var(--surface) 8%, transparent);
+  padding: var(--space-2) var(--space-2);
+  border-radius: var(--radius-sm);
+}
+.matchup-large {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--space-4);
+  padding: var(--space-6) 0 var(--space-6);
+}
+.matchup-large > button {
+  display: flex;
+  flex-direction: column;
+  background: none !important;
+  border: 0 !important;
+  color: inherit !important;
+  padding: 0;
+  width: 40%;
+}
+.matchup-large b {
+  font-size: var(--text-heading);
+  margin-top: var(--space-3);
+}
+.matchup-large small {
+  color: var(--text-muted);
+}
+.versus {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+.feature-panel .light {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.season-record {
+  text-align: right;
+}
+.season-record strong {
+  white-space: nowrap;
+  font: var(--text-display-xl) / 1 var(--font-display);
+  display: block;
+  letter-spacing: -2px;
+}
+.season-record strong span {
+  color: var(--text-muted);
+}
+.season-record > span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  display: block;
+  margin-top: var(--space-2);
+}
+.phase-feature {
+  padding: var(--space-6) 0 var(--space-1);
+}
+.phase-feature h2 {
+  font: var(--text-display) var(--font-display);
+  margin-top: var(--space-3);
+}
+.phase-feature p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  max-width: 470px;
+}
+.news-list {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+}
+.news-list article {
+  display: flex;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+.news-list article:last-child {
+  border: 0;
+}
+.news-list article > span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.news-list article > div {
+  flex: 1;
+}
+.news-list h3 {
+  font-size: var(--text-small);
+  margin: 0 0 var(--space-1);
+}
+.news-list p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin: 0;
+}
+.news-list .news-school {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.news-list svg {
+  color: var(--text-muted);
+}
+.filter-bar {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+  margin: var(--space-5) 0;
+}
+.filter-bar select {
+  width: auto;
+  max-width: 230px;
+  flex: 0 1 auto;
+  font-size: var(--text-small);
+}
+/* A school picker in a filter row sits beside the other filters at a select's size. */
+.dynasty-app .filter-bar > button.school-field {
+  width: auto;
+  flex: 0 1 260px;
+  min-height: var(--control-height);
+  font-size: var(--text-small);
+}
+.search-control {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-3);
+  min-width: 170px;
+  flex: 1;
+}
+.search-control svg {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+.search-control input {
+  border: 0;
+  padding-left: 0;
+  background: none;
+  min-height: 43px;
+}
+.search-control input:focus {
+  outline: none;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.dynasty-app table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+  font-size: var(--text-small);
+}
+.dynasty-app th {
+  font-size: var(--text-small);
+  letter-spacing: 0.6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: var(--surface-raised);
+  padding: var(--space-4) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+.dynasty-app th > button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+.dynasty-app td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+.dynasty-app tbody tr:last-child td {
+  border: 0;
+}
+.dynasty-app tr:hover td {
+  background: var(--surface-raised);
+}
+.dynasty-app .name-link,
+.dynasty-app .school-name {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  justify-content: flex-start;
+  font-size: var(--text-small);
+  white-space: nowrap;
+}
+.name-link {
+  display: block !important;
+}
+.school-name small {
+  margin-top: var(--space-1);
+}
+/* a school in a table: its logo beside the name, never stacked above it */
+.dynasty-app .table-wrap .name-link {
+  display: inline-flex !important;
+  align-items: center;
+  gap: var(--space-2);
+}
+.table-wrap th:first-child,
+.table-wrap td:first-child {
+  position: sticky;
+  left: 0;
+  background: inherit;
+}
+.table-wrap td:first-child {
+  background: var(--surface);
+}
+.player-hero {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: 0 0 var(--space-5);
+}
+.player-hero > .rating {
+  font: var(--text-display) var(--font-display);
+  padding: var(--space-4);
+}
+.player-hero p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin: var(--space-1) 0;
+}
+.player-hero > .rating:last-child {
+  margin-left: auto;
+}
+.prospect-list {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.dynasty-app button.prospect-row {
+  width: 100%;
+  display: flex;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  justify-content: flex-start;
+  text-align: left;
+  padding: var(--space-4) var(--space-5);
+  gap: var(--space-4);
+  font-weight: 400;
+}
+.prospect-row:last-child {
+  border: 0 !important;
+}
+.prospect-rank {
+  width: 28px;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.prospect-avatar {
+  height: 39px;
+  width: 39px;
+  background: var(--surface-sunken);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.prospect-name {
+  flex: 1;
+  min-width: 100px;
+}
+.prospect-name b {
+  display: flex;
+  gap: var(--space-1);
+  align-items: center;
+  font-size: var(--text-small);
+}
+.prospect-name > span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin-top: var(--space-1);
+  display: block;
+}
+.prospect-name i {
+  font-style: normal;
+  color: var(--star);
+  letter-spacing: 1px;
+}
+.prospect-name small {
+  font-size: var(--text-small);
+  margin-top: var(--space-half);
+}
+.prospect-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+  width: 230px;
+  font-size: var(--text-small);
+}
+.logo-stack {
+  display: flex;
+}
+.logo-stack img + img {
+  margin-left: calc(var(--space-1) * -1);
+  background: var(--surface);
+  border-radius: 50%;
+}
+.prospect-status small {
+  font-size: var(--text-small);
+}
+.preference-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+.preference-chips span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+  padding: var(--space-2) var(--space-2);
+  border-radius: var(--radius-sm);
+}
+.interest-list > div {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-3) 0;
+  font-size: var(--text-small);
+}
+.interest-list b {
+  flex: 1;
+}
+.interest-list span {
+  text-align: right;
+  font-size: var(--text-small);
+}
+.interest-list em {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  width: 65px;
+  font-style: normal;
+  text-align: right;
+}
+.offer-form {
+  margin-top: var(--space-6);
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-2);
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-5);
+  margin: var(--space-5) 0;
+}
+.pagination span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.school-heading {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+}
+.school-heading h2 {
+  margin-bottom: var(--space-1);
+}
+.attribute-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-3);
+  margin: var(--space-6) 0;
+}
+.attribute-grid > div {
+  background: var(--surface-sunken);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+}
+.attribute-grid span {
+  font-size: var(--text-small);
+  text-transform: capitalize;
+  display: block;
+  color: var(--text-muted);
+}
+.attribute-grid strong {
+  font-size: var(--text-headline);
+  margin-top: var(--space-1);
+  display: block;
+}
+.attribute-grid small {
+  display: inline;
+  font-size: var(--text-small);
+}
+.info-note {
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+  margin: var(--space-5) 0;
+  font-size: var(--text-small);
+}
+.info-note p {
+  margin-bottom: 0;
+}
+.empty-state {
+  text-align: center;
+  padding: var(--space-14) var(--space-6);
+  background: var(--surface-sunken);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+  margin: var(--space-6) 0;
+  font-size: var(--text-small);
+}
+.world-navigation {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  border-bottom: 1px solid var(--border);
+  overflow: auto;
+  scrollbar-width: none;
+  margin: 0 0 var(--space-6);
+}
+.world-navigation button {
+  white-space: nowrap;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  padding: var(--space-3) 0 !important;
+}
+.world-navigation button.selected {
+  border-bottom: 2px solid var(--surface-inverse) !important;
+  color: var(--text);
+}
+.conference-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+.conference-school {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border-top: 1px solid var(--border);
+  padding: var(--space-2) 0;
+}
+.conference-school > button:first-child {
+  border: 0;
+  background: none;
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 0;
+  font-size: var(--text-small);
+}
+.conference-school .rating {
+  font-size: var(--text-small);
+  padding: var(--space-1) var(--space-2);
+}
+.conference-group h3 {
+  font-size: var(--text-small);
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin: var(--space-6) 0 var(--space-3);
+}
+.division-editor {
+  max-height: 300px;
+  overflow: auto;
+}
+.division-editor label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: var(--space-1) 0;
+  font-size: var(--text-small);
+}
+.division-editor select {
+  width: 150px;
+}
+.conference-map {
+  margin-top: var(--space-6);
+}
+.map-scroll {
+  overflow: auto;
+}
+.conference-map svg {
+  min-width: 600px;
+  display: block;
+  max-width: none;
+  cursor: default;
+}
+.conference-map g {
+  cursor: pointer;
+}
+.schedule-list {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+}
+.schedule-row {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+.schedule-row:last-child {
+  border: 0;
+}
+.week-label {
+  font-size: var(--text-small);
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  width: 62px;
+  flex-shrink: 0;
+}
+.venue {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  width: 16px;
+}
+.dynasty-app button.opponent {
+  display: flex;
+  gap: var(--space-3);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+}
+.opponent small {
+  margin-left: auto;
+  margin-right: var(--space-5);
+}
+.schedule-row strong {
+  font-size: var(--text-small);
+  white-space: nowrap;
+}
+.bye-row {
+  background: var(--surface-raised);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.standings-groups > section {
+  margin: var(--space-6) 0;
+}
+.standings-groups h2 {
+  font-size: var(--text-title);
+}
+.standings-groups h3 {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.bracket-games {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+.bracket-team {
+  display: flex !important;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  text-align: left;
+  padding: var(--space-3) var(--space-3) !important;
+  justify-content: flex-start !important;
+  margin-top: var(--space-2);
+}
+.bracket-team > span {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  width: 20px;
+}
+.bracket-team b {
+  flex: 1;
+  font-size: var(--text-small);
+}
+.bracket-team.winner {
+  background: var(--surface-sunken) !important;
+  border-color: var(--border-control) !important;
+  opacity: 1 !important;
+}
+.champion-banner {
+  background: var(--surface-sunken);
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  margin: var(--space-5) 0;
+}
+.champion-banner span {
+  font-size: var(--text-small);
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+}
+.champion-banner h2 {
+  font: var(--text-display) var(--font-display);
+  margin: var(--space-1) 0 0;
+}
+.setup-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-6);
+}
+/* a full-width card above the setup grid keeps the same gap the cards keep between them */
+.dynasty-app .section-card + .setup-grid {
+  margin-top: var(--section-gap);
+}
+.school-picker-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 240px);
+  gap: var(--space-3);
+}
+.school-picker-filters:has(> :only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.school-picker-filters select {
+  height: 100%;
+  margin: 0;
+}
+.school-picker {
+  height: 550px;
+  overflow: auto;
+  margin-top: var(--space-4);
+}
+.overlay-panel .school-picker {
+  height: auto;
+  min-height: 0;
+}
+.overlay-content:has(> .school-picker:not(.school-rows)) {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.overlay-content:has(> .school-picker) > :not(.school-picker) {
+  flex-shrink: 0;
+}
+.school-picker:not(.school-rows) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  grid-auto-rows: max-content;
+  align-content: start;
+  gap: var(--space-3);
+  padding: var(--space-1);
+  scrollbar-width: thin;
+}
+.school-picker > .empty-state {
+  grid-column: 1 / -1;
+}
+.dynasty-app .school-picker > button {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: space-between;
+  align-items: center;
+  column-gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  text-align: start;
+  color: var(--text);
+}
+.dynasty-app .school-picker > button > .school-logo {
+  width: 48px;
+  height: 48px;
+}
+.dynasty-app .school-picker > button > .school-tile-name {
+  min-width: 0;
+  padding-inline-end: var(--space-4);
+  font: 800 var(--text-title) / 1.1 var(--font-display);
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+}
+.school-tile-name small {
+  display: block;
+  margin-top: var(--space-half);
+  font: 700 var(--text-small) / 1.15 var(--font-display);
+  text-transform: none;
+  color: var(--text-muted);
+}
+.school-picker > button > :is(.rating-dials, .school-tile-stats) {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--border);
+  margin-top: var(--space-3);
+  padding: var(--space-3) 0 0;
+  gap: 0;
+}
+.school-picker :is(.rating-dial, .school-tile-stat) + :is(.rating-dial, .school-tile-stat) {
+  border-inline-start: 1px solid var(--border);
+}
+.school-picker .rating-dial b {
+  width: 40px;
+  height: 40px;
+  font-size: var(--text-heading);
+}
+.school-tile-stat {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-1);
+  min-width: 0;
+}
+.school-tile-stat-label {
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.15 var(--font-display);
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .dynasty-app .school-picker > button {
+    padding: var(--space-3);
+  }
+  .school-picker .rating-dial b {
+    width: 32px;
+    height: 32px;
+  }
+}
+.school-picker-head {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) repeat(var(--picker-columns), var(--picker-col, 44px));
+  gap: var(--space-3);
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+.school-picker-head > span {
+  grid-column: 2;
+}
+/* a column per sport is headed by the sport's mark and name, so it takes the room of its name */
+.school-picker.sport-columns {
+  --picker-col: 96px;
+  --picker-col-phone: 72px;
+}
+.sport-icon {
+  flex-shrink: 0;
+}
+/* A sport named with its mark */
+.named-sport,
+.named-school {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  vertical-align: middle;
+}
+/* Several sports in a row: each with its mark, no commas */
+.sport-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+/* A column's sport: its mark in the sport's color, its name under it */
+.school-picker-head .sport-head {
+  display: inline-grid;
+  justify-items: center;
+  gap: var(--space-half);
+  width: 100%;
+  letter-spacing: 0.04em;
+}
+.school-picker-head b:has(.sport-head) {
+  text-align: center;
+}
+.sport-head small {
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sport-icon.sport-football,
+.sport-head.sport-football {
+  color: var(--sport-football);
+}
+.sport-icon.sport-mbb,
+.sport-head.sport-mbb {
+  color: var(--sport-mbb);
+}
+.school-picker-head b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* Schools shown, not picked (a conference's members): the picker's rows, set in */
+.dynasty-app .school-picker.school-rows {
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  display: grid;
+  gap: var(--space-2);
+}
+.school-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--surface-sunken);
+}
+.dynasty-app .school-picker.has-columns .school-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) repeat(var(--picker-columns), var(--picker-col, 44px));
+}
+.school-row > span {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+.school-row small {
+  display: block;
+  margin-top: var(--space-half);
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.school-row > b {
+  text-align: right;
+}
+@media (max-width: 600px) {
+  .school-picker-head,
+  .dynasty-app .school-picker.has-columns .school-row {
+    grid-template-columns: 36px minmax(0, 1fr) repeat(
+        var(--picker-columns),
+        var(--picker-col-phone, 36px)
+      );
+    gap: var(--space-2);
+  }
+}
+.school-picker.has-columns .school-row > b:has(.rating) {
+  display: flex;
+  justify-content: center;
+}
+.setup-summary {
+  align-self: start;
+}
+.setup-summary h2 {
+  font: var(--text-display) var(--font-display);
+  margin-top: var(--space-5);
+}
+.setup-summary > p {
+  color: var(--text-muted);
+}
+.setup-summary > button {
+  width: 100%;
+  margin-top: var(--space-3);
+}
+.welcome-panel {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10) var(--space-10);
+  position: relative;
+  overflow: hidden;
+  margin: var(--space-4) 0 var(--space-6);
+}
+.welcome-panel h2 {
+  font: var(--text-hero) / 0.98 var(--font-display);
+  letter-spacing: -2px;
+  margin: var(--space-4) 0 var(--space-6);
+}
+.welcome-panel > p {
+  color: var(--text-on-inverse-muted);
+  font-size: var(--text-small);
+}
+.welcome-panel .eyebrow {
+  font-size: var(--text-small);
+  color: var(--text-on-inverse-muted);
+}
+.welcome-panel button.primary {
+  background: var(--surface-strong);
+  border-color: var(--border);
+  color: var(--text);
+  margin-top: var(--space-3);
+}
+.welcome-mark {
+  position: absolute;
+  right: 10%;
+  top: 20%;
+  opacity: 0.16;
+  transform: rotate(-12deg);
+}
+.welcome-mark svg {
+  width: 180px;
+  height: 180px;
+}
+.menu-list {
+  display: grid;
+}
+/* Plain list rows (saves, checkpoints, pick a winner): no button outline, label on the left. */
+.dynasty-app .menu-list > button,
+.dynasty-app .menu-list > a {
+  display: flex;
+  gap: var(--space-3);
+  width: 100%;
+  color: var(--text);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4);
+  border: 0;
+  background: none;
+  font-size: var(--text-small);
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  text-align: left;
+}
+.offer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--border);
+}
+.offer-row p {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  margin: var(--space-1) 0;
+}
+.commissioner-banner,
+.share-banner {
+  padding: var(--space-2) var(--space-10);
+  background: var(--surface-sunken);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.commissioner-banner button,
+.share-banner button {
+  margin-left: auto;
+  background: none;
+  border: 0;
+}
+.processing {
+  position: fixed;
+  bottom: 22px;
+  left: calc(50% + 100px);
+  transform: translateX(-50%);
+  z-index: var(--layer-toast);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elev-3);
+  font-size: var(--text-small);
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  white-space: nowrap;
+}
+.spinner {
+  height: 14px;
+  width: 14px;
+  border: 2px solid color-mix(in srgb, var(--surface) 33%, transparent);
+  border-top-color: var(--surface);
+  border-radius: 50%;
+  animation: spin var(--motion-loop) linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.mobile-nav {
+  display: none;
+}
+@media (min-width: 1500px) {
+  .game-content {
+    padding-top: var(--space-10);
+  }
+  .game-header {
+    padding-inline: max(var(--space-10), calc((100vw - 224px - 1240px) / 2));
+  }
+}
+/* Wide screens open the menu from the sidebar; the header button is the phone entry. */
+@media (min-width: 761px) {
+  .dynasty-app button.header-menu {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  .game-sidebar {
+    --sidebar-pad: 17px;
+    width: 188px;
+    padding: var(--space-6) var(--sidebar-pad) var(--sidebar-pad);
+  }
+  .game-brand {
+    font-size: var(--text-body);
+  }
+  .game-main {
+    margin-left: 188px;
+  }
+  .game-content {
+    padding: var(--space-8);
+  }
+  .game-header {
+    padding-inline: var(--space-8);
+  }
+  .home-grid {
+    grid-template-columns: 1.35fr 1fr;
+  }
+  .prospect-status {
+    width: 175px;
+  }
+  .header-right .muted {
+    display: none;
+  }
+  .game-content h1 {
+    font-size: var(--text-display-xl);
+  }
+}
+@media (max-width: 760px) {
+  .game-sidebar {
+    display: none;
+  }
+  .game-main {
+    margin-left: 0;
+  }
+  .game-header {
+    height: 58px;
+    padding: 0 var(--space-5);
+    gap: var(--space-3);
+  }
+  .header-identity {
+    gap: var(--space-2);
+    font-size: var(--text-small);
+  }
+  .header-identity span {
+    max-width: 180px;
+  }
+  .header-identity .school-logo {
+    width: 25px;
+    height: 25px;
+  }
+  .header-right {
+    font-size: var(--text-small);
+    gap: var(--space-2);
+  }
+  /* Clear the fixed bottom tab bar so the last card can scroll fully into view. */
+  .game-content {
+    padding: var(--space-6) var(--space-5) calc(112px + env(safe-area-inset-bottom));
+    min-height: calc(100vh - 150px);
+  }
+  html {
+    scroll-padding-bottom: calc(112px + env(safe-area-inset-bottom));
+  }
+  .game-content h1 {
+    font-size: var(--text-display);
+    line-height: 1.08;
+    margin-bottom: var(--space-3);
+  }
+  .eyebrow {
+    font-size: var(--text-small) !important;
+    letter-spacing: 1.5px !important;
+  }
+  .home-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  .feature-panel {
+    padding: var(--space-5);
+    min-height: 266px;
+  }
+  .matchup-large {
+    padding: var(--space-6) 0 var(--space-6);
+  }
+  .matchup-large b {
+    font-size: var(--text-heading);
+  }
+  .matchup-large img {
+    height: 65px;
+    width: 65px;
+  }
+  .matchup-large small {
+    font-size: var(--text-small);
+  }
+  .season-record strong {
+    font-size: var(--text-display);
+  }
+  .season-record > span {
+    font-size: var(--text-small);
+    max-width: 130px;
+  }
+  .mobile-only {
+    display: block !important;
+  }
+  /* desktop-only: the wide layout of something a phone shows another way (a sheet) */
+  .dynasty-app .desktop-only {
+    display: none !important;
+  }
+  .news-list article {
+    padding: var(--space-4);
+    gap: var(--space-3);
+  }
+  .news-list h3 {
+    font-size: var(--text-small);
+  }
+  .news-list p {
+    font-size: var(--text-small);
+  }
+  .news-list article > span {
+    font-size: var(--text-small);
+  }
+  .section-heading {
+    margin-top: var(--space-6);
+  }
+  .section-heading h2 {
+    font-size: var(--text-title);
+  }
+
+  .game-footer {
+    margin-bottom: 70px;
+    padding: var(--space-5);
+    font-size: var(--text-small);
+    gap: var(--space-3);
+  }
+  .game-footer span {
+    display: none;
+  }
+  .mobile-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: color-mix(in srgb, var(--surface-raised) 96%, transparent);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border);
+    padding: var(--space-2) var(--space-3) max(var(--space-2), env(safe-area-inset-bottom));
+    z-index: var(--layer-nav);
+    justify-content: space-around;
+  }
+  .dynasty-app .mobile-nav button {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    border: 0;
+    background: none;
+    padding: var(--space-2) 0 var(--space-2);
+    color: var(--text-muted);
+    border-radius: var(--radius-md);
+    font-size: var(--text-small);
+  }
+  .mobile-nav:has(> :nth-child(6)) {
+    padding-inline: var(--space-1);
+  }
+  .dynasty-app .mobile-nav:has(> :nth-child(6)) button {
+    flex-basis: auto;
+    min-width: var(--target);
+    font-family: var(--font-display);
+  }
+  .dynasty-app .mobile-nav button.selected {
+    color: var(--surface-inverse);
+    background: var(--surface-sunken);
+  }
+  .processing {
+    bottom: calc(100px + env(safe-area-inset-bottom));
+    left: 50%;
+    max-width: 90vw;
+    white-space: normal;
+    font-size: var(--text-small);
+  }
+  .filter-bar {
+    gap: var(--space-2);
+    margin: var(--space-4) 0;
+  }
+  .filter-bar .search-control {
+    flex-basis: 100%;
+  }
+  /* Two pickers per row at most, so long names stay readable. */
+  .filter-bar select,
+  .dynasty-app .filter-bar > button.school-field {
+    max-width: none;
+    flex: 1 1 calc(50% - 4px);
+    min-width: 0;
+    font-size: var(--text-small);
+  }
+  .dynasty-app .filter-bar > button.school-field {
+    font-size: var(--control-font);
+  }
+
+  .dynasty-app th,
+  .dynasty-app td {
+    padding: var(--space-3);
+    font-size: var(--text-small);
+  }
+  .dynasty-app th {
+    font-size: var(--text-small);
+  }
+  .table-wrap {
+    border-radius: var(--radius-md);
+  }
+  .prospect-row {
+    gap: var(--space-3) !important;
+    padding: var(--space-3) var(--space-3) !important;
+  }
+  .prospect-rank {
+    width: 20px;
+    font-size: var(--text-small);
+  }
+  .prospect-avatar {
+    display: none;
+  }
+  .prospect-name {
+    min-width: 110px;
+  }
+  .prospect-name b {
+    font-size: var(--text-small);
+  }
+  .prospect-name > span {
+    font-size: var(--text-small);
+  }
+  .prospect-name small {
+    font-size: var(--text-small);
+  }
+  .prospect-status {
+    width: auto;
+    max-width: 95px;
+    display: block;
+    margin-left: 0;
+    font-size: var(--text-small);
+  }
+  .prospect-status > img {
+    display: none;
+  }
+  .prospect-status .logo-stack img {
+    height: 20px;
+    width: 20px;
+  }
+  .prospect-status .logo-stack {
+    margin-bottom: var(--space-1);
+  }
+  .prospect-status small {
+    font-size: var(--text-small);
+  }
+  .prospect-row > .rating {
+    padding: var(--space-1) var(--space-2);
+    font-size: var(--text-small);
+  }
+  .prospect-row > svg {
+    display: none;
+  }
+  .two-columns {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  .panel {
+    padding: var(--space-5);
+  }
+  .attribute-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-2);
+  }
+  .attribute-grid > div {
+    padding: var(--space-3);
+  }
+  .attribute-grid strong {
+    font-size: var(--text-title);
+  }
+  .conference-cards {
+    grid-template-columns: 1fr;
+  }
+  .conference-school > button:first-child {
+    font-size: var(--text-small);
+  }
+  .world-navigation {
+    gap: var(--space-5);
+    margin-top: calc(var(--space-1) * -1);
+    margin-bottom: var(--space-5);
+  }
+  .world-navigation button {
+    font-size: var(--text-small) !important;
+  }
+
+  .schedule-row {
+    padding: var(--space-4) var(--space-3);
+    gap: var(--space-2);
+  }
+  .week-label {
+    font-size: var(--text-small);
+    width: 40px;
+    letter-spacing: 0.5px;
+  }
+  .opponent b {
+    font-size: var(--text-small);
+    white-space: normal;
+  }
+  .opponent small {
+    display: none;
+  }
+  .opponent img {
+    height: 27px;
+    width: 27px;
+  }
+  .dynasty-app button.opponent {
+    gap: var(--space-2);
+  }
+  .schedule-row strong {
+    font-size: var(--text-small);
+  }
+  .schedule-row > .venue {
+    font-size: var(--text-small);
+    width: 12px;
+  }
+  .schedule-row > .icon-btn {
+    padding: var(--space-1);
+  }
+  .bracket-games {
+    grid-template-columns: 1fr;
+  }
+  .setup-grid {
+    grid-template-columns: 1fr;
+  }
+  .school-picker {
+    height: 240px;
+  }
+  .setup-summary > img {
+    width: 60px;
+    height: 60px;
+  }
+  .setup-summary h2 {
+    font-size: var(--text-headline);
+  }
+  .welcome-panel {
+    padding: var(--space-8) var(--space-6);
+  }
+  .welcome-panel h2 {
+    font-size: var(--text-display-xl);
+  }
+  .welcome-mark {
+    right: -5%;
+    top: 25%;
+  }
+  .welcome-mark svg {
+    height: 150px;
+    width: 150px;
+  }
+  .interest-list > div {
+    gap: var(--space-2);
+    font-size: var(--text-small);
+  }
+  .interest-list em {
+    width: 55px;
+    font-size: var(--text-small);
+  }
+  .interest-list span {
+    font-size: var(--text-small);
+  }
+  .player-hero {
+    gap: var(--space-3);
+  }
+  .player-hero > .rating {
+    font-size: var(--text-headline);
+    padding: var(--space-3);
+  }
+  .player-hero p {
+    font-size: var(--text-small);
+  }
+  .commissioner-banner,
+  .share-banner {
+    padding: var(--space-2) var(--space-5);
+  }
+  .school-heading h2 {
+    font-size: var(--text-title);
+  }
+  .school-heading p {
+    font-size: var(--text-small);
+  }
+  .conference-map {
+    padding: var(--space-4);
+  }
+  .conference-map .map-scroll {
+    margin-inline: calc(var(--space-2) * -1);
+  }
+  .game-footer a {
+    font-size: var(--text-small);
+  }
+
+  .section-heading > span {
+    font-size: var(--text-small);
+    max-width: 160px;
+    text-align: right;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dynasty-app * {
+    transition: none !important;
+  }
+  .spinner {
+    animation: none;
+  }
+}
+@media (max-width: 760px) {
+  .edit-preview {
+    max-height: 240px;
+    overflow: auto;
+    font-size: var(--text-small);
+  }
+}
+@media (max-width: 760px) {
+  .header-identity {
+    flex: 1;
+    min-width: 0;
+  }
+  .header-identity span {
+    max-width: 130px;
+  }
+  .header-right {
+    gap: var(--space-1);
+    max-width: 170px;
+  }
+  .header-right .muted {
+    display: inline-block;
+    max-width: 85px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+    font-size: var(--text-small);
+  }
+  .commissioner-banner {
+    position: relative;
+  }
+  .conference-school[draggable='true'] {
+    cursor: grab;
+  }
+  .conference-drop:has(.conference-school:active) {
+    border-color: var(--border-control);
+  }
+}
+.forecast-panel {
+  margin: var(--space-6) 0;
+}
+.depth-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+.depth-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+}
+.depth-grid small {
+  color: var(--text-muted);
+}
+
+.table-wrap td small {
+  display: block;
+  color: var(--text-muted);
+}
+.game-content .forecast-panel .table-wrap {
+  margin: 0 calc(var(--space-2) * -1);
+}
+@media (max-width: 600px) {
+  .depth-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .depth-grid span {
+    font-size: var(--text-small);
+  }
+  .forecast-panel {
+    padding: var(--space-4);
+  }
+  .forecast-panel .section-heading {
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+  .forecast-panel .section-heading span {
+    font-size: var(--text-small);
+  }
+}
+.recruit-extra-filters {
+  margin: var(--space-3) 0 var(--space-4);
+}
+.recruit-extra-filters summary {
+  cursor: pointer;
+  font-size: var(--text-small);
+  font-weight: 650;
+  color: var(--text-muted);
+}
+.recruit-extra-filters[open] {
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.recruit-extra-filters[open] summary {
+  margin-bottom: var(--space-4);
+}
+.depth-grid {
+  margin-top: var(--space-3);
+}
+@media (max-width: 600px) {
+  .recruit-extra-filters .filter-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .recruit-extra-filters .action-row {
+    gap: var(--space-3);
+  }
+}
+
+/* Touch: comfortable targets on coarse pointers, never smaller than 24px anywhere. */
+.dynasty-app .text-link,
+.dynasty-app .name-link,
+.dynasty-app .school-name {
+  min-height: var(--target-min);
+}
+.dynasty-app .text-link {
+  min-width: var(--target-min);
+}
+.dynasty-app input[type='checkbox'],
+.dynasty-app input[type='radio'] {
+  width: 20px !important;
+  height: 20px !important;
+  min-height: 0;
+}
+@media (pointer: coarse) {
+  .dynasty-app select,
+  .dynasty-app input:not([type='checkbox']):not([type='radio']) {
+    min-height: var(--target);
+  }
+  .dynasty-app .text-link,
+  .dynasty-app .name-link,
+  .dynasty-app .school-name,
+  .dynasty-app .icon-btn {
+    min-height: 32px;
+  }
+}
+/* Keyboard users can jump past the sidebar. */
+.dynasty-app .skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: var(--layer-toast);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+.dynasty-app .skip-link:focus {
+  top: var(--space-4);
+}
+.dynasty-app .game-content:focus {
+  outline: none;
+}
+.dynasty-app .menu-list > a {
+  font-weight: 600;
+}
+/* Home's game stage. */
+.home-now {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+  min-width: 0;
+}
+/* Main menu: the first screen, where you pick how you play before setup. */
+.main-menu-head h1 {
+  font: var(--text-display-xl) / 1 var(--font-display);
+  letter-spacing: -1px;
+  margin: var(--space-3) 0;
+}
+.dynasty-app .main-menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 64px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  color: var(--text-on-inverse);
+  text-align: left;
+  text-decoration: none;
+}
+.dynasty-app .main-menu-item:not(.menu-tile):hover,
+.dynasty-app .main-menu-item:not(.menu-tile):focus-visible {
+  background: var(--text-on-inverse);
+  color: var(--text);
+}
+.main-menu-item span {
+  display: grid;
+  gap: var(--space-1);
+}
+.main-menu-item b {
+  font: var(--text-title) / 1.1 var(--font-display);
+}
+.main-menu-item svg {
+  flex: none;
+}
+.dynasty-app .main-menu-item small {
+  font-size: var(--text-small);
+  color: inherit;
+  opacity: 0.8;
+}
+.dynasty-app .dynasty-card-delete {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  display: grid;
+  place-items: center;
+  width: var(--target);
+  height: var(--target);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text-muted);
+}
+.dynasty-app .dynasty-card-delete:hover,
+.dynasty-app .dynasty-card-delete:focus-visible {
+  color: var(--negative);
+  border-color: var(--negative);
+}
+.ask-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+.ask-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-half) var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--border);
+}
+.ask-list li small {
+  color: var(--text-muted);
+  grid-column: 1;
+}
+.ask-list .ask-status {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  align-self: center;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.ask-list li.is-met {
+  border-left-color: var(--surface-inverse);
+}
+.ask-list li.is-met .ask-status {
+  color: var(--surface-inverse);
+}
+
+/* School → Finances: endowment and loans; facility funding choices. */
+.dynasty-app .treasury .section-heading strong {
+  font-variant-numeric: tabular-nums;
+}
+.dynasty-app .form-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-3);
+}
+.dynasty-app .form-row input[type='number'] {
+  width: 90px;
+}
+.dynasty-app .funding {
+  display: grid;
+  gap: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+  margin: 0 0 var(--space-4);
+}
+.dynasty-app .funding legend {
+  font-weight: 600;
+  padding: 0 var(--space-1);
+}
+/* Home season outlook: every position group with its grade. */
+/* Pause menu (the ... button): what you're playing, then labelled groups of left-aligned rows
+ * with the current value and a chevron on the right, like a console settings screen. */
+.game-menu {
+  display: grid;
+  gap: var(--space-5);
+}
+.game-menu-head {
+  display: grid;
+  gap: var(--space-half);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--surface-sunken);
+}
+.game-menu-name {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-title);
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: text;
+}
+.dynasty-app .game-menu-name input {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-half) 0;
+  border: 0;
+  border-bottom: 1px dashed var(--border-control);
+  border-radius: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+}
+.dynasty-app .game-menu-name input:focus {
+  outline: none;
+  border-bottom: 2px solid var(--focus);
+}
+strong.game-menu-name {
+  color: var(--text);
+}
+.game-menu-head b {
+  font-size: var(--text-body);
+}
+.game-menu-head span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.game-menu-group h3 {
+  margin: 0 0 var(--space-2) var(--space-1);
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.game-menu-rows {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+.dynasty-app .game-menu .menu-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 56px;
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: left;
+  text-decoration: none;
+}
+.dynasty-app .game-menu .menu-row + .menu-row {
+  border-top: 1px solid var(--border);
+}
+.dynasty-app .game-menu .menu-row:hover {
+  background: var(--surface-sunken);
+}
+.dynasty-app .game-menu .menu-row:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+.menu-row-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+}
+.menu-row-text {
+  display: grid;
+  flex: 1;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.menu-row-text b {
+  font-weight: 600;
+}
+.menu-row-text small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.menu-row-value {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.menu-row-chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+.menu-row-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 46px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-strong);
+  transition: background var(--motion-base) var(--ease-out);
+}
+.menu-row-switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow-popover);
+  transition: transform var(--motion-base) var(--ease-spring);
+}
+.menu-row-switch[data-on='true'] {
+  background: var(--school-primary, var(--surface-inverse));
+}
+.menu-row-switch[data-on='true']::after {
+  transform: translateX(18px);
+}
+
+/* Desktop: the sidebar holds the dynasty, season, sport switch and sound, so the top row is
+   phone-only. */
+.sidebar-season {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5) 0 0;
+  text-align: center;
+}
+/* The dateline: the season on a small line, the current week large in the display face. */
+.sidebar-date {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+}
+.sidebar-date span {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.sidebar-date b {
+  color: var(--text);
+  font: 800 var(--text-title) / 1 var(--font-display);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+/* the sport switch: one full-width stacked switch at every sidebar width */
+.dynasty-app .sidebar-season .sport-switch {
+  display: grid;
+  justify-self: stretch;
+  border-radius: var(--radius-lg);
+}
+.dynasty-app .sidebar-season .sport-switch button {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+@media (min-width: 761px) {
+  .dynasty-app .game-header {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .sidebar-season {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .school-picker-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* The account button: always in the header's right corner on the main menu */
+.dynasty-app a.button.header-account {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.dynasty-app a.button.sidebar-account {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+/* A hero's header: its tag and one small action beside it. */
+.section-label-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* A still 3D picture of a campus (CampusPicture): a framed image the width of its card, held at
+ * its shape by a spinner until it lands. */
+.campus-picture {
+  aspect-ratio: 2 / 1;
+  width: 100%;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+}
+.campus-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.campus-picture-wait {
+  display: grid;
+  height: 100%;
+  place-content: center;
+  grid-auto-flow: column;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+/* A picture with its parts marked: the chips sit over the picture on a wide screen, and in a
+ * row under it on a phone. */
+.campus-figure {
+  position: relative;
+  margin-bottom: var(--space-4);
+}
+.campus-figure .campus-picture {
+  margin-bottom: 0;
+}
+.campus-spots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+@media (min-width: 761px) {
+  .campus-spots {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    pointer-events: none;
+  }
+}
+.campus-picture .empty-state {
+  height: 100%;
+  margin: 0;
+}

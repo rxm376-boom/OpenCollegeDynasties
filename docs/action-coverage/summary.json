@@ -1,0 +1,20 @@
+{
+  "basketball": {
+    "families": 35,
+    "coreFamilies": 32,
+    "candidatePools": 26,
+    "componentOnlyPools": 8,
+    "noMatchingEvidence": 1,
+    "unconfirmedFunctionalVariants": 58,
+    "shortlistedDistinctMotionGroups": 128
+  },
+  "football": {
+    "families": 28,
+    "coreFamilies": 24,
+    "candidatePools": 16,
+    "componentOnlyPools": 10,
+    "noMatchingEvidence": 2,
+    "unconfirmedFunctionalVariants": 28,
+    "shortlistedDistinctMotionGroups": 101
+  }
+}

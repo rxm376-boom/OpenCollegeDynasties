@@ -1,0 +1,35 @@
+{
+  "method": "Six poses from each of two camera directions on the player rig. Colored markers show grip positions. This is a pose review prior to testing gameplay timing or ball contact.",
+  "clips": {
+    "basketball/passing/player/2SyL7T": {
+      "observed": "From a low two-hand ready pose, the left arm draws out and back while the right hand stays close to the chest. The clip ends in the windup.",
+      "possibleUses": ["left-arm pass preparation"],
+      "needs": "A compatible extension and recovery."
+    },
+    "basketball/passing/player/2p3wS3": {
+      "observed": "Both hands start near the chest. The right arm extends forward as the left lowers, then both arms settle near the thighs. Feet largely stay in place.",
+      "possibleUses": ["stationary right-handed push pass"],
+      "needs": "Check release against the ball pose and entry from a held-ball stance."
+    },
+    "basketball/passing/player/1SfbY7": {
+      "observed": "Both hands rise together from waist height to above the head and begin to separate at the end.",
+      "possibleUses": ["two-hand overhead pass preparation"],
+      "needs": "A compatible release or extension and recovery."
+    },
+    "basketball/passing/player/3reIqH": {
+      "observed": "The clip starts airborne with both hands above the head. The right hand extends away, the left lowers, and one leg steps out while the body is still raised.",
+      "possibleUses": ["airborne overhead extension"],
+      "needs": "Find an airborne entry and a landing. A grounded overhead preparation alone does not establish a join."
+    },
+    "basketball/passing/player/1pYN5h": {
+      "observed": "The player lowers into a running lunge and reaches forward with both hands together. The motion ends with the hands extended.",
+      "possibleUses": ["moving low receive approach"],
+      "needs": "Confirm a catch window and match an absorption or recovery pose."
+    },
+    "basketball/passing/player/j7SWK": {
+      "observed": "A step drives into a one-handed rising reach. The left hand drops behind while the right stays extended at the end.",
+      "possibleUses": ["moving high right-hand reach"],
+      "needs": "Ball context and matching recovery. The observed motion alone does not establish a reception."
+    }
+  }
+}

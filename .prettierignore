@@ -1,0 +1,20 @@
+# Generated, vendored, legacy and data files stay as-is.
+node_modules
+dist
+.next
+.vinext
+.wrangler
+.sites-runtime
+vendor
+public
+drizzle
+docs
+examples
+pnpm-lock.yaml
+**/*.json
+**/*.md
+**/*.css
+!components/dynasty/**/*.css
+components/ui
+scripts
+lib/dynasty/live/hoops-shots.ts

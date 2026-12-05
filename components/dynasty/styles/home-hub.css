@@ -1,0 +1,524 @@
+/* Home hub: the to-do strip, quick-view cards, scoreboards, poll and standings snapshot. */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-4) 0;
+  align-items: start;
+}
+.hub-grid > * {
+  animation: tile-in var(--motion-slow) var(--ease-out) both;
+  min-width: 0;
+}
+.hub-grid > *:nth-child(2) {
+  animation-delay: var(--motion-stagger);
+}
+.hub-grid > *:nth-child(3) {
+  animation-delay: calc(var(--motion-stagger) * 2);
+}
+.hub-grid > *:nth-child(4) {
+  animation-delay: calc(var(--motion-stagger) * 3);
+}
+.hub-grid > .hub-wide {
+  grid-column: 1 / -1;
+}
+.dynasty-app .hub-card {
+  margin: 0;
+  padding: var(--space-5);
+  box-shadow: inset 0 4px 0 var(--school-primary, var(--surface-inverse));
+}
+.hub-card-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.hub-card-head h2 {
+  margin: 0;
+  font: var(--text-title) / 1.05 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.hub-eyebrow {
+  display: block;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.hub-card-head .text-link {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* A week's decisions and the controls that move time share one plate. */
+.hub-tasks {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(17rem, 24%, 21rem);
+  margin: var(--space-4) 0;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+}
+.week-agenda,
+.week-advance {
+  min-width: 0;
+  padding: var(--space-4);
+}
+.week-agenda {
+  align-self: center;
+}
+.hub-tasks-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.hub-tasks-head h2 {
+  margin: 0;
+  font: var(--text-heading) / 1 var(--font-display);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.hub-tasks-head > span {
+  padding: var(--space-half) var(--space-2);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.hub-task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.dynasty-app .hub-task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  text-transform: none;
+}
+.dynasty-app .hub-task.urgent {
+  border-inline-start: 4px solid var(--warning);
+}
+.dynasty-app button.hub-task:hover,
+.dynasty-app button.hub-task:focus-visible {
+  border-color: var(--school-accent, var(--text));
+  background: var(--surface-sunken);
+}
+.week-advance {
+  display: grid;
+  align-content: center;
+  gap: var(--space-3);
+  border-inline-start: 1px solid var(--border);
+}
+.week-advance-actions,
+.week-advance-note {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  min-width: 0;
+}
+.week-advance-note {
+  justify-items: start;
+  overflow-wrap: break-word;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.week-advance-note .text-link {
+  text-align: start;
+}
+.week-advance-note b {
+  color: var(--text);
+}
+.dynasty-app .week-advance-actions .segmented button {
+  flex: 1;
+  white-space: normal;
+}
+.week-advance-actions > .primary {
+  justify-content: space-between;
+}
+.hub-tasks.quiet {
+  width: fit-content;
+  max-width: 100%;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+}
+.hub-tasks.quiet .week-advance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  border: 0;
+}
+.hub-tasks.quiet .week-advance-actions {
+  width: 15rem;
+  max-width: 100%;
+}
+.hub-task > span {
+  display: grid;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.hub-task b {
+  font: var(--text-heading) / 1.15 var(--font-display);
+  letter-spacing: 0.2px;
+}
+.dynasty-app .hub-task small {
+  font-size: var(--text-small);
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+.hub-task-tag {
+  font-style: normal;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.hub-task svg {
+  flex: none;
+}
+
+/* Scoreboard: two lines a game. */
+.hub-scoreboard {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dynasty-app .hub-game {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  text-transform: none;
+}
+.hub-scoreboard li.mine .hub-game {
+  border-color: var(--school-primary, var(--text));
+  box-shadow: inset 4px 0 0 var(--school-primary, var(--text));
+}
+.hub-sides {
+  display: grid;
+  gap: var(--space-1);
+  flex: 1;
+  min-width: 0;
+}
+.hub-side {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.hub-side b {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--text-small);
+}
+.hub-side em {
+  font: var(--text-heading) / 1 var(--font-display);
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.hub-side.lost b,
+.hub-side.lost em {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+.hub-rank {
+  flex: none;
+  width: 20px;
+  font-style: normal;
+  font-size: var(--text-small);
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.hub-game-meta {
+  display: grid;
+  justify-items: end;
+  gap: var(--space-half);
+  flex: none;
+  max-width: 40%;
+  text-align: right;
+}
+.hub-game-meta b {
+  font-size: var(--text-small);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.hub-game-meta b.upset {
+  color: var(--warning);
+}
+.hub-game-meta small {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+
+/* Poll and standings rows. */
+/* Rows are set-in tiles, like every list inside a card: no hairlines between them. */
+.hub-list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hub-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 34px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--surface-sunken);
+}
+.hub-list li.mine {
+  background: var(--surface-raised);
+  box-shadow:
+    inset 3px 0 0 var(--school-primary, var(--text)),
+    var(--elev-1);
+  font-weight: 700;
+}
+.hub-list b {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--text-small);
+}
+.hub-list span,
+.hub-list small {
+  flex: none;
+  font-size: var(--text-small);
+  font-variant-numeric: tabular-nums;
+}
+.hub-list small {
+  min-width: 38px;
+  text-align: right;
+  color: var(--text-muted);
+}
+.hub-standings span {
+  min-width: 38px;
+  text-align: right;
+  font-weight: 700;
+}
+.hub-list li.hub-list-head {
+  min-height: 24px;
+  background: none;
+}
+.hub-list-head span,
+.hub-list-head small {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.hub-list li.hub-gap {
+  min-height: 6px;
+  background: none;
+}
+.hub-move {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: none;
+  width: 28px;
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.hub-move.up {
+  color: var(--positive);
+}
+.hub-move.down {
+  color: var(--negative);
+}
+
+/* News headlines. */
+.hub-news {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Each headline a tile led by its school's logo plate, like a sports network's news wall. */
+.hub-news li {
+  display: grid;
+  grid-template-columns: var(--space-14) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-raised);
+  box-shadow: var(--elev-1);
+}
+.hub-news-plate {
+  color: var(--school-ink);
+  display: grid;
+  place-items: center;
+  width: var(--space-14);
+  height: var(--space-14);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    135deg,
+    var(--school-primary),
+    color-mix(in srgb, var(--school-primary) 70%, var(--shade))
+  );
+}
+.hub-news li.no-school .hub-news-plate {
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+}
+.hub-news-logo {
+  display: grid;
+  place-items: center;
+  width: calc(var(--space-10) + var(--space-1));
+  height: calc(var(--space-10) + var(--space-1));
+  border-radius: 50%;
+  background: var(--logo-disc);
+}
+.hub-news-copy {
+  display: grid;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.hub-news-copy b {
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.hub-news-copy small {
+  font-size: var(--text-small);
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+/* The top story: large, on the colors of the school it is about. */
+.hub-news li.lead {
+  grid-template-columns: calc(var(--space-14) + var(--space-6)) minmax(0, 1fr);
+  padding: var(--space-4);
+  gap: var(--space-4);
+  border: 0;
+  background: linear-gradient(
+    110deg,
+    var(--school-primary),
+    color-mix(in srgb, var(--school-primary) 72%, var(--shade))
+  );
+  color: var(--school-ink);
+  text-shadow: var(--school-halo, none);
+  box-shadow: var(--elev-2);
+}
+.hub-news li.lead .hub-news-plate {
+  width: calc(var(--space-14) + var(--space-6));
+  height: calc(var(--space-14) + var(--space-6));
+  background: none;
+}
+.hub-news li.lead .hub-news-logo {
+  width: calc(var(--space-14) + var(--space-4));
+  height: calc(var(--space-14) + var(--space-4));
+  box-shadow: var(--elev-1);
+}
+.hub-news li.lead .hub-news-copy b {
+  font-size: var(--text-heading);
+}
+.hub-news li.lead .hub-news-copy small {
+  color: inherit;
+}
+.hub-news li.lead.no-school {
+  background: var(--surface-raised);
+  color: var(--text);
+  text-shadow: none;
+  border: 1px solid var(--border);
+}
+.hub-news li.lead.no-school .hub-news-copy small {
+  color: var(--text-muted);
+}
+.hub-news li.lead.no-school .hub-news-plate {
+  background: var(--surface-sunken);
+}
+
+@media (max-width: 760px) {
+  .hub-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+  .dynasty-app .hub-card {
+    padding: var(--space-4);
+  }
+  .hub-tasks,
+  .hub-tasks.quiet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hub-tasks.quiet,
+  .hub-tasks.quiet .week-advance-actions {
+    width: auto;
+  }
+  .hub-tasks .week-advance,
+  .hub-tasks.quiet .week-advance {
+    display: grid;
+    justify-content: stretch;
+    border-inline-start: 0;
+    border-top: 1px solid var(--border);
+  }
+  .hub-task-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* A phone shows three short rows; Show All opens the rest with their details. */
+  .dynasty-app .hub-tasks:not(.open) .hub-task {
+    min-height: 48px;
+    padding-block: var(--space-2);
+  }
+  .hub-tasks:not(.open) .hub-task:nth-child(n + 4) {
+    display: none;
+  }
+  .hub-tasks-head .mobile-only {
+    margin-left: auto;
+  }
+}
+
+/* Home's top row: the game panel. */
+.home-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-grid > * {
+  min-width: 0;
+}
+.home-now {
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-now > * {
+  min-width: 0;
+}

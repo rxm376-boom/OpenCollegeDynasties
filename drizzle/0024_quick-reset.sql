@@ -1,0 +1,1 @@
+ALTER TABLE `quick_players` ADD `reset_at` integer;

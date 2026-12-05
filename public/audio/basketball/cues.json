@@ -1,0 +1,4267 @@
+{
+  "base.nova.broadcast.handoff.gameplan": [
+    "clips/nova/bball-34bf9a528947563a.ogg"
+  ],
+  "base.nova.rule.close_guard.standard": [
+    "clips/nova/bball-41150879ea5b74a3.ogg"
+  ],
+  "base.nova.rule.goaltend.waved": [
+    "clips/nova/bball-2d472236fd6ca7e7.ogg"
+  ],
+  "base.nova.rule.intentional.flagrant": [
+    "clips/nova/bball-8bac2be68a4ba246.ogg"
+  ],
+  "base.nova.rule.non_shooting.standard": [
+    "clips/nova/bball-e0f698e73dacf7a8.ogg"
+  ],
+  "base.nova.rule.offensive.standard": [
+    "clips/nova/bball-0eb2b6db1fb134e9.ogg"
+  ],
+  "base.nova.rule.substitution.standard": [
+    "clips/nova/bball-3e6761a350e4d109.ogg"
+  ],
+  "base.nova.rule.violation.free_throw_time": [
+    "clips/nova/bball-1edb9c596300ad92.ogg"
+  ],
+  "base.nova.rule.violation.lane": [
+    "clips/nova/bball-e78345f565cc135c.ogg"
+  ],
+  "base.nova.rule.violation.paint": [
+    "clips/nova/bball-038ee1cbe0bbb729.ogg"
+  ],
+  "base.ziggy.analysis.rebound.box": [
+    "clips/ziggy/bball-c069f0c2f67466ff.ogg"
+  ],
+  "base.ziggy.analysis.rebound.extra": [
+    "clips/ziggy/bball-9d6efb224889a93f.ogg"
+  ],
+  "base.ziggy.analysis.shot.open": [
+    "clips/ziggy/bball-7d3848257357e978.ogg"
+  ],
+  "base.ziggy.analysis.turnover.dead": [
+    "clips/ziggy/bball-2dd2cf4918b86954.ogg"
+  ],
+  "base.ziggy.broadcast.handoff.gameplan": [
+    "clips/ziggy/bball-e5d2df39d43e6993.ogg"
+  ],
+  "nova.broadcast.halftime.break": [
+    "clips/nova/bball-1ecd9bc3f7a36590.ogg",
+    "clips/nova/bball-286bc374ab0432ea.ogg",
+    "clips/nova/bball-4a71f7688823695a.ogg",
+    "clips/nova/bball-770e996993be6bc5.ogg",
+    "clips/nova/bball-b77c0cf6024d9cc9.ogg",
+    "clips/nova/bball-c5374f812989eb45.ogg"
+  ],
+  "nova.broadcast.replay.opening": [
+    "clips/nova/bball-3211104f65cdf2a5.ogg",
+    "clips/nova/bball-67258c4926a5e459.ogg",
+    "clips/nova/bball-8ee765f2e6bd8439.ogg",
+    "clips/nova/bball-a42c69fb4e41fbe5.ogg",
+    "clips/nova/bball-abd4079c9b7d70e0.ogg",
+    "clips/nova/bball-f926f56bd212fa99.ogg"
+  ],
+  "nova.broadcast.replay.resume": [
+    "clips/nova/bball-0994b7e7d9830686.ogg",
+    "clips/nova/bball-285f9a80c482147f.ogg",
+    "clips/nova/bball-4b9db74173989047.ogg",
+    "clips/nova/bball-6b067fef6057b3da.ogg",
+    "clips/nova/bball-7576ec59959a4b4d.ogg",
+    "clips/nova/bball-e5579549f4e63a6d.ogg"
+  ],
+  "nova.clock.buzzer.made": [
+    "clips/nova/bball-1eb4f6c7cfcb2e01.ogg",
+    "clips/nova/bball-21cba13c9c651383.ogg",
+    "clips/nova/bball-4a041dca71542a5d.ogg",
+    "clips/nova/bball-788e576f8b73a4b8.ogg",
+    "clips/nova/bball-8638ab547d6d64a1.ogg",
+    "clips/nova/bball-e1f96dd3bb09c15a.ogg"
+  ],
+  "nova.clock.buzzer.missed": [
+    "clips/nova/bball-64a834256db972be.ogg",
+    "clips/nova/bball-71a8a5dd7e3064fe.ogg",
+    "clips/nova/bball-98f0d9d3a8fe8772.ogg",
+    "clips/nova/bball-c6e13837cf959726.ogg",
+    "clips/nova/bball-d74231e6f328acf0.ogg",
+    "clips/nova/bball-e621e2f7c9a042a7.ogg"
+  ],
+  "nova.clock.buzzer.release": [
+    "clips/nova/bball-1af67bbe7c938e92.ogg",
+    "clips/nova/bball-afe430c038239337.ogg",
+    "clips/nova/bball-ca67665c1f1fd13b.ogg",
+    "clips/nova/bball-db2a4d9184c51046.ogg",
+    "clips/nova/bball-fbecf8d19a7d3cf6.ogg",
+    "clips/nova/bball-fda99c6b55fd0ef7.ogg"
+  ],
+  "nova.clock.overtime.first": [
+    "clips/nova/bball-2e3e1f9cbb8a015f.ogg",
+    "clips/nova/bball-5f593f04be790b61.ogg",
+    "clips/nova/bball-7cfc8ef593579ff5.ogg",
+    "clips/nova/bball-a3313431456ebc6e.ogg",
+    "clips/nova/bball-a960122bbba9d978.ogg",
+    "clips/nova/bball-eb8ca0e2f8e031db.ogg"
+  ],
+  "nova.clock.period_start.second": [
+    "clips/nova/bball-36665c0a7deac62a.ogg",
+    "clips/nova/bball-45edcfbe2e0d26ca.ogg",
+    "clips/nova/bball-49487b1a92be8320.ogg",
+    "clips/nova/bball-6137aebcfa9b37ea.ogg",
+    "clips/nova/bball-c5c410cebbb1c58f.ogg",
+    "clips/nova/bball-feb13be0142c0654.ogg"
+  ],
+  "nova.clock.possession.low": [
+    "clips/nova/bball-5b601603329645fe.ogg",
+    "clips/nova/bball-7a31c947e3c25282.ogg",
+    "clips/nova/bball-8477cb3a4fa7e464.ogg",
+    "clips/nova/bball-94f40528c68e2d9e.ogg",
+    "clips/nova/bball-aab34fc4de8c867a.ogg",
+    "clips/nova/bball-de4041233ed76c50.ogg"
+  ],
+  "nova.play.callset.set": [
+    "clips/nova/bball-002926b2382ed8ab.ogg",
+    "clips/nova/bball-5d28ca5ae32142a1.ogg",
+    "clips/nova/bball-6951f456a86c1ba4.ogg",
+    "clips/nova/bball-773bc05df9fc3235.ogg",
+    "clips/nova/bball-c04cbaba065328bb.ogg",
+    "clips/nova/bball-d22e9712df61bf42.ogg"
+  ],
+  "nova.play.drive.baseline": [
+    "clips/nova/bball-8dcdef1f79600568.ogg",
+    "clips/nova/bball-977fcd3e13c8fb4e.ogg",
+    "clips/nova/bball-b27cf8b34c0ac9ef.ogg",
+    "clips/nova/bball-bec6250ccd1282bd.ogg",
+    "clips/nova/bball-d22aa1b98ede77c4.ogg",
+    "clips/nova/bball-e4b74f90c418c82e.ogg"
+  ],
+  "nova.play.drive.middle": [
+    "clips/nova/bball-11c632211c6fa84b.ogg",
+    "clips/nova/bball-35447f5c45abaa33.ogg",
+    "clips/nova/bball-8db4776912fd1eb9.ogg",
+    "clips/nova/bball-a4ef8f9808f76185.ogg",
+    "clips/nova/bball-bfd7605fe5489a2b.ogg",
+    "clips/nova/bball-d795b0093c366abd.ogg"
+  ],
+  "nova.play.inbound.completed": [
+    "clips/nova/bball-01ad574c8cb892ff.ogg",
+    "clips/nova/bball-1299f17a83d34122.ogg",
+    "clips/nova/bball-ab7ae07634b888cb.ogg",
+    "clips/nova/bball-c16d36832596d8f6.ogg",
+    "clips/nova/bball-c703c5519bbe23b5.ogg",
+    "clips/nova/bball-eb9dd9b6f9f4aa5e.ogg"
+  ],
+  "nova.play.pass.completed": [
+    "clips/nova/bball-130025c646d3de66.ogg",
+    "clips/nova/bball-1fd6cf76dd4941d6.ogg",
+    "clips/nova/bball-83a616d00283b854.ogg",
+    "clips/nova/bball-cd77c982e75b5abc.ogg",
+    "clips/nova/bball-ebbda74b7f629c11.ogg",
+    "clips/nova/bball-fbafea0a034b70a5.ogg"
+  ],
+  "nova.play.pass.skip": [
+    "clips/nova/bball-0b2b03dd859b885e.ogg",
+    "clips/nova/bball-1f914634497180d1.ogg",
+    "clips/nova/bball-a6060d76cd3580b0.ogg",
+    "clips/nova/bball-ba6af145e0976841.ogg",
+    "clips/nova/bball-d99c3adf29f01fe2.ogg",
+    "clips/nova/bball-ddf6e2155c81e260.ogg"
+  ],
+  "nova.play.screen.set": [
+    "clips/nova/bball-37d566fb4c381569.ogg",
+    "clips/nova/bball-4db981e833aac4f7.ogg",
+    "clips/nova/bball-528ded8edf9b5e86.ogg",
+    "clips/nova/bball-88b8217b6af9b1b1.ogg",
+    "clips/nova/bball-e54662544ff1f0e6.ogg",
+    "clips/nova/bball-ead63887d3250113.ogg"
+  ],
+  "nova.pos.block.credited": [
+    "clips/nova/bball-01c9088a1ce0f880.ogg",
+    "clips/nova/bball-1120e587b4b86a3b.ogg",
+    "clips/nova/bball-11dcf3a462f88286.ogg",
+    "clips/nova/bball-2aaaec1fb3ec6868.ogg",
+    "clips/nova/bball-882347981afd9793.ogg",
+    "clips/nova/bball-ccaabc6c2d859289.ogg"
+  ],
+  "nova.pos.def_rebound.secured": [
+    "clips/nova/bball-1af181815a6645a0.ogg",
+    "clips/nova/bball-4f70165f340bd77d.ogg",
+    "clips/nova/bball-607df547584297db.ogg",
+    "clips/nova/bball-82f207d5577971a3.ogg",
+    "clips/nova/bball-96b70235cc034f6d.ogg",
+    "clips/nova/bball-b25000ed44fbaa16.ogg"
+  ],
+  "nova.pos.ft_rebound.defense": [
+    "clips/nova/bball-7068a4ab4cdfa348.ogg",
+    "clips/nova/bball-70b012477fba8d30.ogg",
+    "clips/nova/bball-a785baf48dff020f.ogg",
+    "clips/nova/bball-b3ae240f8da4cfd7.ogg",
+    "clips/nova/bball-cdfd0088bd7f5817.ogg",
+    "clips/nova/bball-d0ba34c00ccf2a74.ogg"
+  ],
+  "nova.pos.ft_rebound.offense": [
+    "clips/nova/bball-12181a3faf24cfc8.ogg",
+    "clips/nova/bball-5e28c2031ecc27f8.ogg",
+    "clips/nova/bball-86dc730cfd090006.ogg",
+    "clips/nova/bball-a516598b2aa3a0a1.ogg",
+    "clips/nova/bball-c3bc31d5b9260210.ogg",
+    "clips/nova/bball-e9fd712238261177.ogg"
+  ],
+  "nova.pos.held.whistle": [
+    "clips/nova/bball-2b1e6318e33b8fde.ogg",
+    "clips/nova/bball-70b4681c04ea5a7b.ogg",
+    "clips/nova/bball-7928efbcfb6383e2.ogg",
+    "clips/nova/bball-892d06b3cb05e6d3.ogg",
+    "clips/nova/bball-d5e1b0178d6c1fea.ogg",
+    "clips/nova/bball-eb8396987456ab27.ogg"
+  ],
+  "nova.pos.interception.pass": [
+    "clips/nova/bball-3326142c40ba15a4.ogg",
+    "clips/nova/bball-350f34b52348d117.ogg",
+    "clips/nova/bball-804600d48482cbef.ogg",
+    "clips/nova/bball-992c8ed900665373.ogg",
+    "clips/nova/bball-b13dd476b254811f.ogg",
+    "clips/nova/bball-d1f3b147c931ef9f.ogg"
+  ],
+  "nova.pos.off_rebound.secured": [
+    "clips/nova/bball-2494e37ebf4d820c.ogg",
+    "clips/nova/bball-8a825cd9bb8bcefc.ogg",
+    "clips/nova/bball-9892c1ae7559c5e5.ogg",
+    "clips/nova/bball-b385786e28047907.ogg",
+    "clips/nova/bball-b7dc1ba0c52c0f46.ogg",
+    "clips/nova/bball-d0316ce4a95e447d.ogg"
+  ],
+  "nova.pos.out.retained": [
+    "clips/nova/bball-0002bbcb25599d51.ogg",
+    "clips/nova/bball-728287837abc22cf.ogg",
+    "clips/nova/bball-81ed305e0f98c0c3.ogg",
+    "clips/nova/bball-9b7272660ac94c86.ogg",
+    "clips/nova/bball-a5f6f5310385b61a.ogg",
+    "clips/nova/bball-de3acbbf38a09bb9.ogg"
+  ],
+  "nova.pos.out.ruling": [
+    "clips/nova/bball-0a5aeaf46cb6ff6c.ogg",
+    "clips/nova/bball-1ed8d2f677a8da12.ogg",
+    "clips/nova/bball-26bd999d976ed802.ogg",
+    "clips/nova/bball-9d2f981bbbe672f5.ogg",
+    "clips/nova/bball-a546423b5d14389c.ogg",
+    "clips/nova/bball-b559c3ddf7dd87c1.ogg"
+  ],
+  "nova.pos.steal.secured": [
+    "clips/nova/bball-27400c663e2fb80a.ogg",
+    "clips/nova/bball-3d50ae6bc5803b9b.ogg",
+    "clips/nova/bball-4cec4eccbb2409a8.ogg",
+    "clips/nova/bball-b1e7fc1bdb4e2899.ogg",
+    "clips/nova/bball-bc490feaa1cd400a.ogg",
+    "clips/nova/bball-f444cb721d757f07.ogg"
+  ],
+  "nova.pos.tip.opening": [
+    "clips/nova/bball-23cf9019417c8fe4.ogg",
+    "clips/nova/bball-a527dbb7ed42f9cf.ogg",
+    "clips/nova/bball-add19daca1401e00.ogg",
+    "clips/nova/bball-b7d2c035f7461686.ogg",
+    "clips/nova/bball-d8f0ad37cc444192.ogg",
+    "clips/nova/bball-df36028d6559b610.ogg"
+  ],
+  "nova.pos.turnover.bad_pass": [
+    "clips/nova/bball-2e4d532515d489e7.ogg",
+    "clips/nova/bball-37971602fdb8fc0f.ogg",
+    "clips/nova/bball-4525182364cc4712.ogg",
+    "clips/nova/bball-64148b0c97cece5b.ogg",
+    "clips/nova/bball-d3768aa431c7edc7.ogg",
+    "clips/nova/bball-ec941c33027920df.ogg"
+  ],
+  "nova.pos.turnover.generic": [
+    "clips/nova/bball-15dc625c5348f9f1.ogg",
+    "clips/nova/bball-6cfec0a73a9e133e.ogg",
+    "clips/nova/bball-b35ef1ad1fec0cf8.ogg",
+    "clips/nova/bball-c33e2f6db7a6f429.ogg",
+    "clips/nova/bball-d8a6ffbf73f6a47e.ogg",
+    "clips/nova/bball-e435c318962bfa18.ogg"
+  ],
+  "nova.rule.and_one.scored": [
+    "clips/nova/bball-221f60c3665eec78.ogg",
+    "clips/nova/bball-305ce263a68dca2e.ogg",
+    "clips/nova/bball-8ac95c272a1cce6f.ogg",
+    "clips/nova/bball-e21a49314c6ce5d0.ogg",
+    "clips/nova/bball-ec3f5984387a06d5.ogg",
+    "clips/nova/bball-f36aa35325cf06a7.ogg"
+  ],
+  "nova.rule.backcourt.generic": [
+    "clips/nova/bball-579569246460924c.ogg",
+    "clips/nova/bball-7368bdeaf8d2f4b1.ogg",
+    "clips/nova/bball-8ba29bd87f9a2185.ogg",
+    "clips/nova/bball-abe09a21fab4598f.ogg",
+    "clips/nova/bball-b3e8f15bd5f1dc65.ogg",
+    "clips/nova/bball-c8631cde3cd9f85e.ogg"
+  ],
+  "nova.rule.foul_out.confirmed": [
+    "clips/nova/bball-01e206309872c7f9.ogg",
+    "clips/nova/bball-25e793d0365d2f96.ogg",
+    "clips/nova/bball-7ae624bc68ac2d44.ogg",
+    "clips/nova/bball-a985094231be18e3.ogg",
+    "clips/nova/bball-ed94ad76614fdc1d.ogg",
+    "clips/nova/bball-f4c69e8b77bc0289.ogg"
+  ],
+  "nova.rule.free_throw.result.made": [
+    "clips/nova/bball-3c41322bc19aadd6.ogg",
+    "clips/nova/bball-5d4acc74c4692425.ogg",
+    "clips/nova/bball-61f63fb8baf3e6d7.ogg",
+    "clips/nova/bball-ef2aae7c8088c1ae.ogg",
+    "clips/nova/bball-f702e13d7dcd9d5c.ogg",
+    "clips/nova/bball-fbc8218c3562173a.ogg"
+  ],
+  "nova.rule.free_throw.result.miss": [
+    "clips/nova/bball-182a4c020c0f4cea.ogg",
+    "clips/nova/bball-3a9204fc7df15e15.ogg",
+    "clips/nova/bball-8d61cbb1f9527a26.ogg",
+    "clips/nova/bball-a1f7c89b9538646c.ogg",
+    "clips/nova/bball-b913ca1790716f73.ogg",
+    "clips/nova/bball-ecf61b8cf57ff5dd.ogg"
+  ],
+  "nova.rule.free_throw.setup.first": [
+    "clips/nova/bball-09cd90d8c9646110.ogg",
+    "clips/nova/bball-4e662a9b986071ab.ogg",
+    "clips/nova/bball-4f84a703efb5e204.ogg",
+    "clips/nova/bball-6df203b2b1d03923.ogg",
+    "clips/nova/bball-8697506b34791588.ogg",
+    "clips/nova/bball-f65f1e520154a6a3.ogg"
+  ],
+  "nova.rule.free_throw.setup.last": [
+    "clips/nova/bball-1b3b439f8fe73e71.ogg",
+    "clips/nova/bball-241e6139079c27be.ogg",
+    "clips/nova/bball-33f64f79a2a48cce.ogg",
+    "clips/nova/bball-864b99ee90af3c3e.ogg",
+    "clips/nova/bball-9096121247f5839d.ogg",
+    "clips/nova/bball-e684362ba1cf391d.ogg"
+  ],
+  "nova.rule.goaltend.defense": [
+    "clips/nova/bball-1cba70041b751f4c.ogg",
+    "clips/nova/bball-5481ac1275507c7b.ogg",
+    "clips/nova/bball-68741b41910499f9.ogg",
+    "clips/nova/bball-990a345f072050c2.ogg",
+    "clips/nova/bball-b01ee8abba4c7365.ogg",
+    "clips/nova/bball-cc91b95c9c2673b3.ogg"
+  ],
+  "nova.rule.goaltend.interference": [
+    "clips/nova/bball-1edc9bcdce7bf2e8.ogg",
+    "clips/nova/bball-2a088c615c26ec55.ogg",
+    "clips/nova/bball-674c27e3d72db89b.ogg",
+    "clips/nova/bball-8c1d5b0ee776b0db.ogg",
+    "clips/nova/bball-e395907b9293178c.ogg",
+    "clips/nova/bball-f593e6a124195a81.ogg"
+  ],
+  "nova.rule.media_timeout.confirmed": [
+    "clips/nova/bball-203b92616ede7bc4.ogg",
+    "clips/nova/bball-238c9f7dd9313f28.ogg",
+    "clips/nova/bball-2c6f6f2ac5bb6dd3.ogg",
+    "clips/nova/bball-63283f678ae86d32.ogg",
+    "clips/nova/bball-ceec29227d3a8baa.ogg",
+    "clips/nova/bball-fa2769229139ca11.ogg"
+  ],
+  "nova.rule.offensive.charge": [
+    "clips/nova/bball-2519a2826b2ac243.ogg",
+    "clips/nova/bball-29dc805af4aef711.ogg",
+    "clips/nova/bball-42c1da4120f11f6c.ogg",
+    "clips/nova/bball-612ef087c38d551b.ogg",
+    "clips/nova/bball-7c2e5aed33f36868.ogg",
+    "clips/nova/bball-b44e6d072acdbcd7.ogg"
+  ],
+  "nova.rule.offensive.screen": [
+    "clips/nova/bball-075d2a17b6492ddd.ogg",
+    "clips/nova/bball-40b34bb6e5687cbb.ogg",
+    "clips/nova/bball-6c185fd1cb1ebed8.ogg",
+    "clips/nova/bball-b697817db43c8e91.ogg",
+    "clips/nova/bball-cdddf278da9b5276.ogg",
+    "clips/nova/bball-dfc5c1b3c70ddad3.ogg"
+  ],
+  "nova.rule.shooting.whistle": [
+    "clips/nova/bball-2db31932309fa0e5.ogg",
+    "clips/nova/bball-56fe42405c4ec5a6.ogg",
+    "clips/nova/bball-8fd3d9d9481fe894.ogg",
+    "clips/nova/bball-97efbca2b4e04da1.ogg",
+    "clips/nova/bball-aa36b4758b861dae.ogg",
+    "clips/nova/bball-f5ffc64285db36dd.ogg"
+  ],
+  "nova.rule.shot_clock.confirmed": [
+    "clips/nova/bball-21ed1a7211ac2cb1.ogg",
+    "clips/nova/bball-4d9ce52aa3e80672.ogg",
+    "clips/nova/bball-6813202824525e9d.ogg",
+    "clips/nova/bball-a7c3885b2aeaa8f3.ogg",
+    "clips/nova/bball-ca31f1a4466d9cba.ogg",
+    "clips/nova/bball-caab588d5c6cc801.ogg"
+  ],
+  "nova.rule.substitution.committed": [
+    "clips/nova/bball-2507b2694dc249e1.ogg",
+    "clips/nova/bball-67671a08e8ad8768.ogg",
+    "clips/nova/bball-a83a9e1580876311.ogg",
+    "clips/nova/bball-c76e6dce240c6932.ogg",
+    "clips/nova/bball-e1ddb068d37a94a4.ogg",
+    "clips/nova/bball-fd2bafd5eff7828e.ogg"
+  ],
+  "nova.rule.technical.whistle": [
+    "clips/nova/bball-2310fd050b68e2e9.ogg",
+    "clips/nova/bball-4d434ec48a81a38b.ogg",
+    "clips/nova/bball-656a0334f1231a4c.ogg",
+    "clips/nova/bball-7cc89f607c0c3720.ogg",
+    "clips/nova/bball-9f479965b3962818.ogg",
+    "clips/nova/bball-f48c4d8205dd3938.ogg"
+  ],
+  "nova.rule.timeout.confirmed": [
+    "clips/nova/bball-2afe5a046001b6bc.ogg",
+    "clips/nova/bball-305eda43a65bfe10.ogg",
+    "clips/nova/bball-8223cd001aafc882.ogg",
+    "clips/nova/bball-b38abe6de90adfc3.ogg",
+    "clips/nova/bball-b6c9a4c5c83845f9.ogg",
+    "clips/nova/bball-fff252e61347036b.ogg"
+  ],
+  "nova.rule.violation.double": [
+    "clips/nova/bball-00e10f8ab4a3dfc4.ogg",
+    "clips/nova/bball-0b0fd6b5a425afda.ogg",
+    "clips/nova/bball-7ab07288eda53a8e.ogg",
+    "clips/nova/bball-7ee56545445d8b19.ogg",
+    "clips/nova/bball-bc561d88380518a3.ogg",
+    "clips/nova/bball-c55be38c04a5cf85.ogg"
+  ],
+  "nova.rule.violation.travel": [
+    "clips/nova/bball-30b812b43e2ce237.ogg",
+    "clips/nova/bball-3a74ac07f0e20cb7.ogg",
+    "clips/nova/bball-53eea7589775d3b3.ogg",
+    "clips/nova/bball-b30859f67cc06251.ogg",
+    "clips/nova/bball-f169c58e51cb94a0.ogg",
+    "clips/nova/bball-f5c6e0f5057d304e.ogg"
+  ],
+  "nova.score.comeback.full": [
+    "clips/nova/bball-56cd79b0bc973c99.ogg",
+    "clips/nova/bball-7d864db04df8f23a.ogg",
+    "clips/nova/bball-a2231efcb4b85a42.ogg",
+    "clips/nova/bball-ae2f422179ee952d.ogg",
+    "clips/nova/bball-b7c8b495d2e6a7f2.ogg",
+    "clips/nova/bball-e8f771659117694b.ogg"
+  ],
+  "nova.score.context.lead": [
+    "clips/nova/bball-08f903892527ad6e.ogg",
+    "clips/nova/bball-16ea660bee9e2f1c.ogg",
+    "clips/nova/bball-518e3f514d79656a.ogg",
+    "clips/nova/bball-ab7f62f36552716d.ogg",
+    "clips/nova/bball-de59c7a734602834.ogg",
+    "clips/nova/bball-f6c3d2f1e816dd10.ogg"
+  ],
+  "nova.score.context.tie": [
+    "clips/nova/bball-150963ffe63c4f8b.ogg",
+    "clips/nova/bball-2875fa8b61cda66e.ogg",
+    "clips/nova/bball-2b85c7c7bb15be63.ogg",
+    "clips/nova/bball-3677ac6101ba5774.ogg",
+    "clips/nova/bball-b1f812b64126feeb.ogg",
+    "clips/nova/bball-d3547b15dfe7cbc2.ogg"
+  ],
+  "nova.score.final.decided": [
+    "clips/nova/bball-22375d79918b93bd.ogg",
+    "clips/nova/bball-35387984a9b8e5bc.ogg",
+    "clips/nova/bball-5a553fcdbf213310.ogg",
+    "clips/nova/bball-66026ee92137c7b7.ogg",
+    "clips/nova/bball-889f06c0693569b8.ogg",
+    "clips/nova/bball-e8e4181b23c8a158.ogg"
+  ],
+  "nova.score.run.unanswered": [
+    "clips/nova/bball-24144523bdf2c353.ogg",
+    "clips/nova/bball-7221da0f145b603f.ogg",
+    "clips/nova/bball-76c4508a3d2e1e13.ogg",
+    "clips/nova/bball-77b9ca4e0491ddbd.ogg",
+    "clips/nova/bball-e3987aeddf3fa2d6.ogg",
+    "clips/nova/bball-e720b6b60d788aea.ogg"
+  ],
+  "nova.shot.airball.ordinary": [
+    "clips/nova/bball-1c596599b2e03335.ogg",
+    "clips/nova/bball-8d44a6aef124eef8.ogg",
+    "clips/nova/bball-9f1bac319037aa44.ogg",
+    "clips/nova/bball-c425a31d5b318e83.ogg",
+    "clips/nova/bball-c77d89774342abed.ogg",
+    "clips/nova/bball-e3e427ade65c9a8c.ogg"
+  ],
+  "nova.shot.assist.credited": [
+    "clips/nova/bball-02d4d00ce4bf5298.ogg",
+    "clips/nova/bball-10c1da47572eda5e.ogg",
+    "clips/nova/bball-32d2ab07bfc82fa5.ogg",
+    "clips/nova/bball-3d607fd2a9d5996c.ogg",
+    "clips/nova/bball-5e94f93b1ef5ec2a.ogg",
+    "clips/nova/bball-e8eb46b888699e65.ogg"
+  ],
+  "nova.shot.dunk.make.ordinary": [
+    "clips/nova/bball-0220a793ba12f275.ogg",
+    "clips/nova/bball-4255a00deecc879f.ogg",
+    "clips/nova/bball-714e0c6ea190bfab.ogg",
+    "clips/nova/bball-946913e5a32c6d43.ogg",
+    "clips/nova/bball-c516729cb3817d10.ogg",
+    "clips/nova/bball-f9fc6a891e8686af.ogg"
+  ],
+  "nova.shot.dunk.miss.ordinary": [
+    "clips/nova/bball-204e016ac9ebd0b3.ogg",
+    "clips/nova/bball-214d57e03b202d07.ogg",
+    "clips/nova/bball-28ef2d3240f0c517.ogg",
+    "clips/nova/bball-8fc01f33f07ca620.ogg",
+    "clips/nova/bball-971fec2bfd1aeedb.ogg",
+    "clips/nova/bball-a968d15c1b68e471.ogg"
+  ],
+  "nova.shot.layup.attempt.ordinary": [
+    "clips/nova/bball-0b814edaa978e795.ogg",
+    "clips/nova/bball-36df0173ecadfd6a.ogg",
+    "clips/nova/bball-7f5add7f6334e4ba.ogg",
+    "clips/nova/bball-b931f78fd2cba1b4.ogg",
+    "clips/nova/bball-c7e1904eaea7d585.ogg",
+    "clips/nova/bball-d1b0bc32251edb66.ogg"
+  ],
+  "nova.shot.layup.attempt.reverse": [
+    "clips/nova/bball-3b71be9259dc844d.ogg",
+    "clips/nova/bball-3ec1cd75c981bef5.ogg",
+    "clips/nova/bball-7618e1f71d471160.ogg",
+    "clips/nova/bball-7642a59532343315.ogg",
+    "clips/nova/bball-9b3c65eedbf2e7cf.ogg",
+    "clips/nova/bball-bd65f8a2beed7704.ogg"
+  ],
+  "nova.shot.layup.make.ordinary": [
+    "clips/nova/bball-133fbdbcf81d3f0a.ogg",
+    "clips/nova/bball-256188acb7cf658c.ogg",
+    "clips/nova/bball-60ad3e5012c2a1af.ogg",
+    "clips/nova/bball-7907a8a6506d6c17.ogg",
+    "clips/nova/bball-824f5e4a992c908b.ogg",
+    "clips/nova/bball-a21559c9f486a557.ogg"
+  ],
+  "nova.shot.layup.make.reverse": [
+    "clips/nova/bball-3aa3439fd1769e67.ogg",
+    "clips/nova/bball-5a61ab144036200b.ogg",
+    "clips/nova/bball-898a5c6f7c01bc22.ogg",
+    "clips/nova/bball-b6196a8446364bbf.ogg",
+    "clips/nova/bball-c9cd113621ada3fd.ogg",
+    "clips/nova/bball-dd359f486b08cd35.ogg"
+  ],
+  "nova.shot.layup.miss.ordinary": [
+    "clips/nova/bball-174e6c81f45846d3.ogg",
+    "clips/nova/bball-4f510a0ced35a3bd.ogg",
+    "clips/nova/bball-6abd7db24af95be4.ogg",
+    "clips/nova/bball-b37bc384ee3bf2ab.ogg",
+    "clips/nova/bball-f23766b437459b3a.ogg",
+    "clips/nova/bball-febb3508b3289dfe.ogg"
+  ],
+  "nova.shot.lob.make.ordinary": [
+    "clips/nova/bball-30134b4633e4582b.ogg",
+    "clips/nova/bball-5ff11681e646ac51.ogg",
+    "clips/nova/bball-8655640172f5c581.ogg",
+    "clips/nova/bball-a349c0fb9413b597.ogg",
+    "clips/nova/bball-c830871cdc766578.ogg",
+    "clips/nova/bball-e8af913d9dc78ce2.ogg"
+  ],
+  "nova.shot.lob.miss.uncaught": [
+    "clips/nova/bball-1963b282b0f6007d.ogg",
+    "clips/nova/bball-296a611e34d6c3d4.ogg",
+    "clips/nova/bball-66249420dd9b38f3.ogg",
+    "clips/nova/bball-bfe7ddd27b8679ac.ogg",
+    "clips/nova/bball-eb2dc9137b5f762a.ogg",
+    "clips/nova/bball-ef01ea29b8b464ee.ogg"
+  ],
+  "nova.shot.special.hard_contest": [
+    "clips/nova/bball-16f2989b16f462bb.ogg",
+    "clips/nova/bball-586c2ef90592aecd.ogg",
+    "clips/nova/bball-79d337a422dc54cc.ogg",
+    "clips/nova/bball-dac3f75c3bfad3c8.ogg",
+    "clips/nova/bball-e5e077b2d8a5abc5.ogg",
+    "clips/nova/bball-ec94f6e44f9b9ae1.ogg"
+  ],
+  "nova.shot.special.hook": [
+    "clips/nova/bball-1a38be05aeffae2c.ogg",
+    "clips/nova/bball-2645258d0ab8d0c7.ogg",
+    "clips/nova/bball-2a7fe62a36e05c0a.ogg",
+    "clips/nova/bball-2beba56878398f69.ogg",
+    "clips/nova/bball-5e46ee3c31d02b9f.ogg",
+    "clips/nova/bball-fc15a9a1dd81a270.ogg"
+  ],
+  "nova.shot.special.runner": [
+    "clips/nova/bball-12721c49b0fc5bd7.ogg",
+    "clips/nova/bball-46c3ef24ec028972.ogg",
+    "clips/nova/bball-6a9af0afe5671aeb.ogg",
+    "clips/nova/bball-74d419e269667013.ogg",
+    "clips/nova/bball-a4cbf59e88c0c269.ogg",
+    "clips/nova/bball-bc7bfa057f7175fc.ogg"
+  ],
+  "nova.shot.three.attempt.corner": [
+    "clips/nova/bball-04021c595e5ae6ab.ogg",
+    "clips/nova/bball-27c3b8d2c11345f7.ogg",
+    "clips/nova/bball-502b4fd76ed39d8c.ogg",
+    "clips/nova/bball-660df859e7b6cbd0.ogg",
+    "clips/nova/bball-83af32365eb1532a.ogg",
+    "clips/nova/bball-adb702b2c5e313e2.ogg"
+  ],
+  "nova.shot.three.attempt.deep": [
+    "clips/nova/bball-296d3525f1d5e362.ogg",
+    "clips/nova/bball-5105bbf5ac90df03.ogg",
+    "clips/nova/bball-6eec4b1140ff159b.ogg",
+    "clips/nova/bball-7c583618ff85651e.ogg",
+    "clips/nova/bball-d1dd790a38820232.ogg",
+    "clips/nova/bball-ef02b87e969a4714.ogg"
+  ],
+  "nova.shot.three.attempt.ordinary": [
+    "clips/nova/bball-0fe35c309e85b228.ogg",
+    "clips/nova/bball-340c1b0b97e72b58.ogg",
+    "clips/nova/bball-b709a30826f2115b.ogg",
+    "clips/nova/bball-c2cc8b89bc15f01c.ogg",
+    "clips/nova/bball-d3202c0c8cd71f3a.ogg",
+    "clips/nova/bball-e013115771f88185.ogg"
+  ],
+  "nova.shot.three.make.corner": [
+    "clips/nova/bball-23f44c7b6b454efb.ogg",
+    "clips/nova/bball-2dafebdd18105810.ogg",
+    "clips/nova/bball-4dfd3a89379e7ba8.ogg",
+    "clips/nova/bball-63bcfc3ea1669a64.ogg",
+    "clips/nova/bball-8d5ec25b2efe9299.ogg",
+    "clips/nova/bball-b00ef9df5ea0c1eb.ogg"
+  ],
+  "nova.shot.three.make.late_lead": [
+    "clips/nova/bball-04e7c1e428f819d5.ogg",
+    "clips/nova/bball-392b2201d0f8422e.ogg",
+    "clips/nova/bball-d268576166c5994b.ogg",
+    "clips/nova/bball-ec1e6bbef9bd9ced.ogg",
+    "clips/nova/bball-f0f780dc143b863c.ogg",
+    "clips/nova/bball-f411f4eeb082a5d7.ogg"
+  ],
+  "nova.shot.three.make.late_tie": [
+    "clips/nova/bball-0a68994c684c775f.ogg",
+    "clips/nova/bball-45c9f6ab5efc1577.ogg",
+    "clips/nova/bball-71e7a4fa94746435.ogg",
+    "clips/nova/bball-9b7dec3607d39d5b.ogg",
+    "clips/nova/bball-f265b56d7858fb38.ogg",
+    "clips/nova/bball-f99ddc0ff6753f62.ogg"
+  ],
+  "nova.shot.three.make.ordinary": [
+    "clips/nova/bball-18965b3831fbd920.ogg",
+    "clips/nova/bball-7062a551ab317606.ogg",
+    "clips/nova/bball-9ace905f58a0c07c.ogg",
+    "clips/nova/bball-c3518bca9bdda237.ogg",
+    "clips/nova/bball-f05c55d0f6512f68.ogg",
+    "clips/nova/bball-f3890d23df6ac05f.ogg"
+  ],
+  "nova.shot.three.miss.iron": [
+    "clips/nova/bball-407a226deb1ce010.ogg",
+    "clips/nova/bball-50f07cbaf83433cd.ogg",
+    "clips/nova/bball-5f74c12cf9400890.ogg",
+    "clips/nova/bball-6325a3a44b229730.ogg",
+    "clips/nova/bball-7c417c7e6ac0e763.ogg",
+    "clips/nova/bball-b39462cfbef5f4b0.ogg"
+  ],
+  "nova.shot.three.miss.ordinary": [
+    "clips/nova/bball-17311a855a4c0f20.ogg",
+    "clips/nova/bball-5445a52a75c61ba0.ogg",
+    "clips/nova/bball-613bf8d9fcbf1fa7.ogg",
+    "clips/nova/bball-71f0e63955d17549.ogg",
+    "clips/nova/bball-785e3c8d71cedf67.ogg",
+    "clips/nova/bball-b78995b61cc9e80d.ogg"
+  ],
+  "nova.shot.tip.attempt.live": [
+    "clips/nova/bball-154552e3a5788f3a.ogg",
+    "clips/nova/bball-3a8265b0447b9027.ogg",
+    "clips/nova/bball-8a217db3bb07f98e.ogg",
+    "clips/nova/bball-913555f659784f64.ogg",
+    "clips/nova/bball-b33b658f966cc91d.ogg",
+    "clips/nova/bball-f17658bad595da8e.ogg"
+  ],
+  "nova.shot.tip.make.second_chance": [
+    "clips/nova/bball-361a81cd1dfd6e00.ogg",
+    "clips/nova/bball-3a6a843f01c77df2.ogg",
+    "clips/nova/bball-56caf53e971229db.ogg",
+    "clips/nova/bball-5dcad57908399b92.ogg",
+    "clips/nova/bball-b370fabf5f5fe314.ogg",
+    "clips/nova/bball-ed80f08c62d21d0e.ogg"
+  ],
+  "nova.shot.tip.miss.second_chance": [
+    "clips/nova/bball-25044e893404f458.ogg",
+    "clips/nova/bball-63264570f19299a8.ogg",
+    "clips/nova/bball-932fb96fc9a3dbad.ogg",
+    "clips/nova/bball-983d6c4f2bb4f766.ogg",
+    "clips/nova/bball-b6b7dbb8dd0531e9.ogg",
+    "clips/nova/bball-b8a234ef6d1eae93.ogg"
+  ],
+  "nova.shot.two.attempt.fadeaway": [
+    "clips/nova/bball-0aa88004507398a1.ogg",
+    "clips/nova/bball-4ac61a0406452257.ogg",
+    "clips/nova/bball-656490e1e1473bec.ogg",
+    "clips/nova/bball-96db979a48042b18.ogg",
+    "clips/nova/bball-cc5d9ee551374cd9.ogg",
+    "clips/nova/bball-cdabe98141b39e56.ogg"
+  ],
+  "nova.shot.two.attempt.ordinary": [
+    "clips/nova/bball-53022d88a5f8ed38.ogg",
+    "clips/nova/bball-5e194129c0992233.ogg",
+    "clips/nova/bball-78c4b9d4d9afaf05.ogg",
+    "clips/nova/bball-944551583ccdd24c.ogg",
+    "clips/nova/bball-ae46888449884e30.ogg",
+    "clips/nova/bball-ecbb5a53b2f0003b.ogg"
+  ],
+  "nova.shot.two.make.ordinary": [
+    "clips/nova/bball-0bc68574ed1944cb.ogg",
+    "clips/nova/bball-22209eac233bb89f.ogg",
+    "clips/nova/bball-d9735ced93904623.ogg"
+  ],
+  "nova.shot.two.make.pull_up": [
+    "clips/nova/bball-078e4ea5416cc4e3.ogg",
+    "clips/nova/bball-3a8221f086ac3028.ogg",
+    "clips/nova/bball-455e62251cbdb31f.ogg",
+    "clips/nova/bball-4b7ace1127e777aa.ogg",
+    "clips/nova/bball-7c9142898902588b.ogg",
+    "clips/nova/bball-d9b9f8151c7f6059.ogg"
+  ],
+  "nova.shot.two.make.tied_late": [
+    "clips/nova/bball-030fe23897612dcf.ogg",
+    "clips/nova/bball-795a4d48ad25db81.ogg",
+    "clips/nova/bball-7feafcc97aebbacc.ogg",
+    "clips/nova/bball-cbbd939b0b4cd12e.ogg",
+    "clips/nova/bball-d014e98ec3088052.ogg",
+    "clips/nova/bball-f67301d873d18158.ogg"
+  ],
+  "nova.shot.two.miss.ordinary": [
+    "clips/nova/bball-756638a0a3339c5c.ogg",
+    "clips/nova/bball-b71bb5a63e9a7d65.ogg",
+    "clips/nova/bball-b96c442f0e7a4685.ogg"
+  ],
+  "nova.shot.two.miss.rim": [
+    "clips/nova/bball-001cd0e8c8a224e2.ogg",
+    "clips/nova/bball-4218ddb6cdafe0cb.ogg",
+    "clips/nova/bball-9e5363738ec27f14.ogg",
+    "clips/nova/bball-c72c42ec27a7f137.ogg",
+    "clips/nova/bball-f81eab1e7b7b7c86.ogg",
+    "clips/nova/bball-fcc9bfee8de64311.ogg"
+  ],
+  "nova.values.current_margin.1": [
+    "clips/nova/bball-13cc56b92571be88.ogg",
+    "clips/nova/bball-a2dff00e26dbce5f.ogg",
+    "clips/nova/bball-a6a28b2071b395b8.ogg"
+  ],
+  "nova.values.current_margin.10": [
+    "clips/nova/bball-82e967be2779285b.ogg",
+    "clips/nova/bball-a35d95bfdfbefc1e.ogg",
+    "clips/nova/bball-bef5dbc3296c9a71.ogg"
+  ],
+  "nova.values.current_margin.11": [
+    "clips/nova/bball-0a0beb428094448c.ogg",
+    "clips/nova/bball-7e2f9172452abd42.ogg",
+    "clips/nova/bball-944ac1043178f891.ogg"
+  ],
+  "nova.values.current_margin.12": [
+    "clips/nova/bball-aaa6b70c60aa1e5f.ogg",
+    "clips/nova/bball-d0a7eb27588538e7.ogg",
+    "clips/nova/bball-e1cca79729cbd831.ogg"
+  ],
+  "nova.values.current_margin.13": [
+    "clips/nova/bball-3c299bc65cd70015.ogg",
+    "clips/nova/bball-f99b5dc103ab6c49.ogg",
+    "clips/nova/bball-fb794b2185f3a0b9.ogg"
+  ],
+  "nova.values.current_margin.14": [
+    "clips/nova/bball-57e8d2c56b6b29b1.ogg",
+    "clips/nova/bball-67118039a56afa29.ogg",
+    "clips/nova/bball-c3fb8cc10aa2c6a8.ogg"
+  ],
+  "nova.values.current_margin.15": [
+    "clips/nova/bball-0b9672d320200838.ogg",
+    "clips/nova/bball-a6ef5fb937052993.ogg",
+    "clips/nova/bball-dba3e1ba2cdd508f.ogg"
+  ],
+  "nova.values.current_margin.16": [
+    "clips/nova/bball-0ffe205a9d71a5d3.ogg",
+    "clips/nova/bball-404ee1ea2b2315c9.ogg",
+    "clips/nova/bball-9431cd2aa78ed43f.ogg"
+  ],
+  "nova.values.current_margin.17": [
+    "clips/nova/bball-2110225fdacffbfb.ogg",
+    "clips/nova/bball-affcd9d6b4477e7d.ogg",
+    "clips/nova/bball-ce18d029e4a53df3.ogg"
+  ],
+  "nova.values.current_margin.18": [
+    "clips/nova/bball-4aed02150b7116e6.ogg",
+    "clips/nova/bball-9619140a5dc0f2a5.ogg",
+    "clips/nova/bball-98a2bdc68fe5f5e7.ogg"
+  ],
+  "nova.values.current_margin.19": [
+    "clips/nova/bball-3a7cef306823573e.ogg",
+    "clips/nova/bball-7353c19135200d26.ogg",
+    "clips/nova/bball-bdbd9bacde7b9fea.ogg"
+  ],
+  "nova.values.current_margin.2": [
+    "clips/nova/bball-6bfd90e273c94160.ogg",
+    "clips/nova/bball-6f0f1930bc53c38c.ogg",
+    "clips/nova/bball-81535c8fe1175346.ogg"
+  ],
+  "nova.values.current_margin.20": [
+    "clips/nova/bball-1239b0a008e606e2.ogg",
+    "clips/nova/bball-e998032c95e88768.ogg",
+    "clips/nova/bball-ff31b3179a6860a5.ogg"
+  ],
+  "nova.values.current_margin.21": [
+    "clips/nova/bball-59e39c2a3ed1d823.ogg",
+    "clips/nova/bball-afa62800267cf6a2.ogg",
+    "clips/nova/bball-d84c3b7d53033a35.ogg"
+  ],
+  "nova.values.current_margin.22": [
+    "clips/nova/bball-0e2efe95ab9a3d15.ogg",
+    "clips/nova/bball-580229e52706f1ad.ogg",
+    "clips/nova/bball-773b6236031ce9f1.ogg"
+  ],
+  "nova.values.current_margin.23": [
+    "clips/nova/bball-269161290e724a5d.ogg",
+    "clips/nova/bball-4df5f324a545f4e8.ogg",
+    "clips/nova/bball-95c99e538aa00873.ogg"
+  ],
+  "nova.values.current_margin.24": [
+    "clips/nova/bball-6597a9cbec338587.ogg",
+    "clips/nova/bball-cad8302fcc2f7395.ogg",
+    "clips/nova/bball-cec1d1c236815cf8.ogg"
+  ],
+  "nova.values.current_margin.25": [
+    "clips/nova/bball-14dacbcfa6a4bf60.ogg",
+    "clips/nova/bball-67a6ef37dd1d841b.ogg",
+    "clips/nova/bball-acf163877cd903c4.ogg"
+  ],
+  "nova.values.current_margin.26": [
+    "clips/nova/bball-87f22e18c2a0a3fb.ogg",
+    "clips/nova/bball-e14f50da1d3cd554.ogg",
+    "clips/nova/bball-f80b895f2b25f995.ogg"
+  ],
+  "nova.values.current_margin.27": [
+    "clips/nova/bball-2450ce081ec99a24.ogg",
+    "clips/nova/bball-643ad4cd3802e833.ogg",
+    "clips/nova/bball-eee2145d8a8b59be.ogg"
+  ],
+  "nova.values.current_margin.28": [
+    "clips/nova/bball-a490171366540753.ogg",
+    "clips/nova/bball-d9e79fa0b9074627.ogg",
+    "clips/nova/bball-e986295655207a8b.ogg"
+  ],
+  "nova.values.current_margin.29": [
+    "clips/nova/bball-0f93fef37db42611.ogg",
+    "clips/nova/bball-5076fe56c501039b.ogg",
+    "clips/nova/bball-89bbb5017cc1ec41.ogg"
+  ],
+  "nova.values.current_margin.3": [
+    "clips/nova/bball-21062fcfef4c73a8.ogg",
+    "clips/nova/bball-3851c93991732c65.ogg",
+    "clips/nova/bball-6c90a6ec73a72a3d.ogg"
+  ],
+  "nova.values.current_margin.30": [
+    "clips/nova/bball-6b8682873d1d0213.ogg",
+    "clips/nova/bball-6c3bd844d589ac2b.ogg",
+    "clips/nova/bball-b25c2d99a61a9a9c.ogg"
+  ],
+  "nova.values.current_margin.4": [
+    "clips/nova/bball-0477b7c1df2d1762.ogg",
+    "clips/nova/bball-463e0aa11451f493.ogg",
+    "clips/nova/bball-ddfa95fc7f8d8eae.ogg"
+  ],
+  "nova.values.current_margin.5": [
+    "clips/nova/bball-3067072ed563b2ef.ogg",
+    "clips/nova/bball-35867601980849b1.ogg",
+    "clips/nova/bball-515fc7e8679ca1e3.ogg"
+  ],
+  "nova.values.current_margin.6": [
+    "clips/nova/bball-8baa93a5e1e6efdf.ogg",
+    "clips/nova/bball-8fcbdb825a65e764.ogg",
+    "clips/nova/bball-da7405a83fffda21.ogg"
+  ],
+  "nova.values.current_margin.7": [
+    "clips/nova/bball-3d2695f311a7f750.ogg",
+    "clips/nova/bball-4a390aab9f65e39a.ogg",
+    "clips/nova/bball-73f6d6f51614154b.ogg"
+  ],
+  "nova.values.current_margin.8": [
+    "clips/nova/bball-34af44e46b15178d.ogg",
+    "clips/nova/bball-7476c8f31a3882fb.ogg",
+    "clips/nova/bball-ac8c1addf8d8cd6c.ogg"
+  ],
+  "nova.values.current_margin.9": [
+    "clips/nova/bball-108b5ed132ff66e1.ogg",
+    "clips/nova/bball-5c8e0fafd5821752.ogg",
+    "clips/nova/bball-882bc76e7223f6f6.ogg"
+  ],
+  "nova.values.end_of_period.1": [
+    "clips/nova/bball-0d3c1aff39c0fdee.ogg",
+    "clips/nova/bball-3783d15480278235.ogg",
+    "clips/nova/bball-f1e77b1eddeef724.ogg"
+  ],
+  "nova.values.end_of_period.10": [
+    "clips/nova/bball-7cb96603230e79ef.ogg",
+    "clips/nova/bball-e34b7a1be1ffaf45.ogg",
+    "clips/nova/bball-e700ece488a2e03d.ogg"
+  ],
+  "nova.values.end_of_period.11": [
+    "clips/nova/bball-2db5eeb2938b69b8.ogg",
+    "clips/nova/bball-a784eac772710ca4.ogg",
+    "clips/nova/bball-b77d83396ec009c0.ogg"
+  ],
+  "nova.values.end_of_period.12": [
+    "clips/nova/bball-6179acc0e1e3297c.ogg",
+    "clips/nova/bball-cf4d2d073205ca8c.ogg",
+    "clips/nova/bball-e106d3d458a49069.ogg"
+  ],
+  "nova.values.end_of_period.13": [
+    "clips/nova/bball-24894cb60e3ff540.ogg",
+    "clips/nova/bball-92c3c7556875678b.ogg",
+    "clips/nova/bball-b02f21c323d3ba50.ogg"
+  ],
+  "nova.values.end_of_period.14": [
+    "clips/nova/bball-2a02aa938c9c30f0.ogg",
+    "clips/nova/bball-b196436960f51b72.ogg",
+    "clips/nova/bball-d59e89d4d4467f8b.ogg"
+  ],
+  "nova.values.end_of_period.15": [
+    "clips/nova/bball-1de0893629735f3e.ogg",
+    "clips/nova/bball-a1a7a8901e36bf25.ogg",
+    "clips/nova/bball-c2c66a5ef98fa000.ogg"
+  ],
+  "nova.values.end_of_period.16": [
+    "clips/nova/bball-0c71590166cde96b.ogg",
+    "clips/nova/bball-418af356b2c577c2.ogg",
+    "clips/nova/bball-5c2d1483dc285840.ogg"
+  ],
+  "nova.values.end_of_period.17": [
+    "clips/nova/bball-20909f47ace8a08e.ogg",
+    "clips/nova/bball-28eb53d615421daa.ogg",
+    "clips/nova/bball-c38da54b82da893a.ogg"
+  ],
+  "nova.values.end_of_period.18": [
+    "clips/nova/bball-613bfb3cf7e91be3.ogg",
+    "clips/nova/bball-880d2b69d0fec48b.ogg",
+    "clips/nova/bball-969013ed31920b2c.ogg"
+  ],
+  "nova.values.end_of_period.19": [
+    "clips/nova/bball-bfc5c1ec7909bde4.ogg",
+    "clips/nova/bball-c6b65601e8106236.ogg",
+    "clips/nova/bball-fcfcdf1d3e55f73c.ogg"
+  ],
+  "nova.values.end_of_period.2": [
+    "clips/nova/bball-3ea5de8a6d8fd67a.ogg",
+    "clips/nova/bball-62f9af0fcd1b383d.ogg",
+    "clips/nova/bball-7b6818e8b7460e37.ogg"
+  ],
+  "nova.values.end_of_period.20": [
+    "clips/nova/bball-0d5af9044970f748.ogg",
+    "clips/nova/bball-5b29b0ee1d80b64e.ogg",
+    "clips/nova/bball-9e459d26dea81866.ogg"
+  ],
+  "nova.values.end_of_period.21": [
+    "clips/nova/bball-47248541c016c6f0.ogg",
+    "clips/nova/bball-496dc973151c480d.ogg",
+    "clips/nova/bball-e3490f5b2261dc1c.ogg"
+  ],
+  "nova.values.end_of_period.22": [
+    "clips/nova/bball-428d44b2f106ec11.ogg",
+    "clips/nova/bball-75ae0c9566c43ece.ogg",
+    "clips/nova/bball-ab43c8a84d493e60.ogg"
+  ],
+  "nova.values.end_of_period.23": [
+    "clips/nova/bball-534c9c6b07fc8057.ogg",
+    "clips/nova/bball-754c76df03e5b527.ogg",
+    "clips/nova/bball-dc4eb07917a7f7c7.ogg"
+  ],
+  "nova.values.end_of_period.24": [
+    "clips/nova/bball-8224588f39b771fd.ogg",
+    "clips/nova/bball-89af350bcb87fd25.ogg",
+    "clips/nova/bball-f89be843ba0e5998.ogg"
+  ],
+  "nova.values.end_of_period.25": [
+    "clips/nova/bball-36f559d35b2876c9.ogg",
+    "clips/nova/bball-5e6b98b80646f65a.ogg",
+    "clips/nova/bball-b3b86f71f821ffb1.ogg"
+  ],
+  "nova.values.end_of_period.26": [
+    "clips/nova/bball-73218bb01e353951.ogg",
+    "clips/nova/bball-8c7c37975a0fa873.ogg",
+    "clips/nova/bball-f0d2496ee6092c14.ogg"
+  ],
+  "nova.values.end_of_period.27": [
+    "clips/nova/bball-826a17702d9b7025.ogg",
+    "clips/nova/bball-d1b2eb038412264e.ogg",
+    "clips/nova/bball-ede72359c586ff6d.ogg"
+  ],
+  "nova.values.end_of_period.28": [
+    "clips/nova/bball-38bf4d1590c8dede.ogg",
+    "clips/nova/bball-7cb7862194c1705b.ogg",
+    "clips/nova/bball-84ab711548bab085.ogg"
+  ],
+  "nova.values.end_of_period.29": [
+    "clips/nova/bball-4b0eeca188d4dd25.ogg",
+    "clips/nova/bball-686361ef19804d84.ogg",
+    "clips/nova/bball-cc8d09c16ddb47db.ogg"
+  ],
+  "nova.values.end_of_period.3": [
+    "clips/nova/bball-7846fb68552b4b58.ogg",
+    "clips/nova/bball-f15e0c963e464e17.ogg",
+    "clips/nova/bball-ff2e6d4b5db13a81.ogg"
+  ],
+  "nova.values.end_of_period.30": [
+    "clips/nova/bball-485abe0274249f70.ogg",
+    "clips/nova/bball-5306bdd56dd5ba77.ogg",
+    "clips/nova/bball-7d0a5ef23045f91e.ogg"
+  ],
+  "nova.values.end_of_period.31": [
+    "clips/nova/bball-216bcddfb8a7792e.ogg",
+    "clips/nova/bball-788ef1afa190db42.ogg",
+    "clips/nova/bball-f491a716467f46b1.ogg"
+  ],
+  "nova.values.end_of_period.32": [
+    "clips/nova/bball-5d2e027ed24db896.ogg",
+    "clips/nova/bball-a542679b587224d6.ogg",
+    "clips/nova/bball-b7eaa84f8139e4ba.ogg"
+  ],
+  "nova.values.end_of_period.33": [
+    "clips/nova/bball-0a0353bc0147f4d5.ogg",
+    "clips/nova/bball-373557b8a9df84e9.ogg",
+    "clips/nova/bball-be409fe5b6b2c6cd.ogg"
+  ],
+  "nova.values.end_of_period.34": [
+    "clips/nova/bball-551e57de8744f1fe.ogg",
+    "clips/nova/bball-5cb264f1856fa6c5.ogg",
+    "clips/nova/bball-87ad663587f6b1d8.ogg"
+  ],
+  "nova.values.end_of_period.35": [
+    "clips/nova/bball-85151b7bc19e137b.ogg",
+    "clips/nova/bball-a91ee1d4bcb43e7f.ogg",
+    "clips/nova/bball-c4d47ced081e80c8.ogg"
+  ],
+  "nova.values.end_of_period.36": [
+    "clips/nova/bball-0d1056ffd627e350.ogg",
+    "clips/nova/bball-2b72161ead3889fe.ogg",
+    "clips/nova/bball-43ba3d34d22c7d00.ogg"
+  ],
+  "nova.values.end_of_period.37": [
+    "clips/nova/bball-0791e666d97c6b84.ogg",
+    "clips/nova/bball-2cfdcf6cd1869126.ogg",
+    "clips/nova/bball-8c2f505e4ced9511.ogg"
+  ],
+  "nova.values.end_of_period.38": [
+    "clips/nova/bball-63c2af42df9f5f8d.ogg",
+    "clips/nova/bball-9145ce0975e04b8a.ogg",
+    "clips/nova/bball-9d5612bee38672ce.ogg"
+  ],
+  "nova.values.end_of_period.39": [
+    "clips/nova/bball-4fa08234b4c2f2cd.ogg",
+    "clips/nova/bball-63e6821045da14b5.ogg",
+    "clips/nova/bball-93aee53f4c685a3f.ogg"
+  ],
+  "nova.values.end_of_period.4": [
+    "clips/nova/bball-065a75c8c8bec9a4.ogg",
+    "clips/nova/bball-0f58e020434ddf26.ogg",
+    "clips/nova/bball-23e141208e328b1f.ogg"
+  ],
+  "nova.values.end_of_period.40": [
+    "clips/nova/bball-670e64a2520a7802.ogg",
+    "clips/nova/bball-a8ffe0b93a212291.ogg",
+    "clips/nova/bball-ce3606224af69693.ogg"
+  ],
+  "nova.values.end_of_period.41": [
+    "clips/nova/bball-2dde7196f3e54455.ogg",
+    "clips/nova/bball-593e31d54d1a832f.ogg",
+    "clips/nova/bball-e5c3f0ef7f3e5f06.ogg"
+  ],
+  "nova.values.end_of_period.42": [
+    "clips/nova/bball-72e0a137094b41f2.ogg",
+    "clips/nova/bball-b03e3cddde29a2ce.ogg",
+    "clips/nova/bball-b2c135865f4819a3.ogg"
+  ],
+  "nova.values.end_of_period.43": [
+    "clips/nova/bball-089a31f33932f8ef.ogg",
+    "clips/nova/bball-7dbfdd5b3d3ae8d0.ogg",
+    "clips/nova/bball-91a55036c237bbcf.ogg"
+  ],
+  "nova.values.end_of_period.44": [
+    "clips/nova/bball-0f578bbca25b51a7.ogg",
+    "clips/nova/bball-a87495f58f479a64.ogg",
+    "clips/nova/bball-bcf29970a4daba01.ogg"
+  ],
+  "nova.values.end_of_period.45": [
+    "clips/nova/bball-0021508ca0d1ba9c.ogg",
+    "clips/nova/bball-2a6aa092bb98e2f9.ogg",
+    "clips/nova/bball-b47865650c4b23dc.ogg"
+  ],
+  "nova.values.end_of_period.46": [
+    "clips/nova/bball-1702f399e49fe909.ogg",
+    "clips/nova/bball-374f17c0458086ac.ogg",
+    "clips/nova/bball-a0c2f3a22d215ffd.ogg"
+  ],
+  "nova.values.end_of_period.47": [
+    "clips/nova/bball-2512444cc4f7b80b.ogg",
+    "clips/nova/bball-a061e26fddb45a3c.ogg",
+    "clips/nova/bball-c242d35150a7d052.ogg"
+  ],
+  "nova.values.end_of_period.48": [
+    "clips/nova/bball-2f5054f9b0524ed1.ogg",
+    "clips/nova/bball-afb5f032fa292cf3.ogg",
+    "clips/nova/bball-ed15ec496d5922e6.ogg"
+  ],
+  "nova.values.end_of_period.49": [
+    "clips/nova/bball-2ac8501a9c5fef46.ogg",
+    "clips/nova/bball-b1fc3379cb30ba9c.ogg",
+    "clips/nova/bball-b2c80cd8844ac541.ogg"
+  ],
+  "nova.values.end_of_period.5": [
+    "clips/nova/bball-16b53646300d3a1a.ogg",
+    "clips/nova/bball-25688dc319d26891.ogg",
+    "clips/nova/bball-29560f950812598a.ogg"
+  ],
+  "nova.values.end_of_period.50": [
+    "clips/nova/bball-12e41e3823ed9387.ogg",
+    "clips/nova/bball-33bb6012e1a42895.ogg",
+    "clips/nova/bball-627068e1fe566b49.ogg"
+  ],
+  "nova.values.end_of_period.51": [
+    "clips/nova/bball-2c03867318a1fba8.ogg",
+    "clips/nova/bball-3a477bdfe2a380ca.ogg",
+    "clips/nova/bball-eddc12b45ae63c94.ogg"
+  ],
+  "nova.values.end_of_period.52": [
+    "clips/nova/bball-3452f18ec9ac8f5e.ogg",
+    "clips/nova/bball-34ff692c1709b3ce.ogg",
+    "clips/nova/bball-c43313117f9f9217.ogg"
+  ],
+  "nova.values.end_of_period.53": [
+    "clips/nova/bball-51aad78db053d53b.ogg",
+    "clips/nova/bball-87ebb818adf0c99d.ogg",
+    "clips/nova/bball-aa49dac12fb8c349.ogg"
+  ],
+  "nova.values.end_of_period.54": [
+    "clips/nova/bball-1f9e333281bcabf1.ogg",
+    "clips/nova/bball-8dd3f8cef6deec51.ogg",
+    "clips/nova/bball-f69bb5ce95d7f172.ogg"
+  ],
+  "nova.values.end_of_period.55": [
+    "clips/nova/bball-661295fe88e66e46.ogg",
+    "clips/nova/bball-751e8fdcce2e6274.ogg",
+    "clips/nova/bball-ceede6920c413ac8.ogg"
+  ],
+  "nova.values.end_of_period.56": [
+    "clips/nova/bball-538fc8a7d49e2c6d.ogg",
+    "clips/nova/bball-bc792cff812b9736.ogg",
+    "clips/nova/bball-f7329c4e58664542.ogg"
+  ],
+  "nova.values.end_of_period.57": [
+    "clips/nova/bball-065746f26890adde.ogg",
+    "clips/nova/bball-f224875d7c28d302.ogg",
+    "clips/nova/bball-fe52c9783db3fd0f.ogg"
+  ],
+  "nova.values.end_of_period.58": [
+    "clips/nova/bball-27b52d882a1f6036.ogg",
+    "clips/nova/bball-496c27264df8bea1.ogg",
+    "clips/nova/bball-a265f684e44daf3d.ogg"
+  ],
+  "nova.values.end_of_period.59": [
+    "clips/nova/bball-9ba394033b66b2b3.ogg",
+    "clips/nova/bball-bbb585eaead2cee3.ogg",
+    "clips/nova/bball-d54534a902499621.ogg"
+  ],
+  "nova.values.end_of_period.6": [
+    "clips/nova/bball-71f54b8693405b89.ogg",
+    "clips/nova/bball-788e7febc51f09c2.ogg",
+    "clips/nova/bball-af59ab4728ee2601.ogg"
+  ],
+  "nova.values.end_of_period.60": [
+    "clips/nova/bball-174007193bbcb433.ogg",
+    "clips/nova/bball-6d1aae293e617604.ogg",
+    "clips/nova/bball-7e5fa514f2799424.ogg"
+  ],
+  "nova.values.end_of_period.7": [
+    "clips/nova/bball-28f5c04f6cdb8b84.ogg",
+    "clips/nova/bball-b9ae8c0ab76c3ffe.ogg",
+    "clips/nova/bball-f3020b36760d8b4d.ogg"
+  ],
+  "nova.values.end_of_period.8": [
+    "clips/nova/bball-856ab955bc869bd2.ogg",
+    "clips/nova/bball-efe3df1a1c226bdf.ogg",
+    "clips/nova/bball-f6a6def006dc12f5.ogg"
+  ],
+  "nova.values.end_of_period.9": [
+    "clips/nova/bball-564e63e55679dea2.ogg",
+    "clips/nova/bball-649012de160567db.ogg",
+    "clips/nova/bball-7299ff5f0ec87db9.ogg"
+  ],
+  "nova.values.scoring_total.10": [
+    "clips/nova/bball-8e50f17f5e7983da.ogg",
+    "clips/nova/bball-bd03a0a7f97cc61f.ogg"
+  ],
+  "nova.values.scoring_total.11": [
+    "clips/nova/bball-b4eef1aca4f6960f.ogg",
+    "clips/nova/bball-f1e6062e1cb5dc7f.ogg"
+  ],
+  "nova.values.scoring_total.12": [
+    "clips/nova/bball-8254555c6a2df52c.ogg",
+    "clips/nova/bball-df23f3ecd5703abc.ogg"
+  ],
+  "nova.values.scoring_total.13": [
+    "clips/nova/bball-578ffad837affd1f.ogg",
+    "clips/nova/bball-f0c94c9cac79f99a.ogg"
+  ],
+  "nova.values.scoring_total.14": [
+    "clips/nova/bball-1633055b8641bada.ogg",
+    "clips/nova/bball-dc895deba5157945.ogg"
+  ],
+  "nova.values.scoring_total.15": [
+    "clips/nova/bball-2782c1c454c8e8ea.ogg",
+    "clips/nova/bball-392753c296d299e7.ogg"
+  ],
+  "nova.values.scoring_total.16": [
+    "clips/nova/bball-e7bff606a8568d76.ogg",
+    "clips/nova/bball-fe390fb4ee7ae227.ogg"
+  ],
+  "nova.values.scoring_total.17": [
+    "clips/nova/bball-8b0ba213975e8d50.ogg",
+    "clips/nova/bball-ecb14b9b2f4333b7.ogg"
+  ],
+  "nova.values.scoring_total.18": [
+    "clips/nova/bball-be63853d3076bbe6.ogg",
+    "clips/nova/bball-eaaa26fa93041583.ogg"
+  ],
+  "nova.values.scoring_total.19": [
+    "clips/nova/bball-1da5b52de93a8e10.ogg",
+    "clips/nova/bball-a0834eaed91ded50.ogg"
+  ],
+  "nova.values.scoring_total.20": [
+    "clips/nova/bball-b85d5df24d7a6832.ogg",
+    "clips/nova/bball-fcc7464d3a069d2b.ogg"
+  ],
+  "nova.values.scoring_total.21": [
+    "clips/nova/bball-819386579850602c.ogg",
+    "clips/nova/bball-bb2faf8860bd8c60.ogg"
+  ],
+  "nova.values.scoring_total.22": [
+    "clips/nova/bball-9d52bbea38c5b425.ogg",
+    "clips/nova/bball-e47812e8a164f2f5.ogg"
+  ],
+  "nova.values.scoring_total.23": [
+    "clips/nova/bball-a65b2425fde961af.ogg",
+    "clips/nova/bball-d2e7c05d361e9d97.ogg"
+  ],
+  "nova.values.scoring_total.24": [
+    "clips/nova/bball-169a8f25a4319ae8.ogg",
+    "clips/nova/bball-8c677685da9b2b43.ogg"
+  ],
+  "nova.values.scoring_total.25": [
+    "clips/nova/bball-16c6bd426a91d598.ogg",
+    "clips/nova/bball-8bf754429aa5d75d.ogg"
+  ],
+  "nova.values.scoring_total.26": [
+    "clips/nova/bball-61ad2493e91800c9.ogg",
+    "clips/nova/bball-697d8decf103f4c6.ogg"
+  ],
+  "nova.values.scoring_total.27": [
+    "clips/nova/bball-67a5792dad98efea.ogg",
+    "clips/nova/bball-765241796e80f30a.ogg"
+  ],
+  "nova.values.scoring_total.28": [
+    "clips/nova/bball-0cf77695fdc8f6dc.ogg",
+    "clips/nova/bball-cc43a422f9ab525e.ogg"
+  ],
+  "nova.values.scoring_total.29": [
+    "clips/nova/bball-b7793b207edc7db8.ogg",
+    "clips/nova/bball-b975e97ee883f4d9.ogg"
+  ],
+  "nova.values.scoring_total.30": [
+    "clips/nova/bball-b15eb64bd3f81037.ogg",
+    "clips/nova/bball-d54e070cc8b0784a.ogg"
+  ],
+  "nova.values.scoring_total.31": [
+    "clips/nova/bball-4daa48dc5b680f0f.ogg",
+    "clips/nova/bball-5ed122670b35777b.ogg"
+  ],
+  "nova.values.scoring_total.32": [
+    "clips/nova/bball-6c863bd3ff59c3f4.ogg",
+    "clips/nova/bball-950a5a6a2dd40559.ogg"
+  ],
+  "nova.values.scoring_total.33": [
+    "clips/nova/bball-1facd69ef483d5fc.ogg",
+    "clips/nova/bball-268e08be4a0161d2.ogg"
+  ],
+  "nova.values.scoring_total.34": [
+    "clips/nova/bball-5d7896dc5eab67f8.ogg",
+    "clips/nova/bball-7501401c9be10ee3.ogg"
+  ],
+  "nova.values.scoring_total.35": [
+    "clips/nova/bball-a70c8985ca3967ae.ogg",
+    "clips/nova/bball-db105b4964abf154.ogg"
+  ],
+  "nova.values.scoring_total.36": [
+    "clips/nova/bball-3230b73eb2421e9c.ogg",
+    "clips/nova/bball-351446ac2fec1a2d.ogg"
+  ],
+  "nova.values.scoring_total.37": [
+    "clips/nova/bball-43dd00e01818cd2b.ogg",
+    "clips/nova/bball-757803b232b31ccb.ogg"
+  ],
+  "nova.values.scoring_total.38": [
+    "clips/nova/bball-40035faa61c7c8fa.ogg",
+    "clips/nova/bball-e22ce36383780a4b.ogg"
+  ],
+  "nova.values.scoring_total.39": [
+    "clips/nova/bball-40de8b0f8fb19738.ogg",
+    "clips/nova/bball-4a260226f01a2d4c.ogg"
+  ],
+  "nova.values.scoring_total.40": [
+    "clips/nova/bball-0a45d5e5ce1fa171.ogg",
+    "clips/nova/bball-fe52bc56ae6cc41c.ogg"
+  ],
+  "nova.values.team_fouls.1": [
+    "clips/nova/bball-229f25a06bd54b3a.ogg",
+    "clips/nova/bball-df016dee497aff27.ogg"
+  ],
+  "nova.values.team_fouls.10": [
+    "clips/nova/bball-ab8918114d4e0de9.ogg",
+    "clips/nova/bball-dee195c744d213e7.ogg"
+  ],
+  "nova.values.team_fouls.11": [
+    "clips/nova/bball-8432f58bd197c2f6.ogg",
+    "clips/nova/bball-fd96029c320acd77.ogg"
+  ],
+  "nova.values.team_fouls.12": [
+    "clips/nova/bball-6f84e3df853e8776.ogg",
+    "clips/nova/bball-93cde11c7a4bf062.ogg"
+  ],
+  "nova.values.team_fouls.13": [
+    "clips/nova/bball-53d03be8ef79fcb7.ogg",
+    "clips/nova/bball-74f3367b6075e1e4.ogg"
+  ],
+  "nova.values.team_fouls.14": [
+    "clips/nova/bball-32ae00519c84bf10.ogg",
+    "clips/nova/bball-6bb7f602552484eb.ogg"
+  ],
+  "nova.values.team_fouls.15": [
+    "clips/nova/bball-4e74de1204e3189e.ogg",
+    "clips/nova/bball-5c84181745c6587d.ogg"
+  ],
+  "nova.values.team_fouls.2": [
+    "clips/nova/bball-e90fc81b8beccd16.ogg",
+    "clips/nova/bball-fed9207e4f730253.ogg"
+  ],
+  "nova.values.team_fouls.3": [
+    "clips/nova/bball-7bfe56e60a52f2b7.ogg",
+    "clips/nova/bball-c01082fecc97d9e6.ogg"
+  ],
+  "nova.values.team_fouls.4": [
+    "clips/nova/bball-9dc5596ce01baf4c.ogg",
+    "clips/nova/bball-ed05d6e2e6df6dfc.ogg"
+  ],
+  "nova.values.team_fouls.5": [
+    "clips/nova/bball-60700cc99b39ca1e.ogg",
+    "clips/nova/bball-b5464d3b14abef80.ogg"
+  ],
+  "nova.values.team_fouls.6": [
+    "clips/nova/bball-09633225640efcb8.ogg",
+    "clips/nova/bball-d5b5562b99da82be.ogg"
+  ],
+  "nova.values.team_fouls.7": [
+    "clips/nova/bball-81f821a7d8ae356d.ogg",
+    "clips/nova/bball-c459418a7c7e7448.ogg"
+  ],
+  "nova.values.team_fouls.8": [
+    "clips/nova/bball-11b3507571606e12.ogg",
+    "clips/nova/bball-c96a1ab6d900713b.ogg"
+  ],
+  "nova.values.team_fouls.9": [
+    "clips/nova/bball-404f2042bd3c3776.ogg",
+    "clips/nova/bball-4c2975249ba61eac.ogg"
+  ],
+  "nova.values.tied_score.35": [
+    "clips/nova/bball-3d5ffba5efbd448a.ogg",
+    "clips/nova/bball-5f688401756294a1.ogg",
+    "clips/nova/bball-87d7533e510a9274.ogg"
+  ],
+  "nova.values.tied_score.36": [
+    "clips/nova/bball-314097e2eb915453.ogg",
+    "clips/nova/bball-54655ce7f5ecb8bf.ogg",
+    "clips/nova/bball-c4c840a07ed95aef.ogg"
+  ],
+  "nova.values.tied_score.37": [
+    "clips/nova/bball-a3127a63a6fd2c1c.ogg",
+    "clips/nova/bball-a69eb49dbce54dbf.ogg",
+    "clips/nova/bball-b2e62d11ebe0bd62.ogg"
+  ],
+  "nova.values.tied_score.38": [
+    "clips/nova/bball-00965e02e2ec76de.ogg",
+    "clips/nova/bball-53229122a0f0f701.ogg",
+    "clips/nova/bball-f830ca9233e5b395.ogg"
+  ],
+  "nova.values.tied_score.39": [
+    "clips/nova/bball-251f715e3be9dbf4.ogg",
+    "clips/nova/bball-8432720e797d83bc.ogg",
+    "clips/nova/bball-b1bc454e643b9ce4.ogg"
+  ],
+  "nova.values.tied_score.40": [
+    "clips/nova/bball-131ec3a528a4272f.ogg",
+    "clips/nova/bball-3a7b7c6886ada24a.ogg",
+    "clips/nova/bball-d95e70e98f0b78eb.ogg"
+  ],
+  "nova.values.tied_score.41": [
+    "clips/nova/bball-45985d1b9e884fe8.ogg",
+    "clips/nova/bball-c504b2ae813a017d.ogg",
+    "clips/nova/bball-d0e7f527d6bc098f.ogg"
+  ],
+  "nova.values.tied_score.42": [
+    "clips/nova/bball-45dc1990d12519fa.ogg",
+    "clips/nova/bball-80c05cd0ab342c5b.ogg",
+    "clips/nova/bball-efde21b89299faba.ogg"
+  ],
+  "nova.values.tied_score.43": [
+    "clips/nova/bball-2692e04bb38467b7.ogg",
+    "clips/nova/bball-b3626a2639e80da1.ogg",
+    "clips/nova/bball-f7f2238df818c5b8.ogg"
+  ],
+  "nova.values.tied_score.44": [
+    "clips/nova/bball-0c64926ce472b2b2.ogg",
+    "clips/nova/bball-d1a5a9ab442f520f.ogg",
+    "clips/nova/bball-fa9ecc9e27050b7e.ogg"
+  ],
+  "nova.values.tied_score.45": [
+    "clips/nova/bball-5e9c9036432f5ca3.ogg",
+    "clips/nova/bball-8512eb747b38a287.ogg",
+    "clips/nova/bball-9e3e57929b231857.ogg"
+  ],
+  "nova.values.tied_score.46": [
+    "clips/nova/bball-0871837162d99154.ogg",
+    "clips/nova/bball-247219d0a2cd10cb.ogg",
+    "clips/nova/bball-76fdb791e2331a2e.ogg"
+  ],
+  "nova.values.tied_score.47": [
+    "clips/nova/bball-31d4b88dbd0a19e5.ogg",
+    "clips/nova/bball-5aa99e0b693f34fa.ogg",
+    "clips/nova/bball-f23fb4812b0c56ba.ogg"
+  ],
+  "nova.values.tied_score.48": [
+    "clips/nova/bball-09b0f845527910f9.ogg",
+    "clips/nova/bball-1fb783baf5a8fbf9.ogg",
+    "clips/nova/bball-d4608c0de15fb872.ogg"
+  ],
+  "nova.values.tied_score.49": [
+    "clips/nova/bball-171fa2749f399e1a.ogg",
+    "clips/nova/bball-3d63e60b24bfe002.ogg",
+    "clips/nova/bball-a5fbf491769827f0.ogg"
+  ],
+  "nova.values.tied_score.50": [
+    "clips/nova/bball-1a40b9b3f9087eac.ogg",
+    "clips/nova/bball-9199b38c38279456.ogg",
+    "clips/nova/bball-ed86b93411f0399f.ogg"
+  ],
+  "nova.values.tied_score.51": [
+    "clips/nova/bball-16a304d57aa0e19e.ogg",
+    "clips/nova/bball-1f98367a44bb0662.ogg",
+    "clips/nova/bball-73f76b514053868a.ogg"
+  ],
+  "nova.values.tied_score.52": [
+    "clips/nova/bball-02b282d9996cbb90.ogg",
+    "clips/nova/bball-698831588cf8c472.ogg",
+    "clips/nova/bball-daa70b9da66b9a93.ogg"
+  ],
+  "nova.values.tied_score.53": [
+    "clips/nova/bball-0347335d90907783.ogg",
+    "clips/nova/bball-b6b2b2846778fd7f.ogg",
+    "clips/nova/bball-d8ed834fa8bfb589.ogg"
+  ],
+  "nova.values.tied_score.54": [
+    "clips/nova/bball-5ece6f0da7e9ed8a.ogg",
+    "clips/nova/bball-74620c770cf74103.ogg",
+    "clips/nova/bball-9ecb21a1d4910dba.ogg"
+  ],
+  "nova.values.tied_score.55": [
+    "clips/nova/bball-048fecc8cfcb77ae.ogg",
+    "clips/nova/bball-2c138e2678d8e1fb.ogg",
+    "clips/nova/bball-e186c350c030314b.ogg"
+  ],
+  "nova.values.tied_score.56": [
+    "clips/nova/bball-10ae33ac08a8307c.ogg",
+    "clips/nova/bball-9e126199c1e662dc.ogg",
+    "clips/nova/bball-f5e38972b04abe67.ogg"
+  ],
+  "nova.values.tied_score.57": [
+    "clips/nova/bball-24273d9d3f9f6632.ogg",
+    "clips/nova/bball-597bca7b51a47903.ogg",
+    "clips/nova/bball-8d85c3e6d3dfe36a.ogg"
+  ],
+  "nova.values.tied_score.58": [
+    "clips/nova/bball-32218a3e6ad5a910.ogg",
+    "clips/nova/bball-b3af4e35a650c9ab.ogg",
+    "clips/nova/bball-fe4a9cd91fa56e1e.ogg"
+  ],
+  "nova.values.tied_score.59": [
+    "clips/nova/bball-1f5b2a831bc012a8.ogg",
+    "clips/nova/bball-3b1b11536440ea1a.ogg",
+    "clips/nova/bball-d486264daf13f928.ogg"
+  ],
+  "nova.values.tied_score.60": [
+    "clips/nova/bball-060d3f6ebf34237f.ogg",
+    "clips/nova/bball-3789cfd111fdbbc2.ogg",
+    "clips/nova/bball-d2ef830899cad68f.ogg"
+  ],
+  "nova.values.tied_score.61": [
+    "clips/nova/bball-246837b40d281bc6.ogg",
+    "clips/nova/bball-8cc9f5b8dd8967a5.ogg",
+    "clips/nova/bball-ab376e5baafbdb8a.ogg"
+  ],
+  "nova.values.tied_score.62": [
+    "clips/nova/bball-bb7d08182e0cfc53.ogg",
+    "clips/nova/bball-eb37df04ddaa620e.ogg",
+    "clips/nova/bball-ed3cccfa9dd2c7b5.ogg"
+  ],
+  "nova.values.tied_score.63": [
+    "clips/nova/bball-4c231ef27de24909.ogg",
+    "clips/nova/bball-802acc7dca19d29e.ogg",
+    "clips/nova/bball-d4f06ccc60fb8f3f.ogg"
+  ],
+  "nova.values.tied_score.64": [
+    "clips/nova/bball-55891137824dcf67.ogg",
+    "clips/nova/bball-7b303a3dcf3f3c06.ogg",
+    "clips/nova/bball-fc89c7ce1e38869f.ogg"
+  ],
+  "nova.values.tied_score.65": [
+    "clips/nova/bball-78684672026e7304.ogg",
+    "clips/nova/bball-812d07e3549b3d74.ogg",
+    "clips/nova/bball-8f397a4c4002e5be.ogg"
+  ],
+  "nova.values.tied_score.66": [
+    "clips/nova/bball-23ba1cb36075fb37.ogg",
+    "clips/nova/bball-78aa7d32e31e9803.ogg",
+    "clips/nova/bball-7ebc988dd1c273b9.ogg"
+  ],
+  "nova.values.tied_score.67": [
+    "clips/nova/bball-0ddf429d88c297ad.ogg",
+    "clips/nova/bball-1783f4d7e51a9d11.ogg",
+    "clips/nova/bball-ae4532e56591cd96.ogg"
+  ],
+  "nova.values.tied_score.68": [
+    "clips/nova/bball-12158df65f1f798f.ogg",
+    "clips/nova/bball-c230c467e77c15d9.ogg",
+    "clips/nova/bball-d1c5b607c79546e6.ogg"
+  ],
+  "nova.values.tied_score.69": [
+    "clips/nova/bball-26858736e53786b3.ogg",
+    "clips/nova/bball-c70986d5da59abfb.ogg",
+    "clips/nova/bball-f6f9c60f8ea25e75.ogg"
+  ],
+  "nova.values.tied_score.70": [
+    "clips/nova/bball-07be68feb8d41112.ogg",
+    "clips/nova/bball-532024fc1adeecde.ogg",
+    "clips/nova/bball-9475e80711ad6f1d.ogg"
+  ],
+  "nova.values.tied_score.71": [
+    "clips/nova/bball-5e3451939d1c104e.ogg",
+    "clips/nova/bball-967123ccffaf8d23.ogg",
+    "clips/nova/bball-a4bb7bfb8349c278.ogg"
+  ],
+  "nova.values.tied_score.72": [
+    "clips/nova/bball-7edadf7a1d58ffee.ogg",
+    "clips/nova/bball-833345c1b7b8f793.ogg",
+    "clips/nova/bball-f2ebdd3634c899c7.ogg"
+  ],
+  "nova.values.tied_score.73": [
+    "clips/nova/bball-47aac8bad6863e72.ogg",
+    "clips/nova/bball-ca62115974c385a1.ogg",
+    "clips/nova/bball-e845177edc379d67.ogg"
+  ],
+  "nova.values.tied_score.74": [
+    "clips/nova/bball-35668d0685d97d7f.ogg",
+    "clips/nova/bball-840659da9f192ea9.ogg",
+    "clips/nova/bball-b7811e0657ee0822.ogg"
+  ],
+  "nova.values.tied_score.75": [
+    "clips/nova/bball-40711299397feb92.ogg",
+    "clips/nova/bball-980ff68a0bf97043.ogg",
+    "clips/nova/bball-ba8156cc46cb89bd.ogg"
+  ],
+  "nova.values.tied_score.76": [
+    "clips/nova/bball-0645b9ecdfde53e7.ogg",
+    "clips/nova/bball-0ceff67d8631ee7c.ogg",
+    "clips/nova/bball-1ad7ec10bd103c7e.ogg"
+  ],
+  "nova.values.tied_score.77": [
+    "clips/nova/bball-6c1a6d1e817e8980.ogg",
+    "clips/nova/bball-705aedd6ab88557a.ogg",
+    "clips/nova/bball-824696fc76d6c1c1.ogg"
+  ],
+  "nova.values.tied_score.78": [
+    "clips/nova/bball-0c775406a54face5.ogg",
+    "clips/nova/bball-55c9274cec5a11b1.ogg",
+    "clips/nova/bball-727ae4c4ece21487.ogg"
+  ],
+  "nova.values.tied_score.79": [
+    "clips/nova/bball-4f5611a4840692c8.ogg",
+    "clips/nova/bball-b7003fe43908ea9e.ogg",
+    "clips/nova/bball-f515461692ab0f0f.ogg"
+  ],
+  "nova.values.tied_score.80": [
+    "clips/nova/bball-136cf5c0b8f4ed6c.ogg",
+    "clips/nova/bball-663893d831af6514.ogg",
+    "clips/nova/bball-f2d34424e77598aa.ogg"
+  ],
+  "nova.values.tied_score.81": [
+    "clips/nova/bball-4ba13dc2ee38a9de.ogg",
+    "clips/nova/bball-b50fe11e997d4d3b.ogg",
+    "clips/nova/bball-f72026ab6fb9e283.ogg"
+  ],
+  "nova.values.tied_score.82": [
+    "clips/nova/bball-0a12f2520f1f0a7c.ogg",
+    "clips/nova/bball-0ff18637251218ef.ogg",
+    "clips/nova/bball-58539a3f2dbd6ac1.ogg"
+  ],
+  "nova.values.tied_score.83": [
+    "clips/nova/bball-6a87a905e803c9a7.ogg",
+    "clips/nova/bball-74a4f8dc8cf96f51.ogg",
+    "clips/nova/bball-b57d8cbda6d9e0ab.ogg"
+  ],
+  "nova.values.tied_score.84": [
+    "clips/nova/bball-77b2101c5523e6e8.ogg",
+    "clips/nova/bball-85d0579f9c45c0e9.ogg",
+    "clips/nova/bball-dc4f6b128d0168ad.ogg"
+  ],
+  "nova.values.tied_score.85": [
+    "clips/nova/bball-d8233220aac0525d.ogg",
+    "clips/nova/bball-dc3aeea9709decd0.ogg",
+    "clips/nova/bball-fefa357a588db930.ogg"
+  ],
+  "nova.values.tied_score.86": [
+    "clips/nova/bball-0d93fc352faafb7c.ogg",
+    "clips/nova/bball-8711d8c58c39bd64.ogg",
+    "clips/nova/bball-a795805e17a07f8a.ogg"
+  ],
+  "nova.values.tied_score.87": [
+    "clips/nova/bball-169ed5a5e283bc86.ogg",
+    "clips/nova/bball-a5cfc9d4587c8d58.ogg",
+    "clips/nova/bball-a7afd57f00146f13.ogg"
+  ],
+  "nova.values.tied_score.88": [
+    "clips/nova/bball-a666165698795c0f.ogg",
+    "clips/nova/bball-ad49128167fba9ce.ogg",
+    "clips/nova/bball-bfab1381985a34e0.ogg"
+  ],
+  "nova.values.tied_score.89": [
+    "clips/nova/bball-5da0155cd13404a0.ogg",
+    "clips/nova/bball-6d2e441c57cd4dae.ogg",
+    "clips/nova/bball-e435f9a10f839f01.ogg"
+  ],
+  "nova.values.tied_score.90": [
+    "clips/nova/bball-6cbeb9deb78bdfca.ogg",
+    "clips/nova/bball-9bf388da42431803.ogg",
+    "clips/nova/bball-f34ed29653882129.ogg"
+  ],
+  "nova.values.unanswered.10": [
+    "clips/nova/bball-0e9a89b00c9d6b7c.ogg",
+    "clips/nova/bball-f7000d9b1ff6f18d.ogg"
+  ],
+  "nova.values.unanswered.11": [
+    "clips/nova/bball-0a0fd09db1aa0322.ogg",
+    "clips/nova/bball-72b96a918dca7e6d.ogg"
+  ],
+  "nova.values.unanswered.12": [
+    "clips/nova/bball-b9a5e8c9020199fd.ogg",
+    "clips/nova/bball-cee649a3478bc9a7.ogg"
+  ],
+  "nova.values.unanswered.13": [
+    "clips/nova/bball-8a346a00b38ebd61.ogg",
+    "clips/nova/bball-96c661690d94d7b3.ogg"
+  ],
+  "nova.values.unanswered.14": [
+    "clips/nova/bball-bd2a0865e96086b3.ogg",
+    "clips/nova/bball-cdf1f2abdfb36a14.ogg"
+  ],
+  "nova.values.unanswered.15": [
+    "clips/nova/bball-8257f6fc4703bc38.ogg",
+    "clips/nova/bball-99b7755b069e2c16.ogg"
+  ],
+  "nova.values.unanswered.16": [
+    "clips/nova/bball-615fbb71eb58b8cd.ogg",
+    "clips/nova/bball-edacc348b42d447c.ogg"
+  ],
+  "nova.values.unanswered.17": [
+    "clips/nova/bball-0bfdb72b1d927307.ogg",
+    "clips/nova/bball-2958251f2661fe16.ogg"
+  ],
+  "nova.values.unanswered.18": [
+    "clips/nova/bball-0dd8df6eb5d0792e.ogg",
+    "clips/nova/bball-0e31e3449762e0fa.ogg"
+  ],
+  "nova.values.unanswered.19": [
+    "clips/nova/bball-2de4b51721ab45fe.ogg",
+    "clips/nova/bball-38e2ec6109d51fb7.ogg"
+  ],
+  "nova.values.unanswered.20": [
+    "clips/nova/bball-39f245d50c528fac.ogg",
+    "clips/nova/bball-8fe86c72b5ab8b7d.ogg"
+  ],
+  "nova.values.unanswered.4": [
+    "clips/nova/bball-616f5677c086616d.ogg",
+    "clips/nova/bball-cd6943e99374f803.ogg"
+  ],
+  "nova.values.unanswered.5": [
+    "clips/nova/bball-4aa05e0d473909be.ogg",
+    "clips/nova/bball-813dae6dcc67366c.ogg"
+  ],
+  "nova.values.unanswered.6": [
+    "clips/nova/bball-22ea5a5b77ccfd03.ogg",
+    "clips/nova/bball-fce4257fd5da5b43.ogg"
+  ],
+  "nova.values.unanswered.7": [
+    "clips/nova/bball-129059c9afad2359.ogg",
+    "clips/nova/bball-14528f59190a819e.ogg"
+  ],
+  "nova.values.unanswered.8": [
+    "clips/nova/bball-99f498f3ca31cde0.ogg",
+    "clips/nova/bball-dd2703e11e9d07c7.ogg"
+  ],
+  "nova.values.unanswered.9": [
+    "clips/nova/bball-00438b822d1da3e8.ogg",
+    "clips/nova/bball-243803021f1d74aa.ogg"
+  ],
+  "nova.values.visible_shot_clock.1": [
+    "clips/nova/bball-2a182f8f6364c665.ogg",
+    "clips/nova/bball-b122968d38554f03.ogg",
+    "clips/nova/bball-fb72aadcb415d76e.ogg"
+  ],
+  "nova.values.visible_shot_clock.10": [
+    "clips/nova/bball-42aff3e24af9457d.ogg",
+    "clips/nova/bball-bf427cb1451daf3b.ogg",
+    "clips/nova/bball-f6f30ce1f8c64297.ogg"
+  ],
+  "nova.values.visible_shot_clock.11": [
+    "clips/nova/bball-0c5dace20055799f.ogg",
+    "clips/nova/bball-5ecefae8a8bfabc0.ogg",
+    "clips/nova/bball-9ee3d9aced888611.ogg"
+  ],
+  "nova.values.visible_shot_clock.12": [
+    "clips/nova/bball-307f1cce70b7b06b.ogg",
+    "clips/nova/bball-47f8e4654117658b.ogg",
+    "clips/nova/bball-fd2418de1f5cf488.ogg"
+  ],
+  "nova.values.visible_shot_clock.13": [
+    "clips/nova/bball-43bfdc9ce53cf306.ogg",
+    "clips/nova/bball-897d3b09bd01740c.ogg",
+    "clips/nova/bball-d6c3926bc736b970.ogg"
+  ],
+  "nova.values.visible_shot_clock.14": [
+    "clips/nova/bball-5df335124f3953b2.ogg",
+    "clips/nova/bball-99fa8f00ac037d03.ogg",
+    "clips/nova/bball-f34e9b92c4b77ed0.ogg"
+  ],
+  "nova.values.visible_shot_clock.15": [
+    "clips/nova/bball-0e5bd49842f3a366.ogg",
+    "clips/nova/bball-6a9b707848417931.ogg",
+    "clips/nova/bball-9e6321d3012da768.ogg"
+  ],
+  "nova.values.visible_shot_clock.16": [
+    "clips/nova/bball-35f2206860900ed1.ogg",
+    "clips/nova/bball-4ad60a53a4ed805a.ogg",
+    "clips/nova/bball-fe24b70f639c71e9.ogg"
+  ],
+  "nova.values.visible_shot_clock.17": [
+    "clips/nova/bball-2a0c7400f59c2aa5.ogg",
+    "clips/nova/bball-3e22d129111176be.ogg",
+    "clips/nova/bball-bbae29787120f362.ogg"
+  ],
+  "nova.values.visible_shot_clock.18": [
+    "clips/nova/bball-783c782f394bb4d0.ogg",
+    "clips/nova/bball-7d6702a8590f4613.ogg",
+    "clips/nova/bball-ce6462293525d38b.ogg"
+  ],
+  "nova.values.visible_shot_clock.19": [
+    "clips/nova/bball-252afade69ddc23e.ogg",
+    "clips/nova/bball-5a32cf0e25ea6d64.ogg",
+    "clips/nova/bball-af55e3c3fb303d3a.ogg"
+  ],
+  "nova.values.visible_shot_clock.2": [
+    "clips/nova/bball-4e251bb5d037c486.ogg",
+    "clips/nova/bball-81807e6d8041196f.ogg",
+    "clips/nova/bball-d0af8033935ce9fb.ogg"
+  ],
+  "nova.values.visible_shot_clock.20": [
+    "clips/nova/bball-418c1319ae1f210c.ogg",
+    "clips/nova/bball-47c3d1f66a292039.ogg",
+    "clips/nova/bball-6f7978de866c0f26.ogg"
+  ],
+  "nova.values.visible_shot_clock.21": [
+    "clips/nova/bball-151a188ab761d0ec.ogg",
+    "clips/nova/bball-622bc9c0cb02b5ba.ogg",
+    "clips/nova/bball-f69b2b2e209f7c46.ogg"
+  ],
+  "nova.values.visible_shot_clock.22": [
+    "clips/nova/bball-7573017c9817bf4a.ogg",
+    "clips/nova/bball-75d8a0de36505da7.ogg",
+    "clips/nova/bball-adbec180b0f0fede.ogg"
+  ],
+  "nova.values.visible_shot_clock.23": [
+    "clips/nova/bball-5f06311b0e581264.ogg",
+    "clips/nova/bball-ae0bfd35337133d1.ogg",
+    "clips/nova/bball-b993b61522f658ac.ogg"
+  ],
+  "nova.values.visible_shot_clock.24": [
+    "clips/nova/bball-0fef6b98fd9cdcbc.ogg",
+    "clips/nova/bball-324c0bdbb6090279.ogg",
+    "clips/nova/bball-f80ee12f8d003925.ogg"
+  ],
+  "nova.values.visible_shot_clock.25": [
+    "clips/nova/bball-3551f61120b482d1.ogg",
+    "clips/nova/bball-9ccad42686628f45.ogg",
+    "clips/nova/bball-9dfd9b7e16674883.ogg"
+  ],
+  "nova.values.visible_shot_clock.26": [
+    "clips/nova/bball-38ac06c299d074d2.ogg",
+    "clips/nova/bball-62c21540d334a529.ogg",
+    "clips/nova/bball-ee6903a5085817e0.ogg"
+  ],
+  "nova.values.visible_shot_clock.27": [
+    "clips/nova/bball-3b6374ce9ad3d0c4.ogg",
+    "clips/nova/bball-e02ad6c1454ec212.ogg",
+    "clips/nova/bball-f7fc2b552815c885.ogg"
+  ],
+  "nova.values.visible_shot_clock.28": [
+    "clips/nova/bball-583091b7f2bfbc48.ogg",
+    "clips/nova/bball-603533ac7f92a1d4.ogg",
+    "clips/nova/bball-61d2516c342e1c5a.ogg"
+  ],
+  "nova.values.visible_shot_clock.29": [
+    "clips/nova/bball-44222b7ca3fee1f9.ogg",
+    "clips/nova/bball-53effc38c98e7c9e.ogg",
+    "clips/nova/bball-9d6f32fdfec1746e.ogg"
+  ],
+  "nova.values.visible_shot_clock.3": [
+    "clips/nova/bball-09d00f9b48342da1.ogg",
+    "clips/nova/bball-4abf0f6d9abcf7f2.ogg",
+    "clips/nova/bball-5f36a95820e05208.ogg"
+  ],
+  "nova.values.visible_shot_clock.30": [
+    "clips/nova/bball-b7b126a8117e7720.ogg",
+    "clips/nova/bball-bc83e3aeb5aefdc2.ogg",
+    "clips/nova/bball-d9444e44a8b6dc4f.ogg"
+  ],
+  "nova.values.visible_shot_clock.4": [
+    "clips/nova/bball-1bcfbf8284b7fbf6.ogg",
+    "clips/nova/bball-e26467786a7af239.ogg",
+    "clips/nova/bball-fee941218eca6198.ogg"
+  ],
+  "nova.values.visible_shot_clock.5": [
+    "clips/nova/bball-405f05ff94a6195e.ogg",
+    "clips/nova/bball-5823ae9401b3667b.ogg",
+    "clips/nova/bball-fa4de2c51b2dc105.ogg"
+  ],
+  "nova.values.visible_shot_clock.6": [
+    "clips/nova/bball-03847474244a4532.ogg",
+    "clips/nova/bball-cc156815f2aac11e.ogg",
+    "clips/nova/bball-f0f57c94b2f8ed79.ogg"
+  ],
+  "nova.values.visible_shot_clock.7": [
+    "clips/nova/bball-066c1a83d31e86f8.ogg",
+    "clips/nova/bball-395f1d38a214870d.ogg",
+    "clips/nova/bball-f9c3f0663d7b331b.ogg"
+  ],
+  "nova.values.visible_shot_clock.8": [
+    "clips/nova/bball-208608f58d75e10f.ogg",
+    "clips/nova/bball-287ee24ce34594cf.ogg",
+    "clips/nova/bball-ef2448d2f556df5b.ogg"
+  ],
+  "nova.values.visible_shot_clock.9": [
+    "clips/nova/bball-460411f488e5a703.ogg",
+    "clips/nova/bball-f19e93ba5c0e4d74.ogg",
+    "clips/nova/bball-f6f8cf4d8ac94151.ogg"
+  ],
+  "ziggy.ball.baseline_receiver": [
+    "clips/ziggy/bball-0d35e10c323836e0.ogg",
+    "clips/ziggy/bball-103601a289fa08ff.ogg",
+    "clips/ziggy/bball-1c359dd5cbe20557.ogg",
+    "clips/ziggy/bball-2302f1c759924716.ogg",
+    "clips/ziggy/bball-2741081ff4a0d121.ogg",
+    "clips/ziggy/bball-282e873ede8d20d0.ogg",
+    "clips/ziggy/bball-2ee9642ee64bd9d7.ogg",
+    "clips/ziggy/bball-396d4c4a7fa45190.ogg",
+    "clips/ziggy/bball-3c022ac50712a491.ogg",
+    "clips/ziggy/bball-4064abc71f1144a9.ogg",
+    "clips/ziggy/bball-581af5911d932f72.ogg",
+    "clips/ziggy/bball-5e1eac079b53cd51.ogg",
+    "clips/ziggy/bball-71179939c4d65b59.ogg",
+    "clips/ziggy/bball-8d7832724df10cbe.ogg",
+    "clips/ziggy/bball-a910c134a4188786.ogg",
+    "clips/ziggy/bball-b0118be1a451c8a8.ogg",
+    "clips/ziggy/bball-b5ed77b4deae4755.ogg",
+    "clips/ziggy/bball-bd3cae7ba35b59d0.ogg",
+    "clips/ziggy/bball-c16cd715d62e03c3.ogg",
+    "clips/ziggy/bball-c58f9b5b46e21831.ogg",
+    "clips/ziggy/bball-ca21a6cd1bee98dc.ogg",
+    "clips/ziggy/bball-e0ce937ed3ded358.ogg",
+    "clips/ziggy/bball-eee601b4ddead8ae.ogg",
+    "clips/ziggy/bball-fd6309c762f9a849.ogg"
+  ],
+  "ziggy.ball.early_swing": [
+    "clips/ziggy/bball-0e02508f8e0d8c76.ogg",
+    "clips/ziggy/bball-11268594f4885b5f.ogg",
+    "clips/ziggy/bball-22dc9cd9e26316e1.ogg",
+    "clips/ziggy/bball-2bd84a8500ca557c.ogg",
+    "clips/ziggy/bball-2ce15f975224df89.ogg",
+    "clips/ziggy/bball-38a4d9ff6d12bd2b.ogg",
+    "clips/ziggy/bball-396f402d8f50fa81.ogg",
+    "clips/ziggy/bball-4c738b28b0612e2b.ogg",
+    "clips/ziggy/bball-4db0c12e68fd2776.ogg",
+    "clips/ziggy/bball-502678b5ceff7510.ogg",
+    "clips/ziggy/bball-67833122b7d81dd3.ogg",
+    "clips/ziggy/bball-68ee08ef3f7b0641.ogg",
+    "clips/ziggy/bball-856ca8fbacb2124c.ogg",
+    "clips/ziggy/bball-993183f1eefbc3a7.ogg",
+    "clips/ziggy/bball-9c606c2e6e9299ac.ogg",
+    "clips/ziggy/bball-a1d53e14570ac732.ogg",
+    "clips/ziggy/bball-a9c4c98d2b50686a.ogg",
+    "clips/ziggy/bball-b165e1142ecf1136.ogg",
+    "clips/ziggy/bball-c20d79537331e963.ogg",
+    "clips/ziggy/bball-e16950dde8d02bee.ogg",
+    "clips/ziggy/bball-f32c701aaef88f26.ogg",
+    "clips/ziggy/bball-f8286f44fc5d214f.ogg",
+    "clips/ziggy/bball-fca2e97c4b8068f9.ogg",
+    "clips/ziggy/bball-fe60982a18439ab7.ogg"
+  ],
+  "ziggy.ball.extra_corner": [
+    "clips/ziggy/bball-031ceb2cd196117e.ogg",
+    "clips/ziggy/bball-09285ac5c05afde3.ogg",
+    "clips/ziggy/bball-13ed2b0fd1ab2347.ogg",
+    "clips/ziggy/bball-2d1e51f215c459ca.ogg",
+    "clips/ziggy/bball-38ac4a21561021df.ogg",
+    "clips/ziggy/bball-4df92a9ee3e85e06.ogg",
+    "clips/ziggy/bball-554f4df7d3b29777.ogg",
+    "clips/ziggy/bball-56485be099c417b6.ogg",
+    "clips/ziggy/bball-57730fb3426bc01e.ogg",
+    "clips/ziggy/bball-60525df045681a9c.ogg",
+    "clips/ziggy/bball-7241dc5ff5168719.ogg",
+    "clips/ziggy/bball-841d8d701e1fabab.ogg",
+    "clips/ziggy/bball-8908c095599d5a5c.ogg",
+    "clips/ziggy/bball-8a7b472f343b09ec.ogg",
+    "clips/ziggy/bball-8cea6431ddd6a9d9.ogg",
+    "clips/ziggy/bball-90247bd94626b50d.ogg",
+    "clips/ziggy/bball-93417794956e9f64.ogg",
+    "clips/ziggy/bball-9fe6b202458b9dd9.ogg",
+    "clips/ziggy/bball-a7c1827f52a392eb.ogg",
+    "clips/ziggy/bball-b2225c55fbdcc9e8.ogg",
+    "clips/ziggy/bball-beb5a7bf33efb14d.ogg",
+    "clips/ziggy/bball-bebfe2636d41faaa.ogg",
+    "clips/ziggy/bball-c100a8b2baa632c3.ogg",
+    "clips/ziggy/bball-f94b545570520b6a.ogg"
+  ],
+  "ziggy.ball.high_post": [
+    "clips/ziggy/bball-06318cafd12e03af.ogg",
+    "clips/ziggy/bball-24b9f1960650a27f.ogg",
+    "clips/ziggy/bball-2ae5598af1e1c55c.ogg",
+    "clips/ziggy/bball-3c24a8a00b9a7e17.ogg",
+    "clips/ziggy/bball-3f0ce311b2e24499.ogg",
+    "clips/ziggy/bball-4f36ec89404da576.ogg",
+    "clips/ziggy/bball-50942b8ce22fa0b3.ogg",
+    "clips/ziggy/bball-57df962217d5c2b8.ogg",
+    "clips/ziggy/bball-5fab32c2763f88bd.ogg",
+    "clips/ziggy/bball-6ba315288dcb1bb6.ogg",
+    "clips/ziggy/bball-73592195365f6b01.ogg",
+    "clips/ziggy/bball-73ff90fe5b6ace32.ogg",
+    "clips/ziggy/bball-7804678fb269882b.ogg",
+    "clips/ziggy/bball-7d452c4a71bbbd80.ogg",
+    "clips/ziggy/bball-878f1d8e9c987e22.ogg",
+    "clips/ziggy/bball-8cd1442a358363fc.ogg",
+    "clips/ziggy/bball-9acb49432b8be217.ogg",
+    "clips/ziggy/bball-af0a0d917b7040f0.ogg",
+    "clips/ziggy/bball-c17dff9e00bd5bc5.ogg",
+    "clips/ziggy/bball-d5302188ece4f451.ogg",
+    "clips/ziggy/bball-d5a60f9f294fefaa.ogg",
+    "clips/ziggy/bball-dd85c23ae5453926.ogg",
+    "clips/ziggy/bball-e6f0fa76cec8867f.ogg",
+    "clips/ziggy/bball-f930b684c7264cb7.ogg"
+  ],
+  "ziggy.ball.paint_kick": [
+    "clips/ziggy/bball-024a555a232872f0.ogg",
+    "clips/ziggy/bball-12bc4eca4a44f520.ogg",
+    "clips/ziggy/bball-458b589dc90ce1ad.ogg",
+    "clips/ziggy/bball-45c7b10770900791.ogg",
+    "clips/ziggy/bball-4bf5e4fae356ac2e.ogg",
+    "clips/ziggy/bball-4eec40d9364c58c9.ogg",
+    "clips/ziggy/bball-50a5dde773e13d89.ogg",
+    "clips/ziggy/bball-551f3368e866cd41.ogg",
+    "clips/ziggy/bball-61397a4ed1567345.ogg",
+    "clips/ziggy/bball-640071280d972490.ogg",
+    "clips/ziggy/bball-66c4dea0fe0a4ae4.ogg",
+    "clips/ziggy/bball-68d063421590b78e.ogg",
+    "clips/ziggy/bball-6fae1f62f0e16c83.ogg",
+    "clips/ziggy/bball-7c7b55a1fe832eb1.ogg",
+    "clips/ziggy/bball-84e5ed058fcc20b2.ogg",
+    "clips/ziggy/bball-8c82972f6f119100.ogg",
+    "clips/ziggy/bball-905fc80286ee523b.ogg",
+    "clips/ziggy/bball-a57b7f49434fcc2d.ogg",
+    "clips/ziggy/bball-a693ec062bb2419a.ogg",
+    "clips/ziggy/bball-a90db975444481d0.ogg",
+    "clips/ziggy/bball-ad8df0d237ce327b.ogg",
+    "clips/ziggy/bball-cb2dd78ccf791f65.ogg",
+    "clips/ziggy/bball-e2d8404db4ba2683.ogg",
+    "clips/ziggy/bball-f243a31071196968.ogg"
+  ],
+  "ziggy.ball.post_reentry": [
+    "clips/ziggy/bball-0e800d43ceda0667.ogg",
+    "clips/ziggy/bball-1e21ff2ed95019b4.ogg",
+    "clips/ziggy/bball-21bdf6af3dafd6d9.ogg",
+    "clips/ziggy/bball-2c230319760913e8.ogg",
+    "clips/ziggy/bball-3e4c382ef26e2856.ogg",
+    "clips/ziggy/bball-4d8ff053a898fcdf.ogg",
+    "clips/ziggy/bball-55f72843ecedb69a.ogg",
+    "clips/ziggy/bball-5751844e1205d038.ogg",
+    "clips/ziggy/bball-57a096a9b43e5068.ogg",
+    "clips/ziggy/bball-57f4560dfc09dd99.ogg",
+    "clips/ziggy/bball-764eb973a7a54148.ogg",
+    "clips/ziggy/bball-814b8f25869879e8.ogg",
+    "clips/ziggy/bball-821268dacc3d1178.ogg",
+    "clips/ziggy/bball-88088542a162569e.ogg",
+    "clips/ziggy/bball-8de5b6ad0dd661f8.ogg",
+    "clips/ziggy/bball-97320e619bde1b3a.ogg",
+    "clips/ziggy/bball-973c010d9cef2c99.ogg",
+    "clips/ziggy/bball-991fc6ec66fefee4.ogg",
+    "clips/ziggy/bball-b2f426ecca8fe5a1.ogg",
+    "clips/ziggy/bball-c26cf5c545a8ba7b.ogg",
+    "clips/ziggy/bball-c8bd877ef6a10e5a.ogg",
+    "clips/ziggy/bball-d2ab31d84ec377bf.ogg",
+    "clips/ziggy/bball-e217ad3bd42d1d18.ogg",
+    "clips/ziggy/bball-fdcc9827c109d33c.ogg"
+  ],
+  "ziggy.ball.reverse_under_pressure": [
+    "clips/ziggy/bball-02c4f10bdd811d4a.ogg",
+    "clips/ziggy/bball-0673be1c55611056.ogg",
+    "clips/ziggy/bball-1e248575ae4bb74f.ogg",
+    "clips/ziggy/bball-200042a44fae45a1.ogg",
+    "clips/ziggy/bball-227a53761464935f.ogg",
+    "clips/ziggy/bball-281f6a2150929c32.ogg",
+    "clips/ziggy/bball-3405d9338ea6c0e1.ogg",
+    "clips/ziggy/bball-3624eaba585eafe0.ogg",
+    "clips/ziggy/bball-3b5816fd311a52de.ogg",
+    "clips/ziggy/bball-3f89af8a09e23e23.ogg",
+    "clips/ziggy/bball-4d09f42e355bb389.ogg",
+    "clips/ziggy/bball-5cbe15759972bb4a.ogg",
+    "clips/ziggy/bball-5e7f0ce6cf0e906b.ogg",
+    "clips/ziggy/bball-64d9668347d9ca19.ogg",
+    "clips/ziggy/bball-68712a43e422d91f.ogg",
+    "clips/ziggy/bball-7656e10d692eb725.ogg",
+    "clips/ziggy/bball-965af930616b632a.ogg",
+    "clips/ziggy/bball-aa7e62bb81f72de4.ogg",
+    "clips/ziggy/bball-ad7fbf309b3105ea.ogg",
+    "clips/ziggy/bball-bbec7b7e9b119920.ogg",
+    "clips/ziggy/bball-c015871e3c095d84.ogg",
+    "clips/ziggy/bball-c21a37fe726b0f12.ogg",
+    "clips/ziggy/bball-f1e32402d593a4f7.ogg",
+    "clips/ziggy/bball-fb6ef589c845f777.ogg"
+  ],
+  "ziggy.ball.skip_reception": [
+    "clips/ziggy/bball-0dc35c7aff8dafc3.ogg",
+    "clips/ziggy/bball-178d6828a3e5496a.ogg",
+    "clips/ziggy/bball-21125010c5be089e.ogg",
+    "clips/ziggy/bball-27ae030b3c869487.ogg",
+    "clips/ziggy/bball-3c6f3f6176475283.ogg",
+    "clips/ziggy/bball-45c64a57edb4f57e.ogg",
+    "clips/ziggy/bball-474b3bb6665a7865.ogg",
+    "clips/ziggy/bball-631649db0714a8b7.ogg",
+    "clips/ziggy/bball-696f6573f276c5a3.ogg",
+    "clips/ziggy/bball-6d235e42f1702e76.ogg",
+    "clips/ziggy/bball-6fea445817e82be9.ogg",
+    "clips/ziggy/bball-73f682c8bfb191ba.ogg",
+    "clips/ziggy/bball-78e66369cc6f2d41.ogg",
+    "clips/ziggy/bball-7e80652c36259917.ogg",
+    "clips/ziggy/bball-81694a4e935b9077.ogg",
+    "clips/ziggy/bball-988ebbc6ac382084.ogg",
+    "clips/ziggy/bball-9f123b87ec7cae9b.ogg",
+    "clips/ziggy/bball-ae88c3add7c0f45a.ogg",
+    "clips/ziggy/bball-b5ced792551ad7d4.ogg",
+    "clips/ziggy/bball-b91c23118dbc40ab.ogg",
+    "clips/ziggy/bball-bf0d9d18b83a5631.ogg",
+    "clips/ziggy/bball-c823296272fb4a67.ogg",
+    "clips/ziggy/bball-d994d06110cd3568.ogg",
+    "clips/ziggy/bball-de4708ac92d1a137.ogg"
+  ],
+  "ziggy.breaks.dead_ball_talk": [
+    "clips/ziggy/bball-0985357e85032834.ogg",
+    "clips/ziggy/bball-1444388a5626b359.ogg",
+    "clips/ziggy/bball-2fec6d65d75bb1c4.ogg",
+    "clips/ziggy/bball-38d4e6d253829104.ogg",
+    "clips/ziggy/bball-3f0831ea956aafa7.ogg",
+    "clips/ziggy/bball-4eea5e75b4792b0e.ogg",
+    "clips/ziggy/bball-5886cdd519011e67.ogg",
+    "clips/ziggy/bball-6070f1353657984f.ogg",
+    "clips/ziggy/bball-64f3c95646300841.ogg",
+    "clips/ziggy/bball-67e2cf121be71ff5.ogg",
+    "clips/ziggy/bball-6e89395f4b5342f1.ogg",
+    "clips/ziggy/bball-7bc64e4fbde7ec40.ogg",
+    "clips/ziggy/bball-8b87864cb35fed70.ogg",
+    "clips/ziggy/bball-9862014f80ef8892.ogg",
+    "clips/ziggy/bball-9906f03dcde640ae.ogg",
+    "clips/ziggy/bball-a696675f21a761d6.ogg",
+    "clips/ziggy/bball-a85b2897ca506488.ogg",
+    "clips/ziggy/bball-b07fc02d8a267e35.ogg",
+    "clips/ziggy/bball-b4f24eb8b3b07b5f.ogg",
+    "clips/ziggy/bball-bbc33b91aa6cd9e7.ogg",
+    "clips/ziggy/bball-c29617a4ae0c35ea.ogg",
+    "clips/ziggy/bball-ce7de0cfd91b7ffb.ogg",
+    "clips/ziggy/bball-d28433acdb6dd64c.ogg",
+    "clips/ziggy/bball-e7e5c6b97dd00e5d.ogg"
+  ],
+  "ziggy.breaks.halftime_look": [
+    "clips/ziggy/bball-07e6ceb64300b032.ogg",
+    "clips/ziggy/bball-2685b7bc00c06938.ogg",
+    "clips/ziggy/bball-2fa8d056dd710a2f.ogg",
+    "clips/ziggy/bball-33496857b05d60bf.ogg",
+    "clips/ziggy/bball-37381126264c07f7.ogg",
+    "clips/ziggy/bball-43b077ea72dce6cd.ogg",
+    "clips/ziggy/bball-4dc25c9239a04831.ogg",
+    "clips/ziggy/bball-6b75477d7233996b.ogg",
+    "clips/ziggy/bball-7056fa72d5517891.ogg",
+    "clips/ziggy/bball-70e7d4fd4384f1fc.ogg",
+    "clips/ziggy/bball-89b054fb72b7e380.ogg",
+    "clips/ziggy/bball-9978f03fb7aa14fa.ogg",
+    "clips/ziggy/bball-99a18170e0023c57.ogg",
+    "clips/ziggy/bball-9f1fee1a06c8b081.ogg",
+    "clips/ziggy/bball-a62ca5b9591b182b.ogg",
+    "clips/ziggy/bball-a65fd5a73d981553.ogg",
+    "clips/ziggy/bball-a7ee01a0d74b4dc5.ogg",
+    "clips/ziggy/bball-b930c9e2ba8f318c.ogg",
+    "clips/ziggy/bball-b9cd8115669eb63f.ogg",
+    "clips/ziggy/bball-b9d5563c403a79b2.ogg",
+    "clips/ziggy/bball-c22017e50343fd48.ogg",
+    "clips/ziggy/bball-ccef0c70420f242a.ogg",
+    "clips/ziggy/bball-e654e73c2241bbb1.ogg",
+    "clips/ziggy/bball-fc90185b20a838d7.ogg"
+  ],
+  "ziggy.breaks.late_draw": [
+    "clips/ziggy/bball-034af05893f8628f.ogg",
+    "clips/ziggy/bball-0685b32a6d39ffaa.ogg",
+    "clips/ziggy/bball-096daf778889dd5e.ogg",
+    "clips/ziggy/bball-0b45bdf3d9880eaf.ogg",
+    "clips/ziggy/bball-23ecda9032d35c26.ogg",
+    "clips/ziggy/bball-258f90fde4783b65.ogg",
+    "clips/ziggy/bball-305327c164647538.ogg",
+    "clips/ziggy/bball-46422fc1713a3a9c.ogg",
+    "clips/ziggy/bball-4db40d379816e9d1.ogg",
+    "clips/ziggy/bball-50323325b8c13857.ogg",
+    "clips/ziggy/bball-56d990651ac0d40d.ogg",
+    "clips/ziggy/bball-75f7c28d9bd4648c.ogg",
+    "clips/ziggy/bball-84c83280b10ffd8e.ogg",
+    "clips/ziggy/bball-86331ce06fce762f.ogg",
+    "clips/ziggy/bball-9045561832718c52.ogg",
+    "clips/ziggy/bball-a3c59b587ff22593.ogg",
+    "clips/ziggy/bball-b041c028d965c3bd.ogg",
+    "clips/ziggy/bball-b212e966f9b0760c.ogg",
+    "clips/ziggy/bball-bcff797a9de5c82b.ogg",
+    "clips/ziggy/bball-d9dbe8d67dfe82d2.ogg",
+    "clips/ziggy/bball-e2ed83ef0ea29f2e.ogg",
+    "clips/ziggy/bball-f212f36e25189ef6.ogg",
+    "clips/ziggy/bball-f73dcbf5ebb02f6d.ogg",
+    "clips/ziggy/bball-f93a6877b80740df.ogg"
+  ],
+  "ziggy.breaks.media_reset": [
+    "clips/ziggy/bball-1b87222e5a779d11.ogg",
+    "clips/ziggy/bball-24500b66f4487029.ogg",
+    "clips/ziggy/bball-255a8449583c2e20.ogg",
+    "clips/ziggy/bball-2fb6a09f0a161eea.ogg",
+    "clips/ziggy/bball-62e9566189c43f4b.ogg",
+    "clips/ziggy/bball-639891c56461f7f9.ogg",
+    "clips/ziggy/bball-64022a332025af57.ogg",
+    "clips/ziggy/bball-670236b14b25b85f.ogg",
+    "clips/ziggy/bball-7767bf2e69b2c5a3.ogg",
+    "clips/ziggy/bball-782d01e49bd0c652.ogg",
+    "clips/ziggy/bball-8713d36bef17b2ed.ogg",
+    "clips/ziggy/bball-906b1af8c2122bee.ogg",
+    "clips/ziggy/bball-90dc0376a08b89c1.ogg",
+    "clips/ziggy/bball-97c30a45c82463f3.ogg",
+    "clips/ziggy/bball-a0edd92f1b825e9b.ogg",
+    "clips/ziggy/bball-aa2efc83b6688459.ogg",
+    "clips/ziggy/bball-b1acd6c1d1d7411a.ogg",
+    "clips/ziggy/bball-b8002d81101841ba.ogg",
+    "clips/ziggy/bball-be0233a032359d79.ogg",
+    "clips/ziggy/bball-d3eec0632544abf6.ogg",
+    "clips/ziggy/bball-d4273ee0ce4c978d.ogg",
+    "clips/ziggy/bball-d8bad242e9c59c92.ogg",
+    "clips/ziggy/bball-e1a4ea2ffc510749.ogg",
+    "clips/ziggy/bball-edfd3a55d481381e.ogg"
+  ],
+  "ziggy.breaks.stop_run": [
+    "clips/ziggy/bball-0390cf181dbd9a4a.ogg",
+    "clips/ziggy/bball-066c48a843e3723c.ogg",
+    "clips/ziggy/bball-17b032d3bdb5ad97.ogg",
+    "clips/ziggy/bball-25bad492212d85e5.ogg",
+    "clips/ziggy/bball-3522774061eaadbe.ogg",
+    "clips/ziggy/bball-5824013e014ebb97.ogg",
+    "clips/ziggy/bball-66dd03b4ddcb58af.ogg",
+    "clips/ziggy/bball-736ff628e21b4b43.ogg",
+    "clips/ziggy/bball-73df7ab819016dfa.ogg",
+    "clips/ziggy/bball-7a246329958997f9.ogg",
+    "clips/ziggy/bball-7f024c050b7a5403.ogg",
+    "clips/ziggy/bball-87549dac7703082d.ogg",
+    "clips/ziggy/bball-8ed7fa67b634316d.ogg",
+    "clips/ziggy/bball-91895ffa8a61e63b.ogg",
+    "clips/ziggy/bball-b4f3aa86a7da024c.ogg",
+    "clips/ziggy/bball-c05ad5f7b4912bc2.ogg",
+    "clips/ziggy/bball-c739e15eb2f8a54b.ogg",
+    "clips/ziggy/bball-cd517314ca4483fc.ogg",
+    "clips/ziggy/bball-d25c16e0a57b0156.ogg",
+    "clips/ziggy/bball-d813cefa9b8749fb.ogg",
+    "clips/ziggy/bball-e0cb3078e48e27cf.ogg",
+    "clips/ziggy/bball-f3348a015940dc07.ogg",
+    "clips/ziggy/bball-fc0b309f75c2bedc.ogg",
+    "clips/ziggy/bball-ff72c893fba97086.ogg"
+  ],
+  "ziggy.breaks.sub_timeout": [
+    "clips/ziggy/bball-18f4c18860405f4f.ogg",
+    "clips/ziggy/bball-2e3a241e0d4c0fc9.ogg",
+    "clips/ziggy/bball-4421f8a50f20fcd5.ogg",
+    "clips/ziggy/bball-451f430417b59ef9.ogg",
+    "clips/ziggy/bball-5a85867d63690390.ogg",
+    "clips/ziggy/bball-66248da9107d7149.ogg",
+    "clips/ziggy/bball-6daceb2625aae61f.ogg",
+    "clips/ziggy/bball-76671497a300493a.ogg",
+    "clips/ziggy/bball-78699e295d5e4a98.ogg",
+    "clips/ziggy/bball-897559190f72efd0.ogg",
+    "clips/ziggy/bball-9561ecdf49b75162.ogg",
+    "clips/ziggy/bball-983b954afa855ab1.ogg",
+    "clips/ziggy/bball-addb3a942423181c.ogg",
+    "clips/ziggy/bball-c11472ad2bb1983a.ogg",
+    "clips/ziggy/bball-c1dc8c2ae527522f.ogg",
+    "clips/ziggy/bball-c27e32ecfa30939f.ogg",
+    "clips/ziggy/bball-cd6d2d16cf71ce74.ogg",
+    "clips/ziggy/bball-dc66bcf165c1190b.ogg",
+    "clips/ziggy/bball-dd50175289859e10.ogg",
+    "clips/ziggy/bball-e556fad84e6a80ad.ogg",
+    "clips/ziggy/bball-eb1c9a9be790248b.ogg",
+    "clips/ziggy/bball-ec212c86e1f2ee5e.ogg",
+    "clips/ziggy/bball-f5abb1e2997f7067.ogg",
+    "clips/ziggy/bball-fe1aa6dc1273fdb0.ogg"
+  ],
+  "ziggy.clock.half_setup": [
+    "clips/ziggy/bball-078cb667f190640d.ogg",
+    "clips/ziggy/bball-0d14a5d8d0125811.ogg",
+    "clips/ziggy/bball-2b690cb7dd9fe9fc.ogg",
+    "clips/ziggy/bball-33fa2eb8fa98b19f.ogg",
+    "clips/ziggy/bball-3d15d1e2c50d6688.ogg",
+    "clips/ziggy/bball-53c764edfb3f641d.ogg",
+    "clips/ziggy/bball-54d68e6a488326b4.ogg",
+    "clips/ziggy/bball-6272d68522a2a83e.ogg",
+    "clips/ziggy/bball-8565289fd79e4873.ogg",
+    "clips/ziggy/bball-8f9be83051ae5b60.ogg",
+    "clips/ziggy/bball-92b5ab24adf568bb.ogg",
+    "clips/ziggy/bball-97d001d436fd4bba.ogg",
+    "clips/ziggy/bball-a20b016ed2784d56.ogg",
+    "clips/ziggy/bball-a7938b135a7fed70.ogg",
+    "clips/ziggy/bball-ace7b3054edda68d.ogg",
+    "clips/ziggy/bball-d7e132370c4b3ee6.ogg",
+    "clips/ziggy/bball-df52b08abf0bed9a.ogg",
+    "clips/ziggy/bball-e0ce609fb49938b8.ogg",
+    "clips/ziggy/bball-e69350d47fad17c4.ogg",
+    "clips/ziggy/bball-e74ed8e8224fb31a.ogg",
+    "clips/ziggy/bball-e9af994fead9e485.ogg",
+    "clips/ziggy/bball-f018c900f43c3257.ogg",
+    "clips/ziggy/bball-f5d304b1beeddb1e.ogg",
+    "clips/ziggy/bball-fc68731d030053b5.ogg"
+  ],
+  "ziggy.clock.last_hold": [
+    "clips/ziggy/bball-000ead2f1efecae8.ogg",
+    "clips/ziggy/bball-131a74fd5d15063f.ogg",
+    "clips/ziggy/bball-176ebbdc32be417a.ogg",
+    "clips/ziggy/bball-1b41c8a10bbcce71.ogg",
+    "clips/ziggy/bball-1cdb1fed244e9844.ogg",
+    "clips/ziggy/bball-26036eb0e9115fc0.ogg",
+    "clips/ziggy/bball-298565a40356ba81.ogg",
+    "clips/ziggy/bball-2eedfc07142eafd0.ogg",
+    "clips/ziggy/bball-3b9c44167d1899f2.ogg",
+    "clips/ziggy/bball-3d44c2c4c717958b.ogg",
+    "clips/ziggy/bball-5664d7e0e470079d.ogg",
+    "clips/ziggy/bball-6c0765965c7605b5.ogg",
+    "clips/ziggy/bball-7dec2a3959d3dfc9.ogg",
+    "clips/ziggy/bball-8d0d7c418714906c.ogg",
+    "clips/ziggy/bball-af369c67ea5aa5a6.ogg",
+    "clips/ziggy/bball-b3be1e81c5e12e87.ogg",
+    "clips/ziggy/bball-b3d1f9d008450b02.ogg",
+    "clips/ziggy/bball-b4de53f13deada36.ogg",
+    "clips/ziggy/bball-bd75836df296d81f.ogg",
+    "clips/ziggy/bball-e17689c33bf7602a.ogg",
+    "clips/ziggy/bball-e59021cd1c794b20.ogg",
+    "clips/ziggy/bball-f8393acbb20c9e6b.ogg",
+    "clips/ziggy/bball-f85dd98ad80e8e05.ogg",
+    "clips/ziggy/bball-fc0f7f923aea0904.ogg"
+  ],
+  "ziggy.clock.low_active": [
+    "clips/ziggy/bball-05f1437cd14069f6.ogg",
+    "clips/ziggy/bball-06f59d4b3351bc60.ogg",
+    "clips/ziggy/bball-13f1591dc532c6bc.ogg",
+    "clips/ziggy/bball-1dffd21efee6cc8b.ogg",
+    "clips/ziggy/bball-2289e90ef9102e9f.ogg",
+    "clips/ziggy/bball-28763a6c329b509a.ogg",
+    "clips/ziggy/bball-2b0baea0b16663f5.ogg",
+    "clips/ziggy/bball-325b5b69dc4263a8.ogg",
+    "clips/ziggy/bball-42be244fc29f1a01.ogg",
+    "clips/ziggy/bball-43ad4f5e8edb93ea.ogg",
+    "clips/ziggy/bball-47e228f66de3426a.ogg",
+    "clips/ziggy/bball-4db47f3fb0a2cec8.ogg",
+    "clips/ziggy/bball-5d30789b8ce06f14.ogg",
+    "clips/ziggy/bball-63c17e16f049a725.ogg",
+    "clips/ziggy/bball-6f4a13f369a6fb7f.ogg",
+    "clips/ziggy/bball-7e5dd443e9a766ea.ogg",
+    "clips/ziggy/bball-8672cd8f2673b512.ogg",
+    "clips/ziggy/bball-89eca9d01315a1f8.ogg",
+    "clips/ziggy/bball-8dc7c3fc9f3dd175.ogg",
+    "clips/ziggy/bball-ab3a102193c2ff59.ogg",
+    "clips/ziggy/bball-b31b1eb9a4e10145.ogg",
+    "clips/ziggy/bball-d8f15876544bba85.ogg",
+    "clips/ziggy/bball-ee1d2fd5a4ee5384.ogg",
+    "clips/ziggy/bball-fb11762c75ff3ad1.ogg"
+  ],
+  "ziggy.clock.protect_lead": [
+    "clips/ziggy/bball-036fadeef7d8b122.ogg",
+    "clips/ziggy/bball-13e1884b1ff23b9a.ogg",
+    "clips/ziggy/bball-34e37136a837a4d5.ogg",
+    "clips/ziggy/bball-3736cb6869c5f344.ogg",
+    "clips/ziggy/bball-49f74da875e12ada.ogg",
+    "clips/ziggy/bball-4c265260d005fdb3.ogg",
+    "clips/ziggy/bball-5b654530ca274532.ogg",
+    "clips/ziggy/bball-5bbd6c255ab32bc5.ogg",
+    "clips/ziggy/bball-660eab33941604a9.ogg",
+    "clips/ziggy/bball-6c5ea87fa6e5357c.ogg",
+    "clips/ziggy/bball-6f7f665ffd7d1d31.ogg",
+    "clips/ziggy/bball-78fa764e81666dcd.ogg",
+    "clips/ziggy/bball-79c2d933cf27c08a.ogg",
+    "clips/ziggy/bball-7e47206cbc149d87.ogg",
+    "clips/ziggy/bball-835d9e618c0591c9.ogg",
+    "clips/ziggy/bball-884d7fef33fa3458.ogg",
+    "clips/ziggy/bball-994f6be3d5ff1f87.ogg",
+    "clips/ziggy/bball-a15f119caade8d32.ogg",
+    "clips/ziggy/bball-a163079e1bdc9ec5.ogg",
+    "clips/ziggy/bball-b863977bbe6a40e0.ogg",
+    "clips/ziggy/bball-bd3b01d2670e8444.ogg",
+    "clips/ziggy/bball-d98eb43a2f723451.ogg",
+    "clips/ziggy/bball-dcaa50ad59e37d10.ogg",
+    "clips/ziggy/bball-e660e11b22c8a4f4.ogg"
+  ],
+  "ziggy.clock.trail_quick": [
+    "clips/ziggy/bball-09d720813312f39c.ogg",
+    "clips/ziggy/bball-0be51aaebb8bc1c6.ogg",
+    "clips/ziggy/bball-1b7696657a5fc202.ogg",
+    "clips/ziggy/bball-1bb33a90a524f82e.ogg",
+    "clips/ziggy/bball-258660c34183d16b.ogg",
+    "clips/ziggy/bball-260d4f286fd9fdf1.ogg",
+    "clips/ziggy/bball-2795ca5d8f5e97e4.ogg",
+    "clips/ziggy/bball-504efef3c223f7ac.ogg",
+    "clips/ziggy/bball-6bfd7d7b1252032d.ogg",
+    "clips/ziggy/bball-732a7e8d2156a1ce.ogg",
+    "clips/ziggy/bball-7dbe16056637ee3b.ogg",
+    "clips/ziggy/bball-87f1e1333b951f29.ogg",
+    "clips/ziggy/bball-9996375bc1047838.ogg",
+    "clips/ziggy/bball-a35d947a41c84c53.ogg",
+    "clips/ziggy/bball-aaa17e3551708f11.ogg",
+    "clips/ziggy/bball-b1ed9ff2e2781654.ogg",
+    "clips/ziggy/bball-bc3e89e8f17c57da.ogg",
+    "clips/ziggy/bball-c20aee7f6bb8a0f2.ogg",
+    "clips/ziggy/bball-c5425f2be6ac2bfb.ogg",
+    "clips/ziggy/bball-ce078fce9899cd54.ogg",
+    "clips/ziggy/bball-d2ade8ab3192f67e.ogg",
+    "clips/ziggy/bball-d3c7e93d9f290e88.ogg",
+    "clips/ziggy/bball-e66dbfd4e5fc93f6.ogg",
+    "clips/ziggy/bball-f0375ff9eb49af54.ogg"
+  ],
+  "ziggy.clock.two_for_one": [
+    "clips/ziggy/bball-11145d144e11a270.ogg",
+    "clips/ziggy/bball-16d159b72a938706.ogg",
+    "clips/ziggy/bball-1a0aeef0ac49310d.ogg",
+    "clips/ziggy/bball-2f7145ccd59006d4.ogg",
+    "clips/ziggy/bball-5435e5fc9a7e9047.ogg",
+    "clips/ziggy/bball-5f1a113b3a5def51.ogg",
+    "clips/ziggy/bball-673f845206846c81.ogg",
+    "clips/ziggy/bball-67b01833b1ee8e8d.ogg",
+    "clips/ziggy/bball-6cf7aff10ada33fb.ogg",
+    "clips/ziggy/bball-6f478fa035e47559.ogg",
+    "clips/ziggy/bball-7b8202af2a35cd4d.ogg",
+    "clips/ziggy/bball-85e15b6860e111e9.ogg",
+    "clips/ziggy/bball-8a90c6a68893dfdb.ogg",
+    "clips/ziggy/bball-ae32eadf864793bf.ogg",
+    "clips/ziggy/bball-af59838219cc6c5a.ogg",
+    "clips/ziggy/bball-b25e6c446586e664.ogg",
+    "clips/ziggy/bball-bbe40dd38db16b88.ogg",
+    "clips/ziggy/bball-bd1b69998065d65b.ogg",
+    "clips/ziggy/bball-c5fe789f74cd91d9.ogg",
+    "clips/ziggy/bball-d5071131323a4771.ogg",
+    "clips/ziggy/bball-d9651941cd668370.ogg",
+    "clips/ziggy/bball-e95072a977ad2dd4.ogg",
+    "clips/ziggy/bball-fadde6db86c288ba.ogg",
+    "clips/ziggy/bball-fef463df6cd5df83.ogg"
+  ],
+  "ziggy.foul.and_one": [
+    "clips/ziggy/bball-0f2e71be4f337ada.ogg",
+    "clips/ziggy/bball-1b2eaed26a191ca7.ogg",
+    "clips/ziggy/bball-2023b1f23a3355c8.ogg",
+    "clips/ziggy/bball-3323dc7bc2879e6c.ogg",
+    "clips/ziggy/bball-34ee942512540aea.ogg",
+    "clips/ziggy/bball-3ac4cdb80e319537.ogg",
+    "clips/ziggy/bball-3b0440a8e598bafb.ogg",
+    "clips/ziggy/bball-3f15dab787a97611.ogg",
+    "clips/ziggy/bball-47d6326227e30a2a.ogg",
+    "clips/ziggy/bball-536e51bdc170b7b4.ogg",
+    "clips/ziggy/bball-62f48d5d1e09e27d.ogg",
+    "clips/ziggy/bball-6c3d5c5dfce94ea2.ogg",
+    "clips/ziggy/bball-86235eeaf426ffae.ogg",
+    "clips/ziggy/bball-896be3cc130b9c43.ogg",
+    "clips/ziggy/bball-8c867e7029fd926a.ogg",
+    "clips/ziggy/bball-8e8afa1450f8c719.ogg",
+    "clips/ziggy/bball-8f884c2142482b55.ogg",
+    "clips/ziggy/bball-97ae6646d54c9de0.ogg",
+    "clips/ziggy/bball-9b6e1d363adf443a.ogg",
+    "clips/ziggy/bball-a7184cebb60d6ffa.ogg",
+    "clips/ziggy/bball-ce009366f860220a.ogg",
+    "clips/ziggy/bball-d6cd60931ec6c54b.ogg",
+    "clips/ziggy/bball-e73008ab60d60375.ogg",
+    "clips/ziggy/bball-f4e9c53e3224040f.ogg"
+  ],
+  "ziggy.foul.early_trouble": [
+    "clips/ziggy/bball-079aae91b67ec096.ogg",
+    "clips/ziggy/bball-171fbfc8c1a7be8f.ogg",
+    "clips/ziggy/bball-21f415df8eae2a3e.ogg",
+    "clips/ziggy/bball-24be75554d8686da.ogg",
+    "clips/ziggy/bball-350edbb91ba83ca4.ogg",
+    "clips/ziggy/bball-3c4e3990cd7413da.ogg",
+    "clips/ziggy/bball-3c6960b92c52e01a.ogg",
+    "clips/ziggy/bball-3d690533c36beb38.ogg",
+    "clips/ziggy/bball-4247cfd6b253d10a.ogg",
+    "clips/ziggy/bball-591e201157cc20f7.ogg",
+    "clips/ziggy/bball-6055fdb087292971.ogg",
+    "clips/ziggy/bball-7a0d8cbf24427c6a.ogg",
+    "clips/ziggy/bball-8da50bff0d0f2163.ogg",
+    "clips/ziggy/bball-a28b38c63c98ee6f.ogg",
+    "clips/ziggy/bball-a54344d05a404f0a.ogg",
+    "clips/ziggy/bball-a80276bf47692241.ogg",
+    "clips/ziggy/bball-b7c5a3d8662529eb.ogg",
+    "clips/ziggy/bball-dd4bb017ef7dbe88.ogg",
+    "clips/ziggy/bball-e7dac35f6e703b4a.ogg",
+    "clips/ziggy/bball-ea0457c6b9bb532a.ogg",
+    "clips/ziggy/bball-ea2a1ae4c851b1b2.ogg",
+    "clips/ziggy/bball-f684f23f7f4029be.ogg",
+    "clips/ziggy/bball-f88e2c76559e3de2.ogg",
+    "clips/ziggy/bball-fe7df654ef2e1c5c.ogg"
+  ],
+  "ziggy.foul.fouled_out": [
+    "clips/ziggy/bball-1e1560985e07d05f.ogg",
+    "clips/ziggy/bball-2195c50092f1c571.ogg",
+    "clips/ziggy/bball-24d886e087871a31.ogg",
+    "clips/ziggy/bball-2facb645db40985b.ogg",
+    "clips/ziggy/bball-3cec45eafd405754.ogg",
+    "clips/ziggy/bball-598dc8ae3e5328c2.ogg",
+    "clips/ziggy/bball-63f323c4a3095ea3.ogg",
+    "clips/ziggy/bball-7d0cd81e21dc7375.ogg",
+    "clips/ziggy/bball-817779b7137438ca.ogg",
+    "clips/ziggy/bball-81b6571ba5d09536.ogg",
+    "clips/ziggy/bball-8f099bca1ab6989b.ogg",
+    "clips/ziggy/bball-9b39f36ea41d1f6a.ogg",
+    "clips/ziggy/bball-9fb237821dcaed22.ogg",
+    "clips/ziggy/bball-a56c021875172542.ogg",
+    "clips/ziggy/bball-ad3309de8474bf4c.ogg",
+    "clips/ziggy/bball-b6c74170982b4aad.ogg",
+    "clips/ziggy/bball-c39362fa5e433467.ogg",
+    "clips/ziggy/bball-cdebdceeda6ab6bb.ogg",
+    "clips/ziggy/bball-cfa5c3391a37cf63.ogg",
+    "clips/ziggy/bball-d4028fa2d60d1d7a.ogg",
+    "clips/ziggy/bball-dff4cbae0e2f76de.ogg",
+    "clips/ziggy/bball-ecb248a133025e8e.ogg",
+    "clips/ziggy/bball-f3aa5df7db818dda.ogg",
+    "clips/ziggy/bball-ffe450e3b3c29dcd.ogg"
+  ],
+  "ziggy.foul.illegal_screen": [
+    "clips/ziggy/bball-0b42b0479fa33a88.ogg",
+    "clips/ziggy/bball-24ab19b9405aa28f.ogg",
+    "clips/ziggy/bball-2722e33298334670.ogg",
+    "clips/ziggy/bball-279ca6daca5e1b1e.ogg",
+    "clips/ziggy/bball-37224d9ca3eabf7d.ogg",
+    "clips/ziggy/bball-3c86aa92952d9dd8.ogg",
+    "clips/ziggy/bball-3f5432f70b652fad.ogg",
+    "clips/ziggy/bball-5930bc7b1d6ee848.ogg",
+    "clips/ziggy/bball-5c261a435857e2a0.ogg",
+    "clips/ziggy/bball-6501eb7d55b9724c.ogg",
+    "clips/ziggy/bball-6865c5eb160aba25.ogg",
+    "clips/ziggy/bball-798c4c993fd3757b.ogg",
+    "clips/ziggy/bball-870ab71d0157e3f3.ogg",
+    "clips/ziggy/bball-93173f0205222971.ogg",
+    "clips/ziggy/bball-9b57a6d55b0eaa37.ogg",
+    "clips/ziggy/bball-bf31d70abb57babd.ogg",
+    "clips/ziggy/bball-c6d1b879ac036474.ogg",
+    "clips/ziggy/bball-d08ee02d2b253dca.ogg",
+    "clips/ziggy/bball-d3a506bede28c879.ogg",
+    "clips/ziggy/bball-d8fe3ff0efb88ece.ogg",
+    "clips/ziggy/bball-db0afa19111771d6.ogg",
+    "clips/ziggy/bball-eb303b03b5a81124.ogg",
+    "clips/ziggy/bball-f061deffeef7c282.ogg",
+    "clips/ziggy/bball-f8f191416feffdd3.ogg"
+  ],
+  "ziggy.foul.late_reach": [
+    "clips/ziggy/bball-08f35aa40236fcde.ogg",
+    "clips/ziggy/bball-253a06b6d7f82da5.ogg",
+    "clips/ziggy/bball-25d3544a118601dd.ogg",
+    "clips/ziggy/bball-28e4046e16013ff8.ogg",
+    "clips/ziggy/bball-498bcb1ac2dfaf0f.ogg",
+    "clips/ziggy/bball-4fed434a95ab64b1.ogg",
+    "clips/ziggy/bball-507852d638e01370.ogg",
+    "clips/ziggy/bball-5771077ce53d03ae.ogg",
+    "clips/ziggy/bball-640faba72586cd64.ogg",
+    "clips/ziggy/bball-75426ace32bfabe9.ogg",
+    "clips/ziggy/bball-78cf3d9d34d3ada8.ogg",
+    "clips/ziggy/bball-7fd861764c138b6b.ogg",
+    "clips/ziggy/bball-80b811d5b0047dc2.ogg",
+    "clips/ziggy/bball-85224f27e41335c7.ogg",
+    "clips/ziggy/bball-9c4f30681d221850.ogg",
+    "clips/ziggy/bball-ab2e3d8642613390.ogg",
+    "clips/ziggy/bball-afb2a6f9e032e154.ogg",
+    "clips/ziggy/bball-b4629a5c2080b514.ogg",
+    "clips/ziggy/bball-bc963a2c21287b43.ogg",
+    "clips/ziggy/bball-cad5aeca8bfd41b7.ogg",
+    "clips/ziggy/bball-d23d1b9130457d7c.ogg",
+    "clips/ziggy/bball-ec24f36dc3054d0e.ogg",
+    "clips/ziggy/bball-f2647a996f39c27f.ogg",
+    "clips/ziggy/bball-f929aa208c25bbc4.ogg"
+  ],
+  "ziggy.foul.late_trouble": [
+    "clips/ziggy/bball-000bf7dc1d49701b.ogg",
+    "clips/ziggy/bball-07653a0c956a804f.ogg",
+    "clips/ziggy/bball-19b0f55500050533.ogg",
+    "clips/ziggy/bball-2534c867bb56df42.ogg",
+    "clips/ziggy/bball-2e1172094d9eb976.ogg",
+    "clips/ziggy/bball-3045acb3242a07f3.ogg",
+    "clips/ziggy/bball-327238d206de73b6.ogg",
+    "clips/ziggy/bball-3657c59a3d1d9166.ogg",
+    "clips/ziggy/bball-412e0bd78cb69268.ogg",
+    "clips/ziggy/bball-4652adae63f66faa.ogg",
+    "clips/ziggy/bball-4de99f0ac6ab9a89.ogg",
+    "clips/ziggy/bball-5f427eae990b6b43.ogg",
+    "clips/ziggy/bball-61ce6a47cf028507.ogg",
+    "clips/ziggy/bball-80e2ae92f4518c10.ogg",
+    "clips/ziggy/bball-85b6bf95576e12f6.ogg",
+    "clips/ziggy/bball-a2490c1139064f65.ogg",
+    "clips/ziggy/bball-adde31078c39c0b8.ogg",
+    "clips/ziggy/bball-aee9fc6507426239.ogg",
+    "clips/ziggy/bball-b4f22318dba2950d.ogg",
+    "clips/ziggy/bball-b900457f3f8eec40.ogg",
+    "clips/ziggy/bball-cef44816f31aa7da.ogg",
+    "clips/ziggy/bball-cf76c6ab685a63fa.ogg",
+    "clips/ziggy/bball-deba17f0c98819b5.ogg",
+    "clips/ziggy/bball-ed0e7b3c8d70da6f.ogg"
+  ],
+  "ziggy.foul.loose_ball": [
+    "clips/ziggy/bball-0100c5b02bf82563.ogg",
+    "clips/ziggy/bball-10f52d34af8ef185.ogg",
+    "clips/ziggy/bball-135bc505784eff35.ogg",
+    "clips/ziggy/bball-1c322292c14fed6b.ogg",
+    "clips/ziggy/bball-25c8697cbab1a3f0.ogg",
+    "clips/ziggy/bball-4921279126cc9b91.ogg",
+    "clips/ziggy/bball-5163c4166c061a46.ogg",
+    "clips/ziggy/bball-524c8962e4cafbca.ogg",
+    "clips/ziggy/bball-5b1ac0e399dacdbf.ogg",
+    "clips/ziggy/bball-5f80b362101b92eb.ogg",
+    "clips/ziggy/bball-63aabea880c4ffaa.ogg",
+    "clips/ziggy/bball-74472c56af6bbd62.ogg",
+    "clips/ziggy/bball-79b7566c92b3ecbe.ogg",
+    "clips/ziggy/bball-834609a4fe1dec8b.ogg",
+    "clips/ziggy/bball-9960a2d1a62dd163.ogg",
+    "clips/ziggy/bball-aa28ad89def176dd.ogg",
+    "clips/ziggy/bball-ac3acad5d0b692a0.ogg",
+    "clips/ziggy/bball-b5158a02f6e735c2.ogg",
+    "clips/ziggy/bball-c7a1c9eea5fbfa81.ogg",
+    "clips/ziggy/bball-cb2e090f39240a7e.ogg",
+    "clips/ziggy/bball-d1639c66a057adb5.ogg",
+    "clips/ziggy/bball-d57432bd69c4dbf8.ogg",
+    "clips/ziggy/bball-ee839f9c7753ed5b.ogg",
+    "clips/ziggy/bball-fd6d31052b3e1652.ogg"
+  ],
+  "ziggy.free_throw.front_end_miss": [
+    "clips/ziggy/bball-06ed10f72e1d1e8d.ogg",
+    "clips/ziggy/bball-0b1f5008b9a0382d.ogg",
+    "clips/ziggy/bball-1d52f9fb7187eedb.ogg",
+    "clips/ziggy/bball-4798506c733ecce0.ogg",
+    "clips/ziggy/bball-6589b4a67a1af6cc.ogg",
+    "clips/ziggy/bball-663832511e6393cd.ogg",
+    "clips/ziggy/bball-7402dc7aa38d1a73.ogg",
+    "clips/ziggy/bball-8032179830f1a9b4.ogg",
+    "clips/ziggy/bball-8533d961d6c8d57a.ogg",
+    "clips/ziggy/bball-979ff48c0883921a.ogg",
+    "clips/ziggy/bball-a6d24f873742681e.ogg",
+    "clips/ziggy/bball-ad93b482106563fd.ogg",
+    "clips/ziggy/bball-b51e2fe8bad74fe8.ogg",
+    "clips/ziggy/bball-bb3e8f5da9949644.ogg",
+    "clips/ziggy/bball-c2f3292ce5c7f538.ogg",
+    "clips/ziggy/bball-cbb2b34549ee2bf7.ogg",
+    "clips/ziggy/bball-cd00b66f3fa5616e.ogg",
+    "clips/ziggy/bball-d22de597c167db32.ogg"
+  ],
+  "ziggy.free_throw.last_live": [
+    "clips/ziggy/bball-04a13372a04edb54.ogg",
+    "clips/ziggy/bball-0531b425072ce647.ogg",
+    "clips/ziggy/bball-06ef6d6767254fcb.ogg",
+    "clips/ziggy/bball-151f8e1d6535587c.ogg",
+    "clips/ziggy/bball-15404b2e97611f43.ogg",
+    "clips/ziggy/bball-20dfffef178c4277.ogg",
+    "clips/ziggy/bball-2a255fb7b2837774.ogg",
+    "clips/ziggy/bball-32f81633e284fb41.ogg",
+    "clips/ziggy/bball-39e7d4ed251b1be0.ogg",
+    "clips/ziggy/bball-3b46d3362f23bbb8.ogg",
+    "clips/ziggy/bball-40b9530002014db9.ogg",
+    "clips/ziggy/bball-5a2219cbb4f2e22e.ogg",
+    "clips/ziggy/bball-5e5a1bfc04406470.ogg",
+    "clips/ziggy/bball-5fab054e4af87866.ogg",
+    "clips/ziggy/bball-64f954379a159aea.ogg",
+    "clips/ziggy/bball-662e213c674ab358.ogg",
+    "clips/ziggy/bball-68651689aeea9772.ogg",
+    "clips/ziggy/bball-96e57fbb3468bec4.ogg",
+    "clips/ziggy/bball-977bc42f0e669ca6.ogg",
+    "clips/ziggy/bball-af7498e1cb881cf2.ogg",
+    "clips/ziggy/bball-c8733019a7ae2829.ogg",
+    "clips/ziggy/bball-dec5ee5810e9e124.ogg",
+    "clips/ziggy/bball-df5bdc053e0a5806.ogg",
+    "clips/ziggy/bball-ea69bfcfbb528ce2.ogg"
+  ],
+  "ziggy.free_throw.late_extend": [
+    "clips/ziggy/bball-00ee00c0534d7ab8.ogg",
+    "clips/ziggy/bball-30cf1b63740fdf3b.ogg",
+    "clips/ziggy/bball-3a495e976efc5fc2.ogg",
+    "clips/ziggy/bball-3f75a998c50e9911.ogg",
+    "clips/ziggy/bball-4073eb7f392b85bb.ogg",
+    "clips/ziggy/bball-43928bc0074c04ac.ogg",
+    "clips/ziggy/bball-450a3cdfd7571ca7.ogg",
+    "clips/ziggy/bball-49fcd95ac1c1d45e.ogg",
+    "clips/ziggy/bball-5c845ed386d4aaff.ogg",
+    "clips/ziggy/bball-79a9064d72e2886f.ogg",
+    "clips/ziggy/bball-7e9da877be1f550b.ogg",
+    "clips/ziggy/bball-805c25399df103bf.ogg",
+    "clips/ziggy/bball-8755fb43c93cb3f2.ogg",
+    "clips/ziggy/bball-897cd0596fd509a2.ogg",
+    "clips/ziggy/bball-8f9eb1017a92b41c.ogg",
+    "clips/ziggy/bball-924ae99d1e20c8f3.ogg",
+    "clips/ziggy/bball-92ade6298fbf2c99.ogg",
+    "clips/ziggy/bball-a8c585ae701299dc.ogg",
+    "clips/ziggy/bball-c160217060372942.ogg",
+    "clips/ziggy/bball-c9d44207fc9831a2.ogg",
+    "clips/ziggy/bball-d2ad090a86789bf0.ogg",
+    "clips/ziggy/bball-d7fe024690824fa7.ogg",
+    "clips/ziggy/bball-df3d27f74b3244da.ogg",
+    "clips/ziggy/bball-f6d755c7a68aae39.ogg"
+  ],
+  "ziggy.free_throw.need_both": [
+    "clips/ziggy/bball-0867ca54b4a7170f.ogg",
+    "clips/ziggy/bball-0ce9f2b85db54d20.ogg",
+    "clips/ziggy/bball-1f79c14cbbf67036.ogg",
+    "clips/ziggy/bball-20a3c83fe8952b4d.ogg",
+    "clips/ziggy/bball-2a45bb8e9705e879.ogg",
+    "clips/ziggy/bball-301b0484a4398891.ogg",
+    "clips/ziggy/bball-5583ecfe30e2e11a.ogg",
+    "clips/ziggy/bball-6b874cc8e70705c3.ogg",
+    "clips/ziggy/bball-7d5fe1741e33bea0.ogg",
+    "clips/ziggy/bball-81542e16969c07e4.ogg",
+    "clips/ziggy/bball-918dec5ac0bba40f.ogg",
+    "clips/ziggy/bball-a6115c9efacd4260.ogg",
+    "clips/ziggy/bball-a762356265912307.ogg",
+    "clips/ziggy/bball-c6d16e26741e6004.ogg",
+    "clips/ziggy/bball-c719d62f2c691a0c.ogg",
+    "clips/ziggy/bball-c916b10a1110f857.ogg",
+    "clips/ziggy/bball-d5ce7f8e68fbe6ef.ogg",
+    "clips/ziggy/bball-d882cf787e5a4c2b.ogg",
+    "clips/ziggy/bball-d9cc862a497173b8.ogg",
+    "clips/ziggy/bball-e05f244cd307869d.ogg",
+    "clips/ziggy/bball-ef1a04f02c10efdc.ogg",
+    "clips/ziggy/bball-f0606060dcf02389.ogg",
+    "clips/ziggy/bball-f42649b7bb1f5af6.ogg",
+    "clips/ziggy/bball-f7fa2d5dae90a11b.ogg"
+  ],
+  "ziggy.free_throw.one_and_one": [
+    "clips/ziggy/bball-090cdd34a85283e7.ogg",
+    "clips/ziggy/bball-131857bed65ff5a8.ogg",
+    "clips/ziggy/bball-131f6b2f9ed12b27.ogg",
+    "clips/ziggy/bball-14d6b023de740754.ogg",
+    "clips/ziggy/bball-265253e6f36c8b2b.ogg",
+    "clips/ziggy/bball-40a6b9a9f7416d51.ogg",
+    "clips/ziggy/bball-44acb654c0bfddad.ogg",
+    "clips/ziggy/bball-47d4e696e3651500.ogg",
+    "clips/ziggy/bball-4fb80a9ada031386.ogg",
+    "clips/ziggy/bball-59af5d0c9fda8ffb.ogg",
+    "clips/ziggy/bball-67c104e9ebd3af0c.ogg",
+    "clips/ziggy/bball-68c955e26444e874.ogg",
+    "clips/ziggy/bball-74b429774982d608.ogg",
+    "clips/ziggy/bball-755d9bdc4b114662.ogg",
+    "clips/ziggy/bball-7d26de9a0c6c7487.ogg",
+    "clips/ziggy/bball-7e5b04f46bf455ec.ogg",
+    "clips/ziggy/bball-9e4f291ec1bc857c.ogg",
+    "clips/ziggy/bball-b37197bfec867bc7.ogg",
+    "clips/ziggy/bball-cbd75acf9aad462d.ogg",
+    "clips/ziggy/bball-d67c6916028efb3d.ogg",
+    "clips/ziggy/bball-d6bbeb58c26a2866.ogg",
+    "clips/ziggy/bball-de6117a72db6837d.ogg",
+    "clips/ziggy/bball-f50c3fbdfb37f991.ogg",
+    "clips/ziggy/bball-f700a3ac8f932dbb.ogg"
+  ],
+  "ziggy.free_throw.one_ties": [
+    "clips/ziggy/bball-09b810dde923052d.ogg",
+    "clips/ziggy/bball-13f0ec4aa7038817.ogg",
+    "clips/ziggy/bball-1964b7308a0398fe.ogg",
+    "clips/ziggy/bball-33a697da142b8957.ogg",
+    "clips/ziggy/bball-42790cc9e09b9c40.ogg",
+    "clips/ziggy/bball-4809c6ec4ace5ae3.ogg",
+    "clips/ziggy/bball-4d27f16dcda19280.ogg",
+    "clips/ziggy/bball-68d6d46bcb32f47e.ogg",
+    "clips/ziggy/bball-6df559a366ec624a.ogg",
+    "clips/ziggy/bball-6fbfc201462ae7e0.ogg",
+    "clips/ziggy/bball-716c12ede6655ff3.ogg",
+    "clips/ziggy/bball-808926f5b74fc0f0.ogg",
+    "clips/ziggy/bball-80b2a449e290cf8e.ogg",
+    "clips/ziggy/bball-8564f8cf2b2f6600.ogg",
+    "clips/ziggy/bball-91f4feadb7e103b9.ogg",
+    "clips/ziggy/bball-9f59df75f95b0612.ogg",
+    "clips/ziggy/bball-9fa18c65f337be4a.ogg",
+    "clips/ziggy/bball-bc9b44ddb6990369.ogg",
+    "clips/ziggy/bball-d9efd9872fd228bc.ogg",
+    "clips/ziggy/bball-ddcf077b6b80db37.ogg",
+    "clips/ziggy/bball-e72103c8ea8b0aec.ogg",
+    "clips/ziggy/bball-e7d9b48ca91a697f.ogg",
+    "clips/ziggy/bball-e82dcb2646460091.ogg",
+    "clips/ziggy/bball-e8d30232cfe24d54.ogg"
+  ],
+  "ziggy.free_throw.routine": [
+    "clips/ziggy/bball-03bf2b60f3355625.ogg",
+    "clips/ziggy/bball-03c887c957db5d97.ogg",
+    "clips/ziggy/bball-1fa8bf500eb20582.ogg",
+    "clips/ziggy/bball-298ae926f9f3924f.ogg",
+    "clips/ziggy/bball-2a2abe832f3c542e.ogg",
+    "clips/ziggy/bball-300bc2403d713c9b.ogg",
+    "clips/ziggy/bball-325c6efac788d5df.ogg",
+    "clips/ziggy/bball-32b2ebb70af4f1d6.ogg",
+    "clips/ziggy/bball-3b1e3a475f6b5171.ogg",
+    "clips/ziggy/bball-4099037de2bcaeea.ogg",
+    "clips/ziggy/bball-5d9213a22fd92cb9.ogg",
+    "clips/ziggy/bball-793ce543f1749aa9.ogg",
+    "clips/ziggy/bball-798a77baacec9d08.ogg",
+    "clips/ziggy/bball-87b9d527865a8975.ogg",
+    "clips/ziggy/bball-87c7e9043ceadb2a.ogg",
+    "clips/ziggy/bball-964063dde4c7f40f.ogg",
+    "clips/ziggy/bball-ac30322eee35ef71.ogg",
+    "clips/ziggy/bball-d1f4064dbe3d76ee.ogg",
+    "clips/ziggy/bball-d78781b19c530f6a.ogg",
+    "clips/ziggy/bball-d809a0db392819d2.ogg",
+    "clips/ziggy/bball-ebd4cc59bf0d2d55.ogg",
+    "clips/ziggy/bball-ee754bfceef49a86.ogg",
+    "clips/ziggy/bball-fa476e66c62c8783.ogg",
+    "clips/ziggy/bball-ff8c30d509feaea3.ogg"
+  ],
+  "ziggy.free_throw.trip_complete": [
+    "clips/ziggy/bball-04b77d5289b98591.ogg",
+    "clips/ziggy/bball-06e1506db7eb3a8e.ogg",
+    "clips/ziggy/bball-13e3122fb226fc7b.ogg",
+    "clips/ziggy/bball-192609ff66f907ee.ogg",
+    "clips/ziggy/bball-2261e9a297fcbc70.ogg",
+    "clips/ziggy/bball-26f97c7e4e920e97.ogg",
+    "clips/ziggy/bball-2a2f28b89288b755.ogg",
+    "clips/ziggy/bball-32bd76affabbe2f6.ogg",
+    "clips/ziggy/bball-4cc76dfa3811184a.ogg",
+    "clips/ziggy/bball-767d2bbd30a042f4.ogg",
+    "clips/ziggy/bball-821574e85dc5f62a.ogg",
+    "clips/ziggy/bball-881a5fefd4185342.ogg",
+    "clips/ziggy/bball-a5decb1ad8345df8.ogg",
+    "clips/ziggy/bball-aa5ae262ffedd47e.ogg",
+    "clips/ziggy/bball-c3b7c1d4a6deb8ae.ogg",
+    "clips/ziggy/bball-c98262fb86604ee6.ogg",
+    "clips/ziggy/bball-ccfb83555595aee8.ogg",
+    "clips/ziggy/bball-fc426bc6d44539df.ogg"
+  ],
+  "ziggy.glass.defensive_inside": [
+    "clips/ziggy/bball-03432e036699b42d.ogg",
+    "clips/ziggy/bball-1262eed63e6e71d3.ogg",
+    "clips/ziggy/bball-1495cfb7fd524302.ogg",
+    "clips/ziggy/bball-23e3b054e8d568e6.ogg",
+    "clips/ziggy/bball-2a14a740bb182517.ogg",
+    "clips/ziggy/bball-2d20aca75801325a.ogg",
+    "clips/ziggy/bball-426eabbbb202d7c7.ogg",
+    "clips/ziggy/bball-43348649adde84a7.ogg",
+    "clips/ziggy/bball-53baf8b6b848d4cb.ogg",
+    "clips/ziggy/bball-5dedc66e080126ba.ogg",
+    "clips/ziggy/bball-6d5d825a3bebbded.ogg",
+    "clips/ziggy/bball-6e8fae445efde11e.ogg",
+    "clips/ziggy/bball-7a56711cf5e3a533.ogg",
+    "clips/ziggy/bball-8541ac7cf48ba940.ogg",
+    "clips/ziggy/bball-8a00657987e6c661.ogg",
+    "clips/ziggy/bball-912e16a89026e1e2.ogg",
+    "clips/ziggy/bball-9317e3bd33ed6c0c.ogg",
+    "clips/ziggy/bball-94897f8747bcfb34.ogg",
+    "clips/ziggy/bball-b13611d502254bac.ogg",
+    "clips/ziggy/bball-bc9d7c26aa2327a0.ogg",
+    "clips/ziggy/bball-c8e59619b9de03f8.ogg",
+    "clips/ziggy/bball-cfc0e62bd5dbdd78.ogg",
+    "clips/ziggy/bball-d1dcfd0395a35eb3.ogg",
+    "clips/ziggy/bball-f0d543d54b0c3d60.ogg"
+  ],
+  "ziggy.glass.free_throw_box": [
+    "clips/ziggy/bball-00569be6ede1d59f.ogg",
+    "clips/ziggy/bball-035df275a64d222e.ogg",
+    "clips/ziggy/bball-084beded041eddd2.ogg",
+    "clips/ziggy/bball-08d27bb40b9bb567.ogg",
+    "clips/ziggy/bball-30370c1ff806c40f.ogg",
+    "clips/ziggy/bball-34db288c7dcad1b4.ogg",
+    "clips/ziggy/bball-3503c40a5ea0de74.ogg",
+    "clips/ziggy/bball-3c4666f92318bcc0.ogg",
+    "clips/ziggy/bball-411705daeab09a80.ogg",
+    "clips/ziggy/bball-4c0455712633ecc8.ogg",
+    "clips/ziggy/bball-58c87640a5397a19.ogg",
+    "clips/ziggy/bball-5971ab8433ba3c6e.ogg",
+    "clips/ziggy/bball-672b81c34d2951d9.ogg",
+    "clips/ziggy/bball-6f4aef51ebe35b4f.ogg",
+    "clips/ziggy/bball-83675b50fa04c7cd.ogg",
+    "clips/ziggy/bball-9d35c640e367265c.ogg",
+    "clips/ziggy/bball-b96c9440734df541.ogg",
+    "clips/ziggy/bball-bd84a0d9ab9afe85.ogg",
+    "clips/ziggy/bball-cdb7c77f52b249ee.ogg",
+    "clips/ziggy/bball-e91ee488f04ef5a0.ogg",
+    "clips/ziggy/bball-ebb2e802e4ed8b01.ogg",
+    "clips/ziggy/bball-f257741762b13990.ogg",
+    "clips/ziggy/bball-f5148d5f6c19ffa5.ogg",
+    "clips/ziggy/bball-f61558ab7b1a82c9.ogg"
+  ],
+  "ziggy.glass.long_board": [
+    "clips/ziggy/bball-2688c6b011169fca.ogg",
+    "clips/ziggy/bball-34aa10b2958e0ed4.ogg",
+    "clips/ziggy/bball-44045d6338ab568a.ogg",
+    "clips/ziggy/bball-4b03be4efa76aaff.ogg",
+    "clips/ziggy/bball-4e23ab458d074d00.ogg",
+    "clips/ziggy/bball-4e9a55863250bc29.ogg",
+    "clips/ziggy/bball-50d2664a920c298b.ogg",
+    "clips/ziggy/bball-5c76bfa313a287a4.ogg",
+    "clips/ziggy/bball-5f42ab3760e36f16.ogg",
+    "clips/ziggy/bball-6d90d0379b6e8215.ogg",
+    "clips/ziggy/bball-809f93b50beb13d6.ogg",
+    "clips/ziggy/bball-814175b806a56177.ogg",
+    "clips/ziggy/bball-81f691bf3653e1b3.ogg",
+    "clips/ziggy/bball-936612056eb6dcde.ogg",
+    "clips/ziggy/bball-a4c1fa14169e123a.ogg",
+    "clips/ziggy/bball-b84a5f437dd41fbb.ogg",
+    "clips/ziggy/bball-bc7aa6153995d2e2.ogg",
+    "clips/ziggy/bball-c54bdc2bef482df0.ogg",
+    "clips/ziggy/bball-cddc3b58ffdd5d45.ogg",
+    "clips/ziggy/bball-d4a646c57679abcb.ogg",
+    "clips/ziggy/bball-dabe2545ee7ed26f.ogg",
+    "clips/ziggy/bball-e97d1f7c4fa8c5ae.ogg",
+    "clips/ziggy/bball-fc8aab1c93097fe0.ogg",
+    "clips/ziggy/bball-fcee24ee62caf79f.ogg"
+  ],
+  "ziggy.glass.lost_box": [
+    "clips/ziggy/bball-0086f688fad71416.ogg",
+    "clips/ziggy/bball-0554dc14e00f6a30.ogg",
+    "clips/ziggy/bball-0919d54e5c33cb42.ogg",
+    "clips/ziggy/bball-0ca1879641543803.ogg",
+    "clips/ziggy/bball-11dcb44da13dfa75.ogg",
+    "clips/ziggy/bball-1764aa1efa1666a4.ogg",
+    "clips/ziggy/bball-17aa490f448cc6fa.ogg",
+    "clips/ziggy/bball-34d642c186d39f37.ogg",
+    "clips/ziggy/bball-37ca108fd3199648.ogg",
+    "clips/ziggy/bball-39601d81c7337683.ogg",
+    "clips/ziggy/bball-3ee5830307f247f3.ogg",
+    "clips/ziggy/bball-56a00851e3581412.ogg",
+    "clips/ziggy/bball-6491aa2a03caf0e4.ogg",
+    "clips/ziggy/bball-6f83853556c3c24f.ogg",
+    "clips/ziggy/bball-710ea98926a906fb.ogg",
+    "clips/ziggy/bball-82232f1e876870ea.ogg",
+    "clips/ziggy/bball-87bba7633cf6fc28.ogg",
+    "clips/ziggy/bball-96d378de94389813.ogg",
+    "clips/ziggy/bball-aebdd8af775f36f3.ogg",
+    "clips/ziggy/bball-b6384f9fb073ea8d.ogg",
+    "clips/ziggy/bball-bbb4abe851afc0e2.ogg",
+    "clips/ziggy/bball-cb73aa5a3ad7e41a.ogg",
+    "clips/ziggy/bball-ccd92fe1d7441dad.ogg",
+    "clips/ziggy/bball-ee3dd4b2ecae09ca.ogg"
+  ],
+  "ziggy.glass.offensive_weakside": [
+    "clips/ziggy/bball-05d5811f48e4124d.ogg",
+    "clips/ziggy/bball-11020c24b5b03228.ogg",
+    "clips/ziggy/bball-1fc6639e4346ee71.ogg",
+    "clips/ziggy/bball-3506c0e668d90201.ogg",
+    "clips/ziggy/bball-3fbafc9038ef6849.ogg",
+    "clips/ziggy/bball-4006eb8090c86072.ogg",
+    "clips/ziggy/bball-5529552a462ca274.ogg",
+    "clips/ziggy/bball-62ef51b60aad7472.ogg",
+    "clips/ziggy/bball-713fcc054e93a246.ogg",
+    "clips/ziggy/bball-71a66bb7fd19cf22.ogg",
+    "clips/ziggy/bball-7ae06f28a34c3efe.ogg",
+    "clips/ziggy/bball-8d9c63205c804baa.ogg",
+    "clips/ziggy/bball-a2df122d0cdb94ff.ogg",
+    "clips/ziggy/bball-a7a43f83d3504933.ogg",
+    "clips/ziggy/bball-b73bd4dd0e5204cf.ogg",
+    "clips/ziggy/bball-b7416a3171c321c6.ogg",
+    "clips/ziggy/bball-ba8101a679d6f1ab.ogg",
+    "clips/ziggy/bball-c21a177978b0324e.ogg",
+    "clips/ziggy/bball-c96cca393fcfeb3d.ogg",
+    "clips/ziggy/bball-d4675e3309e6a773.ogg",
+    "clips/ziggy/bball-d5f8530d6248299f.ogg",
+    "clips/ziggy/bball-dd15d30025ae113c.ogg",
+    "clips/ziggy/bball-e045fa9d0018160b.ogg",
+    "clips/ziggy/bball-faed5c9cd9c6cbc6.ogg"
+  ],
+  "ziggy.glass.outlet_start": [
+    "clips/ziggy/bball-05af7e346595a685.ogg",
+    "clips/ziggy/bball-151ab7372158d711.ogg",
+    "clips/ziggy/bball-26e3fcb154c216e8.ogg",
+    "clips/ziggy/bball-2c0c4f4bf4e0f4ff.ogg",
+    "clips/ziggy/bball-2c99da0f20632c5b.ogg",
+    "clips/ziggy/bball-306f64916c24abee.ogg",
+    "clips/ziggy/bball-32b4aaf978075a41.ogg",
+    "clips/ziggy/bball-454fd98da1ec00a7.ogg",
+    "clips/ziggy/bball-46b4614bff2fcaa6.ogg",
+    "clips/ziggy/bball-4f83b4041cc7adcd.ogg",
+    "clips/ziggy/bball-56f537e6da2e9d6c.ogg",
+    "clips/ziggy/bball-63c8a489ea95634f.ogg",
+    "clips/ziggy/bball-67f83f8abaa9b4db.ogg",
+    "clips/ziggy/bball-74df3fb9705d286e.ogg",
+    "clips/ziggy/bball-7c538c04c8b0eb12.ogg",
+    "clips/ziggy/bball-931b447fff199f3d.ogg",
+    "clips/ziggy/bball-9553270bbcda3a68.ogg",
+    "clips/ziggy/bball-a0bb46e2dda078e4.ogg",
+    "clips/ziggy/bball-b44627f1689fbd9f.ogg",
+    "clips/ziggy/bball-b4c907f659f9d6ca.ogg",
+    "clips/ziggy/bball-e0dd23171e6d0f9f.ogg",
+    "clips/ziggy/bball-e1c2bb2c961bcff5.ogg",
+    "clips/ziggy/bball-f036d04706d6c163.ogg",
+    "clips/ziggy/bball-f404ef59bf71509c.ogg"
+  ],
+  "ziggy.glass.scramble_secure": [
+    "clips/ziggy/bball-01403ecfa370c2bb.ogg",
+    "clips/ziggy/bball-0acfe77b9ed52cff.ogg",
+    "clips/ziggy/bball-21a39a7d689ad96f.ogg",
+    "clips/ziggy/bball-254e561cdc38f187.ogg",
+    "clips/ziggy/bball-3f565a48322b5876.ogg",
+    "clips/ziggy/bball-45234c89d0c0efac.ogg",
+    "clips/ziggy/bball-5d716b9c229340d0.ogg",
+    "clips/ziggy/bball-66a12c0ea9c02807.ogg",
+    "clips/ziggy/bball-6de02ae2daaa29ec.ogg",
+    "clips/ziggy/bball-710481675d95f7f6.ogg",
+    "clips/ziggy/bball-84467bf7eb33997e.ogg",
+    "clips/ziggy/bball-8e078f40ef088aa3.ogg",
+    "clips/ziggy/bball-9f98523dd1507696.ogg",
+    "clips/ziggy/bball-a35e2a92d5f818df.ogg",
+    "clips/ziggy/bball-a64112f9864d5436.ogg",
+    "clips/ziggy/bball-b15c29a01e656f74.ogg",
+    "clips/ziggy/bball-b64e9ad8ba52d559.ogg",
+    "clips/ziggy/bball-d783fc57ae5798dc.ogg",
+    "clips/ziggy/bball-da0fbfbe65546892.ogg",
+    "clips/ziggy/bball-da956dae23f2a618.ogg",
+    "clips/ziggy/bball-db8cbc3ed1fe2e75.ogg",
+    "clips/ziggy/bball-f1fb7749aa986806.ogg",
+    "clips/ziggy/bball-f44ebe4de3e56a1c.ogg",
+    "clips/ziggy/bball-f754b516442e0de7.ogg"
+  ],
+  "ziggy.glass.second_chance_pattern": [
+    "clips/ziggy/bball-1672d6f010b5e87b.ogg",
+    "clips/ziggy/bball-306e6b577d4877f9.ogg",
+    "clips/ziggy/bball-3628e2095719a21a.ogg",
+    "clips/ziggy/bball-3e14d965db6cbcfb.ogg",
+    "clips/ziggy/bball-4e6466559b5f915d.ogg",
+    "clips/ziggy/bball-560faafea0fb86b5.ogg",
+    "clips/ziggy/bball-5b2f084ac560a4e4.ogg",
+    "clips/ziggy/bball-6385f6c48f2371a6.ogg",
+    "clips/ziggy/bball-778ba5c04c537b23.ogg",
+    "clips/ziggy/bball-813a93aa37c73b89.ogg",
+    "clips/ziggy/bball-82992d0708d3c91a.ogg",
+    "clips/ziggy/bball-89298d646bb21cb5.ogg",
+    "clips/ziggy/bball-90ea7cf4cc00ee62.ogg",
+    "clips/ziggy/bball-97dbf4e40f0fc0ce.ogg",
+    "clips/ziggy/bball-b31f8d0222ae9550.ogg",
+    "clips/ziggy/bball-b3f59687e20f6fa8.ogg",
+    "clips/ziggy/bball-b52e179f4a63b0bc.ogg",
+    "clips/ziggy/bball-b643d144c7307e7f.ogg",
+    "clips/ziggy/bball-bc75c1ba20e995c0.ogg",
+    "clips/ziggy/bball-c17ede33fafc20d2.ogg",
+    "clips/ziggy/bball-e3d8acf09ff7c866.ogg",
+    "clips/ziggy/bball-ef838f0bf6d0b67e.ogg",
+    "clips/ziggy/bball-fc587bc2b540ab20.ogg",
+    "clips/ziggy/bball-ffaa2b68f0ac2cd6.ogg"
+  ],
+  "ziggy.matchup.quick_first_step": [
+    "clips/ziggy/bball-0eb111ca27cd4cb5.ogg",
+    "clips/ziggy/bball-0f2de1ab7d77e972.ogg",
+    "clips/ziggy/bball-12f15042d7bdfb86.ogg",
+    "clips/ziggy/bball-1581af9545459a30.ogg",
+    "clips/ziggy/bball-1771960ea555b673.ogg",
+    "clips/ziggy/bball-24c56b4c61b414bc.ogg",
+    "clips/ziggy/bball-35c3272fe8f1bd00.ogg",
+    "clips/ziggy/bball-3df32b55ccb474c3.ogg",
+    "clips/ziggy/bball-46ceb7dde3ccd66c.ogg",
+    "clips/ziggy/bball-50171b3aea086449.ogg",
+    "clips/ziggy/bball-533c5827b680860a.ogg",
+    "clips/ziggy/bball-60dcc510f1985d34.ogg",
+    "clips/ziggy/bball-6b6c7a4530840ea7.ogg",
+    "clips/ziggy/bball-6c60a6a6095a297d.ogg",
+    "clips/ziggy/bball-7ddc6221137eff4f.ogg",
+    "clips/ziggy/bball-868ad18e67d510b5.ogg",
+    "clips/ziggy/bball-88c93748c46c3970.ogg",
+    "clips/ziggy/bball-a18461004a310ead.ogg",
+    "clips/ziggy/bball-a6ecb8f392bd263a.ogg",
+    "clips/ziggy/bball-aa1cae7dfda68d7f.ogg",
+    "clips/ziggy/bball-abcaf2d96f9da654.ogg",
+    "clips/ziggy/bball-eb05efb7561dfced.ogg",
+    "clips/ziggy/bball-f31334735cb66ddd.ogg",
+    "clips/ziggy/bball-ff1d0d71f7e3092e.ogg"
+  ],
+  "ziggy.numbers.assist_pattern": [
+    "clips/ziggy/bball-051caabbfea2fda6.ogg",
+    "clips/ziggy/bball-07b3b0847570a236.ogg",
+    "clips/ziggy/bball-173d348a4e7cfcc0.ogg",
+    "clips/ziggy/bball-26d4b575cff1f305.ogg",
+    "clips/ziggy/bball-2cb96e927fd00419.ogg",
+    "clips/ziggy/bball-2e7ed09a956dc0e3.ogg",
+    "clips/ziggy/bball-33d82189c5e51540.ogg",
+    "clips/ziggy/bball-44062f5836ea777a.ogg",
+    "clips/ziggy/bball-53aec0d3886cdcd7.ogg",
+    "clips/ziggy/bball-5d96c799239c245a.ogg",
+    "clips/ziggy/bball-68e9716ede100b94.ogg",
+    "clips/ziggy/bball-690dec4cca0a307f.ogg",
+    "clips/ziggy/bball-78dc97d8bca7cc8e.ogg",
+    "clips/ziggy/bball-839a743140046f8c.ogg",
+    "clips/ziggy/bball-8b6f3c680379148a.ogg",
+    "clips/ziggy/bball-97ebf932d34e142d.ogg",
+    "clips/ziggy/bball-992f32a463b50a6b.ogg",
+    "clips/ziggy/bball-a5728df786525532.ogg",
+    "clips/ziggy/bball-ab60bc9ad2fdfd9f.ogg",
+    "clips/ziggy/bball-b8361aef5786e74f.ogg",
+    "clips/ziggy/bball-ba3f25df50f4b1ba.ogg",
+    "clips/ziggy/bball-cf05ca6449024ebc.ogg",
+    "clips/ziggy/bball-e7fa09eae62687ac.ogg",
+    "clips/ziggy/bball-f558718cb260b7a7.ogg"
+  ],
+  "ziggy.numbers.bench_points": [
+    "clips/ziggy/bball-048a7a536d05cbdf.ogg",
+    "clips/ziggy/bball-0544d55ae65a3ab3.ogg",
+    "clips/ziggy/bball-0cb3bf486ed5ac23.ogg",
+    "clips/ziggy/bball-149507435e4f4e48.ogg",
+    "clips/ziggy/bball-16fadfff294de016.ogg",
+    "clips/ziggy/bball-2362842107dfba98.ogg",
+    "clips/ziggy/bball-26cd27d303bef2e9.ogg",
+    "clips/ziggy/bball-281d7dccaab00c43.ogg",
+    "clips/ziggy/bball-43fca524862945ce.ogg",
+    "clips/ziggy/bball-4c322265058ec59c.ogg",
+    "clips/ziggy/bball-52e370c240b10f65.ogg",
+    "clips/ziggy/bball-5bed058526463ef6.ogg",
+    "clips/ziggy/bball-6b1dacc3cc61cb6e.ogg",
+    "clips/ziggy/bball-9a1298d63ae4d98f.ogg",
+    "clips/ziggy/bball-a2f39a9aa5624759.ogg",
+    "clips/ziggy/bball-bcfd08c5db0a3173.ogg",
+    "clips/ziggy/bball-c005fca760cada89.ogg",
+    "clips/ziggy/bball-d74c0d47f7d6fb6c.ogg",
+    "clips/ziggy/bball-d7f1e12757fae3a6.ogg",
+    "clips/ziggy/bball-d9f8576edf75d8dd.ogg",
+    "clips/ziggy/bball-e07464f231f78a18.ogg",
+    "clips/ziggy/bball-f9ab84210148434c.ogg",
+    "clips/ziggy/bball-fac748cadd44f12f.ogg",
+    "clips/ziggy/bball-fd58e77104ffe5db.ogg"
+  ],
+  "ziggy.numbers.foul_distribution": [
+    "clips/ziggy/bball-0f8209d792e89147.ogg",
+    "clips/ziggy/bball-1a7676da07f1220a.ogg",
+    "clips/ziggy/bball-5251a95ecb61ce0f.ogg",
+    "clips/ziggy/bball-55dbcece0f5ddd81.ogg",
+    "clips/ziggy/bball-58be054a38133f89.ogg",
+    "clips/ziggy/bball-5a8dfaacfeafa4d5.ogg",
+    "clips/ziggy/bball-5b7fa292a127f3f1.ogg",
+    "clips/ziggy/bball-5cf26ed2b6fd94c5.ogg",
+    "clips/ziggy/bball-66f2a665e94fd78e.ogg",
+    "clips/ziggy/bball-66f8c2482d0ead74.ogg",
+    "clips/ziggy/bball-71d4d39ee5ba5101.ogg",
+    "clips/ziggy/bball-7c2c86062e95727b.ogg",
+    "clips/ziggy/bball-8817daf7e4e8821d.ogg",
+    "clips/ziggy/bball-9b0c781fd99ee0d4.ogg",
+    "clips/ziggy/bball-9e4f77c548651e10.ogg",
+    "clips/ziggy/bball-a6ea27a789683927.ogg",
+    "clips/ziggy/bball-ac67c11635523a73.ogg",
+    "clips/ziggy/bball-ba95887feeadae32.ogg",
+    "clips/ziggy/bball-c6172dc0d250f238.ogg",
+    "clips/ziggy/bball-d2a75d0e40e8d584.ogg",
+    "clips/ziggy/bball-dd6597710c2fe2a2.ogg",
+    "clips/ziggy/bball-e007f00abefb7f41.ogg",
+    "clips/ziggy/bball-e7f47578318cf66a.ogg",
+    "clips/ziggy/bball-f7a8316a3cda5a5b.ogg"
+  ],
+  "ziggy.numbers.line_share": [
+    "clips/ziggy/bball-0428a3910e5bae24.ogg",
+    "clips/ziggy/bball-05535505cfc07862.ogg",
+    "clips/ziggy/bball-0bc83c7207b05cc7.ogg",
+    "clips/ziggy/bball-174df7cf8728dc7f.ogg",
+    "clips/ziggy/bball-36e4fa4d541daad5.ogg",
+    "clips/ziggy/bball-463794434dfcd9bd.ogg",
+    "clips/ziggy/bball-492d0a2004806ade.ogg",
+    "clips/ziggy/bball-538866c69012e1e4.ogg",
+    "clips/ziggy/bball-5cfbbd8e9e224ffa.ogg",
+    "clips/ziggy/bball-65d745f22189aaef.ogg",
+    "clips/ziggy/bball-664885c78561a437.ogg",
+    "clips/ziggy/bball-6aa5b8e9630e6a97.ogg",
+    "clips/ziggy/bball-6ea2d917fa9b902f.ogg",
+    "clips/ziggy/bball-7148871ca7ff5142.ogg",
+    "clips/ziggy/bball-76b6961dfc24c1c9.ogg",
+    "clips/ziggy/bball-7bd7aeaca71c181d.ogg",
+    "clips/ziggy/bball-8682a007482a3a6c.ogg",
+    "clips/ziggy/bball-8804e93fe87fbe44.ogg",
+    "clips/ziggy/bball-a10caf07bd5e8706.ogg",
+    "clips/ziggy/bball-babfbd8a2aa91bc4.ogg",
+    "clips/ziggy/bball-c948444b5ba78156.ogg",
+    "clips/ziggy/bball-d3da3ba2ad90288e.ogg",
+    "clips/ziggy/bball-e5688ff7eb91e89b.ogg",
+    "clips/ziggy/bball-fc192386eb61f444.ogg"
+  ],
+  "ziggy.numbers.paint_edge": [
+    "clips/ziggy/bball-10ba0ae66020aabd.ogg",
+    "clips/ziggy/bball-1c41bea8b2b2ad9a.ogg",
+    "clips/ziggy/bball-1d93188244c1820d.ogg",
+    "clips/ziggy/bball-2847d3d493cf6144.ogg",
+    "clips/ziggy/bball-2c219bd39d7d07b6.ogg",
+    "clips/ziggy/bball-34ab83ce6b6d9f92.ogg",
+    "clips/ziggy/bball-3c845a9e014113d4.ogg",
+    "clips/ziggy/bball-4ef8aa575708afb8.ogg",
+    "clips/ziggy/bball-51516c16a3ef220e.ogg",
+    "clips/ziggy/bball-74161dcd145306ea.ogg",
+    "clips/ziggy/bball-82605ee9d45fd386.ogg",
+    "clips/ziggy/bball-8e13a49e2556a203.ogg",
+    "clips/ziggy/bball-b1edcd6ff32f24bc.ogg",
+    "clips/ziggy/bball-b78b3cc2fe218314.ogg",
+    "clips/ziggy/bball-bbb18b13326d090f.ogg",
+    "clips/ziggy/bball-c123a5c1a1a95b52.ogg",
+    "clips/ziggy/bball-d4d34566dbe782ad.ogg",
+    "clips/ziggy/bball-d5b43f8768d2cbe3.ogg",
+    "clips/ziggy/bball-d7f0fdc11115cc18.ogg",
+    "clips/ziggy/bball-df5a81947b801396.ogg",
+    "clips/ziggy/bball-e3b367c6fe2672c2.ogg",
+    "clips/ziggy/bball-f493d65867719856.ogg",
+    "clips/ziggy/bball-f9f316cc3466bb45.ogg",
+    "clips/ziggy/bball-fb638825c24686c1.ogg"
+  ],
+  "ziggy.numbers.rebound_margin": [
+    "clips/ziggy/bball-05e2ee50136ba93b.ogg",
+    "clips/ziggy/bball-1b60f7f4a587ff85.ogg",
+    "clips/ziggy/bball-1d9d85e7d5ac9753.ogg",
+    "clips/ziggy/bball-1ebf6e3fd9b3b9b2.ogg",
+    "clips/ziggy/bball-22af427884d17451.ogg",
+    "clips/ziggy/bball-394fedd2d264c8a4.ogg",
+    "clips/ziggy/bball-3a42e3ac9fa6dc5a.ogg",
+    "clips/ziggy/bball-4a0f24121130e2f7.ogg",
+    "clips/ziggy/bball-5901dce90afdb5bf.ogg",
+    "clips/ziggy/bball-6b4abe5317ccc7ce.ogg",
+    "clips/ziggy/bball-8442dc7a950db11d.ogg",
+    "clips/ziggy/bball-9054b4344a9f8782.ogg",
+    "clips/ziggy/bball-ab1c0887b55dbaea.ogg",
+    "clips/ziggy/bball-ad812966c3186c83.ogg",
+    "clips/ziggy/bball-b43f90fc53d267b9.ogg",
+    "clips/ziggy/bball-c07c3c1a2c7f1b29.ogg",
+    "clips/ziggy/bball-ce5baa30c482dace.ogg",
+    "clips/ziggy/bball-defa96c3495bd758.ogg",
+    "clips/ziggy/bball-e1f95f9cfb7b3f39.ogg",
+    "clips/ziggy/bball-e7920de8e1246002.ogg",
+    "clips/ziggy/bball-ef3190914b622ad9.ogg",
+    "clips/ziggy/bball-f80e25d09c6a5b79.ogg",
+    "clips/ziggy/bball-fe72cb372f414f64.ogg",
+    "clips/ziggy/bball-ffcd66cfaecf8621.ogg"
+  ],
+  "ziggy.numbers.three_volume": [
+    "clips/ziggy/bball-0195519d5ecea98c.ogg",
+    "clips/ziggy/bball-09bebf44a66a505e.ogg",
+    "clips/ziggy/bball-0ce22f5a6abc79c1.ogg",
+    "clips/ziggy/bball-196fd67c3814b351.ogg",
+    "clips/ziggy/bball-200e1023dd9c5909.ogg",
+    "clips/ziggy/bball-44a4a640474735dc.ogg",
+    "clips/ziggy/bball-4835e2ee355cdcfc.ogg",
+    "clips/ziggy/bball-5ae678a2ef60ae22.ogg",
+    "clips/ziggy/bball-61c5afe969f8d85b.ogg",
+    "clips/ziggy/bball-6ae274d4cf498912.ogg",
+    "clips/ziggy/bball-7799eef62cc722e3.ogg",
+    "clips/ziggy/bball-7c70aca902e2c6c2.ogg",
+    "clips/ziggy/bball-8150692394b8612b.ogg",
+    "clips/ziggy/bball-912262c17989a78b.ogg",
+    "clips/ziggy/bball-938695e8c6a32827.ogg",
+    "clips/ziggy/bball-938888ea89623dbc.ogg",
+    "clips/ziggy/bball-ac8c2933b013121f.ogg",
+    "clips/ziggy/bball-b9e75f56a8b4ad0e.ogg",
+    "clips/ziggy/bball-bfcaf967f92155e6.ogg",
+    "clips/ziggy/bball-c0576c54e1d37392.ogg",
+    "clips/ziggy/bball-c10fa70ab09a6a7f.ogg",
+    "clips/ziggy/bball-c8d9716ae9d76220.ogg",
+    "clips/ziggy/bball-d5949177707cdd78.ogg",
+    "clips/ziggy/bball-de690ca32b5ca6de.ogg"
+  ],
+  "ziggy.numbers.turnover_margin": [
+    "clips/ziggy/bball-1f046cddafa482c2.ogg",
+    "clips/ziggy/bball-2ccdf9fd67103c99.ogg",
+    "clips/ziggy/bball-420fba30e43af74e.ogg",
+    "clips/ziggy/bball-486ce651fd8bf022.ogg",
+    "clips/ziggy/bball-57aa3e72ba68e727.ogg",
+    "clips/ziggy/bball-5c3b194946745d49.ogg",
+    "clips/ziggy/bball-664c58aa80bfd420.ogg",
+    "clips/ziggy/bball-6800406c054d827d.ogg",
+    "clips/ziggy/bball-6ff0304d92fa4524.ogg",
+    "clips/ziggy/bball-73cd32cdc54ab01a.ogg",
+    "clips/ziggy/bball-7b3b08c02e66ce4e.ogg",
+    "clips/ziggy/bball-7c2936e194e760f7.ogg",
+    "clips/ziggy/bball-7e6ea297ca2b6bcc.ogg",
+    "clips/ziggy/bball-92127c21d1b0ec95.ogg",
+    "clips/ziggy/bball-98a94bae1d99829a.ogg",
+    "clips/ziggy/bball-a351c0ab2522561b.ogg",
+    "clips/ziggy/bball-a3d6286cd1702f50.ogg",
+    "clips/ziggy/bball-a6e39edbe34e47b0.ogg",
+    "clips/ziggy/bball-b8b2557883487832.ogg",
+    "clips/ziggy/bball-dc17d6767d424b08.ogg",
+    "clips/ziggy/bball-e603578beaa31817.ogg",
+    "clips/ziggy/bball-ec98028231c41481.ogg",
+    "clips/ziggy/bball-fe8ca82f3c2c7d59.ogg",
+    "clips/ziggy/bball-ffb718fc47ce7f7f.ogg"
+  ],
+  "ziggy.offball.backdoor": [
+    "clips/ziggy/bball-01e076f939cbbd09.ogg",
+    "clips/ziggy/bball-03651c09fe971d20.ogg",
+    "clips/ziggy/bball-06ee08bf34f7c57c.ogg",
+    "clips/ziggy/bball-0a6e84e595a1126f.ogg",
+    "clips/ziggy/bball-1dedf2d8a77bb57e.ogg",
+    "clips/ziggy/bball-270dd3ff1f6bb356.ogg",
+    "clips/ziggy/bball-2815fd8123aba482.ogg",
+    "clips/ziggy/bball-3abe9df43e2be448.ogg",
+    "clips/ziggy/bball-3bf312bbb557b58e.ogg",
+    "clips/ziggy/bball-43ac1b1b7b60d2bf.ogg",
+    "clips/ziggy/bball-477a32a26b41f526.ogg",
+    "clips/ziggy/bball-56f2c4fada5c3039.ogg",
+    "clips/ziggy/bball-6795715d44beeab6.ogg",
+    "clips/ziggy/bball-68879ba675341629.ogg",
+    "clips/ziggy/bball-7df5efee21c318f7.ogg",
+    "clips/ziggy/bball-83dba0b00a95ec60.ogg",
+    "clips/ziggy/bball-b4fb11232689b3a5.ogg",
+    "clips/ziggy/bball-bb526db269a17aa6.ogg",
+    "clips/ziggy/bball-c1feda1c4475c8f5.ogg",
+    "clips/ziggy/bball-c711990b10059092.ogg",
+    "clips/ziggy/bball-ced724c649080054.ogg",
+    "clips/ziggy/bball-d74d0e7f6f282a0f.ogg",
+    "clips/ziggy/bball-e00d30b1d9fcb995.ogg",
+    "clips/ziggy/bball-e199c1122fdc293b.ogg"
+  ],
+  "ziggy.personnel.tired_core": [
+    "clips/ziggy/bball-1e814a48290d7cac.ogg",
+    "clips/ziggy/bball-2fb31566548a5711.ogg",
+    "clips/ziggy/bball-35a9fc5f8027ebc2.ogg",
+    "clips/ziggy/bball-4a88da12579bcc5b.ogg",
+    "clips/ziggy/bball-4d37c092f29611c3.ogg",
+    "clips/ziggy/bball-5fa525f1fb6b27cb.ogg",
+    "clips/ziggy/bball-655efe3a2f1458d9.ogg",
+    "clips/ziggy/bball-73c23d7ca51ff59a.ogg",
+    "clips/ziggy/bball-78cdab755ce25fc0.ogg",
+    "clips/ziggy/bball-8a3a788f5b783fad.ogg",
+    "clips/ziggy/bball-8cb6e6edc7f1f92e.ogg",
+    "clips/ziggy/bball-9f7b2391403a9d48.ogg",
+    "clips/ziggy/bball-be11fb2c72dd98e5.ogg",
+    "clips/ziggy/bball-be6ae9c7bd67262a.ogg",
+    "clips/ziggy/bball-c14b8371090a4abc.ogg",
+    "clips/ziggy/bball-c8a7b2171f70f9a5.ogg",
+    "clips/ziggy/bball-cb57bde8ddabfbc5.ogg",
+    "clips/ziggy/bball-d89b633b34fd6fa7.ogg",
+    "clips/ziggy/bball-e4c5fb475358e027.ogg",
+    "clips/ziggy/bball-ef93e1f2fbe7fa29.ogg",
+    "clips/ziggy/bball-f46bdc56f78e643f.ogg",
+    "clips/ziggy/bball-f5c35ecc2ed9131d.ogg",
+    "clips/ziggy/bball-fb323fbf20bae70b.ogg",
+    "clips/ziggy/bball-ff7f2a59769c0722.ogg"
+  ],
+  "ziggy.recap.close_half": [
+    "clips/ziggy/bball-03017b73b2a1d51d.ogg",
+    "clips/ziggy/bball-102738f5d8b11d61.ogg",
+    "clips/ziggy/bball-2e87d3134c8fe4e0.ogg",
+    "clips/ziggy/bball-3cacb183bc46cc70.ogg",
+    "clips/ziggy/bball-5638e3529192a2f6.ogg",
+    "clips/ziggy/bball-5b74fc7bf6fab4c4.ogg",
+    "clips/ziggy/bball-62e771b453b7dafb.ogg",
+    "clips/ziggy/bball-676c2b8116255c65.ogg",
+    "clips/ziggy/bball-6f070608d893bdce.ogg",
+    "clips/ziggy/bball-7305e7b35b8ddda4.ogg",
+    "clips/ziggy/bball-76f29635a45d85cb.ogg",
+    "clips/ziggy/bball-78ab9ac672bde372.ogg",
+    "clips/ziggy/bball-8d6f883f05727cd2.ogg",
+    "clips/ziggy/bball-9025081c8852a428.ogg",
+    "clips/ziggy/bball-90e92f103a8a0b13.ogg",
+    "clips/ziggy/bball-948a62c3a9582356.ogg",
+    "clips/ziggy/bball-9c00bdd72838b763.ogg",
+    "clips/ziggy/bball-a17ad84de5e56236.ogg",
+    "clips/ziggy/bball-a2413385bd1eb472.ogg",
+    "clips/ziggy/bball-afd769cc4f807d92.ogg",
+    "clips/ziggy/bball-cf28b358995286a8.ogg",
+    "clips/ziggy/bball-e5d0ef3789213e4e.ogg",
+    "clips/ziggy/bball-f328dfb175bffe14.ogg",
+    "clips/ziggy/bball-f8a2f87ab717f9ec.ogg"
+  ],
+  "ziggy.recap.controlled_half": [
+    "clips/ziggy/bball-201f290981541886.ogg",
+    "clips/ziggy/bball-2b728f35fe32a28f.ogg",
+    "clips/ziggy/bball-2c662c8c6264abb2.ogg",
+    "clips/ziggy/bball-2fe8134d2c246360.ogg",
+    "clips/ziggy/bball-6136a408b36df65d.ogg",
+    "clips/ziggy/bball-643c6e0b57c39ce2.ogg",
+    "clips/ziggy/bball-65b40f746c5049c6.ogg",
+    "clips/ziggy/bball-67d05f513238e3a8.ogg",
+    "clips/ziggy/bball-72d021598b9a1388.ogg",
+    "clips/ziggy/bball-8394e1a9bffb4c57.ogg",
+    "clips/ziggy/bball-83f42677a11456c3.ogg",
+    "clips/ziggy/bball-888281c0f8842835.ogg",
+    "clips/ziggy/bball-8e58c839a8ddcb46.ogg",
+    "clips/ziggy/bball-9ad1caece92b5bcc.ogg",
+    "clips/ziggy/bball-af121295b74eb093.ogg",
+    "clips/ziggy/bball-b34fbc75ce09a75b.ogg",
+    "clips/ziggy/bball-ba1d790ef4707bff.ogg",
+    "clips/ziggy/bball-bad2f2bf49b6a2d5.ogg",
+    "clips/ziggy/bball-cf7a07b52751d82e.ogg",
+    "clips/ziggy/bball-d53ca7ac43461e92.ogg",
+    "clips/ziggy/bball-db063c6e69d7e37c.ogg",
+    "clips/ziggy/bball-dd5be5125023e9c4.ogg",
+    "clips/ziggy/bball-e496ef3b62152b3c.ogg",
+    "clips/ziggy/bball-e8f43a5fbc1a6a8e.ogg"
+  ],
+  "ziggy.recap.finish_comeback": [
+    "clips/ziggy/bball-0766392f99ca15bb.ogg",
+    "clips/ziggy/bball-1ada3f06cea90b45.ogg",
+    "clips/ziggy/bball-1d82eb7e4b223d90.ogg",
+    "clips/ziggy/bball-3176e30ae135f04b.ogg",
+    "clips/ziggy/bball-3e8852a01d17cf8b.ogg",
+    "clips/ziggy/bball-44df91a523decf89.ogg",
+    "clips/ziggy/bball-4656cb9082877435.ogg",
+    "clips/ziggy/bball-61e145daa977104e.ogg",
+    "clips/ziggy/bball-6ae09a603e802e08.ogg",
+    "clips/ziggy/bball-7a347ab0f5126a7f.ogg",
+    "clips/ziggy/bball-83ae156fe2585515.ogg",
+    "clips/ziggy/bball-87e1ae9df9c752fb.ogg",
+    "clips/ziggy/bball-a42422e7981caa0c.ogg",
+    "clips/ziggy/bball-ab203680a5ef4bd8.ogg",
+    "clips/ziggy/bball-b1c78666c0f33f5a.ogg",
+    "clips/ziggy/bball-bd2cc3578bb8eb4d.ogg",
+    "clips/ziggy/bball-ca034a770808f7c6.ogg",
+    "clips/ziggy/bball-ca891d7df6ade2bb.ogg",
+    "clips/ziggy/bball-cbb152e379751d6f.ogg",
+    "clips/ziggy/bball-d6fd9662ec04aa4f.ogg",
+    "clips/ziggy/bball-e0baa01c8ac1bcba.ogg",
+    "clips/ziggy/bball-eb8ce5b708ce370e.ogg",
+    "clips/ziggy/bball-f0781f5c41d5dce5.ogg",
+    "clips/ziggy/bball-f17f4d2ade372bc9.ogg"
+  ],
+  "ziggy.recap.finish_line": [
+    "clips/ziggy/bball-02052dd98bd4412c.ogg",
+    "clips/ziggy/bball-04cfbfa83032d173.ogg",
+    "clips/ziggy/bball-109171e90e0e28c5.ogg",
+    "clips/ziggy/bball-4e95e76398c48491.ogg",
+    "clips/ziggy/bball-56aa0ab0b3b0f925.ogg",
+    "clips/ziggy/bball-5ed3f3a84f6f6d24.ogg",
+    "clips/ziggy/bball-6d52648d11a0edbc.ogg",
+    "clips/ziggy/bball-7bf3ceb106ac7710.ogg",
+    "clips/ziggy/bball-88bd6913e175cabb.ogg",
+    "clips/ziggy/bball-8f499124935103e7.ogg",
+    "clips/ziggy/bball-91412041fe20f50d.ogg",
+    "clips/ziggy/bball-97797a7517be78c8.ogg",
+    "clips/ziggy/bball-9906c11f3af8cd14.ogg",
+    "clips/ziggy/bball-a862b87818c2ef14.ogg",
+    "clips/ziggy/bball-affb8dab91d27255.ogg",
+    "clips/ziggy/bball-b289a5120fbbd8d2.ogg",
+    "clips/ziggy/bball-be370c4887cb29c9.ogg",
+    "clips/ziggy/bball-c267e8dd06d10e9d.ogg",
+    "clips/ziggy/bball-c287c860fdea4292.ogg",
+    "clips/ziggy/bball-d0ca93091ccff6fa.ogg",
+    "clips/ziggy/bball-e0a43efc4b3e961e.ogg",
+    "clips/ziggy/bball-e93a915f2d69a62a.ogg",
+    "clips/ziggy/bball-f44b5fd61dc6277f.ogg",
+    "clips/ziggy/bball-facf66be90765e87.ogg"
+  ],
+  "ziggy.recap.finish_ot": [
+    "clips/ziggy/bball-039299a7fe575ab1.ogg",
+    "clips/ziggy/bball-09af973b27ebb431.ogg",
+    "clips/ziggy/bball-0f97279b38f5b85e.ogg",
+    "clips/ziggy/bball-13f4436744ab3f1f.ogg",
+    "clips/ziggy/bball-17ccd270083dff2d.ogg",
+    "clips/ziggy/bball-25bbe54932035523.ogg",
+    "clips/ziggy/bball-38818a4cd7ae5fad.ogg",
+    "clips/ziggy/bball-40176e27f623fc0b.ogg",
+    "clips/ziggy/bball-4318fdd423270e50.ogg",
+    "clips/ziggy/bball-4cc378fb3d2b14b4.ogg",
+    "clips/ziggy/bball-53d7d80a9758209c.ogg",
+    "clips/ziggy/bball-54a7fc64abaedddc.ogg",
+    "clips/ziggy/bball-6382ce0bc619db14.ogg",
+    "clips/ziggy/bball-6522bf7aa63f1f5e.ogg",
+    "clips/ziggy/bball-77a6ef21bddb75cb.ogg",
+    "clips/ziggy/bball-790674f310f95afe.ogg",
+    "clips/ziggy/bball-83c8fa930e60b663.ogg",
+    "clips/ziggy/bball-a1190c05f37eaca9.ogg",
+    "clips/ziggy/bball-ae16592ae64dbee4.ogg",
+    "clips/ziggy/bball-d3b3415a91c3c343.ogg",
+    "clips/ziggy/bball-d6794ff16e9e73c9.ogg",
+    "clips/ziggy/bball-da799ab547efcf6e.ogg",
+    "clips/ziggy/bball-f03a001cb45b64a0.ogg",
+    "clips/ziggy/bball-f24c82bdc7662b52.ogg"
+  ],
+  "ziggy.recap.finish_possessions": [
+    "clips/ziggy/bball-061c1ced55dba0b4.ogg",
+    "clips/ziggy/bball-0b3ac70324c99c9b.ogg",
+    "clips/ziggy/bball-191aa335075baba0.ogg",
+    "clips/ziggy/bball-1e6665958fa7f6de.ogg",
+    "clips/ziggy/bball-2baff1b0412ab747.ogg",
+    "clips/ziggy/bball-405bb7bb1a2db8ad.ogg",
+    "clips/ziggy/bball-6c7aab83cae79565.ogg",
+    "clips/ziggy/bball-70181e2f975f424d.ogg",
+    "clips/ziggy/bball-825613e3eab45e68.ogg",
+    "clips/ziggy/bball-9137842e32ff4aeb.ogg",
+    "clips/ziggy/bball-949c2cc353f98319.ogg",
+    "clips/ziggy/bball-961157404d646201.ogg",
+    "clips/ziggy/bball-9b69e347b54353ac.ogg",
+    "clips/ziggy/bball-9e92127c359121d7.ogg",
+    "clips/ziggy/bball-ab77bba00aa77918.ogg",
+    "clips/ziggy/bball-ae945cabe958df8b.ogg",
+    "clips/ziggy/bball-b09ecafea6fe9e38.ogg",
+    "clips/ziggy/bball-b25cb8ef114705e6.ogg",
+    "clips/ziggy/bball-b31858babbd494bb.ogg",
+    "clips/ziggy/bball-b6bf35ff938a55ff.ogg",
+    "clips/ziggy/bball-e7052e51695db35a.ogg",
+    "clips/ziggy/bball-ed52339111437d54.ogg",
+    "clips/ziggy/bball-eee811b5344f9856.ogg",
+    "clips/ziggy/bball-f8e2eead1ab37757.ogg"
+  ],
+  "ziggy.recap.finish_stops": [
+    "clips/ziggy/bball-13175697a879b116.ogg",
+    "clips/ziggy/bball-35d256f09f702bfa.ogg",
+    "clips/ziggy/bball-364f36bf3906d367.ogg",
+    "clips/ziggy/bball-46a8b427019e9ce9.ogg",
+    "clips/ziggy/bball-51b06f74d311ffd9.ogg",
+    "clips/ziggy/bball-5a758828009f7d6d.ogg",
+    "clips/ziggy/bball-67abfb2649cb3406.ogg",
+    "clips/ziggy/bball-706aea1293636a8b.ogg",
+    "clips/ziggy/bball-83fa8b5897e866fb.ogg",
+    "clips/ziggy/bball-8aae200e848d1ccb.ogg",
+    "clips/ziggy/bball-8e617a591a29c363.ogg",
+    "clips/ziggy/bball-9a8a0a1d541458b6.ogg",
+    "clips/ziggy/bball-9b4afe88b69f2d29.ogg",
+    "clips/ziggy/bball-9d16aa76f4ae499d.ogg",
+    "clips/ziggy/bball-a07e6979c14ce7cc.ogg",
+    "clips/ziggy/bball-ae37db05b40135a0.ogg",
+    "clips/ziggy/bball-b0ba54bbed29e734.ogg",
+    "clips/ziggy/bball-b17ed58ba2e2896a.ogg",
+    "clips/ziggy/bball-b2e8d4195c46ed5c.ogg",
+    "clips/ziggy/bball-b34a2bb20f48df2b.ogg",
+    "clips/ziggy/bball-bc38c1222014d762.ogg",
+    "clips/ziggy/bball-c6dff5f10d0bae8a.ogg",
+    "clips/ziggy/bball-f95e910da50494de.ogg",
+    "clips/ziggy/bball-ff2604780dcc4084.ogg"
+  ],
+  "ziggy.recap.interior_half": [
+    "clips/ziggy/bball-054ea26a7b0bfb76.ogg",
+    "clips/ziggy/bball-2d548fdc20917d39.ogg",
+    "clips/ziggy/bball-2f34e107e51dac9e.ogg",
+    "clips/ziggy/bball-35e7a875ad1bb841.ogg",
+    "clips/ziggy/bball-377db62888704321.ogg",
+    "clips/ziggy/bball-3bd52c1945bc2f2e.ogg",
+    "clips/ziggy/bball-3e5553e6e0bdc926.ogg",
+    "clips/ziggy/bball-4a06d9b2e1e22440.ogg",
+    "clips/ziggy/bball-57f696bde9049325.ogg",
+    "clips/ziggy/bball-593d11caa8b4005d.ogg",
+    "clips/ziggy/bball-6c3b4c7da6ae40fd.ogg",
+    "clips/ziggy/bball-74fc046d9a407ff2.ogg",
+    "clips/ziggy/bball-76cdf5414b0e1644.ogg",
+    "clips/ziggy/bball-79c1321ec67662f1.ogg",
+    "clips/ziggy/bball-9836b45645f05906.ogg",
+    "clips/ziggy/bball-a033a021718feb00.ogg",
+    "clips/ziggy/bball-c2e907c3a377290d.ogg",
+    "clips/ziggy/bball-cd2848c233a70aed.ogg",
+    "clips/ziggy/bball-cf009093cc71a9e5.ogg",
+    "clips/ziggy/bball-cf08b3489b8ca437.ogg",
+    "clips/ziggy/bball-d0ca81ec526f197d.ogg",
+    "clips/ziggy/bball-da2c9aae0b990419.ogg",
+    "clips/ziggy/bball-e03479e28babfb26.ogg",
+    "clips/ziggy/bball-ea885bdfab6b28f2.ogg"
+  ],
+  "ziggy.rim.contact_balance": [
+    "clips/ziggy/bball-02b9dcb463ddcdd9.ogg",
+    "clips/ziggy/bball-02d26d7b56bab86f.ogg",
+    "clips/ziggy/bball-04fba5743568b92d.ogg",
+    "clips/ziggy/bball-22524ee338d7e655.ogg",
+    "clips/ziggy/bball-2630029c66c66767.ogg",
+    "clips/ziggy/bball-36084b046c0415d1.ogg",
+    "clips/ziggy/bball-3a2e1b1ce39eefa9.ogg",
+    "clips/ziggy/bball-4490ced61b464f08.ogg",
+    "clips/ziggy/bball-6b2f75ff27096b49.ogg",
+    "clips/ziggy/bball-7dfff870def9f6f8.ogg",
+    "clips/ziggy/bball-85b8e18a92abc962.ogg",
+    "clips/ziggy/bball-a6c6545ce713f75a.ogg",
+    "clips/ziggy/bball-a9767ff811ce9a0c.ogg",
+    "clips/ziggy/bball-ae0d36577c258bf3.ogg",
+    "clips/ziggy/bball-b085667ae76d5f71.ogg",
+    "clips/ziggy/bball-b692eb1868528aa4.ogg",
+    "clips/ziggy/bball-c10432ff36e03758.ogg",
+    "clips/ziggy/bball-c108536b6d1b9f2a.ogg",
+    "clips/ziggy/bball-cc14c3336a514f8c.ogg",
+    "clips/ziggy/bball-d0f1c989bb575632.ogg",
+    "clips/ziggy/bball-dbabdc2c9020c3d1.ogg",
+    "clips/ziggy/bball-e7a435a57d670666.ogg",
+    "clips/ziggy/bball-ea0982015b315a1d.ogg",
+    "clips/ziggy/bball-f5f2452d073d0a05.ogg"
+  ],
+  "ziggy.rim.reverse": [
+    "clips/ziggy/bball-25c6d5bf5a212c58.ogg",
+    "clips/ziggy/bball-269093394d3f3183.ogg",
+    "clips/ziggy/bball-399a60f11950ee25.ogg",
+    "clips/ziggy/bball-483580be72b5d801.ogg",
+    "clips/ziggy/bball-6bb545a18f81cbbe.ogg",
+    "clips/ziggy/bball-7bd1d56b7a90bc13.ogg",
+    "clips/ziggy/bball-84f9786f46072ebc.ogg",
+    "clips/ziggy/bball-8e9650132a4b920e.ogg",
+    "clips/ziggy/bball-9a2746ec53f019d8.ogg",
+    "clips/ziggy/bball-9b6b4e7d57f98cf5.ogg",
+    "clips/ziggy/bball-a276837ca3b1c0c6.ogg",
+    "clips/ziggy/bball-a4acee45737dca81.ogg",
+    "clips/ziggy/bball-aa8f59c046b639ae.ogg",
+    "clips/ziggy/bball-b6371f8ea40dfc74.ogg",
+    "clips/ziggy/bball-bc8932be83a3de22.ogg",
+    "clips/ziggy/bball-be7dce8c4f60bcf8.ogg",
+    "clips/ziggy/bball-cae776075e3c6af6.ogg",
+    "clips/ziggy/bball-d3d635c572aa7fcc.ogg",
+    "clips/ziggy/bball-d5da8d24fc21e34c.ogg",
+    "clips/ziggy/bball-dc52afe13d8ac99b.ogg",
+    "clips/ziggy/bball-e3e90e1bf31a266a.ogg",
+    "clips/ziggy/bball-ec3b9cc928c4d4e1.ogg",
+    "clips/ziggy/bball-ee618efadbf68ee1.ogg",
+    "clips/ziggy/bball-f3619e9f81540d48.ogg"
+  ],
+  "ziggy.rim.rim_protection": [
+    "clips/ziggy/bball-036b04f43165b56a.ogg",
+    "clips/ziggy/bball-06040e57d17664ec.ogg",
+    "clips/ziggy/bball-0ecb706d0bb961b8.ogg",
+    "clips/ziggy/bball-1052767a373d5d40.ogg",
+    "clips/ziggy/bball-118b565e678bcf9d.ogg",
+    "clips/ziggy/bball-2e26ae02398f5866.ogg",
+    "clips/ziggy/bball-3371352c2808d767.ogg",
+    "clips/ziggy/bball-342c5ec7e331c20a.ogg",
+    "clips/ziggy/bball-34ee7d5d2081933e.ogg",
+    "clips/ziggy/bball-4a3fe00dffd43f74.ogg",
+    "clips/ziggy/bball-52059577c5b57f05.ogg",
+    "clips/ziggy/bball-579de8fb19e0e493.ogg",
+    "clips/ziggy/bball-704098cce396177f.ogg",
+    "clips/ziggy/bball-70708a4252325736.ogg",
+    "clips/ziggy/bball-74a2521db189c41a.ogg",
+    "clips/ziggy/bball-7597dcafc9de2dfa.ogg",
+    "clips/ziggy/bball-7d26095bcb171414.ogg",
+    "clips/ziggy/bball-82580cd66d551a01.ogg",
+    "clips/ziggy/bball-a846652ea493d288.ogg",
+    "clips/ziggy/bball-cb135e6fb356c82c.ogg",
+    "clips/ziggy/bball-ce6c943ce0e6b37c.ogg",
+    "clips/ziggy/bball-d71c783136297a0c.ogg",
+    "clips/ziggy/bball-f45577412245676a.ogg",
+    "clips/ziggy/bball-f7650c98ed938d49.ogg"
+  ],
+  "ziggy.rim.second_jump": [
+    "clips/ziggy/bball-0b369d223dd1c797.ogg",
+    "clips/ziggy/bball-0c152160d1777525.ogg",
+    "clips/ziggy/bball-1a27cb6cee79cd64.ogg",
+    "clips/ziggy/bball-2c37712d2db16ad1.ogg",
+    "clips/ziggy/bball-3202123f05df55bc.ogg",
+    "clips/ziggy/bball-323222158a283dff.ogg",
+    "clips/ziggy/bball-36d360854cb19427.ogg",
+    "clips/ziggy/bball-581523b1367d90cf.ogg",
+    "clips/ziggy/bball-5bfc4bf506d1369f.ogg",
+    "clips/ziggy/bball-73da72fb81cde45b.ogg",
+    "clips/ziggy/bball-76cd7145ced9b09e.ogg",
+    "clips/ziggy/bball-7d6e42fcc7faa6e7.ogg",
+    "clips/ziggy/bball-915c122ea856cf1e.ogg",
+    "clips/ziggy/bball-96a842d51e819612.ogg",
+    "clips/ziggy/bball-a2c173f4d1f6e432.ogg",
+    "clips/ziggy/bball-a65beba173cc7707.ogg",
+    "clips/ziggy/bball-abde1291a03d7027.ogg",
+    "clips/ziggy/bball-b5149137023dd7cb.ogg",
+    "clips/ziggy/bball-be35c805dd0b0bbd.ogg",
+    "clips/ziggy/bball-bf4b9b5561e99c76.ogg",
+    "clips/ziggy/bball-cf197b1220eb3183.ogg",
+    "clips/ziggy/bball-ee3608a7b71aeadd.ogg",
+    "clips/ziggy/bball-f4e7552892995baa.ogg",
+    "clips/ziggy/bball-f8114a911afee8d5.ogg"
+  ],
+  "ziggy.rim.soft_floater": [
+    "clips/ziggy/bball-156889cf6b827a9a.ogg",
+    "clips/ziggy/bball-1964b7353d84e8ea.ogg",
+    "clips/ziggy/bball-1a7e1bc5d12923dd.ogg",
+    "clips/ziggy/bball-3e5f45f4979276d7.ogg",
+    "clips/ziggy/bball-4337f8b707a3721f.ogg",
+    "clips/ziggy/bball-45a350dd1ac78f4d.ogg",
+    "clips/ziggy/bball-4821cfa7055ab3bf.ogg",
+    "clips/ziggy/bball-49f442f899ec57b0.ogg",
+    "clips/ziggy/bball-60c34ba2d5eb58d0.ogg",
+    "clips/ziggy/bball-677bbb7770556100.ogg",
+    "clips/ziggy/bball-685a98537fa01815.ogg",
+    "clips/ziggy/bball-7ce2d75bf5937612.ogg",
+    "clips/ziggy/bball-8eaf99e35b5c49b6.ogg",
+    "clips/ziggy/bball-a1ca0ebed358edac.ogg",
+    "clips/ziggy/bball-a993e01f5165b04e.ogg",
+    "clips/ziggy/bball-abced69f805c0d94.ogg",
+    "clips/ziggy/bball-b2689bf42cc05a17.ogg",
+    "clips/ziggy/bball-b47d0390fe2473e3.ogg",
+    "clips/ziggy/bball-b4c9e59d86f68d50.ogg",
+    "clips/ziggy/bball-bb041e766774a32d.ogg",
+    "clips/ziggy/bball-cab65dea9d326f50.ogg",
+    "clips/ziggy/bball-d27e8baf01eb4749.ogg",
+    "clips/ziggy/bball-f0b67d3259b5707e.ogg",
+    "clips/ziggy/bball-f66cc45e82f999e5.ogg"
+  ],
+  "ziggy.scheme.corner_zone": [
+    "clips/ziggy/bball-02d6a4ba0010dc56.ogg",
+    "clips/ziggy/bball-0426ddf011e88124.ogg",
+    "clips/ziggy/bball-0727c9a85c641816.ogg",
+    "clips/ziggy/bball-1b87e33c2e6be9b8.ogg",
+    "clips/ziggy/bball-1f95e9332d098ae2.ogg",
+    "clips/ziggy/bball-2045692aee61838e.ogg",
+    "clips/ziggy/bball-3a1ceb6de5553671.ogg",
+    "clips/ziggy/bball-5c55ef6475fbf01c.ogg",
+    "clips/ziggy/bball-67129e82c9721a52.ogg",
+    "clips/ziggy/bball-678099112a56252a.ogg",
+    "clips/ziggy/bball-6fcf9e657d3f00f3.ogg",
+    "clips/ziggy/bball-740f27ac93d2e38f.ogg",
+    "clips/ziggy/bball-8f8fff3da022c73e.ogg",
+    "clips/ziggy/bball-9564309d6776a092.ogg",
+    "clips/ziggy/bball-9b9ce317f055aa37.ogg",
+    "clips/ziggy/bball-a166426c874b7f26.ogg",
+    "clips/ziggy/bball-a66e867eb1a81559.ogg",
+    "clips/ziggy/bball-ac7291d56c2de44b.ogg",
+    "clips/ziggy/bball-b4b61b9665cdd55c.ogg",
+    "clips/ziggy/bball-c1a696c0c19e41a5.ogg",
+    "clips/ziggy/bball-c1ac458facde2dd9.ogg",
+    "clips/ziggy/bball-d3480eee6c850b0c.ogg",
+    "clips/ziggy/bball-ec9b15d81495c26b.ogg",
+    "clips/ziggy/bball-ed1e0355f9d40b7d.ogg"
+  ],
+  "ziggy.scheme.high_post_zone": [
+    "clips/ziggy/bball-0a5db24cb5ba23d7.ogg",
+    "clips/ziggy/bball-2245cd8e021f380f.ogg",
+    "clips/ziggy/bball-324391f4c52a14dd.ogg",
+    "clips/ziggy/bball-3e9b47f486533d38.ogg",
+    "clips/ziggy/bball-4031fd1cd2e90998.ogg",
+    "clips/ziggy/bball-4edbefaab4e48c5a.ogg",
+    "clips/ziggy/bball-5106886bfdd01d66.ogg",
+    "clips/ziggy/bball-538eb5cf53503b93.ogg",
+    "clips/ziggy/bball-53b0d1f9d147b5a2.ogg",
+    "clips/ziggy/bball-55ccd58cff0ec29e.ogg",
+    "clips/ziggy/bball-55e626092183f9bd.ogg",
+    "clips/ziggy/bball-5a0e43e4da49f205.ogg",
+    "clips/ziggy/bball-7e1505da87a634f5.ogg",
+    "clips/ziggy/bball-8ae1f40b5bb3aed9.ogg",
+    "clips/ziggy/bball-8be50e345981e50e.ogg",
+    "clips/ziggy/bball-98204178db951041.ogg",
+    "clips/ziggy/bball-b206fafafa260b27.ogg",
+    "clips/ziggy/bball-cc6bf408347f8827.ogg",
+    "clips/ziggy/bball-dab1243824aa2cd4.ogg",
+    "clips/ziggy/bball-db747e892fe47d24.ogg",
+    "clips/ziggy/bball-ddf54a9ae19a4b53.ogg",
+    "clips/ziggy/bball-e0c4d540882d03b2.ogg",
+    "clips/ziggy/bball-e85ec542bd98b4db.ogg",
+    "clips/ziggy/bball-f6a2be86d6d4b062.ogg"
+  ],
+  "ziggy.scheme.relief_middle": [
+    "clips/ziggy/bball-06b7b3f3c9e04645.ogg",
+    "clips/ziggy/bball-109b99b895a4a4ba.ogg",
+    "clips/ziggy/bball-223ec80c77076ed0.ogg",
+    "clips/ziggy/bball-2eaa9025eb271bfb.ogg",
+    "clips/ziggy/bball-329f85f93470e725.ogg",
+    "clips/ziggy/bball-36991c34df4e7195.ogg",
+    "clips/ziggy/bball-47ac115707533a96.ogg",
+    "clips/ziggy/bball-4e1e9c0ab16d48dd.ogg",
+    "clips/ziggy/bball-4e46d5949d3c8d24.ogg",
+    "clips/ziggy/bball-5e9339f99a2efebe.ogg",
+    "clips/ziggy/bball-6e741981f91bc0df.ogg",
+    "clips/ziggy/bball-881acec4105e075a.ogg",
+    "clips/ziggy/bball-88898602eeb43500.ogg",
+    "clips/ziggy/bball-8f4eefbe561bebfa.ogg",
+    "clips/ziggy/bball-995a17bd0dde9e27.ogg",
+    "clips/ziggy/bball-a4d94b374514993a.ogg",
+    "clips/ziggy/bball-a6929a7c0649d1d6.ogg",
+    "clips/ziggy/bball-b3d89db9b95f3845.ogg",
+    "clips/ziggy/bball-bc2dfd6123f5bd98.ogg",
+    "clips/ziggy/bball-cacff74c16c16cbb.ogg",
+    "clips/ziggy/bball-f604ce1ef1dcfdba.ogg",
+    "clips/ziggy/bball-f76309987680930c.ogg",
+    "clips/ziggy/bball-f8ba5a4d8b7a8c36.ogg",
+    "clips/ziggy/bball-fa77cd1586759d25.ogg"
+  ],
+  "ziggy.scheme.throw_over": [
+    "clips/ziggy/bball-00ea5e1bf33b834c.ogg",
+    "clips/ziggy/bball-0d45a75a7242b819.ogg",
+    "clips/ziggy/bball-1559fa309d10912b.ogg",
+    "clips/ziggy/bball-27bd7f8786d22e68.ogg",
+    "clips/ziggy/bball-43ef9601e815eab7.ogg",
+    "clips/ziggy/bball-4f189652403f4141.ogg",
+    "clips/ziggy/bball-572be3b96f59b7bf.ogg",
+    "clips/ziggy/bball-63017b1ca73afe5e.ogg",
+    "clips/ziggy/bball-637b4932b304ae2a.ogg",
+    "clips/ziggy/bball-682e614608da18da.ogg",
+    "clips/ziggy/bball-6f0c3384635dbad0.ogg",
+    "clips/ziggy/bball-7477386048ba411a.ogg",
+    "clips/ziggy/bball-77fccb2c251c441e.ogg",
+    "clips/ziggy/bball-951c95cc8770bcb9.ogg",
+    "clips/ziggy/bball-99b75f593f7a577b.ogg",
+    "clips/ziggy/bball-99edf194f2f09835.ogg",
+    "clips/ziggy/bball-a0e493695511f551.ogg",
+    "clips/ziggy/bball-b157f6e26d3a4a08.ogg",
+    "clips/ziggy/bball-dbd9746f6996e425.ogg",
+    "clips/ziggy/bball-e1c9c2098e56c954.ogg",
+    "clips/ziggy/bball-e491a935437d9742.ogg",
+    "clips/ziggy/bball-e4b7fdfc60168726.ogg",
+    "clips/ziggy/bball-f48e71e6cddf88e1.ogg",
+    "clips/ziggy/bball-fc7bd976f76d3146.ogg"
+  ],
+  "ziggy.score.bench_run": [
+    "clips/ziggy/bball-02156658e7525a6c.ogg",
+    "clips/ziggy/bball-11a9e816b1596b46.ogg",
+    "clips/ziggy/bball-12c54837e18546db.ogg",
+    "clips/ziggy/bball-20ac9243f0428e80.ogg",
+    "clips/ziggy/bball-2af9a1dca6128d93.ogg",
+    "clips/ziggy/bball-3280701995395b25.ogg",
+    "clips/ziggy/bball-33518857d03d7749.ogg",
+    "clips/ziggy/bball-37ef83d5a0ce8116.ogg",
+    "clips/ziggy/bball-3be797a4d4f17914.ogg",
+    "clips/ziggy/bball-4fa16519bcec36b7.ogg",
+    "clips/ziggy/bball-7c3a8fee1765cc4f.ogg",
+    "clips/ziggy/bball-8215e1d4ce4bc8d2.ogg",
+    "clips/ziggy/bball-8823156bafbb26ab.ogg",
+    "clips/ziggy/bball-90593cfa3c0464e5.ogg",
+    "clips/ziggy/bball-9d6c936604e50b1f.ogg",
+    "clips/ziggy/bball-b24140f1e1ffbd2f.ogg",
+    "clips/ziggy/bball-b2fa2df97e59efb1.ogg",
+    "clips/ziggy/bball-cb1f6e0dc24fe358.ogg",
+    "clips/ziggy/bball-d914911c3578db2d.ogg",
+    "clips/ziggy/bball-eb0921224350961d.ogg",
+    "clips/ziggy/bball-f25af1ad5199b60e.ogg",
+    "clips/ziggy/bball-f47b53f2047fa1eb.ogg",
+    "clips/ziggy/bball-f7b2b7742edbc8a2.ogg",
+    "clips/ziggy/bball-f7d481642b2938b4.ogg"
+  ],
+  "ziggy.score.drought": [
+    "clips/ziggy/bball-005b9d98b91f4738.ogg",
+    "clips/ziggy/bball-084261b378ff2aed.ogg",
+    "clips/ziggy/bball-2c5adea545c54bef.ogg",
+    "clips/ziggy/bball-2caef800af22ef9e.ogg",
+    "clips/ziggy/bball-324a7333aeeddb1b.ogg",
+    "clips/ziggy/bball-3f5e1088ce9bba5f.ogg",
+    "clips/ziggy/bball-4fd7ac95b9cad28b.ogg",
+    "clips/ziggy/bball-596c87e9362ea14b.ogg",
+    "clips/ziggy/bball-65f87689f7ff4cf2.ogg",
+    "clips/ziggy/bball-67be2a3be26b0b16.ogg",
+    "clips/ziggy/bball-6e42349d527f6cbb.ogg",
+    "clips/ziggy/bball-6eb1c5c852da2796.ogg",
+    "clips/ziggy/bball-7a6c9cd7e99b7936.ogg",
+    "clips/ziggy/bball-7d1264903700d4e8.ogg",
+    "clips/ziggy/bball-820740c57b1a2962.ogg",
+    "clips/ziggy/bball-873953156385e65b.ogg",
+    "clips/ziggy/bball-8e49cdb3b6db0a41.ogg",
+    "clips/ziggy/bball-9f8dff0454d1fbd6.ogg",
+    "clips/ziggy/bball-b5dc954a8c6f1651.ogg",
+    "clips/ziggy/bball-c26f0ce72968a784.ogg",
+    "clips/ziggy/bball-c71a24318a7c6f7b.ogg",
+    "clips/ziggy/bball-cd8dc17c29ce320c.ogg",
+    "clips/ziggy/bball-d88e93efa35d8ffb.ogg",
+    "clips/ziggy/bball-fb3534df385f6347.ogg"
+  ],
+  "ziggy.score.early_swing": [
+    "clips/ziggy/bball-04f1c481b5eb1b55.ogg",
+    "clips/ziggy/bball-0c49037db98e1804.ogg",
+    "clips/ziggy/bball-24371a4f34e9ef15.ogg",
+    "clips/ziggy/bball-569c68ed092b80b9.ogg",
+    "clips/ziggy/bball-59918d2d35bd2fcf.ogg",
+    "clips/ziggy/bball-5b9c2c00f497624e.ogg",
+    "clips/ziggy/bball-5bb55119c6ac75bd.ogg",
+    "clips/ziggy/bball-65095e84405c4689.ogg",
+    "clips/ziggy/bball-6a36745bc3e31283.ogg",
+    "clips/ziggy/bball-6d8f04a233604ada.ogg",
+    "clips/ziggy/bball-75674b8bd33b0fa8.ogg",
+    "clips/ziggy/bball-829f03c923dad47e.ogg",
+    "clips/ziggy/bball-87ada91ad5db8511.ogg",
+    "clips/ziggy/bball-a933c8d728b23ee0.ogg",
+    "clips/ziggy/bball-b21918553df74a5f.ogg",
+    "clips/ziggy/bball-bc80e060a774c05a.ogg",
+    "clips/ziggy/bball-bce35d2d45e83670.ogg",
+    "clips/ziggy/bball-c9ca272f31297893.ogg",
+    "clips/ziggy/bball-d1cafeba1f8c0485.ogg",
+    "clips/ziggy/bball-db9022dc6230641d.ogg",
+    "clips/ziggy/bball-e0dec96745202ed2.ogg",
+    "clips/ziggy/bball-eb6a578739b63d57.ogg",
+    "clips/ziggy/bball-ed7a58f54568821d.ogg",
+    "clips/ziggy/bball-f88cada078b03936.ogg"
+  ],
+  "ziggy.score.lead_flip": [
+    "clips/ziggy/bball-09e49456114fa941.ogg",
+    "clips/ziggy/bball-0dabe261591292fb.ogg",
+    "clips/ziggy/bball-13206630d55879c1.ogg",
+    "clips/ziggy/bball-27617ae55043d113.ogg",
+    "clips/ziggy/bball-2ef7defa4d199539.ogg",
+    "clips/ziggy/bball-305e72d4d0579b2a.ogg",
+    "clips/ziggy/bball-39e311853341d441.ogg",
+    "clips/ziggy/bball-579df12bed66b9b3.ogg",
+    "clips/ziggy/bball-61e1ae197f465ea0.ogg",
+    "clips/ziggy/bball-7a463f78dc08431d.ogg",
+    "clips/ziggy/bball-8f9bcd2286d7d1fb.ogg",
+    "clips/ziggy/bball-921ebffc0e7232ba.ogg",
+    "clips/ziggy/bball-a4a7c40194da2fb2.ogg",
+    "clips/ziggy/bball-a72f713497b3985a.ogg",
+    "clips/ziggy/bball-a833b58a166dad8d.ogg",
+    "clips/ziggy/bball-c379cec1760140c6.ogg",
+    "clips/ziggy/bball-ce7a0b860715feb6.ogg",
+    "clips/ziggy/bball-d1e79974cd1c6e42.ogg",
+    "clips/ziggy/bball-d5ad01f4ebfc9139.ogg",
+    "clips/ziggy/bball-dfbcd4805337c34d.ogg",
+    "clips/ziggy/bball-e022490b2f32408a.ogg",
+    "clips/ziggy/bball-e5a15a7a536658d4.ogg",
+    "clips/ziggy/bball-efd1608689dfb01d.ogg",
+    "clips/ziggy/bball-f716f3b4bc8c2722.ogg"
+  ],
+  "ziggy.score.possessions_close": [
+    "clips/ziggy/bball-186fc9ca0fde6d18.ogg",
+    "clips/ziggy/bball-20ea0afab77de66e.ogg",
+    "clips/ziggy/bball-240d2c3918fa62fd.ogg",
+    "clips/ziggy/bball-3a018bec74a9f21b.ogg",
+    "clips/ziggy/bball-3e90a48d1f21d0ec.ogg",
+    "clips/ziggy/bball-417f9bea41bd8d5b.ogg",
+    "clips/ziggy/bball-62c44bc3e34cc65f.ogg",
+    "clips/ziggy/bball-632738c2e006f56b.ogg",
+    "clips/ziggy/bball-671095e7dd51ac68.ogg",
+    "clips/ziggy/bball-69275931323778c3.ogg",
+    "clips/ziggy/bball-70ea5176f55e6bff.ogg",
+    "clips/ziggy/bball-75ede0aef7749ceb.ogg",
+    "clips/ziggy/bball-8363b55fe69a50ad.ogg",
+    "clips/ziggy/bball-86008df0909f09f7.ogg",
+    "clips/ziggy/bball-8f8ed8d6fa898c9a.ogg",
+    "clips/ziggy/bball-962948e3453b186a.ogg",
+    "clips/ziggy/bball-9cd890fdb4c90dad.ogg",
+    "clips/ziggy/bball-a74e74eb10d965df.ogg",
+    "clips/ziggy/bball-b5b27a98fe52b57f.ogg",
+    "clips/ziggy/bball-cea32835f5e81a1a.ogg",
+    "clips/ziggy/bball-d1caccf74b761f44.ogg",
+    "clips/ziggy/bball-d88f2463ac68156b.ogg",
+    "clips/ziggy/bball-fbce217e78f94777.ogg",
+    "clips/ziggy/bball-fc5a555f35fe9244.ogg"
+  ],
+  "ziggy.score.pulling_away": [
+    "clips/ziggy/bball-0519eedcd13534c7.ogg",
+    "clips/ziggy/bball-094689854c54c58b.ogg",
+    "clips/ziggy/bball-096fdbd1f0717387.ogg",
+    "clips/ziggy/bball-13baf9a2166f3db7.ogg",
+    "clips/ziggy/bball-2128b5ab9e0b913e.ogg",
+    "clips/ziggy/bball-29d2bd8559bdd9ad.ogg",
+    "clips/ziggy/bball-30ccb4cac529fe6a.ogg",
+    "clips/ziggy/bball-34f4f44365b87ff9.ogg",
+    "clips/ziggy/bball-3c7dbf14061c890e.ogg",
+    "clips/ziggy/bball-40a6f476503777e4.ogg",
+    "clips/ziggy/bball-59725ad6d50d1461.ogg",
+    "clips/ziggy/bball-6bd737e40af9cce3.ogg",
+    "clips/ziggy/bball-6c80686f03801dff.ogg",
+    "clips/ziggy/bball-81e8ba1d434413cd.ogg",
+    "clips/ziggy/bball-900d8670cdefafb6.ogg",
+    "clips/ziggy/bball-90df9aef5da1904a.ogg",
+    "clips/ziggy/bball-9d2d0e2ae9b2f83d.ogg",
+    "clips/ziggy/bball-ae69f487728b88f5.ogg",
+    "clips/ziggy/bball-caef11099823463e.ogg",
+    "clips/ziggy/bball-d370d6ec6867bad7.ogg",
+    "clips/ziggy/bball-dd4699164b4183a5.ogg",
+    "clips/ziggy/bball-dd56f67c9a074423.ogg",
+    "clips/ziggy/bball-ec88f103ef53721b.ogg",
+    "clips/ziggy/bball-eeb3222a1a6d7c42.ogg"
+  ],
+  "ziggy.score.shrinking": [
+    "clips/ziggy/bball-12056e01132b7d4b.ogg",
+    "clips/ziggy/bball-1fc3055415cfcf2d.ogg",
+    "clips/ziggy/bball-213a43924cf5fdd1.ogg",
+    "clips/ziggy/bball-280189371f5537e9.ogg",
+    "clips/ziggy/bball-5c6fed5fdc3c5d4a.ogg",
+    "clips/ziggy/bball-6178f92dbc00fb89.ogg",
+    "clips/ziggy/bball-6621343dab7685d6.ogg",
+    "clips/ziggy/bball-675732e7063c75c0.ogg",
+    "clips/ziggy/bball-695d80cbbd78b26c.ogg",
+    "clips/ziggy/bball-6d6f6ad921e0a030.ogg",
+    "clips/ziggy/bball-7697ed359cd3a514.ogg",
+    "clips/ziggy/bball-7f3321adc087af6c.ogg",
+    "clips/ziggy/bball-8325647d7f4f3489.ogg",
+    "clips/ziggy/bball-907be80a0e1361b3.ogg",
+    "clips/ziggy/bball-9a4d6cee5cbc2639.ogg",
+    "clips/ziggy/bball-9f7aeb98bbcab63d.ogg",
+    "clips/ziggy/bball-a8e8812cd4df0190.ogg",
+    "clips/ziggy/bball-a982666b03a845e3.ogg",
+    "clips/ziggy/bball-c44cbe06ecce7d31.ogg",
+    "clips/ziggy/bball-ca409e1bd650cc8b.ogg",
+    "clips/ziggy/bball-e41a8d84291445f7.ogg",
+    "clips/ziggy/bball-e7605516c16ac9fc.ogg",
+    "clips/ziggy/bball-fad351e75fbd3f99.ogg",
+    "clips/ziggy/bball-fc292af13b2be628.ogg"
+  ],
+  "ziggy.score.unanswered": [
+    "clips/ziggy/bball-0808934fb00cc607.ogg",
+    "clips/ziggy/bball-0cd44cea5a6aa1f1.ogg",
+    "clips/ziggy/bball-0f57d561776c61f6.ogg",
+    "clips/ziggy/bball-112357b0f9f5a5b0.ogg",
+    "clips/ziggy/bball-28d8912d79ce2732.ogg",
+    "clips/ziggy/bball-2d440c98a53dbfa8.ogg",
+    "clips/ziggy/bball-38e49659b381ad2d.ogg",
+    "clips/ziggy/bball-3ecc8e17903892b6.ogg",
+    "clips/ziggy/bball-4016a4991ebe2d49.ogg",
+    "clips/ziggy/bball-4314dbb48894539b.ogg",
+    "clips/ziggy/bball-4ea324e7f7d685af.ogg",
+    "clips/ziggy/bball-512fd5bea5df1db5.ogg",
+    "clips/ziggy/bball-56cebf2b51b95aab.ogg",
+    "clips/ziggy/bball-58e581a1cb289482.ogg",
+    "clips/ziggy/bball-603dff512538878b.ogg",
+    "clips/ziggy/bball-637659a4096411bf.ogg",
+    "clips/ziggy/bball-6b23724b58fb3009.ogg",
+    "clips/ziggy/bball-7bcddafd1c77c7fa.ogg",
+    "clips/ziggy/bball-83821c4d437cf18c.ogg",
+    "clips/ziggy/bball-854213966b853d22.ogg",
+    "clips/ziggy/bball-926c25f8c9b87834.ogg",
+    "clips/ziggy/bball-ca691a43c49019bf.ogg",
+    "clips/ziggy/bball-d3ded21a8cd0140f.ogg",
+    "clips/ziggy/bball-d4956bf0221b7241.ogg"
+  ],
+  "ziggy.screen.off_screen_window": [
+    "clips/ziggy/bball-0bb4ae69fba2807d.ogg",
+    "clips/ziggy/bball-0d6233ceeac15aea.ogg",
+    "clips/ziggy/bball-19ca0b04e3f0eaf4.ogg",
+    "clips/ziggy/bball-1e78817f5fb70a13.ogg",
+    "clips/ziggy/bball-1f8643cb68b78b83.ogg",
+    "clips/ziggy/bball-2003609859c71ff9.ogg",
+    "clips/ziggy/bball-21393b26fbe1ff2d.ogg",
+    "clips/ziggy/bball-262f73cea6f585db.ogg",
+    "clips/ziggy/bball-34b957653c80eb6e.ogg",
+    "clips/ziggy/bball-48beed75631c02f0.ogg",
+    "clips/ziggy/bball-5bb384cb1b5c4b9f.ogg",
+    "clips/ziggy/bball-68f1f888452d529d.ogg",
+    "clips/ziggy/bball-74f1208590d713da.ogg",
+    "clips/ziggy/bball-8f1fc16cd074580c.ogg",
+    "clips/ziggy/bball-9d68a4d28f8fcb05.ogg",
+    "clips/ziggy/bball-9fe35f0f38b38d6e.ogg",
+    "clips/ziggy/bball-ac9e604f18ba39a7.ogg",
+    "clips/ziggy/bball-afab87ed7197479c.ogg",
+    "clips/ziggy/bball-bee799ab6e20b888.ogg",
+    "clips/ziggy/bball-ca93f7193a6051fa.ogg",
+    "clips/ziggy/bball-cf9c42fc2f236656.ogg",
+    "clips/ziggy/bball-ded2dfc476654234.ogg",
+    "clips/ziggy/bball-eec49efdb9a631de.ogg",
+    "clips/ziggy/bball-f232eedafca1c1c3.ogg"
+  ],
+  "ziggy.shot.catch_to_release": [
+    "clips/ziggy/bball-0f0b7678629daafd.ogg",
+    "clips/ziggy/bball-15772a0c37792175.ogg",
+    "clips/ziggy/bball-176798b4bf4da326.ogg",
+    "clips/ziggy/bball-28b7895783becb75.ogg",
+    "clips/ziggy/bball-2ceb347d1c2e8c39.ogg",
+    "clips/ziggy/bball-37e9bd7129a28251.ogg",
+    "clips/ziggy/bball-4309a55478c8b1ce.ogg",
+    "clips/ziggy/bball-51dab5e465a89e4c.ogg",
+    "clips/ziggy/bball-5a4ae6233bf69453.ogg",
+    "clips/ziggy/bball-63468c0413ba711f.ogg",
+    "clips/ziggy/bball-75dc4db5b6bec2e2.ogg",
+    "clips/ziggy/bball-77e2d2280070dfee.ogg",
+    "clips/ziggy/bball-82f70bf26c6968e9.ogg",
+    "clips/ziggy/bball-833afedbf3c3a847.ogg",
+    "clips/ziggy/bball-87c1f2609d524f9b.ogg",
+    "clips/ziggy/bball-8c9672d401ee8613.ogg",
+    "clips/ziggy/bball-ab2ce266fdfd264a.ogg",
+    "clips/ziggy/bball-ade7a2199d1d802a.ogg",
+    "clips/ziggy/bball-b95f296e542b9c2e.ogg",
+    "clips/ziggy/bball-bc995f59dc379bc5.ogg",
+    "clips/ziggy/bball-cd0c8aab49955f94.ogg",
+    "clips/ziggy/bball-e12ae9fc168fb8ae.ogg",
+    "clips/ziggy/bball-f57995c3a24e6df9.ogg",
+    "clips/ziggy/bball-f61af1285ab46ccb.ogg"
+  ],
+  "ziggy.shot.dribble_balance": [
+    "clips/ziggy/bball-008cde701c19b001.ogg",
+    "clips/ziggy/bball-0de412c4265e74d6.ogg",
+    "clips/ziggy/bball-1314b3623b9850bc.ogg",
+    "clips/ziggy/bball-16d733aa15d589e8.ogg",
+    "clips/ziggy/bball-27ec644d03dbd469.ogg",
+    "clips/ziggy/bball-40831d253a26f714.ogg",
+    "clips/ziggy/bball-4b97263a1323d807.ogg",
+    "clips/ziggy/bball-5629bb8fef3332cb.ogg",
+    "clips/ziggy/bball-5acbedde590c6df0.ogg",
+    "clips/ziggy/bball-5c77565d34e8daaa.ogg",
+    "clips/ziggy/bball-69247d67b8ef65ad.ogg",
+    "clips/ziggy/bball-69f44431d67840f4.ogg",
+    "clips/ziggy/bball-6ca7a43403edc014.ogg",
+    "clips/ziggy/bball-7347475e662636b6.ogg",
+    "clips/ziggy/bball-84e0ce2b95223381.ogg",
+    "clips/ziggy/bball-855ee22c5fd58b06.ogg",
+    "clips/ziggy/bball-930b226298e2af90.ogg",
+    "clips/ziggy/bball-9726c8610426a4ae.ogg",
+    "clips/ziggy/bball-9a41ca6e5b8f2863.ogg",
+    "clips/ziggy/bball-b51ca7ec3c5b6a43.ogg",
+    "clips/ziggy/bball-c5a4a7321eddf621.ogg",
+    "clips/ziggy/bball-c9c01ad907491bfb.ogg",
+    "clips/ziggy/bball-d9261939415f4000.ogg",
+    "clips/ziggy/bball-e47f12a81c226cc7.ogg"
+  ],
+  "ziggy.shot.hard_contest": [
+    "clips/ziggy/bball-02511df492765d47.ogg",
+    "clips/ziggy/bball-162e06df4747f2fb.ogg",
+    "clips/ziggy/bball-1e4a38fd84f37a30.ogg",
+    "clips/ziggy/bball-2fe246f643a13e7d.ogg",
+    "clips/ziggy/bball-301742d43173aafa.ogg",
+    "clips/ziggy/bball-30ca82e136f73d1b.ogg",
+    "clips/ziggy/bball-481080eb798ec708.ogg",
+    "clips/ziggy/bball-5ff50379a71e319d.ogg",
+    "clips/ziggy/bball-694af9eb03946950.ogg",
+    "clips/ziggy/bball-6b52ceb82a9a1280.ogg",
+    "clips/ziggy/bball-6d960c77c3047263.ogg",
+    "clips/ziggy/bball-73753647eeab424d.ogg",
+    "clips/ziggy/bball-8fc326b72ccf54cd.ogg",
+    "clips/ziggy/bball-a02ce4d8815c08e1.ogg",
+    "clips/ziggy/bball-a5b530b72a31d69a.ogg",
+    "clips/ziggy/bball-ba4b753682ffab6f.ogg",
+    "clips/ziggy/bball-be9545bae50cb432.ogg",
+    "clips/ziggy/bball-c595384a2a0a836c.ogg",
+    "clips/ziggy/bball-d1944ebb0b7f54a1.ogg",
+    "clips/ziggy/bball-dd044c181e068233.ogg",
+    "clips/ziggy/bball-e1218968fde6713d.ogg",
+    "clips/ziggy/bball-e2ee1420037d7748.ogg",
+    "clips/ziggy/bball-e7f096644417d9ff.ogg",
+    "clips/ziggy/bball-fd6c2ad6b99eeade.ogg"
+  ],
+  "ziggy.shot.open_catch": [
+    "clips/ziggy/bball-06d441be2917313a.ogg",
+    "clips/ziggy/bball-16b0edfdd0140db6.ogg",
+    "clips/ziggy/bball-1cb412e852bf4f47.ogg",
+    "clips/ziggy/bball-22808b46f8bf5d1b.ogg",
+    "clips/ziggy/bball-2b0c583a7fa7d877.ogg",
+    "clips/ziggy/bball-3995943237791780.ogg",
+    "clips/ziggy/bball-4a028680454e390c.ogg",
+    "clips/ziggy/bball-4e6804336fe75a0b.ogg",
+    "clips/ziggy/bball-529eccdbf7f73638.ogg",
+    "clips/ziggy/bball-65642350d2fc94db.ogg",
+    "clips/ziggy/bball-7be51f02e3f31ce3.ogg",
+    "clips/ziggy/bball-7ee65de37d6bc27d.ogg",
+    "clips/ziggy/bball-8248ab44eb402792.ogg",
+    "clips/ziggy/bball-832f05b3740e936d.ogg",
+    "clips/ziggy/bball-9dc476d3ee457d12.ogg",
+    "clips/ziggy/bball-a1fdee4fc5274021.ogg",
+    "clips/ziggy/bball-b79f1b0d077c1a50.ogg",
+    "clips/ziggy/bball-ba66172ef379d407.ogg",
+    "clips/ziggy/bball-beef7c49e649e64a.ogg",
+    "clips/ziggy/bball-c32933deda07d518.ogg",
+    "clips/ziggy/bball-cf9c60ef93b6bcc4.ogg",
+    "clips/ziggy/bball-d1265b5b0ea2a5b2.ogg",
+    "clips/ziggy/bball-d251ae7417a2c68e.ogg",
+    "clips/ziggy/bball-f2b6ad8d8ed1d087.ogg"
+  ],
+  "ziggy.shot.quality_miss": [
+    "clips/ziggy/bball-005f7d9866a1482d.ogg",
+    "clips/ziggy/bball-029d28740df20dc3.ogg",
+    "clips/ziggy/bball-1815cfbfb3638bb0.ogg",
+    "clips/ziggy/bball-28083f7d12cb12f4.ogg",
+    "clips/ziggy/bball-343b4f99b75e747e.ogg",
+    "clips/ziggy/bball-3963f6a96d48ff72.ogg",
+    "clips/ziggy/bball-399a13ad6a984650.ogg",
+    "clips/ziggy/bball-4ab251994c9df470.ogg",
+    "clips/ziggy/bball-5f2943ea788e0cfe.ogg",
+    "clips/ziggy/bball-619a63d9a1e3c797.ogg",
+    "clips/ziggy/bball-6f8f4e7f1392b871.ogg",
+    "clips/ziggy/bball-7b1f28daba4fc36d.ogg",
+    "clips/ziggy/bball-858c447053176e12.ogg",
+    "clips/ziggy/bball-87694cc41aada774.ogg",
+    "clips/ziggy/bball-8bb65d9a3fb92cdf.ogg",
+    "clips/ziggy/bball-a171922d3db968bd.ogg",
+    "clips/ziggy/bball-b2bc2ca2c2ee40e3.ogg",
+    "clips/ziggy/bball-d09f3dcb28664926.ogg",
+    "clips/ziggy/bball-d236c48749d0aab9.ogg",
+    "clips/ziggy/bball-db19b64c56b23dd1.ogg",
+    "clips/ziggy/bball-db608d54db3d05e4.ogg",
+    "clips/ziggy/bball-e3c30cbe836fe642.ogg",
+    "clips/ziggy/bball-e994abcb01134027.ogg",
+    "clips/ziggy/bball-fe276fa1ed91b8d9.ogg"
+  ],
+  "ziggy.shot.rushed_clock": [
+    "clips/ziggy/bball-0021ec7411f6c8c2.ogg",
+    "clips/ziggy/bball-0da88d59921a7444.ogg",
+    "clips/ziggy/bball-1e33c950d6d0f00c.ogg",
+    "clips/ziggy/bball-2b0dea874a365808.ogg",
+    "clips/ziggy/bball-47b89c64818a91a0.ogg",
+    "clips/ziggy/bball-4dcf3e1e39011133.ogg",
+    "clips/ziggy/bball-67eb465ee0ffa1b5.ogg",
+    "clips/ziggy/bball-73c2fd1f7088fd51.ogg",
+    "clips/ziggy/bball-7af8e5f856b908eb.ogg",
+    "clips/ziggy/bball-80ba0366ca691adc.ogg",
+    "clips/ziggy/bball-8cb08698958ff734.ogg",
+    "clips/ziggy/bball-913d7d3d2f0a8c68.ogg",
+    "clips/ziggy/bball-9390003b5410485a.ogg",
+    "clips/ziggy/bball-98f3f120ced83075.ogg",
+    "clips/ziggy/bball-9b82889e38c96655.ogg",
+    "clips/ziggy/bball-a91a0f7e11868cba.ogg",
+    "clips/ziggy/bball-a9d6b51346828a5d.ogg",
+    "clips/ziggy/bball-b0613f4b1de14e15.ogg",
+    "clips/ziggy/bball-ba1863f02f9d059c.ogg",
+    "clips/ziggy/bball-c25ad3c22974d4f4.ogg",
+    "clips/ziggy/bball-c8972e69573e4716.ogg",
+    "clips/ziggy/bball-d50d1d264c82eed9.ogg",
+    "clips/ziggy/bball-e17865d68e582041.ogg",
+    "clips/ziggy/bball-f5e685ae6141c860.ogg"
+  ],
+  "ziggy.transition.lead_pass": [
+    "clips/ziggy/bball-04d5c7e28f497e3f.ogg",
+    "clips/ziggy/bball-1d60af77e1b0560b.ogg",
+    "clips/ziggy/bball-25df53a780a5a192.ogg",
+    "clips/ziggy/bball-32c779de9fa2e1f7.ogg",
+    "clips/ziggy/bball-40d039c8fce14b7f.ogg",
+    "clips/ziggy/bball-864fb98c91f700ea.ogg",
+    "clips/ziggy/bball-954333dcb5acf533.ogg",
+    "clips/ziggy/bball-99377744e2f47a05.ogg",
+    "clips/ziggy/bball-a698c5c9422ac672.ogg",
+    "clips/ziggy/bball-ba8582eaa77ff67a.ogg",
+    "clips/ziggy/bball-bd1f8ce833f1aac7.ogg",
+    "clips/ziggy/bball-be2325548ad62d9c.ogg",
+    "clips/ziggy/bball-c0371c67ee7d7058.ogg",
+    "clips/ziggy/bball-c15628751a5c37e8.ogg",
+    "clips/ziggy/bball-cc2a0e2c0bb277ab.ogg",
+    "clips/ziggy/bball-d9f4dd7fbdcedece.ogg",
+    "clips/ziggy/bball-dc2ac02690c90b08.ogg",
+    "clips/ziggy/bball-e58765a3419a7dc7.ogg",
+    "clips/ziggy/bball-e6af553f8e93547d.ogg",
+    "clips/ziggy/bball-e71cdded05275d7a.ogg",
+    "clips/ziggy/bball-e9036701bb91f60e.ogg",
+    "clips/ziggy/bball-ee13cae613239e44.ogg",
+    "clips/ziggy/bball-fcec384605c8a904.ogg",
+    "clips/ziggy/bball-fd4dc860616b06d0.ogg"
+  ],
+  "ziggy.turnover.bad_handle": [
+    "clips/ziggy/bball-23075f50847103d8.ogg",
+    "clips/ziggy/bball-23bcec598ae5a6b7.ogg",
+    "clips/ziggy/bball-2b6b86f6f2f7e8ec.ogg",
+    "clips/ziggy/bball-2d6a67116f983569.ogg",
+    "clips/ziggy/bball-39e064dad14b455c.ogg",
+    "clips/ziggy/bball-55c46deba2344082.ogg",
+    "clips/ziggy/bball-57378eed32ca127c.ogg",
+    "clips/ziggy/bball-5df1167bac3a47e9.ogg",
+    "clips/ziggy/bball-685199cc5f63a86e.ogg",
+    "clips/ziggy/bball-733231015c4c2fb4.ogg",
+    "clips/ziggy/bball-8e7e50f039eff497.ogg",
+    "clips/ziggy/bball-8fa297efa7b3152b.ogg",
+    "clips/ziggy/bball-92885ee200eac34d.ogg",
+    "clips/ziggy/bball-98551d052726c999.ogg",
+    "clips/ziggy/bball-a282f1fc026b0453.ogg",
+    "clips/ziggy/bball-a6a9b3e1525ca42c.ogg",
+    "clips/ziggy/bball-d1cdbdcf2ea32ce6.ogg",
+    "clips/ziggy/bball-d25b1fb43d68afe7.ogg",
+    "clips/ziggy/bball-d799792ad4682f1f.ogg",
+    "clips/ziggy/bball-da24b0f5e1064db2.ogg",
+    "clips/ziggy/bball-e41da58cf964b15b.ogg",
+    "clips/ziggy/bball-f352b567659c51d6.ogg",
+    "clips/ziggy/bball-f7bad48f415fd47a.ogg",
+    "clips/ziggy/bball-ffe921f2bf284ee5.ogg"
+  ],
+  "ziggy.turnover.charge": [
+    "clips/ziggy/bball-0ac291b415acd561.ogg",
+    "clips/ziggy/bball-11dccaa74adf3636.ogg",
+    "clips/ziggy/bball-176edb0e583f1ec5.ogg",
+    "clips/ziggy/bball-1be11a7a28822341.ogg",
+    "clips/ziggy/bball-2cd15b907f757c5f.ogg",
+    "clips/ziggy/bball-3f6c65e7ad11d490.ogg",
+    "clips/ziggy/bball-454470f21b1db504.ogg",
+    "clips/ziggy/bball-4688d5f5502b6301.ogg",
+    "clips/ziggy/bball-4a1b70b0372a9260.ogg",
+    "clips/ziggy/bball-4f8b7392b651fc68.ogg",
+    "clips/ziggy/bball-623edd100a3f2dd1.ogg",
+    "clips/ziggy/bball-698bf0b615d73112.ogg",
+    "clips/ziggy/bball-6bf834996b6fb407.ogg",
+    "clips/ziggy/bball-728f81acf0f46b99.ogg",
+    "clips/ziggy/bball-78624338cb9a9435.ogg",
+    "clips/ziggy/bball-8e434218819a695d.ogg",
+    "clips/ziggy/bball-935fcc16e29bdf45.ogg",
+    "clips/ziggy/bball-95913cecdde64f21.ogg",
+    "clips/ziggy/bball-a30a5467a4cc417b.ogg",
+    "clips/ziggy/bball-aabd97210d1926f4.ogg",
+    "clips/ziggy/bball-c2bc9ddfea72231f.ogg",
+    "clips/ziggy/bball-cd45c2e410bcb969.ogg",
+    "clips/ziggy/bball-e096e02f1d90e755.ogg",
+    "clips/ziggy/bball-e1436070ba3e3891.ogg"
+  ],
+  "ziggy.turnover.dead_reset": [
+    "clips/ziggy/bball-00b9f4472ab92bff.ogg",
+    "clips/ziggy/bball-017c88aeae4cea55.ogg",
+    "clips/ziggy/bball-09c1b20602d24dd5.ogg",
+    "clips/ziggy/bball-0f626e62be857d19.ogg",
+    "clips/ziggy/bball-3319c641eb9337dd.ogg",
+    "clips/ziggy/bball-339b5d7450ab1efc.ogg",
+    "clips/ziggy/bball-432b56b96c52ee71.ogg",
+    "clips/ziggy/bball-4978f699156f3e29.ogg",
+    "clips/ziggy/bball-4f5d15a385bc1b78.ogg",
+    "clips/ziggy/bball-5fa3916f6daa5deb.ogg",
+    "clips/ziggy/bball-70cd7509b5d2c043.ogg",
+    "clips/ziggy/bball-7e15a65212180a65.ogg",
+    "clips/ziggy/bball-891f6a2d001baede.ogg",
+    "clips/ziggy/bball-907ffa0ac0f4560e.ogg",
+    "clips/ziggy/bball-925ead422e55ff8e.ogg",
+    "clips/ziggy/bball-9a9ac1f0d631bdd1.ogg",
+    "clips/ziggy/bball-b23af8bdaba2688b.ogg",
+    "clips/ziggy/bball-c558ba427416c78a.ogg",
+    "clips/ziggy/bball-cb351717380c559b.ogg",
+    "clips/ziggy/bball-d7a2dc5b5f3e5e33.ogg",
+    "clips/ziggy/bball-d85d048d6503e047.ogg",
+    "clips/ziggy/bball-e52bc99518527a81.ogg",
+    "clips/ziggy/bball-fcc043d1a077d09d.ogg",
+    "clips/ziggy/bball-fd81f22c4a4270b7.ogg"
+  ],
+  "ziggy.turnover.live_cost": [
+    "clips/ziggy/bball-08169f5373b38bc6.ogg",
+    "clips/ziggy/bball-108d0bf0d49323b7.ogg",
+    "clips/ziggy/bball-14af14c23480c7e3.ogg",
+    "clips/ziggy/bball-27a27c8ebc9ea93b.ogg",
+    "clips/ziggy/bball-3057267272108730.ogg",
+    "clips/ziggy/bball-3ed75c89d2238059.ogg",
+    "clips/ziggy/bball-4e88586966db7991.ogg",
+    "clips/ziggy/bball-4ec64ce1b5a1df18.ogg",
+    "clips/ziggy/bball-567025dbdbb3f880.ogg",
+    "clips/ziggy/bball-60b910a79ae1b80e.ogg",
+    "clips/ziggy/bball-7624539ba4588ada.ogg",
+    "clips/ziggy/bball-7f149ea7087539bd.ogg",
+    "clips/ziggy/bball-8d97a4f9b9d61342.ogg",
+    "clips/ziggy/bball-9b7ee25ed183a45f.ogg",
+    "clips/ziggy/bball-a5001d1866094cdb.ogg",
+    "clips/ziggy/bball-a871ccd8055af7ac.ogg",
+    "clips/ziggy/bball-a998ba5d5cfc090c.ogg",
+    "clips/ziggy/bball-b36cdcde5f4dafcc.ogg",
+    "clips/ziggy/bball-b3742654b431439e.ogg",
+    "clips/ziggy/bball-bf40442c1b9f56df.ogg",
+    "clips/ziggy/bball-c05667898cb6f0d6.ogg",
+    "clips/ziggy/bball-cb76eff1202afa8e.ogg",
+    "clips/ziggy/bball-dd5762de6a44f97a.ogg",
+    "clips/ziggy/bball-f0b7d1574531053b.ogg"
+  ],
+  "ziggy.turnover.skip_pick": [
+    "clips/ziggy/bball-023d64837a726acc.ogg",
+    "clips/ziggy/bball-02b9b7579a086f6d.ogg",
+    "clips/ziggy/bball-1aa39047c283b016.ogg",
+    "clips/ziggy/bball-32e9723c1a32d7dd.ogg",
+    "clips/ziggy/bball-355227fe62758cc2.ogg",
+    "clips/ziggy/bball-406f51161e5fe5b8.ogg",
+    "clips/ziggy/bball-4827d9759d14163a.ogg",
+    "clips/ziggy/bball-527868581647ecba.ogg",
+    "clips/ziggy/bball-57ce5fc9fb01465d.ogg",
+    "clips/ziggy/bball-5d34aa781c96aa01.ogg",
+    "clips/ziggy/bball-623658e62958e497.ogg",
+    "clips/ziggy/bball-80228ccbef7a80b6.ogg",
+    "clips/ziggy/bball-867acbe3d8724797.ogg",
+    "clips/ziggy/bball-8883567cdb8feb89.ogg",
+    "clips/ziggy/bball-8d8cfb11288c764d.ogg",
+    "clips/ziggy/bball-8df125ab7879d2b9.ogg",
+    "clips/ziggy/bball-8ec1586b8242479f.ogg",
+    "clips/ziggy/bball-92d40f306fe4beee.ogg",
+    "clips/ziggy/bball-97b1637220d2c470.ogg",
+    "clips/ziggy/bball-afcc16e555736377.ogg",
+    "clips/ziggy/bball-c7a107610a4ae898.ogg",
+    "clips/ziggy/bball-d4b20486ada8fb3d.ogg",
+    "clips/ziggy/bball-d57240fbcb8a1f0f.ogg",
+    "clips/ziggy/bball-fb6f5db403b67c7e.ogg"
+  ],
+  "ziggy.turnover.squeezed_out": [
+    "clips/ziggy/bball-01fa59dbdde08012.ogg",
+    "clips/ziggy/bball-04ea383eaff84830.ogg",
+    "clips/ziggy/bball-0b098f2a5bcc6dd7.ogg",
+    "clips/ziggy/bball-0cfbe257c9c37e6f.ogg",
+    "clips/ziggy/bball-2b22a8ebe1b2978b.ogg",
+    "clips/ziggy/bball-3450f2e358dd8c2a.ogg",
+    "clips/ziggy/bball-34a029bf55adf971.ogg",
+    "clips/ziggy/bball-498fc7bff92b7864.ogg",
+    "clips/ziggy/bball-56adae100b2a47b7.ogg",
+    "clips/ziggy/bball-6bd1b78791288918.ogg",
+    "clips/ziggy/bball-77280e2b479f9543.ogg",
+    "clips/ziggy/bball-7fb2d08abcbebb57.ogg",
+    "clips/ziggy/bball-8752dd258cae9fd3.ogg",
+    "clips/ziggy/bball-8f40f10a1bfab894.ogg",
+    "clips/ziggy/bball-8fe5bedf45e5c372.ogg",
+    "clips/ziggy/bball-90d1e02a76f7b51b.ogg",
+    "clips/ziggy/bball-a212711c729d0d32.ogg",
+    "clips/ziggy/bball-a58e5b13abcf063b.ogg",
+    "clips/ziggy/bball-bd2e0e5bea45d49d.ogg",
+    "clips/ziggy/bball-bf51334715f9a011.ogg",
+    "clips/ziggy/bball-d4da094c474e2959.ogg",
+    "clips/ziggy/bball-e8fd1fc4a6c91cdb.ogg",
+    "clips/ziggy/bball-f3e5196016997f98.ogg",
+    "clips/ziggy/bball-f7211e76ae2dae8f.ogg"
+  ]
+}

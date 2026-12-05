@@ -1,0 +1,413 @@
+{
+  "method": "Three.js previews on the coach and referee models. Walking and jogging are in-place cycles. Staff positioning supplies horizontal travel.",
+  "trials": [
+    {
+      "id": "football-coach.watch",
+      "action": "coach.watch",
+      "description": "Watch from a standing sideline position",
+      "role": "coach",
+      "target": "coach",
+      "model": "coaches/models/small-warm-high.glb",
+      "clips": [
+        "football/coach/coach/coach_619_0000"
+      ],
+      "form": "stance",
+      "windowSeconds": [
+        0,
+        7
+      ],
+      "cueSeconds": 1,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.1308,
+          -0.532,
+          -0.1139
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1378,
+          -0.5371,
+          -0.0884
+        ],
+        "handSpreadM": 0.6266,
+        "hipAboveLowestAnkleM": 1.0228
+      },
+      "horizontalTravelM": 0.1945,
+      "boundaryPoseRmsM": 0.0221,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-coach.pace",
+      "action": "coach.pace",
+      "description": "Walk along the sideline",
+      "role": "coach",
+      "target": "coach",
+      "model": "coaches/models/small-warm-high.glb",
+      "clips": [
+        "football/coach/coach/coach_20_0022"
+      ],
+      "form": "cycle",
+      "windowSeconds": [
+        0,
+        1.0667
+      ],
+      "cueSeconds": 0.5,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0946,
+          -0.5342,
+          -0.0836
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.2607,
+          -0.4512,
+          -0.1108
+        ],
+        "handSpreadM": 0.7436,
+        "hipAboveLowestAnkleM": 1.0094
+      },
+      "horizontalTravelM": 0.0728,
+      "boundaryPoseRmsM": 0.0347,
+      "positioning": "external"
+    },
+    {
+      "id": "football-coach.direct",
+      "action": "coach.direct",
+      "description": "Turn and give a short hand instruction",
+      "role": "coach",
+      "target": "coach",
+      "model": "coaches/models/small-warm-high.glb",
+      "clips": [
+        "football/coach/coach/coach_20_0016"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        3.2667
+      ],
+      "cueSeconds": 1.545,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          0.2128,
+          0.0919,
+          -0.3768
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          -0.1045,
+          0.0686,
+          -0.3805
+        ],
+        "handSpreadM": 0.055,
+        "hipAboveLowestAnkleM": 0.9977
+      },
+      "horizontalTravelM": 0.2039,
+      "boundaryPoseRmsM": 0.206,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-coach.celebrate",
+      "action": "coach.celebrate",
+      "description": "Raise both arms and lower them",
+      "role": "coach",
+      "target": "coach",
+      "model": "coaches/models/small-warm-high.glb",
+      "clips": [
+        "football/coach/coach/coach_445_0000"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        6.1333
+      ],
+      "cueSeconds": 1.004,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.2026,
+          0.4839,
+          -0.1449
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.3504,
+          0.4073,
+          0.0202
+        ],
+        "handSpreadM": 0.8937,
+        "hipAboveLowestAnkleM": 1.0316
+      },
+      "horizontalTravelM": 3.8114,
+      "boundaryPoseRmsM": 0.2206,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.watch",
+      "action": "official.watch",
+      "description": "Watch the play from a standing position",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_619_0000"
+      ],
+      "form": "stance",
+      "windowSeconds": [
+        0,
+        7
+      ],
+      "cueSeconds": 1,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.1308,
+          -0.532,
+          -0.1139
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1378,
+          -0.5371,
+          -0.0884
+        ],
+        "handSpreadM": 0.6266,
+        "hipAboveLowestAnkleM": 1.0228
+      },
+      "horizontalTravelM": 0.1945,
+      "boundaryPoseRmsM": 0.0222,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.walk",
+      "action": "official.walk",
+      "description": "Walk to a new position",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0022"
+      ],
+      "form": "cycle",
+      "windowSeconds": [
+        0,
+        1.0667
+      ],
+      "cueSeconds": 0.5,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0946,
+          -0.5342,
+          -0.0836
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.2607,
+          -0.4512,
+          -0.1108
+        ],
+        "handSpreadM": 0.7436,
+        "hipAboveLowestAnkleM": 1.0094
+      },
+      "horizontalTravelM": 0.0728,
+      "boundaryPoseRmsM": 0.0339,
+      "positioning": "external"
+    },
+    {
+      "id": "football-official.trail",
+      "action": "official.trail",
+      "description": "Jog behind the play",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0023"
+      ],
+      "form": "cycle",
+      "windowSeconds": [
+        0,
+        1.0667
+      ],
+      "cueSeconds": 0.5,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.1192,
+          -0.4148,
+          -0.1243
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.2342,
+          -0.4165,
+          -0.0091
+        ],
+        "handSpreadM": 0.7333,
+        "hipAboveLowestAnkleM": 0.9996
+      },
+      "horizontalTravelM": 0.0457,
+      "boundaryPoseRmsM": 0.044,
+      "positioning": "external"
+    },
+    {
+      "id": "football-official.signal-two-arms",
+      "action": "official.signal-two-arms",
+      "description": "Raise both hands vertically to signal a score or successful kick",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0061"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        4.8667
+      ],
+      "cueSeconds": 0.951,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0926,
+          0.4838,
+          -0.1588
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.0522,
+          0.4856,
+          -0.1682
+        ],
+        "handSpreadM": 0.5262,
+        "hipAboveLowestAnkleM": 1.0264
+      },
+      "horizontalTravelM": 0.0097,
+      "boundaryPoseRmsM": 0.2698,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.signal-wide",
+      "action": "official.signal-wide",
+      "description": "Sweep the arms wide at chest height",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0065"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        2.6667
+      ],
+      "cueSeconds": 1.94,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.4872,
+          -0.06,
+          -0.2448
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.4737,
+          -0.0657,
+          -0.2891
+        ],
+        "handSpreadM": 1.3386,
+        "hipAboveLowestAnkleM": 1.0202
+      },
+      "horizontalTravelM": 0.1715,
+      "boundaryPoseRmsM": 0.0052,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.signal-one-arm",
+      "action": "official.signal-one-arm",
+      "description": "Raise one arm vertically",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0074"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        2.1667
+      ],
+      "cueSeconds": 1.946,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.0724,
+          -0.5218,
+          -0.0031
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.1423,
+          0.4799,
+          -0.1466
+        ],
+        "handSpreadM": 1.1975,
+        "hipAboveLowestAnkleM": 1.0172
+      },
+      "horizontalTravelM": 0.1617,
+      "boundaryPoseRmsM": 0.4103,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.signal-direction",
+      "action": "official.signal-direction",
+      "description": "Extend one arm sideways to indicate direction",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_615_0000"
+      ],
+      "form": "gesture",
+      "windowSeconds": [
+        0,
+        3
+      ],
+      "cueSeconds": 2.467,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.1185,
+          -0.537,
+          -0.109
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.5453,
+          -0.0058,
+          -0.1262
+        ],
+        "handSpreadM": 1.1846,
+        "hipAboveLowestAnkleM": 0.9999
+      },
+      "horizontalTravelM": 0.1809,
+      "boundaryPoseRmsM": 0.0464,
+      "support": "playing surface"
+    },
+    {
+      "id": "football-official.fall",
+      "action": "official.fall",
+      "description": "Fall backward after incidental contact",
+      "role": "referee",
+      "target": "official",
+      "model": "referees/models/referee-warm-high.glb",
+      "clips": [
+        "football/referee/referee/referee_20_0034"
+      ],
+      "form": "fall",
+      "windowSeconds": [
+        0,
+        0.8333
+      ],
+      "cueSeconds": 0.75,
+      "atCue": {
+        "leftWristFromShoulderBodyFrameM": [
+          -0.3806,
+          -0.0691,
+          -0.3754
+        ],
+        "rightWristFromShoulderBodyFrameM": [
+          0.3179,
+          -0.0546,
+          -0.4485
+        ],
+        "handSpreadM": 1.0801,
+        "hipAboveLowestAnkleM": -0.0964
+      },
+      "horizontalTravelM": 3.4143,
+      "boundaryPoseRmsM": 0.7964,
+      "support": "playing surface"
+    }
+  ]
+}

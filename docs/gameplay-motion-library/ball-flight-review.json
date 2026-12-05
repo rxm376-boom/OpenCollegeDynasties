@@ -1,0 +1,97 @@
+{
+  "basis": "Skeletal playback and flight previews using the existing rigs. The numbers are measured or fitted in preview coordinates in metres and seconds. They give a starting pose, trajectory and receive fit for binding to gameplay.",
+  "cases": [
+    {
+      "id": "long-snap-to-holder",
+      "participants": [
+        {
+          "key": "football/body-01/player/sequence_0093",
+          "phase": "center-snap",
+          "clipSampleSeconds": 0.1167
+        },
+        {
+          "key": "football/body-01/player/sequence_0249",
+          "phase": "holder",
+          "clipSampleSeconds": 0.0333
+        }
+      ],
+      "releaseSeconds": 0.1167,
+      "receiverGripDepthFromSnapperMetres": 6.4008,
+      "flightSeconds": 0.4,
+      "trialLaunchPositionM": [-0.0416, 1.6435, 0.1023],
+      "trialLaunchVelocityMps": [-1.9116, 1.6959, -16.4145],
+      "catchPointM": [-0.8063, 1.5371, -6.4635],
+      "receiverOffsetM": [-0.9968, 0, -7.4165],
+      "receiverYawRadians": -6.1433,
+      "measurements": {
+        "snapperPelvisHeightMarginM": 0.3405,
+        "minKneeLandmarkDistanceM": 0.4984,
+        "targetResidualM": 0
+      },
+      "assessment": "This reuses a low center-snap motion with an independently aimed flight. The receiver station uses the grip at the start of the holder or punter setup. Add a receive anticipation pose and confirm full mesh clearance in gameplay."
+    },
+    {
+      "id": "long-snap-to-punter",
+      "participants": [
+        {
+          "key": "football/body-01/player/sequence_0093",
+          "phase": "center-snap",
+          "clipSampleSeconds": 0.1167
+        },
+        {
+          "key": "football/body-01/player/sequence_0256",
+          "phase": "punter",
+          "clipSampleSeconds": 0
+        }
+      ],
+      "releaseSeconds": 0.1167,
+      "receiverGripDepthFromSnapperMetres": 12.8016,
+      "flightSeconds": 0.71,
+      "trialLaunchPositionM": [-0.0416, 1.6435, 0.1023],
+      "trialLaunchVelocityMps": [-2.2125, 4.0221, -18.191],
+      "catchPointM": [-1.6125, 2.0266, -12.8134],
+      "receiverOffsetM": [-1.7932, 0, -13.2688],
+      "receiverYawRadians": 0.0417,
+      "measurements": {
+        "snapperPelvisHeightMarginM": 0.298,
+        "minKneeLandmarkDistanceM": 0.4984,
+        "targetResidualM": 0
+      },
+      "assessment": "This reuses a low center-snap motion with an independently aimed flight. The receiver station uses the grip at the start of the holder or punter setup. Add a receive anticipation pose and confirm full mesh clearance in gameplay."
+    },
+    {
+      "id": "moving-two-hand-bounce-pass",
+      "participants": [
+        {
+          "key": "basketball/passing/player/4TgmVt",
+          "phase": "throw",
+          "clipSampleSeconds": 0.45
+        },
+        {
+          "key": "basketball/passing/player/4ZRPFr",
+          "phase": "low-receive",
+          "clipSampleSeconds": 0.2333
+        }
+      ],
+      "recoveryKeys": ["basketball/passing/player/2t69JQ", "basketball/passing/player/14kH6M"],
+      "ballRadiusM": 0.12,
+      "releaseSeconds": 0.45,
+      "bounceAfterReleaseSeconds": 0.2361,
+      "flightSeconds": 0.3491,
+      "trialLaunchPositionM": [2.6826, 1.1936, 0.1376],
+      "trialLaunchVelocityMps": [10.7708, -3.3001, -0.7934],
+      "floorYM": 0.021,
+      "trialBouncePositionM": [5.2257, 0.141, -0.0497],
+      "trialBounceVelocityMps": [10.7708, 4.3477, -0.7934],
+      "catchPointM": [6.4424, 0.5695, -0.1393],
+      "receiverYawRadians": 3.6209,
+      "receiverOffsetM": [7.4113, 0, 0.0353],
+      "measurements": {
+        "bounceDistanceFraction": 0.6764,
+        "verticalBounceRestitution": 0.7741,
+        "targetResidualM": 0
+      },
+      "assessment": "Playback candidate with an outward and downward two-hand push, one independent floor bounce, and a matching low gather. Both performers have close-pose recovery continuations."
+    }
+  ]
+}

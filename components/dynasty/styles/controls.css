@@ -1,0 +1,1325 @@
+/*
+ * Controls: the one look for buttons, file pickers, fields, toggles and section headers.
+ * Components in components/dynasty/ui.tsx render these classes. Other stylesheets may place
+ * or color a button, but sizes come only from here (tests/design-tokens.test.cjs checks it).
+ *
+ * Buttons have three emphasis levels and two sizes:
+ *   primary    one main action per area            <button className="primary">
+ *   secondary  every other action (the default)    <button>
+ *   quiet      inline text action                  <button className="text-link">
+ *   danger     destructive secondary               <button className="danger">
+ *   size sm    dense rows, headers, toolbars       <button className="small"> or a dense area below
+ */
+.dynasty-app button,
+.dynasty-app .file-button,
+.dynasty-app a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--control-pad);
+  border: 1px solid var(--border-control);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--motion-fast);
+}
+/*
+ * Action buttons share one type and height. Custom controls keep their own look: the classes
+ * and the areas below (tabs, switches, picker cards, list rows, name links). Register a new kind
+ * of control here; never resize an action button elsewhere.
+ */
+.dynasty-app
+  button:where(
+    :not(
+      :is(
+        .text-link,
+        .name-link,
+        .school-link,
+        .school-name,
+        .icon-btn,
+        .stepper button,
+        .icon-button,
+        .screen-back,
+        .main-menu-item,
+        .sport-due,
+        .menu-row,
+        .dynasty-card-delete,
+        .prospect-row,
+        .planning-player,
+        .school-hero-step,
+        .alignment-school,
+        .bracket-team,
+        .bracket-game,
+        .lobby-seat,
+        .school-field,
+        .office-member,
+        .play-card,
+        .management-task,
+        .hub-task,
+        .portrait-button,
+        .recruit-row-open,
+        .recruit-row-logos button,
+        .league-turn-members,
+        .league-bar-board,
+        .opponent,
+        .metric-link,
+        .sport-parent,
+        .bc-skip,
+        .universe-open,
+        .campus-spot,
+        .universe-school,
+        .universe-player,
+        .calendar-daynum,
+        .calendar-chip,
+        .pick-card,
+        .court-marker,
+        .court-menu-item,
+        .court-sub,
+        .live-touch-action,
+        .court-touch-chip,
+        .receiver-icon,
+        .pause-manual,
+        .pause-setting,
+        .live-pause-button
+      ),
+      :is(
+          .tabs-list,
+          .setup-steps,
+          .game-sidebar nav,
+          .mobile-nav,
+          .world-navigation,
+          .recruiting-navigation,
+          .recruit-conference-bar,
+          .gameplay-tabs,
+          .round-tabs,
+          .density-toggle,
+          .segmented,
+          .sport-switch,
+          .pace-toggle,
+          .game-snapbar,
+          .recap-dots,
+          .school-picker,
+          .sport-picker,
+          .coach-market,
+          .menu-list,
+          .conference-pick,
+          .found-plans,
+          .mode-choice,
+          .league-visibility,
+          .venue-choice,
+          .alignment-destinations,
+          .alignment-preset-list,
+          .hoops-candidates,
+          .hoops-chips,
+          .hoops-visits,
+          .school-base [role='group'],
+          .home-hero-actions,
+          .matchup-large,
+          .conference-school,
+          .bc-controls,
+          .bc-card,
+          .bowl-picks,
+          .touch-pad,
+          .live-menu,
+          th
+        )
+        button
+    )
+  ),
+.dynasty-app .file-button,
+.dynasty-app a.button {
+  min-height: var(--control-height);
+  padding: 0 var(--control-pad);
+  font-family: var(--font-display);
+  font-size: var(--control-font);
+  font-weight: var(--control-weight);
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.dynasty-app .section-heading > button,
+.dynasty-app .section-heading-actions {
+  flex-shrink: 0;
+}
+.dynasty-app .section-heading-actions:empty {
+  display: none;
+}
+.dynasty-app .file-button {
+  margin: 0;
+}
+.dynasty-app .file-button input {
+  display: none;
+}
+.dynasty-app button:hover,
+.dynasty-app .file-button:hover,
+.dynasty-app a.button:hover {
+  background: var(--surface-sunken);
+  text-decoration: none;
+}
+.dynasty-app button:disabled,
+.dynasty-app .file-button:has(input:disabled) {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.dynasty-app button.primary,
+.dynasty-app a.button.primary {
+  background: var(--surface-inverse);
+  border-color: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.dynasty-app button.primary:hover,
+.dynasty-app a.button.primary:hover {
+  background: color-mix(in srgb, var(--surface-inverse) 88%, var(--bg));
+}
+.dynasty-app button.danger {
+  color: var(--negative);
+  border-color: color-mix(in srgb, var(--negative) 45%, transparent);
+}
+/* A confirmed action that can't be undone: the main button, in red. */
+.dynasty-app button.primary.danger,
+.dynasty-app.is-themed button.primary.danger,
+.dynasty-app button.primary.danger:hover {
+  background: var(--negative);
+  border-color: var(--negative);
+  /* flips with the theme, as --negative does: light on the dark red, dark on the light one */
+  color: var(--text-on-inverse);
+}
+
+/*
+ * Buttons on a colored stage (big-moment banners, the Home matchup, the showcase): the same two
+ * buttons, full size, drawn for the school's colors. .primary is the solid one; a plain button is
+ * the secondary. Never pills, outlines or arrow links.
+ */
+:root .dynasty-app :is(.moment-actions, .home-hero-actions) button {
+  min-height: 52px;
+  padding: 0 var(--space-5);
+  border: 0;
+  border-radius: var(--control-radius);
+  background: color-mix(in srgb, var(--shade) 55%, transparent);
+  color: var(--glare);
+  font: 800 var(--text-heading) / 1 var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: none;
+  /* a plain button on a stage is dark glass with a light edge */
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--glare) 32%, transparent);
+}
+:root .dynasty-app :is(.moment-actions, .home-hero-actions) button.primary {
+  background: var(--glare);
+  color: var(--shade);
+  box-shadow: var(--elev-2);
+}
+/* The light button is white in every state: hovered, pressed, focused, or left "hovered" by a tap
+   on a phone. It never takes the school's color and never greys, which reads as switched off. */
+:root
+  .dynasty-app
+  :is(.moment-actions, .home-hero-actions)
+  button.primary:is(:hover, :active, :focus-visible):not(:disabled) {
+  background: var(--glare);
+  color: var(--shade);
+}
+/* On hover the dark button deepens and the light button lifts. */
+@media (hover: hover) {
+  :root .dynasty-app :is(.moment-actions, .home-hero-actions) button:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--shade) 72%, transparent);
+  }
+  :root .dynasty-app :is(.moment-actions, .home-hero-actions) button.primary:hover:not(:disabled) {
+    background: var(--glare);
+    transform: translateY(-2px);
+    box-shadow:
+      0 0 0 3px color-mix(in srgb, var(--glare) 35%, transparent),
+      var(--elev-2);
+  }
+}
+
+/* Every control is a full touch target on coarse pointers. */
+@media (pointer: coarse) {
+  .dynasty-app button {
+    min-height: var(--target);
+  }
+}
+
+/* Small size: one look for every dense area. Add an area here instead of resizing buttons. */
+.dynasty-app button.small,
+.dynasty-app .file-button.small,
+.dynasty-app .section-heading button,
+.dynasty-app .page-title > button,
+.dynasty-app .filter-bar button,
+.dynasty-app .week-advance .segmented button,
+.dynasty-app .commissioner-banner button,
+.dynasty-app .share-banner button,
+.dynasty-app .alignment-toolbar button,
+.dynasty-app .alignment-jump button,
+.dynasty-app .alignment-conf-summary button,
+.dynasty-app .alignment-board-summary button,
+.dynasty-app .alignment-apply-bar button,
+.dynasty-app .map-actions button,
+.dynasty-app .map-school-list button,
+.dynasty-app .signing-controls button,
+.dynasty-app .gameplay-actions > button,
+.dynasty-app .game-discard > button,
+.dynasty-app .league-board-tools button,
+.dynasty-app td button:not(.name-link, .school-name, .text-link, .icon-btn) {
+  min-height: var(--control-height-sm);
+  padding: 0 var(--control-pad-sm);
+  font-size: var(--control-font-sm);
+  white-space: nowrap;
+}
+
+/* The way back out of a main-menu screen: the screen's first row, a game prompt, not a link. */
+.dynasty-app .screen-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--target-min);
+  /* always at the screen's left edge, even when the screen lays out as a grid */
+  justify-self: start;
+  margin: 0 0 var(--space-2) calc(-1 * var(--space-1));
+  padding: 0 var(--space-2) 0 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: var(--control-font);
+  font-weight: var(--control-weight);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.dynasty-app .screen-back:hover {
+  background: transparent;
+  color: var(--text);
+}
+
+/* Quiet: inline text actions inside sentences, rows and headers. */
+.dynasty-app button.text-link {
+  min-height: var(--target-min);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dynasty-app button.text-link:hover {
+  background: transparent;
+}
+
+/* Row and name links read as text, not buttons. */
+.dynasty-app button.name-link,
+.dynasty-app button.school-name,
+.dynasty-app button.icon-btn {
+  min-height: var(--target-min);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.dynasty-app button.icon-btn {
+  padding: var(--space-2);
+}
+
+/* Fields: a label over its control, an optional hint under it. */
+.dynasty-app .field {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+.dynasty-app .field > input,
+.dynasty-app .field > select,
+.dynasty-app .field > textarea {
+  margin: 0;
+}
+.dynasty-app .field-hint {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 400;
+}
+.dynasty-app .field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: var(--space-4);
+}
+/* Phones: two short fields to a row, so a filter bar doesn't fill the first screen. */
+@media (max-width: 600px) {
+  .dynasty-app .field-row {
+    gap: var(--space-3);
+  }
+}
+/* Every field in a row is a Field (its label over its control), and every control in the row
+   stands the same height, so the labels share one line and the controls another. */
+.dynasty-app .field-row > .field > :is(.select, .stepper, .school-field, input) {
+  height: var(--target);
+  min-height: var(--target);
+  margin: 0;
+}
+.dynasty-app .field-row > .field > :is(.select, input) {
+  padding-block: 0;
+}
+.dynasty-app .field-row > button:last-child {
+  min-height: var(--target);
+}
+/* A row of short fields can end in its action: same row, on the right, level with the fields. */
+.dynasty-app .field-row > button:last-child {
+  align-self: end;
+  justify-self: end;
+}
+
+/*
+ * The action that ends a card, sheet or form sits on the right, never hung off the left edge
+ * (a line of fine print may follow it). An .action-row at the end does the same.
+ */
+.dynasty-app :is(form, .panel, .section-card, .overlay-content) > button:last-child,
+.dynasty-app
+  :is(form, .panel, .section-card, .overlay-content)
+  > button:has(+ .fine-print:last-child) {
+  display: flex;
+  width: fit-content;
+  margin-left: auto;
+  justify-self: end;
+}
+.dynasty-app :is(form, .panel, .section-card) > .action-row:last-child {
+  justify-content: flex-end;
+}
+
+/*
+ * Choice groups (<ChoiceGroup>, the sport picker): one question each, labeled like a field, over
+ * its option cards. Every option card on a form has the same size, type and spacing.
+ */
+.dynasty-app .choice-group {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  margin: var(--space-4) 0;
+  padding: 0;
+  border: 0;
+}
+.dynasty-app .choice-group > legend {
+  margin: 0 0 var(--space-2);
+  padding: 0;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--text);
+}
+.dynasty-app .choice-group button:not(.primary, .action-row button) {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: var(--space-1);
+  width: 100%;
+  min-height: var(--target);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  justify-content: stretch;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.dynasty-app .choice-group button b {
+  font-size: var(--text-heading);
+}
+.dynasty-app .choice-group button small {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-small);
+  font-weight: 400;
+}
+
+/* Toggle: a setting on one row, its label and help on the left and a switch on the right. */
+.dynasty-app .toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--target);
+  margin: 0;
+  padding: var(--space-3) 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.dynasty-app .toggle + .toggle {
+  border-top: 1px solid var(--border);
+}
+.dynasty-app .toggle-text {
+  display: grid;
+  gap: var(--space-half);
+  font-size: var(--text-body);
+  font-weight: 700;
+}
+.dynasty-app .toggle-text small {
+  font-size: var(--text-small);
+}
+.dynasty-app .toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 1px !important;
+  height: 1px !important;
+}
+.dynasty-app .toggle-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-strong);
+  transition: background var(--motion-base) var(--ease-out);
+}
+.dynasty-app .toggle-switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow-popover);
+  transition: transform var(--motion-base) var(--ease-spring);
+}
+.dynasty-app .toggle input:checked + .toggle-switch {
+  background: var(--school-primary, var(--surface-inverse));
+}
+.dynasty-app .toggle input:checked + .toggle-switch::after {
+  transform: translateX(22px);
+}
+.dynasty-app .toggle input:focus-visible + .toggle-switch {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.dynasty-app .toggle:has(input:disabled) {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Chips: on/off picks and filters, the same pill everywhere (a Chip, or a button in a chip group). */
+.dynasty-app :is(.hoops-chips, .hoops-visits) button,
+.dynasty-app .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-height-sm);
+  margin: 0;
+  padding: 0 var(--control-pad-sm);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  font-size: var(--control-font-sm);
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dynasty-app .chip input {
+  position: absolute;
+  opacity: 0;
+  width: 1px !important;
+  height: 1px !important;
+}
+.dynasty-app :is(.hoops-chips, .hoops-visits) button:is(.selected, [aria-pressed='true']),
+.dynasty-app .chip:has(input:checked) {
+  background: var(--surface-inverse);
+  border-color: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+/* A part of a venue marked on its picture (CampusPicture): a chip pinned where the part stands
+ * on a wide picture, in a row under it on a phone, filled when the board shows only that part. */
+.dynasty-app .campus-spot {
+  min-height: var(--control-height-sm);
+  padding: 0 var(--control-pad-sm);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--control-font-sm);
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dynasty-app .campus-spot[aria-pressed='true'] {
+  background: var(--surface-inverse);
+  border-color: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+@media (min-width: 761px) {
+  .dynasty-app .campus-spot {
+    position: absolute;
+    left: calc(var(--x) * 100%);
+    top: calc(var(--y) * 100%);
+    /* the translate property, so a pressed button's scale doesn't move it off its spot */
+    translate: -50% -50%;
+    box-shadow: var(--elev-2);
+    pointer-events: auto;
+  }
+  .dynasty-app .campus-spot.off-picture {
+    display: none;
+  }
+}
+/* A picked chip carries the same check as a picked choice card. */
+.dynasty-app :is(.hoops-chips, .hoops-visits) button:is(.selected, [aria-pressed='true'])::before,
+.dynasty-app .chip:has(input:checked)::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.5 7.4l3 3L11.5 4' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+.dynasty-app .chip:has(input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Section: a card with a header (title, optional line of help, optional actions). */
+.dynasty-app .section-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--card-pad);
+}
+.dynasty-app .section-card + .section-card {
+  margin-top: var(--section-gap);
+}
+.dynasty-app .section-card > .section-heading:first-child {
+  margin-top: 0;
+}
+.dynasty-app .section-heading-text {
+  display: grid;
+  gap: var(--space-1);
+}
+.dynasty-app .section-heading-text p {
+  color: var(--text-muted);
+  font-size: var(--text-small);
+}
+.dynasty-app .section-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+@media (max-width: 600px) {
+  .dynasty-app .section-card {
+    padding: var(--space-4);
+  }
+}
+.dynasty-app .chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* Segmented switch: two to four options for how a view shows (layout, scope, sport). */
+.dynasty-app :is(.segmented, .density-toggle, .sport-switch) {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: var(--space-half);
+  padding: var(--space-1);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+}
+.dynasty-app :is(.segmented, .density-toggle, .sport-switch) button {
+  min-height: var(--control-height-sm);
+  padding: 0 var(--control-pad-sm);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: var(--control-font-sm);
+  font-weight: var(--control-weight);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.dynasty-app
+  :is(.segmented, .density-toggle, .sport-switch)
+  button:is(.selected, [aria-pressed='true']) {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  box-shadow: var(--shadow-popover);
+}
+
+/*
+ * Choice cards: picking one or more options (sports, plans, conferences, universes, schools,
+ * modes, themes). Every one shows a pick the same way: the card keeps its own colors, lifts, and
+ * wears a gold ring and a gold check badge in its corner. Never an ink fill. Unpicked cards stay
+ * plain. Picker areas are listed in CHOICE_AREAS below (and in
+ * tests/design-components.test.cjs, which keeps other stylesheets from restyling a pick).
+ */
+.dynasty-app
+  :is(
+    .sport-picker,
+    .school-base [role='group'],
+    .conference-pick,
+    .found-plans,
+    .mode-choice,
+    .league-visibility,
+    .venue-choice,
+    .bowl-picks
+  )
+  button {
+  position: relative;
+  padding-right: calc(var(--space-4) + var(--space-6));
+}
+.dynasty-app
+  :is(
+    .sport-picker,
+    .school-picker,
+    .school-base [role='group'],
+    .conference-pick,
+    .found-plans,
+    .mode-choice,
+    .league-visibility,
+    .venue-choice,
+    .bowl-picks
+  )
+  button:is([aria-pressed='true'], [aria-checked='true'], .chosen) {
+  background: color-mix(in srgb, var(--star) 7%, var(--surface));
+  border-color: var(--star);
+  box-shadow:
+    0 0 0 2px var(--star),
+    var(--elev-2);
+  opacity: 1;
+}
+.dynasty-app
+  :is(
+    .sport-picker,
+    .school-picker,
+    .school-base [role='group'],
+    .conference-pick,
+    .found-plans,
+    .mode-choice,
+    .league-visibility,
+    .venue-choice,
+    .bowl-picks
+  )
+  button:is([aria-pressed='true'], [aria-checked='true'], .chosen)::after,
+.dynasty-app .play-cards .play-card[aria-checked='true']::after,
+.dynasty-app .main-menu .menu-tile[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  background: var(--star);
+  /* a filled circle with the check cut out, so the card's own color shows through it */
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cmask id='m'%3E%3Crect width='22' height='22' fill='white'/%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/mask%3E%3Ccircle cx='11' cy='11' r='11' fill='white' mask='url(%23m)'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+/* Art tiles share the choice badge while keeping their cover visible. */
+.dynasty-app
+  :is(.offline-setup, .league-setup)
+  .main-menu
+  .menu-tile[aria-pressed='false']:not(:disabled) {
+  opacity: 0.65;
+}
+.dynasty-app.console-menu .main-menu .menu-tile[aria-pressed='true'] {
+  border-color: var(--trophy);
+  box-shadow:
+    0 0 0 1px var(--trophy),
+    var(--elev-2);
+  opacity: 1;
+}
+.dynasty-app .main-menu .menu-tile[aria-pressed='true']::after {
+  inset: var(--space-2) var(--space-2) auto auto;
+  transform: skewX(var(--menu-tile-angle));
+}
+.dynasty-app .school-picker:not(.school-rows) > button.chosen {
+  border-color: var(--trophy);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--trophy) 18%, var(--surface)),
+    var(--surface)
+  );
+}
+.dynasty-app .school-picker > button.chosen::after {
+  inset: var(--space-1) var(--space-1) auto auto;
+}
+
+/* Play calls keep the school's color fill; the badge is smaller to fit the card and keeps the
+ * card's own ink. */
+.dynasty-app .play-cards .play-card {
+  position: relative;
+}
+.dynasty-app .play-cards .play-card[aria-checked='true']::after {
+  top: 6px;
+  right: 6px;
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+}
+/* On a sport card the check sits on the sport's head, in the head's own ink. */
+.dynasty-app .sport-picker .sport-options button.sport-card[aria-pressed='true']::after {
+  top: calc(var(--space-4) + 5px);
+  right: var(--space-4);
+  background: var(--text-on-sport);
+}
+/* A pick that can't be switched off (the only sport left on) still reads as picked. */
+:root
+  .dynasty-app
+  :is(.sport-picker, .school-base [role='group'])
+  button:is([aria-pressed='true'], .chosen):disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+/* Read by screen readers, not shown. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.dynasty-app .panel + .section-card,
+.dynasty-app .section-card + .panel {
+  margin-top: var(--section-gap);
+}
+/* The one big call to action: rated quick game matchmaking. */
+.dynasty-app button.versus-go,
+.dynasty-app button.versus-leave {
+  min-height: 72px;
+  padding: var(--space-4) var(--space-5);
+}
+.dynasty-app button.versus-go {
+  font-size: var(--text-title);
+}
+.dynasty-app button.quick-find {
+  width: 100%;
+  min-height: 72px;
+  padding: var(--space-4);
+  font-size: var(--text-title);
+}
+
+/* School field: a school choice that looks like the form's other fields and opens the picker */
+.dynasty-app button.school-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  text-align: left;
+}
+.dynasty-app button.school-field span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dynasty-app .school-field-none {
+  width: 100%;
+  margin-bottom: var(--space-3);
+}
+
+/*
+ * Labels are Title Case: every word of a button, menu row, field, choice, tab, stat or sheet title
+ * starts with a capital ("Dynasty Menu", "Sign In"). Sentences inside them (hints, help,
+ * the typed value of a field) stay as written. Zero specificity: any screen that sets its own
+ * case (condensed caps) keeps it.
+ */
+:where(.dynasty-app)
+  :where(button, a.button, .menu-row-text > b, .game-menu-group > h3, .menu-row-value),
+:where(.dynasty-app) :where(.field, .choice-group > legend, .toggle-text, .overlay-head h2),
+:where(.dynasty-app) :where(.section-heading h2, .section-heading h3, .panel > h2, .sport-tag, th) {
+  text-transform: capitalize;
+}
+/* School names are proper names and keep their own case ("State of Florida"). */
+.dynasty-app :is(.school-picker, .school-rows) button > span,
+.dynasty-app .school-field > span,
+.dynasty-app button.alignment-school {
+  text-transform: none;
+}
+/* Option cards set their own case; their names are labels too. */
+.dynasty-app :is(.choice-group, .league-visibility) button b {
+  text-transform: capitalize;
+}
+:where(.dynasty-app)
+  :where(button, a.button, .field, .toggle-text, .menu-row-text)
+  :where(small, p, em, input, select, textarea),
+:where(.dynasty-app) :where(.field, .choice-group) :where(input, select, textarea, small, p) {
+  text-transform: none;
+}
+
+/* Heat status (HeatStatus): how hot something is (a rivalry), as its word in the heat color. */
+.dynasty-app .heat-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+.dynasty-app .heat-status svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.dynasty-app .heat-status.hot {
+  color: var(--heat-blaze);
+}
+.dynasty-app .heat-status.heated {
+  color: var(--heat-hot);
+}
+.dynasty-app .heat-status.cooling {
+  color: var(--heat-cold);
+}
+.dynasty-app .heat-status.fading {
+  color: var(--negative);
+}
+.dynasty-app .heat-status.building {
+  color: var(--positive);
+}
+
+/* A labeled stepper on its own line: the label left, the stepper right. */
+.dynasty-app .stepper-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  font-weight: 700;
+}
+
+/* Stepper: lower, the value, raise. The game's only control for a number in a range. */
+.dynasty-app .stepper {
+  display: inline-grid;
+  grid-template-columns: var(--target) minmax(96px, max-content) var(--target);
+  align-items: stretch;
+  min-height: var(--target);
+  border: 1px solid var(--border);
+  border-radius: var(--control-radius);
+  background: var(--surface-sunken);
+  box-shadow: var(--elev-well);
+  overflow: hidden;
+}
+.dynasty-app .stepper button {
+  display: grid;
+  place-items: center;
+  min-height: var(--target);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.dynasty-app .stepper button:hover:not(:disabled) {
+  background: var(--surface-strong);
+}
+.dynasty-app .stepper button:disabled {
+  color: var(--text-muted);
+  opacity: 0.45;
+  cursor: default;
+}
+.dynasty-app .stepper button svg {
+  width: 18px;
+  height: 18px;
+}
+.dynasty-app .stepper output {
+  display: grid;
+  place-items: center;
+  padding: 0 var(--space-3);
+  border-inline: 1px solid var(--border);
+  font: 800 var(--text-title) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dynasty-app .lineup-minutes .stepper {
+  grid-template-columns: var(--control-height-sm) var(--space-10) var(--control-height-sm);
+  vertical-align: middle;
+}
+.dynasty-app .lineup-minutes .stepper input {
+  padding-inline: 0;
+  text-align: center;
+}
+
+.dynasty-app .camera-options .stepper {
+  grid-template-columns: var(--control-height-sm) minmax(0, 1fr) var(--control-height-sm);
+  min-height: var(--control-height-sm);
+}
+.dynasty-app .camera-options :is(.stepper button, .select, .toggle),
+.dynasty-app .camera-options > button {
+  min-height: var(--control-height-sm);
+}
+.dynasty-app .camera-options .stepper output {
+  padding: 0;
+}
+.dynasty-app .camera-options .stepper .pips {
+  gap: var(--space-half);
+}
+.dynasty-app .camera-options .stepper .pips > i {
+  width: calc(var(--space-1) + var(--space-half));
+  height: var(--space-2);
+  border-width: 1px;
+}
+
+/* On a picked (inverse) fill the mark takes its sport's color for that fill. Choice cards keep
+   their own colors when picked, so their marks stay as they are. */
+.dynasty-app
+  :is(
+    .selected,
+    .chip:has(input:checked),
+    :is(.segmented, .density-toggle, .sport-switch, .tabs-list) [aria-pressed='true']
+  )
+  .sport-icon.sport-football {
+  color: var(--sport-football-on-inverse);
+}
+.dynasty-app
+  :is(
+    .selected,
+    .chip:has(input:checked),
+    :is(.segmented, .density-toggle, .sport-switch, .tabs-list) [aria-pressed='true']
+  )
+  .sport-icon.sport-mbb {
+  color: var(--sport-mbb-on-inverse);
+}
+
+@media (max-width: 760px) {
+  /* a button never takes a row of its own: on a phone it stays at the end of the tabs as its
+     icon (its aria-label still names it) */
+  .dynasty-app .page-frame-bar > .action-row button[aria-label]:has(svg) {
+    gap: 0;
+    font-size: 0;
+    padding-inline: var(--space-3);
+  }
+}
+
+/* PickCard (ui.tsx): one pick in a grid of real things, drawn as a game piece. The mark leads in
+ * a raised disc, the name is in the display face, the key number sits big on the right. A tier
+ * (.tier-top, .tier-middle) tints the mark. The picked look is the shared choice-card look above. */
+.dynasty-app .pick-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 84px;
+  padding: var(--space-3) calc(var(--space-4) + var(--space-6)) var(--space-3) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  box-shadow: var(--elev-1);
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.dynasty-app .pick-card:not(:disabled):hover {
+  box-shadow: var(--elev-2);
+  border-color: var(--border-control);
+}
+.dynasty-app .pick-card-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-sunken);
+  box-shadow: var(--elev-well);
+  color: var(--text-muted);
+}
+.dynasty-app .tier-top .pick-card-mark {
+  background: color-mix(in srgb, var(--star) 18%, var(--surface));
+  color: var(--star);
+}
+.dynasty-app .tier-middle .pick-card-mark {
+  background: color-mix(in srgb, var(--text-muted) 16%, var(--surface));
+  color: var(--text);
+}
+.dynasty-app .pick-card-name {
+  display: grid;
+  gap: var(--space-half);
+  min-width: 0;
+}
+.dynasty-app .pick-card-name b {
+  font: 800 var(--text-heading) / 1.05 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.dynasty-app .pick-card small {
+  color: var(--text-muted);
+  font: 400 var(--text-small) / 1.2 var(--font-ui);
+}
+.dynasty-app .pick-card-value {
+  display: grid;
+  justify-items: end;
+  gap: var(--space-half);
+}
+.dynasty-app .pick-card-value b {
+  font: 800 var(--text-title) / 1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.dynasty-app .pick-card-value small {
+  font: 700 var(--text-small) / 1 var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dynasty-app .pick-card.is-locked {
+  background: var(--surface-sunken);
+  box-shadow: none;
+  opacity: 1;
+}
+.dynasty-app .pick-card.is-locked :is(.pick-card-name b, .pick-card-value b) {
+  color: var(--text-muted);
+}
+/* BallotButton (ballot.tsx): the votes needed sit in a plate right beside the button, so it
+   reads as one piece: what it takes, then where it goes */
+.ballot-action {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: var(--space-2);
+  max-width: 100%;
+}
+.ballot-count {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: start;
+  align-content: center;
+  column-gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--surface-sunken);
+  box-shadow: inset 3px 0 0 var(--school-accent, var(--surface-strong));
+  color: var(--text);
+  white-space: nowrap;
+}
+.ballot-count > svg {
+  grid-row: 1 / 3;
+  align-self: center;
+  color: var(--text-muted);
+}
+.ballot-count > b {
+  font: 800 var(--text-body) / 1.1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.ballot-count > small {
+  color: var(--text-muted);
+  font: 700 var(--text-small) / 1.2 var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.ballot-action.is-executive .ballot-count > b {
+  color: var(--negative);
+}
+/* A filter bar's controls (search, selects, school picker) stand one height, like a field row's */
+.dynasty-app :is(.filter-bar, .recruit-search-row) > :is(select, .school-field, .search-control) {
+  box-sizing: border-box;
+  height: var(--control-height);
+  min-height: var(--control-height);
+}
+/* at one control height a select's words center in it: a field's tall padding would cut them off */
+.dynasty-app :is(.filter-bar, .recruit-search-row) > select {
+  padding-block: 0;
+}
+.dynasty-app :is(.filter-bar, .recruit-search-row) > .search-control input {
+  height: 100%;
+  min-height: 0;
+}
+/* A vote button that ends a card, form or sheet sits on the right, like any closing action */
+.dynasty-app
+  :is(form, .panel, .section-card, .overlay-content, .help-form, .action-row)
+  > .ballot-action:last-child {
+  margin-left: auto;
+  justify-self: end;
+  align-self: end;
+}
+.ballot-count > svg {
+  width: 20px;
+  height: 20px;
+}
+/* Phones: the plate over the button, both the card's full width */
+@media (max-width: 600px) {
+  .dynasty-app .ballot-action {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+  .dynasty-app .ballot-action > button {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .dynasty-app .section-heading:has(.ballot-action) {
+    flex-wrap: wrap;
+  }
+  .dynasty-app .section-heading-actions:has(> .ballot-action) {
+    flex: 1 1 100%;
+  }
+}
+/* In a row, a label that wraps to two lines never pushes its box below its neighbors': every
+   field stretches to the row's height and sits its label and box at the bottom */
+.dynasty-app .field-row > .field {
+  align-content: end;
+}
+
+/* A row's own button on a phone shows only its mark (RowAction): a compact square, so the row's
+   data and its buttons fit side by side without scrolling. */
+@media (max-width: 600px) {
+  .dynasty-app .dense-table td.row-actions button.small {
+    min-width: 32px;
+    padding-inline: var(--space-1);
+  }
+}
+
+/* Sort headers and Back are controls: the small control height with a mouse. */
+.dynasty-app .dense-table th > button,
+.dynasty-app .screen-back {
+  min-height: var(--control-height-sm);
+}
+/* Touch: every icon button, Back, step arrow and search box is a full target (--target). */
+@media (pointer: coarse) {
+  .dynasty-app button.icon-btn,
+  .dynasty-app button.icon-button,
+  .dynasty-app .screen-back,
+  .dynasty-app .school-hero .school-hero-step,
+  .dynasty-app .search-control input {
+    min-height: var(--target);
+  }
+  .dynasty-app button.icon-btn,
+  .dynasty-app button.icon-button,
+  .dynasty-app .school-hero .school-hero-step {
+    min-width: var(--target);
+  }
+}
+
+/* Live pause actions and the selectable players on the field and court. */
+
+.dynasty-app .pause-manual {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  gap: var(--space-4);
+  width: calc(100% - 2 * var(--space-4));
+  margin: var(--space-4);
+  padding: var(--space-4);
+  min-height: 96px;
+  border: 1px solid var(--star);
+  border-left-width: 4px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    110deg,
+    color-mix(in srgb, var(--trophy) 26%, var(--surface)),
+    color-mix(in srgb, var(--trophy) 8%, var(--surface))
+  );
+  color: var(--text);
+  white-space: normal;
+  text-transform: none;
+}
+.dynasty-app .pause-setting,
+.dynasty-app .pause-game-actions > button {
+  width: 100%;
+  min-height: var(--space-14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-5);
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--text);
+  font: 700 var(--text-body) / 1 var(--font-display);
+  text-transform: none;
+}
+.dynasty-app .pause-setting:hover,
+.dynasty-app .pause-manual:hover {
+  background: var(--surface-sunken);
+}
+.dynasty-app .pause-console .toggle-switch {
+  display: grid;
+  place-items: center;
+  width: var(--space-10);
+  height: auto;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-control);
+  background: var(--surface);
+  color: var(--star);
+  font: 700 var(--text-small) / 1 var(--font-display);
+}
+.dynasty-app .pause-console .toggle input:checked + .toggle-switch {
+  background: var(--surface-sunken);
+}
+.dynasty-app .pause-console .toggle-switch::after {
+  display: none;
+}
+.dynasty-app .pause-console .toggle-switch::before {
+  content: 'Off';
+}
+.dynasty-app .pause-console input:checked + .toggle-switch::before {
+  content: 'On';
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .dynasty-app .pause-manual {
+    min-height: var(--target);
+    padding: var(--space-2) var(--space-3);
+    margin: var(--space-2) var(--space-3);
+    width: calc(100% - 2 * var(--space-3));
+  }
+  .dynasty-app .pause-setting {
+    min-height: var(--target);
+    padding: var(--space-2) var(--space-3);
+  }
+  .dynasty-app .pause-plate > .toggle {
+    padding: var(--space-1) var(--space-3);
+  }
+}
+
+.dynasty-app .player-studio .studio-footer button {
+  min-height: var(--target);
+  border-radius: var(--radius-sm);
+}
+@media (max-width: 600px) and (orientation: portrait) {
+  .dynasty-app .player-studio .studio-footer button {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* Console sign-in and league hub actions. */
+.dynasty-app .console-auth button[type='submit'] {
+  min-height: var(--target);
+}
+@media (max-width: 760px) {
+  .dynasty-app .league-hub .page-frame-actions > button {
+    padding-inline: var(--space-2);
+    font-size: var(--text-small);
+  }
+}

@@ -1,0 +1,880 @@
+{
+  "method": "Review of six sampled poses per clip on the matching player rig. Key football motions and the high reach sequence were also sampled from another angle. Candidate roles describe visible motion and possible uses. Timing and gameplay contact remain to be checked against the engine.",
+  "sampledCount": 277,
+  "sampledGroups": {
+    "football-snap.general": [
+      "football/body-01/player/sequence_0092",
+      "football/body-05/player/sequence_0074",
+      "football/body-05/player/sequence_0095",
+      "football/body-15/player/sequence_0080",
+      "football/body-05/player/sequence_0147",
+      "football/body-15/player/sequence_0060"
+    ],
+    "football-handoff.general": [
+      "football/body-01/player/sequence_0155",
+      "football/body-05/player/sequence_0002",
+      "football/body-05/player/sequence_0162",
+      "football/body-15/player/sequence_0052",
+      "football/body-02/player/sequence_0161",
+      "football/body-15/player/sequence_0296"
+    ],
+    "football-throw.general": [
+      "football/body-01/player/sequence_0008",
+      "football/body-02/player/sequence_0267",
+      "football/body-03/player/sequence_0002",
+      "football/body-03/player/sequence_0039",
+      "football/body-03/player/sequence_0025",
+      "football/body-03/player/sequence_0030"
+    ],
+    "football-receive.general": [
+      "football/body-01/player/sequence_0334",
+      "football/body-02/player/sequence_0165",
+      "football/body-02/player/sequence_0152",
+      "football/body-02/player/sequence_0266",
+      "football/body-11/player/sequence_0011",
+      "football/body-05/player/sequence_0154"
+    ],
+    "football-block.engage": [
+      "football/body-15/player/sequence_0202",
+      "football/body-05/player/sequence_0105",
+      "football/body-15/player/sequence_0220",
+      "football/body-01/player/sequence_0126",
+      "football/body-05/player/sequence_0156"
+    ],
+    "football-tackle.general": [
+      "football/body-01/player/sequence_0005",
+      "football/body-01/player/sequence_0003",
+      "football/body-01/player/sequence_0000",
+      "football/body-06/player/sequence_0284_variant_12",
+      "football/body-09/player/sequence_0092_variant_05",
+      "football/body-17/player/sequence_0027_variant_04"
+    ],
+    "football-kick.general": [
+      "football/body-01/player/sequence_0108",
+      "football/body-01/player/sequence_0109"
+    ],
+    "football-ball.loose-recovery": [
+      "football/body-02/player/sequence_0095",
+      "football/body-02/player/sequence_0336",
+      "football/body-05/player/sequence_0009",
+      "football/body-05/player/sequence_0122",
+      "football/body-15/player/sequence_0188",
+      "football/body-02/player/sequence_0311"
+    ],
+    "football-extra-throw-a": [
+      "football/body-03/player/sequence_0003",
+      "football/body-03/player/sequence_0005",
+      "football/body-03/player/sequence_0006",
+      "football/body-03/player/sequence_0008",
+      "football/body-03/player/sequence_0009",
+      "football/body-03/player/sequence_0015"
+    ],
+    "football-extra-throw-b": [
+      "football/body-03/player/sequence_0017",
+      "football/body-03/player/sequence_0023",
+      "football/body-03/player/sequence_0027",
+      "football/body-03/player/sequence_0031",
+      "football/body-03/player/sequence_0035",
+      "football/body-03/player/sequence_0049"
+    ],
+    "football-extra-throw-c": [
+      "football/body-03/player/sequence_0050",
+      "football/body-03/player/sequence_0052",
+      "football/body-03/player/sequence_0054",
+      "football/body-03/player/sequence_0057",
+      "football/body-03/player/sequence_0059",
+      "football/body-03/player/sequence_0063"
+    ],
+    "football-extra-throw-exchange": [
+      "football/body-03/player/sequence_0000",
+      "football/body-03/player/sequence_0001",
+      "football/body-03/player/sequence_0010",
+      "football/body-03/player/sequence_0011",
+      "football/body-03/player/sequence_0012",
+      "football/body-03/player/sequence_0014"
+    ],
+    "football-extra-snap": [
+      "football/body-01/player/sequence_0089",
+      "football/body-01/player/sequence_0090",
+      "football/body-01/player/sequence_0091",
+      "football/body-01/player/sequence_0093",
+      "football/body-01/player/sequence_0094",
+      "football/body-01/player/sequence_0095"
+    ],
+    "football-extra-kick-0": [
+      "football/body-01/player/sequence_0256",
+      "football/body-01/player/sequence_0254",
+      "football/body-01/player/sequence_0259",
+      "football/body-01/player/sequence_0257",
+      "football/body-02/player/sequence_0299",
+      "football/body-02/player/sequence_0301"
+    ],
+    "football-extra-kick-1": [
+      "football/body-02/player/sequence_0262",
+      "football/body-02/player/sequence_0269",
+      "football/body-02/player/sequence_0270",
+      "football/body-02/player/sequence_0297",
+      "football/body-02/player/sequence_0258",
+      "football/body-02/player/sequence_0265"
+    ],
+    "football-extra-kick-2": [
+      "football/body-02/player/sequence_0264",
+      "football/body-02/player/sequence_0306",
+      "football/body-02/player/sequence_0259",
+      "football/body-02/player/sequence_0305",
+      "football/body-02/player/sequence_0293",
+      "football/body-04/player/sequence_0150"
+    ],
+    "football-special-teams-a": [
+      "football/body-01/player/sequence_0254",
+      "football/body-01/player/sequence_0255",
+      "football/body-01/player/sequence_0256",
+      "football/body-01/player/sequence_0257",
+      "football/body-01/player/sequence_0258",
+      "football/body-01/player/sequence_0259"
+    ],
+    "football-special-teams-b": [
+      "football/body-01/player/sequence_0250",
+      "football/body-01/player/sequence_0251",
+      "football/body-01/player/sequence_0252",
+      "football/body-01/player/sequence_0253",
+      "football/body-01/player/sequence_0260",
+      "football/body-01/player/sequence_0261"
+    ],
+    "football-snap-follow": [
+      "football/body-01/player/sequence_0051",
+      "football/body-01/player/sequence_0053",
+      "football/body-01/player/sequence_0055",
+      "football/body-01/player/sequence_0066",
+      "football/body-01/player/sequence_0072",
+      "football/body-01/player/sequence_0105"
+    ],
+    "football-loose-follow": [
+      "football/body-01/player/sequence_0565",
+      "football/body-01/player/sequence_0566",
+      "football/body-01/player/sequence_0567",
+      "football/body-01/player/sequence_0568",
+      "football/body-01/player/sequence_0569",
+      "football/body-01/player/sequence_0574"
+    ],
+    "football-contact-dive": [
+      "football/body-01/player/sequence_0030",
+      "football/body-01/player/sequence_0194",
+      "football/body-01/player/sequence_0202",
+      "football/body-01/player/sequence_0209",
+      "football/body-06/player/sequence_0007_variant_01",
+      "football/body-06/player/sequence_0221_variant_08"
+    ],
+    "final-side-view": [
+      "football/body-01/player/sequence_0092",
+      "football/body-01/player/sequence_0254",
+      "football/body-01/player/sequence_0256",
+      "football/body-01/player/sequence_0257",
+      "football/body-03/player/sequence_0002",
+      "football/body-03/player/sequence_0008"
+    ],
+    "football-handoff-leads": [
+      "football/body-11/player/sequence_0036",
+      "football/body-02/player/sequence_0060",
+      "football/body-01/player/sequence_0264",
+      "football/body-11/player/sequence_0023",
+      "football/body-02/player/sequence_0319",
+      "football/body-02/player/sequence_0008"
+    ],
+    "football-throw-follow": [
+      "football/body-03/player/sequence_0004",
+      "football/body-03/player/sequence_0016",
+      "football/body-03/player/sequence_0026",
+      "football/body-03/player/sequence_0033",
+      "football/body-03/player/sequence_0040",
+      "football/body-03/player/sequence_0055"
+    ],
+    "football-full-handoff-or-receive.gather-0": [
+      "football/body-01/player/sequence_0511",
+      "football/body-01/player/sequence_0517",
+      "football/body-02/player/sequence_0040",
+      "football/body-02/player/sequence_0337",
+      "football/body-01/player/sequence_0599",
+      "football/body-09/player/sequence_0018_variant_05"
+    ],
+    "football-full-handoff-or-receive.gather-6": [
+      "football/body-01/player/sequence_0575",
+      "football/body-15/player/sequence_0132",
+      "football/body-02/player/sequence_0185",
+      "football/body-02/player/sequence_0231",
+      "football/body-02/player/sequence_0045",
+      "football/body-02/player/sequence_0227"
+    ],
+    "football-full-handoff-or-receive.gather-12": [
+      "football/body-02/player/sequence_0107",
+      "football/body-01/player/sequence_0079",
+      "football/body-01/player/sequence_0722",
+      "football/body-02/player/sequence_0338",
+      "football/body-02/player/sequence_0100",
+      "football/body-01/player/sequence_0337"
+    ],
+    "football-full-snap.low-backward-hand-path-0": [
+      "football/body-15/player/sequence_0049",
+      "football/body-01/player/sequence_0696",
+      "football/body-01/player/sequence_0707",
+      "football/body-05/player/sequence_0179",
+      "football/body-01/player/sequence_0697",
+      "football/body-06/player/sequence_0135_variant_12"
+    ],
+    "football-full-snap.low-backward-hand-path-6": [
+      "football/body-06/player/sequence_0210_variant_12",
+      "football/body-01/player/sequence_0699",
+      "football/body-15/player/sequence_0075",
+      "football/body-01/player/sequence_0689",
+      "football/body-01/player/sequence_0703",
+      "football/body-06/player/sequence_0043_variant_12"
+    ],
+    "football-full-snap.low-backward-hand-path-12": [
+      "football/body-15/player/sequence_0027",
+      "football/body-05/player/sequence_0216",
+      "football/body-01/player/sequence_0705",
+      "football/body-02/player/sequence_0221",
+      "football/body-01/player/sequence_0702",
+      "football/body-13/player/sequence_0118"
+    ],
+    "football-full-contact-0": [
+      "football/body-06/player/sequence_0004_variant_13",
+      "football/body-06/player/sequence_0005_variant_13",
+      "football/body-06/player/sequence_0010_variant_12",
+      "football/body-06/player/sequence_0011_variant_12",
+      "football/body-06/player/sequence_0012_variant_12",
+      "football/body-06/player/sequence_0013_variant_12"
+    ],
+    "football-full-contact-3": [
+      "football/body-06/player/sequence_0014_variant_12",
+      "football/body-06/player/sequence_0015_variant_12",
+      "football/body-06/player/sequence_0016_variant_06",
+      "football/body-06/player/sequence_0017_variant_06",
+      "football/body-06/player/sequence_0020_variant_04",
+      "football/body-06/player/sequence_0021_variant_04"
+    ],
+    "football-full-contact-6": [
+      "football/body-06/player/sequence_0030_variant_09",
+      "football/body-06/player/sequence_0031_variant_09",
+      "football/body-07/player/sequence_0000_variant_04",
+      "football/body-07/player/sequence_0001_variant_04",
+      "football/body-08/player/sequence_0002_variant_05",
+      "football/body-08/player/sequence_0003_variant_05"
+    ],
+    "football-full-contact-9": [
+      "football/body-09/player/sequence_0011_variant_00",
+      "football/body-09/player/sequence_0012_variant_00",
+      "football/body-10/player/sequence_0000_variant_00",
+      "football/body-10/player/sequence_0001_variant_00",
+      "football/body-17/player/sequence_0000_variant_00",
+      "football/body-17/player/sequence_0001_variant_00"
+    ],
+    "football-pocket-0": [
+      "football/body-06/player/sequence_0222_variant_01",
+      "football/body-02/player/sequence_0286",
+      "football/body-03/player/sequence_0004",
+      "football/body-03/player/sequence_0000",
+      "football/body-17/player/sequence_0002_variant_05",
+      "football/body-02/player/sequence_0288"
+    ],
+    "football-pocket-6": [
+      "football/body-05/player/sequence_0011",
+      "football/body-15/player/sequence_0176",
+      "football/body-02/player/sequence_0269",
+      "football/body-03/player/sequence_0059",
+      "football/body-02/player/sequence_0079",
+      "football/body-03/player/sequence_0052"
+    ],
+    "football-pocket-12": [
+      "football/body-17/player/sequence_0196_variant_04",
+      "football/body-11/player/sequence_0030",
+      "football/body-11/player/sequence_0007",
+      "football/body-01/player/sequence_0547",
+      "football/body-17/player/sequence_0186_variant_04",
+      "football/body-01/player/sequence_0256"
+    ],
+    "football-pocket-18": [
+      "football/body-17/player/sequence_0006_variant_04",
+      "football/body-17/player/sequence_0020_variant_05",
+      "football/body-15/player/sequence_0003",
+      "football/body-17/player/sequence_0059_variant_04",
+      "football/body-11/player/sequence_0105",
+      "football/body-11/player/sequence_0051"
+    ],
+    "football-upright-contact-0": [
+      "football/body-06/player/sequence_0150_variant_01",
+      "football/body-06/player/sequence_0151_variant_01",
+      "football/body-06/player/sequence_0214_variant_02",
+      "football/body-06/player/sequence_0215_variant_02",
+      "football/body-07/player/sequence_0110_variant_00",
+      "football/body-07/player/sequence_0111_variant_00"
+    ],
+    "football-upright-contact-3": [
+      "football/body-09/player/sequence_0050_variant_01",
+      "football/body-09/player/sequence_0051_variant_01",
+      "football/body-10/player/sequence_0082_variant_00",
+      "football/body-10/player/sequence_0083_variant_00",
+      "football/body-10/player/sequence_0093_variant_01",
+      "football/body-10/player/sequence_0094_variant_01"
+    ],
+    "football-gap-scan-0": [
+      "football/body-06/player/sequence_0113_variant_10",
+      "football/body-08/player/sequence_0021_variant_05",
+      "football/body-01/player/sequence_0249",
+      "football/body-01/player/sequence_0252",
+      "football/body-04/player/sequence_0124",
+      "football/body-17/player/sequence_0175_variant_05"
+    ],
+    "football-gap-scan-6": [
+      "football/body-01/player/sequence_0323",
+      "football/body-09/player/sequence_0008_variant_02",
+      "football/body-06/player/sequence_0233_variant_06",
+      "football/body-10/player/sequence_0078_variant_03",
+      "football/body-01/player/sequence_0005",
+      "football/body-06/player/sequence_0267_variant_06"
+    ],
+    "football-gap-scan-12": [
+      "football/body-01/player/sequence_0248",
+      "football/body-09/player/sequence_0003_variant_02",
+      "football/body-06/player/sequence_0179_variant_12",
+      "football/body-06/player/sequence_0311_variant_14",
+      "football/body-11/player/sequence_0102",
+      "football/body-01/player/sequence_0210"
+    ],
+    "football-gap-join-0": [
+      "football/body-01/player/sequence_0051",
+      "football/body-01/player/sequence_0092",
+      "football/body-01/player/sequence_0093",
+      "football/body-01/player/sequence_0105"
+    ],
+    "football-gap-join-4": [
+      "football/body-01/player/sequence_0256",
+      "football/body-01/player/sequence_0259",
+      "football/body-01/player/sequence_0136"
+    ],
+    "football-fit-handoff-crossing": [
+      "football/body-15/player/sequence_0176",
+      "football/body-02/player/sequence_0323"
+    ],
+    "football-fit-handoff-alternate": [
+      "football/body-11/player/sequence_0051",
+      "football/body-01/player/sequence_0517"
+    ],
+    "football-fit-turn-and-shed": [
+      "football/body-09/player/sequence_0051_variant_01",
+      "football/body-09/player/sequence_0050_variant_01"
+    ],
+    "football-fit-turn-and-shed-alternate": [
+      "football/body-06/player/sequence_0215_variant_02",
+      "football/body-06/player/sequence_0214_variant_02"
+    ],
+    "football-gap-drive-0": [
+      "football/body-05/player/sequence_0091",
+      "football/body-17/player/sequence_0109_variant_07"
+    ],
+    "football-gap-drive-3": [
+      "football/body-05/player/sequence_0091",
+      "football/body-15/player/sequence_0061"
+    ],
+    "football-gap-drive-4": [
+      "football/body-05/player/sequence_0105",
+      "football/body-11/player/sequence_0081"
+    ],
+    "football-natural-rush-rip": [
+      "football/body-01/player/sequence_0335",
+      "football/body-01/player/sequence_0548",
+      "football/body-02/player/sequence_0235",
+      "football/body-02/player/sequence_0123",
+      "football/body-11/player/sequence_0036",
+      "football/body-11/player/sequence_0085"
+    ],
+    "football-natural-rush-swim": [
+      "football/body-01/player/sequence_0335",
+      "football/body-02/player/sequence_0082",
+      "football/body-02/player/sequence_0265",
+      "football/body-01/player/sequence_0674",
+      "football/body-02/player/sequence_0254",
+      "football/body-02/player/sequence_0180"
+    ],
+    "football-natural-spike": [
+      "football/body-02/player/sequence_0269",
+      "football/body-02/player/sequence_0105",
+      "football/body-05/player/sequence_0023",
+      "football/body-01/player/sequence_0329",
+      "football/body-02/player/sequence_0037",
+      "football/body-02/player/sequence_0096"
+    ],
+    "football-natural-stiff-arm": [
+      "football/body-01/player/sequence_0255",
+      "football/body-01/player/sequence_0387",
+      "football/body-01/player/sequence_0686",
+      "football/body-17/player/sequence_0184_variant_04",
+      "football/body-06/player/sequence_0028_variant_08",
+      "football/body-06/player/sequence_0202_variant_01"
+    ],
+    "tackle-front-wrap-0": [
+      "football/body-07/player/sequence_0026_variant_05",
+      "football/body-07/player/sequence_0027_variant_05"
+    ],
+    "tackle-from-behind-2": [
+      "football/body-09/player/sequence_0015_variant_04",
+      "football/body-09/player/sequence_0016_variant_04"
+    ],
+    "tackle-side-0": [
+      "football/body-17/player/sequence_0019_variant_00",
+      "football/body-17/player/sequence_0018_variant_00"
+    ],
+    "tackle-low-dive-2": [
+      "football/body-17/player/sequence_0190_variant_00",
+      "football/body-17/player/sequence_0191_variant_00"
+    ],
+    "kickoff-strike": ["football/body-01/player/sequence_0255"],
+    "placekick-strike": [
+      "football/body-01/player/sequence_0254",
+      "football/body-01/player/sequence_0250"
+    ],
+    "onside-low-strike": ["football/body-01/player/sequence_0257"],
+    "punt-drop-strike": ["football/body-01/player/sequence_0256"],
+    "spike-more-0": [
+      "football/body-03/player/sequence_0002",
+      "football/body-03/player/sequence_0044",
+      "football/body-03/player/sequence_0021",
+      "football/body-03/player/sequence_0048",
+      "football/body-03/player/sequence_0025",
+      "football/body-03/player/sequence_0020"
+    ],
+    "spike-more-6": [
+      "football/body-03/player/sequence_0022",
+      "football/body-03/player/sequence_0019",
+      "football/body-03/player/sequence_0018",
+      "football/body-03/player/sequence_0017",
+      "football/body-03/player/sequence_0046",
+      "football/body-03/player/sequence_0038"
+    ],
+    "drive-to-shed-bridge": [
+      "football/body-05/player/sequence_0091",
+      "football/body-17/player/sequence_0109_variant_07",
+      "football/body-06/player/sequence_0215_variant_02",
+      "football/body-06/player/sequence_0214_variant_02"
+    ]
+  },
+  "clips": {
+    "football/body-01/player/sequence_0092": {
+      "observed": "Right hand starts near the turf and sweeps rearward under the center before both hands rise into a low set. The screened hand path is near the start of the clip.",
+      "possibleUses": ["snap.short-exchange-candidate", "stance.center-exit"],
+      "needs": "Fit the rearward hand path, ball start and quarterback receive point."
+    },
+    "football/body-01/player/sequence_0093": {
+      "observed": "Low right-handed setup sweeps back below the hips. The .117-second sample gives a rearward, upward launch position for a long-snap trajectory.",
+      "possibleUses": [
+        "snap.short-exchange-candidate",
+        "snap.long-compatible",
+        "stance.center-exit"
+      ],
+      "needs": "Use the fitted holder or punter flight distances as preview examples. Confirm receiver anticipation and ball clearance with gameplay spacing."
+    },
+    "football/body-01/player/sequence_0053": {
+      "observed": "Low hand-down stance with minimal weight shifts.",
+      "possibleUses": ["stance.hand-down"],
+      "needs": "Check ball and hand height in a centre setup."
+    },
+    "football/body-01/player/sequence_0089": {
+      "observed": "Transitions from a hand-down crouch into accelerating strides.",
+      "possibleUses": ["stance.hand-down-to-run"],
+      "needs": "Grounding and locomotion blend."
+    },
+    "football/body-15/player/sequence_0080": {
+      "observed": "Braced short steps with the hands held in front of the torso.",
+      "possibleUses": ["block.pass-set"],
+      "needs": "Match a suitable block entry."
+    },
+    "football/body-15/player/sequence_0202": {
+      "observed": "Crouched footwork with repeated open-hand reaches.",
+      "possibleUses": ["block.pass-set", "block.reach"],
+      "needs": "Check reach against the opponent."
+    },
+    "football/body-05/player/sequence_0105": {
+      "observed": "Sustained forward lean, arms extended and legs cycling.",
+      "possibleUses": ["block.drive"],
+      "needs": "Fit to the opponent over the drive, including foot placement."
+    },
+    "football/body-15/player/sequence_0220": {
+      "observed": "Braced lateral shift followed by a one-arm reach and continuing steps.",
+      "possibleUses": ["block.reach", "block.break-contact"],
+      "needs": "Determine role and contact direction with an opponent."
+    },
+    "football/body-01/player/sequence_0126": {
+      "observed": "Brief low crouch-to-two-hand reach from a hand-down stance.",
+      "possibleUses": ["block.entry"],
+      "needs": "Find matching response and contact tick."
+    },
+    "football/body-03/player/sequence_0002": {
+      "observed": "Hands converge near the chest, then a right-arm windup, step, across-body swing and recovery.",
+      "possibleUses": ["throw.overarm-step", "throw.spike-adaptation"],
+      "needs": "Check grip trajectory and release cursor."
+    },
+    "football/body-03/player/sequence_0003": {
+      "observed": "Right-arm loading from a compact ready pose, step into a forward release-shaped extension, then settle.",
+      "possibleUses": ["throw.overarm-step"],
+      "needs": "Check release and compare arm path with 0002."
+    },
+    "football/body-03/player/sequence_0005": {
+      "observed": "Opens the stance, turns across the initial line and follows through into standing.",
+      "possibleUses": ["throw.turning"],
+      "needs": "Check heading and release relative to the target."
+    },
+    "football/body-03/player/sequence_0006": {
+      "observed": "Compact windup and quick extension, with a turning exit.",
+      "possibleUses": ["throw.short-step"],
+      "needs": "Check target heading and hand at release."
+    },
+    "football/body-03/player/sequence_0008": {
+      "observed": "Right arm loads from a running entry and crosses the chest on follow-through, with continued steps.",
+      "possibleUses": ["throw.on-move"],
+      "needs": "Fit entry speed and release position."
+    },
+    "football/body-03/player/sequence_0009": {
+      "observed": "Steps continue through a compact right-arm extension and recovery back into travel.",
+      "possibleUses": ["throw.on-move"],
+      "needs": "Validate foot cadence and release."
+    },
+    "football/body-03/player/sequence_0011": {
+      "observed": "Steps into a raised-arm set, then brings both hands back in, with no broad follow-through in the sampled poses.",
+      "possibleUses": ["throw.set-and-return"],
+      "needs": "Possible pump-fake motion. Check ball remains attached through the set."
+    },
+    "football/body-03/player/sequence_0017": {
+      "observed": "High right-arm windup, forward weight transfer and long across-body follow-through.",
+      "possibleUses": ["throw.overarm-step"],
+      "needs": "Check release and exit to neutral."
+    },
+    "football/body-03/player/sequence_0023": {
+      "observed": "Widens stance in the windup, extends forward and returns to a tall stance.",
+      "possibleUses": ["throw.overarm-step"],
+      "needs": "Check release and compare plant timing."
+    },
+    "football/body-03/player/sequence_0025": {
+      "observed": "Strong hip turn and right-arm follow-through from a wide step.",
+      "possibleUses": ["throw.overarm-step"],
+      "needs": "Check shoulder opening and release relative to the engine target."
+    },
+    "football/body-03/player/sequence_0027": {
+      "observed": "High overarm motion enters from active footwork and exits in continued movement.",
+      "possibleUses": ["throw.on-move"],
+      "needs": "Check timing and root travel before classifying speed."
+    },
+    "football/body-03/player/sequence_0039": {
+      "observed": "Short loaded stance, distinct forward arm extension, steps into a neutral finish.",
+      "possibleUses": ["throw.compact"],
+      "needs": "Check grip and release point."
+    },
+    "football/body-03/player/sequence_0057": {
+      "observed": "High overarm loading and forward swing, then several traveling recovery steps.",
+      "possibleUses": ["throw.on-move"],
+      "needs": "Check steering during arm extension."
+    },
+    "football/body-03/player/sequence_0059": {
+      "observed": "Loads during travel and turns away as the throwing arm follows through.",
+      "possibleUses": ["throw.turning"],
+      "needs": "Check yaw and target direction."
+    },
+    "football/body-03/player/sequence_0063": {
+      "observed": "Begins moving and turns through a high overarm action, continuing away from the initial facing.",
+      "possibleUses": ["throw.turning"],
+      "needs": "Check yaw and release target."
+    },
+    "football/body-01/player/sequence_0334": {
+      "observed": "Starts with lowered hands, raises them together above the face, and holds the reach.",
+      "possibleUses": ["receive.high-standing"],
+      "needs": "Find an absorption or carried-ball exit."
+    },
+    "football/body-02/player/sequence_0095": {
+      "observed": "Reaches with both hands overhead, pulls hands down and inward, and turns into moving steps.",
+      "possibleUses": ["receive.high-and-tuck"],
+      "needs": "Check exact secure point and hand spacing."
+    },
+    "football/body-02/player/sequence_0152": {
+      "observed": "Running entry turns into an elevated two-hand reach and returns to a run.",
+      "possibleUses": ["receive.high-turning"],
+      "needs": "Check shoulder orientation and contact during the turn."
+    },
+    "football/body-02/player/sequence_0165": {
+      "observed": "Closes both hands at an overhead reach, lowers the arms, and runs out of the action.",
+      "possibleUses": ["receive.high-on-move"],
+      "needs": "Check secure point and whether the exit preserves ball control visually."
+    },
+    "football/body-02/player/sequence_0336": {
+      "observed": "Bends into a low two-hand scoop during a long stride, draws hands in, and continues running.",
+      "possibleUses": ["receive.low-on-move", "loose-ball.scoop"],
+      "needs": "Check pickup height and ball timing."
+    },
+    "football/body-02/player/sequence_0311": {
+      "observed": "Brings hands together near the face from ready, then returns to a lower stance.",
+      "possibleUses": ["receive.chest-near-face"],
+      "needs": "Check close-range receive timing."
+    },
+    "football/body-01/player/sequence_0565": {
+      "observed": "Extends both arms forward from a low sprint pose and lands prone.",
+      "possibleUses": ["loose-ball.dive", "contact.dive-entry"],
+      "needs": "Check hand and ground contact timing for the chosen use."
+    },
+    "football/body-01/player/sequence_0566": {
+      "observed": "Reaches down with both hands, draws them inward, then accelerates from the crouch.",
+      "possibleUses": ["loose-ball.scoop"],
+      "needs": "Check transition from pickup to carry."
+    },
+    "football/body-01/player/sequence_0567": {
+      "observed": "Bends into a two-hand scoop and straightens without running away.",
+      "possibleUses": ["loose-ball.scoop"],
+      "needs": "Check hand height against a stationary loose ball."
+    },
+    "football/body-01/player/sequence_0569": {
+      "observed": "From prone with arms apart, brings both hands together under the chest.",
+      "possibleUses": ["loose-ball.prone-gather"],
+      "needs": "Find a close entrance and check pickup contact."
+    },
+    "football/body-01/player/sequence_0250": {
+      "observed": "Kneeling two-hand reach comes down beside the planted foot and holds low.",
+      "possibleUses": ["kick.holder-setup"],
+      "needs": "Check a held ball against an aligned kicker."
+    },
+    "football/body-01/player/sequence_0251": {
+      "observed": "Reaches while kneeling, then rises and breaks into a run.",
+      "possibleUses": ["kick.holder-exit"],
+      "needs": "Find an interaction that calls for the running exit."
+    },
+    "football/body-01/player/sequence_0254": {
+      "observed": "Approach steps, loaded trailing leg, forward strike-shaped extension and high follow-through.",
+      "possibleUses": ["kick.full-swing"],
+      "needs": "Locate foot contact and classify kick subtype."
+    },
+    "football/body-01/player/sequence_0255": {
+      "observed": "Longer approach and follow-through taking the body across its initial line.",
+      "possibleUses": ["kick.full-swing"],
+      "needs": "Locate contact and fit its approach."
+    },
+    "football/body-01/player/sequence_0256": {
+      "observed": "Begins with hands within receiving distance at waist height, steps into a high dropping-style kick and settles.",
+      "possibleUses": ["punt.receive-ready", "kick.drop-style"],
+      "needs": "The snap fit meets the start grip. Set the drop and foot-strike timing when binding the punt."
+    },
+    "football/body-01/player/sequence_0257": {
+      "observed": "Low hands and short approach precede a lower leg swing and controlled recovery.",
+      "possibleUses": ["kick.low-swing"],
+      "needs": "Check striking foot path to distinguish kick variants."
+    },
+    "football/body-01/player/sequence_0259": {
+      "observed": "Hands dip before a stepping entry and high leg swing. Arms spread on the follow-through.",
+      "possibleUses": ["kick.drop-style"],
+      "needs": "Check ball drop, plant foot and contact."
+    },
+    "football/body-01/player/sequence_0194": {
+      "observed": "Long step into forward lunge with arms extended, then prone landing.",
+      "possibleUses": ["contact.dive-entry"],
+      "needs": "Find a complementary role before pairing."
+    },
+    "football/body-01/player/sequence_0209": {
+      "observed": "Upright moving start followed by a pronounced two-hand forward dive and prone finish.",
+      "possibleUses": ["contact.dive-entry"],
+      "needs": "Find complementary lower-body reaction and check trajectories together."
+    },
+    "football/body-06/player/sequence_0284_variant_12": {
+      "observed": "Upright entry is followed by a sideways rotation to a back landing.",
+      "possibleUses": ["contact.backward-fall"],
+      "needs": "Match contact direction and initiating pose."
+    },
+    "football/body-09/player/sequence_0092_variant_05": {
+      "observed": "Bent running entry trips into a forward roll and prone finish.",
+      "possibleUses": ["contact.forward-fall"],
+      "needs": "Match leg-contact role and verify spacing."
+    },
+    "football/body-17/player/sequence_0027_variant_04": {
+      "observed": "Torso turns away, then the body falls laterally and finishes low.",
+      "possibleUses": ["contact.turning-fall"],
+      "needs": "Match the initiating action and contact direction."
+    },
+    "football/body-01/player/sequence_0005": {
+      "observed": "A tumbled landing continues through hands-and-knees recovery to running steps.",
+      "possibleUses": ["contact.fall-and-recover"],
+      "needs": "Check if it should be divided at the grounded state."
+    },
+    "football/body-01/player/sequence_0264": {
+      "observed": "Runs, reaches forward with one hand, and then gathers toward the chest with both.",
+      "possibleUses": ["receive.chest-on-move"],
+      "needs": "Compare a direct catch and a nearby exchange before assigning a role."
+    },
+    "football/body-02/player/sequence_0319": {
+      "observed": "Runs with both hands forward, then brings the hands together near the waist.",
+      "possibleUses": ["receive.chest-on-move", "handoff.receiver-lead"],
+      "needs": "Check whether the controlled ball can meet the hands at the planned transfer."
+    },
+    "football/body-03/player/sequence_0033": {
+      "observed": "Distinct high right arm load, forward arc and across-body finish from a planted step.",
+      "possibleUses": ["throw.overarm-step"],
+      "needs": "Check release and foot plant."
+    },
+    "football/body-03/player/sequence_0040": {
+      "observed": "High arm load with feet gathering beneath the body, followed by a short overarm extension and turning exit.",
+      "possibleUses": ["throw.turning", "throw.compact"],
+      "needs": "Check release and foot plant."
+    },
+    "football/body-01/player/sequence_0517": {
+      "observed": "Bent running entry turns to a side reach before drawing the hands in and continuing away.",
+      "possibleUses": [
+        "handoff.receiver-lead",
+        "handoff.crossing.receive-alt",
+        "receive.waist-turning"
+      ],
+      "needs": "Alternate fit with body-11 sequence 0051 preserves spacing through the run exit."
+    },
+    "football/body-02/player/sequence_0337": {
+      "observed": "Runs into a long low two-hand reach, draws the hands inward and continues moving.",
+      "possibleUses": ["receive.low-on-move", "loose-ball.running-scoop"],
+      "needs": "Check the ball height before selecting between uses."
+    },
+    "football/body-02/player/sequence_0338": {
+      "observed": "Maintains running steps while reaching forward and slightly upward with both hands, then tucks.",
+      "possibleUses": ["receive.chest-on-move", "receive.high-on-move"],
+      "needs": "Place the ball where both hands converge and test the transition to carry."
+    },
+    "football/body-02/player/sequence_0107": {
+      "observed": "Steps or hops into a high two-hand reach before pulling the arms back toward the torso.",
+      "possibleUses": ["receive.high-settle"],
+      "needs": "Check reach height and position."
+    },
+    "football/body-02/player/sequence_0231": {
+      "observed": "Both arms rise overhead and then pull inward before the player turns into running steps.",
+      "possibleUses": ["receive.overhead-turn-exit"],
+      "needs": "Check how the possession handoff meets the turn."
+    },
+    "football/body-02/player/sequence_0227": {
+      "observed": "Two-handed upward reach with a distinct lateral lean before an inward pull and turn.",
+      "possibleUses": ["receive.overhead-lean"],
+      "needs": "Match body facing to the ball at reception."
+    },
+    "football/body-02/player/sequence_0185": {
+      "observed": "Low front reach near the shins, followed by a two-hand inward gather while still crouched.",
+      "possibleUses": ["loose-ball.low-gather", "receive.low-on-move"],
+      "needs": "Check the distance from the hands to the turf."
+    },
+    "football/body-06/player/sequence_0004_variant_13": {
+      "observed": "Keeps moving upright with both forearms gathered near the chest and turns away.",
+      "possibleUses": ["contact.runner-stays-up"],
+      "needs": "Review the partner alignment before assigning a contact outcome."
+    },
+    "football/body-06/player/sequence_0005_variant_13": {
+      "observed": "Leans into a low forward dive and finishes prone.",
+      "possibleUses": ["contact.low-dive", "tackle.attempt"],
+      "needs": "Try alongside 0004 variant 13 at agreed separation and facing."
+    },
+    "football/body-06/player/sequence_0020_variant_04": {
+      "observed": "Chest-level arm position gives way to a turning fall onto the back.",
+      "possibleUses": ["contact.back-fall", "tackle.reaction"],
+      "needs": "Determine actor ownership and facing in a paired preview."
+    },
+    "football/body-06/player/sequence_0021_variant_04": {
+      "observed": "Runs into an extended dive, rolls forward and settles face-down.",
+      "possibleUses": ["contact.dive-and-roll", "tackle.attempt"],
+      "needs": "Preview relative alignment with 0020 variant 04."
+    },
+    "football/body-06/player/sequence_0030_variant_09": {
+      "observed": "Turns into a curled side/back fall and remains down.",
+      "possibleUses": ["contact.side-fall", "tackle.reaction"],
+      "needs": "Test with the recovery of the other actor."
+    },
+    "football/body-06/player/sequence_0031_variant_09": {
+      "observed": "Dips into a low lean and gathers to a standing exit.",
+      "possibleUses": ["contact.lean-and-recover"],
+      "needs": "Preview separation when the partner falls."
+    },
+    "football/body-08/player/sequence_0002_variant_05": {
+      "observed": "Drops forward with arms extended then pushes back to standing.",
+      "possibleUses": ["contact.lunge-and-recover"],
+      "needs": "Check how the low body path aligns with 0003 variant 05."
+    },
+    "football/body-08/player/sequence_0003_variant_05": {
+      "observed": "Starts upright, twists and falls forward, ending face down.",
+      "possibleUses": ["contact.forward-fall", "tackle.reaction"],
+      "needs": "Preview with 0002 variant 05."
+    },
+    "football/body-10/player/sequence_0000_variant_00": {
+      "observed": "Maintains upright running steps through a wide step.",
+      "possibleUses": ["contact.runner-stays-up"],
+      "needs": "Test alongside the forward fall of 0001 variant 00."
+    },
+    "football/body-10/player/sequence_0001_variant_00": {
+      "observed": "Reaches low in stride and drops forward to the turf.",
+      "possibleUses": ["contact.low-dive", "tackle.attempt"],
+      "needs": "Test alongside the upright variant at matched timing."
+    },
+    "football/body-15/player/sequence_0176": {
+      "observed": "A compact chest-level hold extends toward the crossing runner before the giver turns away.",
+      "possibleUses": ["handoff.giver-lead", "handoff.crossing.give", "block.turning-reach"],
+      "needs": "Use the pair fit with body-02 sequence 0323 for the crossing transfer and clean exit."
+    },
+    "football/body-06/player/sequence_0214_variant_02": {
+      "observed": "Rotates with an outward arm movement before turning back into sustained steps, then separates from the reaching player.",
+      "possibleUses": [
+        "contact.upright-turn",
+        "block.reaction-candidate",
+        "block.shed.turn-out-alt"
+      ],
+      "needs": "Use the alternate fit with 0215 variant 02."
+    },
+    "football/body-06/player/sequence_0215_variant_02": {
+      "observed": "Both arms extend early and one retracts through a turn before the player runs out. The partner can turn away at the same time.",
+      "possibleUses": ["contact.reach-and-turn", "block.break-contact", "block.shed.engage-alt"],
+      "needs": "The alternate fit pairs this with 0214 variant 02. Confirm when to release the relationship in gameplay."
+    },
+    "football/body-09/player/sequence_0050_variant_01": {
+      "observed": "Arms open during an upright recoil and the player turns out of the contact.",
+      "possibleUses": ["contact.upright-recoil", "block.reaction-candidate", "block.shed.turn-out"],
+      "needs": "Use the matched 0051 variant 01 for the short reach-and-shed preview."
+    },
+    "football/body-09/player/sequence_0051_variant_01": {
+      "observed": "The arms extend toward the upright opponent and then open as the players turn away from one another.",
+      "possibleUses": ["contact.reach-and-turn", "block.break-contact", "block.shed.engage"],
+      "needs": "The short reach-and-shed fit pairs this with 0050 variant 01. Confirm hand fit on differently sized players."
+    },
+    "football/body-10/player/sequence_0093_variant_01": {
+      "observed": "Starts near upright with arms already away from the body. Recovery settles into a forward run.",
+      "possibleUses": ["contact.upright-run-exit", "block.reaction-candidate"],
+      "needs": "Check against the forward reach in 0094 variant 01."
+    },
+    "football/body-10/player/sequence_0094_variant_01": {
+      "observed": "Two hands extend in front at the beginning, then arms open during a lateral cut and forward exit.",
+      "possibleUses": ["contact.reach-and-cut", "block.break-contact"],
+      "needs": "Check whether reaching hands can meet the paired actor without body overlap."
+    },
+    "football/body-01/player/sequence_0051": {
+      "observed": "A low center stance with an arm signal returns to the same starting pose as the snap.",
+      "possibleUses": ["snap.setup-center-signal", "stance.center"],
+      "needs": "The measured join into 0093 is below 1 mm of body-landmark RMS."
+    },
+    "football/body-01/player/sequence_0249": {
+      "observed": "Kneeling two-hand reach lowers into placement before the player rises. The early grip can receive a 7-yard long snap at holder height.",
+      "possibleUses": ["kick.holder.receive-to-place", "kick.holder-setup"],
+      "needs": "Fit later ball placement to the kicker and hold timing."
+    },
+    "football/body-02/player/sequence_0323": {
+      "observed": "Moving two-hand reach pulls into a close hold as the player crosses and separates.",
+      "possibleUses": ["handoff.crossing.receive", "receive.waist-on-move"],
+      "needs": "Use the paired time and relative facing from the crossing handoff fit."
+    },
+    "football/body-11/player/sequence_0051": {
+      "observed": "Two-hand front extension retracts into a stance turn. It can pass the ball across the front of a crossing player.",
+      "possibleUses": ["handoff.crossing.give-alt", "block.reach"],
+      "needs": "Use the alternative trial with body-01 sequence 0517."
+    },
+    "football/body-05/player/sequence_0091": {
+      "observed": "Crouched alternating steps keep both arms extended. During the drive preview the upper body stays toward the retreating partner.",
+      "possibleUses": ["block.drive"],
+      "needs": "Use the drive fit with the retreat clip and limit this fit to the measured 0.45-second window."
+    },
+    "football/body-17/player/sequence_0109_variant_07": {
+      "observed": "Steps backward in a braced posture and lowers the arms while yielding ground.",
+      "possibleUses": ["block.drive.reaction"],
+      "needs": "Use the drive fit with body-05 sequence 0091."
+    }
+  }
+}

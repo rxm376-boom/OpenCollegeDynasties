@@ -1,0 +1,525 @@
+/* The postseason bracket (bracket-board.tsx): seeded team bars in each school's colors, lines
+ * carrying winners on, round names with their dates, and the champion's pennant and trophy. */
+.bracket-board {
+  /* full screen: how much wider each column is drawn to fill the board (bracket-board.tsx) */
+  --bb-wider: 0px;
+  --bb-bar: calc(var(--space-10) + var(--space-2));
+  --bb-gapbar: var(--space-1);
+  --bb-game: calc(var(--bb-bar) * 2 + var(--bb-gapbar));
+  --bb-row: calc(var(--bb-game) + var(--space-6));
+  --bb-head: var(--space-14);
+  --bb-col: 256px;
+  --bb-link: var(--space-6);
+  --bb-step: calc(var(--bb-col) + var(--bb-link));
+  --bb-line: var(--border-control);
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elev-1);
+  padding: var(--space-4);
+}
+.bb-scroll {
+  position: relative;
+  display: flex;
+  justify-content: safe center;
+  align-items: center;
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+}
+.bb-content {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-10);
+}
+.bb-field {
+  position: relative;
+  flex: none;
+  width: calc(var(--w) * var(--bb-step) - var(--bb-link));
+  height: calc(var(--bb-head) + var(--h) * var(--bb-row) - var(--space-6));
+}
+.bb-round-head {
+  position: absolute;
+  top: 0;
+  left: calc(var(--x) * var(--bb-step));
+  width: var(--bb-col);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.bb-round-head b {
+  font-size: var(--text-heading);
+  color: var(--school-accent, var(--text));
+}
+.bb-round-head span {
+  font-size: var(--text-small);
+  color: var(--text-muted);
+}
+.bb-game {
+  position: absolute;
+  left: calc(var(--x) * var(--bb-step));
+  top: calc(var(--bb-head) + var(--y) * var(--bb-row));
+  width: var(--bb-col);
+}
+.bracket-game {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: stretch;
+  gap: var(--bb-gapbar);
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+.dynasty-app button.bracket-game {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: stretch;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: stretch;
+  gap: var(--bb-gapbar);
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-transform: none;
+  letter-spacing: 0;
+  box-shadow: none;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: transform var(--motion-fast);
+}
+.dynasty-app button.bracket-game:hover {
+  background: none;
+  transform: translateX(var(--space-1));
+}
+.dynasty-app button.bracket-game:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: var(--space-1);
+}
+.bb-team {
+  display: grid;
+  grid-template-columns: calc(var(--bb-bar) * 0.75) minmax(0, 1fr) var(--bb-bar);
+  gap: var(--bb-gapbar);
+  height: var(--bb-bar);
+}
+.bb-seed,
+.bb-score {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1;
+  border-radius: var(--radius-sm);
+}
+.bb-seed {
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.bb-score {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.bb-team.lost .bb-score {
+  color: var(--text-muted);
+}
+.bb-name {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: 0 var(--space-2) 0 var(--space-1);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    100deg,
+    var(--school-primary),
+    color-mix(in srgb, var(--school-primary) 78%, var(--matchup-deep))
+  );
+  color: var(--school-ink);
+  text-shadow: var(--school-halo, none);
+  box-shadow: var(--elev-1);
+}
+.bb-name b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.bb-logo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: calc(var(--bb-bar) - var(--space-2));
+  height: calc(var(--bb-bar) - var(--space-2));
+  border-radius: 50%;
+  background: var(--logo-disc);
+}
+.bb-team.own .bb-name {
+  box-shadow:
+    0 0 0 3px var(--text),
+    var(--elev-1);
+}
+/* a place nobody has won yet: the bar's outline, whole (seed, name, score), so the lines between
+   rounds still join bar to bar and the played games carry the board */
+.bb-team.tbd :is(.bb-seed, .bb-score) {
+  background: none;
+  border-color: var(--border-control);
+}
+.bb-team.tbd .bb-name {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--border-control);
+}
+/* a score box is an outline until there is a score */
+.bb-score:empty {
+  background: none;
+  border-color: var(--border-control);
+}
+/* the champion's run is lit in gold; the schools it went through step back */
+.bb-team.champ .bb-name {
+  box-shadow:
+    0 0 0 2px var(--trophy),
+    var(--elev-1);
+}
+.bb-team.champ .bb-score {
+  border-color: var(--trophy);
+  color: var(--trophy);
+}
+/* a school that lost steps back: its bar goes dark, its mark stays whole */
+.bb-team.lost .bb-name {
+  background: color-mix(in srgb, var(--school-primary) 38%, var(--surface));
+  box-shadow: none;
+}
+.bb-team.lost .bb-name b {
+  opacity: 0.75;
+}
+
+/* A line from a game's middle to its winner's place in the next game: across half the gap,
+ * along to the next game's row, then across into it. */
+.bb-link {
+  position: absolute;
+  left: calc(var(--x) * var(--bb-step) + var(--bb-col));
+  width: var(--bb-link);
+  pointer-events: none;
+  --bb-y1: calc(var(--bb-head) + var(--y1) * var(--bb-row) + var(--bb-game) / 2);
+}
+.bb-link.to-a {
+  --bb-y2: calc(var(--bb-head) + var(--y2) * var(--bb-row) + var(--bb-bar) / 2);
+}
+.bb-link.to-b {
+  --bb-y2: calc(
+    var(--bb-head) + var(--y2) * var(--bb-row) + var(--bb-bar) * 1.5 + var(--bb-gapbar)
+  );
+}
+.bb-link.down {
+  top: var(--bb-y1);
+  height: calc(var(--bb-y2) - var(--bb-y1));
+}
+.bb-link.up {
+  top: var(--bb-y2);
+  height: calc(var(--bb-y1) - var(--bb-y2));
+}
+.bb-link::before,
+.bb-link::after {
+  content: '';
+  position: absolute;
+  border: 0 solid var(--bb-line);
+}
+.bb-link::before {
+  left: 0;
+  width: 50%;
+}
+.bb-link::after {
+  left: 50%;
+  width: 50%;
+  top: 0;
+  bottom: 0;
+  border-left-width: 2px;
+}
+.bb-link.down::before {
+  top: 0;
+  border-top-width: 2px;
+}
+.bb-link.down::after {
+  border-bottom-width: 2px;
+}
+.bb-link.up::before {
+  bottom: 0;
+  border-bottom-width: 2px;
+}
+.bb-link.up::after {
+  border-top-width: 2px;
+}
+.bb-link.done {
+  --bb-line: var(--text-muted);
+}
+
+/* The champion at the end of the bracket: a pennant in the school's colors over the trophy. */
+.bb-champion {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  width: 200px;
+}
+.bb-pennant {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-5) var(--space-4) var(--space-10);
+  background: linear-gradient(
+    180deg,
+    var(--school-primary),
+    color-mix(in srgb, var(--school-primary) 78%, var(--matchup-deep))
+  );
+  color: var(--school-ink);
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - var(--space-8)), 0 100%);
+  box-shadow: var(--elev-2);
+}
+.bb-pennant b {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.bb-pennant span:not(.bb-pennant-logo) {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bb-pennant-logo {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: var(--logo-disc);
+}
+.bb-champion.open .bb-pennant {
+  background: var(--surface-sunken);
+  color: var(--text-muted);
+  box-shadow: none;
+}
+.bb-champion .champion-trophy {
+  width: 150px;
+  height: auto;
+}
+.bb-champion.open .champion-trophy {
+  opacity: 0.85;
+}
+.dynasty-app .bb-sim {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+.bb-sim > .field {
+  flex: 0 1 280px;
+  min-width: 0;
+}
+.dynasty-app .bb-sim > button {
+  flex: none;
+}
+.dynasty-app .bb-sim > :nth-child(3) {
+  margin-left: auto;
+}
+
+/* A bracket wider than its board fades at the edge that hides more of it. */
+.bracket-board::before,
+.bracket-board::after {
+  content: '';
+  position: absolute;
+  top: var(--space-4);
+  bottom: var(--space-4);
+  width: var(--space-10);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--motion-fast);
+  z-index: 1;
+}
+.bracket-board::before {
+  left: var(--space-4);
+  background: linear-gradient(to right, var(--surface), transparent);
+}
+.bracket-board::after {
+  right: var(--space-4);
+  background: linear-gradient(to left, var(--surface), transparent);
+}
+.bracket-board.fade-start::before,
+.bracket-board.fade-end::after {
+  opacity: 1;
+}
+
+/* Full screen, from the board's corner. */
+.dynasty-app .bb-expand {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  z-index: 1;
+}
+
+/* The bracket full screen (bracket-stage.tsx): the board as the hero, across the whole width
+ * under the eyebrow and title, since a bracket reads left to right. The screen never scrolls:
+ * the title and actions stay put and a bracket bigger than the screen scrolls inside its board. */
+.showcase.bracket-stage {
+  overflow: hidden;
+}
+.bracket-stage .moment-body {
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+.bracket-stage .moment-body > :first-child {
+  margin-top: 0;
+}
+.bracket-stage .moment-body > :is(.bracket-board, .bracket-stage-hoops) {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 0;
+  zoom: 1;
+}
+.bracket-stage .bracket-board {
+  display: flex;
+  flex-direction: column;
+}
+.bracket-stage .bb-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 0;
+}
+/* Full screen shows the whole bracket at every field size: scaled to fit, never scrolled. Its
+ * columns widen to fill the board (--bb-wider, from bracket-board.tsx), and its names, pennant
+ * and trophy are set bigger, since the whole board is drawn smaller than life. */
+.bracket-board.fit .bb-scroll {
+  overflow: hidden;
+  justify-content: safe center;
+}
+.bracket-board.fit {
+  --bb-col: calc(256px + var(--bb-wider, 0px));
+}
+.bracket-board.fit .bb-name b {
+  display: block;
+  font-size: var(--text-title);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bracket-board.fit .bb-round-head b {
+  font-size: var(--text-title);
+}
+.bracket-board.fit .bb-round-head span {
+  font-size: var(--text-body);
+}
+.bracket-board.fit .bb-champion {
+  width: 320px;
+}
+.bracket-board.fit .bb-pennant b {
+  font-size: var(--text-headline);
+}
+.bracket-board.fit .bb-pennant span:not(.bb-pennant-logo) {
+  font-size: var(--text-body);
+}
+.bracket-board.fit .bb-pennant-logo {
+  width: 132px;
+  height: 132px;
+}
+.bracket-board.fit .bb-pennant-logo img {
+  width: 100px;
+  height: 100px;
+}
+.bracket-board.fit .bb-champion .champion-trophy {
+  width: 240px;
+}
+@media (max-width: 600px) {
+  /* a phone stacks the pennant under the bracket, so the bracket gets the width */
+  .bracket-board.fit .bb-content {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  /* and draws each team as its seed, logo and score, like a phone scoreboard, so the whole
+   * bracket stays big enough to read */
+  .bracket-board.fit {
+    --bb-col: calc(var(--bb-bar) * 3 + var(--bb-wider, 0px));
+    --bb-link: var(--space-4);
+    --bb-head: calc(var(--space-14) + var(--space-8));
+  }
+  .bracket-board.fit .bb-name {
+    justify-content: center;
+    padding: 0;
+  }
+  .bracket-board.fit .bb-name b {
+    display: none;
+  }
+  .bracket-board.fit .bb-round-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .bracket-board.fit .bb-round-head b {
+    line-height: 1.1;
+    text-align: left;
+  }
+  .bracket-board.fit .bb-round-head b {
+    font-size: var(--text-small);
+  }
+}
+.bracket-stage-hoops > .bracket-board {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.bracket-stage .moment-body > .graphic-title {
+  margin-bottom: var(--space-2);
+}
+.bracket-stage .bracket-board {
+  color: var(--text);
+  text-shadow: none;
+  box-shadow: var(--elev-2);
+}
+.bracket-stage-hoops {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.bracket-stage-hoops > .tabs {
+  align-self: center;
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .bracket-board {
+    --bb-bar: var(--space-10);
+    --bb-col: 256px;
+    --bb-link: var(--space-6);
+    --bb-head: var(--space-10);
+    padding: var(--space-3);
+  }
+  .bb-champion,
+  .bracket-board.fit .bb-champion {
+    width: 220px;
+  }
+}

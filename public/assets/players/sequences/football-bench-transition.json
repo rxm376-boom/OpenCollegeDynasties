@@ -1,0 +1,472 @@
+{
+  "id": "football-bench-transition",
+  "sport": "football",
+  "durationSeconds": 8.59609,
+  "coordinateSystem": "meters; Y up; a yaw of zero faces negative Z",
+  "actors": [
+    {
+      "id": "outgoing-player",
+      "team": "home",
+      "model": "models/high.glb",
+      "floorM": 1.1448,
+      "initial": {
+        "position": [
+          0,
+          4.25
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "jog-to-the-sideline",
+          "key": "football/body-13/player/sequence_0016",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0016",
+          "clock": 0,
+          "seconds": 1.15,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": -3.03267,
+          "sourcePelvisXZ": [
+            -0.00386,
+            -0.11368
+          ],
+          "fromXZ": [
+            0,
+            4.25
+          ],
+          "toXZ": [
+            0,
+            1.72
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0,
+          "loop": true,
+          "rate": 1
+        },
+        {
+          "cue": "walk-into-bench-aisle",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.15,
+          "seconds": 0.53333,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0,
+            1.72
+          ],
+          "toXZ": [
+            0,
+            0.92
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6666666666666666
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 1.68333,
+          "seconds": 0.43581,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0,
+            0.92
+          ],
+          "toXZ": [
+            0.22,
+            0.46
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.44611,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.52
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.11914,
+          "seconds": 0.40171,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.22,
+            0.46
+          ],
+          "toXZ": [
+            0.69,
+            0.46
+          ],
+          "facingFrom": -0.44611,
+          "facingTo": -1.5708,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.52
+        },
+        {
+          "cue": "turn-in-front-of-seat",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 2.52085,
+          "seconds": 0.46658,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.69,
+            0.46
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": -1.5708,
+          "facingTo": -2.64517,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.52
+        },
+        {
+          "cue": "settle-before-seat",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 2.98743,
+          "seconds": 0.32,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": -2.64517,
+          "facingTo": -3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "sit-at-bench",
+          "key": "football/sequence/player/bench-sit",
+          "file": "../sequences/football-bench.glb",
+          "clip": "bench-sit",
+          "clock": 3.30743,
+          "seconds": 1.13,
+          "clipSeconds": [
+            0,
+            1.13
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            0.95,
+            0.555
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "native",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "seated-hold",
+          "key": "football/sequence/player/bench-sit",
+          "file": "../sequences/football-bench.glb",
+          "clip": "bench-sit",
+          "clock": 4.43743,
+          "seconds": 1.33,
+          "clipSeconds": [
+            1.13,
+            1.13
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            -0.007,
+            -0.49825
+          ],
+          "fromXZ": [
+            0.95,
+            0.555
+          ],
+          "toXZ": [
+            0.95,
+            0.555
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "rise-from-bench",
+          "key": "football/sequence/player/bench-rise",
+          "file": "../sequences/football-bench.glb",
+          "clip": "bench-rise",
+          "clock": 5.76743,
+          "seconds": 1.13,
+          "clipSeconds": [
+            0,
+            1.13
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            -0.007,
+            -0.49825
+          ],
+          "fromXZ": [
+            0.95,
+            0.555
+          ],
+          "toXZ": [
+            0.95,
+            0.94
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.14159,
+          "motion": "native",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "return-to-sideline",
+          "key": "football/body-13/player/sequence_0760",
+          "file": "animations/body-13-part-05.glb",
+          "clip": "sequence_0760",
+          "clock": 6.89743,
+          "seconds": 1.21866,
+          "clipSeconds": [
+            0,
+            0.53333
+          ],
+          "sourceFacing": 3.09051,
+          "sourcePelvisXZ": [
+            0.00086,
+            -0.11372
+          ],
+          "fromXZ": [
+            0.95,
+            0.94
+          ],
+          "toXZ": [
+            1.78,
+            2.5
+          ],
+          "facingFrom": 3.14159,
+          "facingTo": 3.63055,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.6444444444444444
+        },
+        {
+          "cue": "hold-at-sideline",
+          "key": "football/body-13/player/sequence_0014",
+          "file": "animations/body-13-part-01.glb",
+          "clip": "sequence_0014",
+          "clock": 8.11609,
+          "seconds": 0.48,
+          "clipSeconds": [
+            0,
+            2
+          ],
+          "sourceFacing": -3.10509,
+          "sourcePelvisXZ": [
+            0.00705,
+            -0.11351
+          ],
+          "fromXZ": [
+            1.78,
+            2.5
+          ],
+          "toXZ": [
+            1.78,
+            2.5
+          ],
+          "facingFrom": -2.65263,
+          "facingTo": -2.65263,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "seconds": 0,
+      "position": [
+        5.25,
+        2.7,
+        7.3
+      ],
+      "lookAt": [
+        0.38,
+        0.84,
+        2.2
+      ],
+      "fov": 38
+    },
+    {
+      "seconds": 2.48,
+      "position": [
+        4.1,
+        2.38,
+        4.25
+      ],
+      "lookAt": [
+        0.59,
+        0.88,
+        1
+      ],
+      "fov": 38
+    },
+    {
+      "seconds": 4.68743,
+      "position": [
+        3.3,
+        1.85,
+        3.6
+      ],
+      "lookAt": [
+        0.9,
+        0.82,
+        0.75
+      ],
+      "fov": 37
+    },
+    {
+      "seconds": 7.31743,
+      "position": [
+        4.35,
+        2.4,
+        5.35
+      ],
+      "lookAt": [
+        1.38,
+        1,
+        1.86
+      ],
+      "fov": 38
+    }
+  ],
+  "beats": [
+    {
+      "seconds": 0,
+      "cue": "jog-to-bench"
+    },
+    {
+      "seconds": 4.43743,
+      "cue": "seated"
+    },
+    {
+      "seconds": 6.89743,
+      "cue": "standing"
+    },
+    {
+      "seconds": 8.11609,
+      "cue": "sideline-ready"
+    }
+  ],
+  "layout": "bench-aisle",
+  "bench": {
+    "positionXZ": [
+      0.9499999977246129,
+      0.425
+    ],
+    "heightM": 0.4818,
+    "widthM": 1.15,
+    "depthM": 0.48,
+    "facing": 3.141592653589793
+  },
+  "fit": {
+    "standingDockXZ": [
+      0.95,
+      0.94
+    ],
+    "seatedPelvisXZ": [
+      0.9499999977246129,
+      0.5550000091160521
+    ],
+    "benchMotion": {
+      "seatHeightM": 0.4818,
+      "pelvisTravelInEntryFacingFrameM": [
+        0,
+        -0.555,
+        0.385
+      ],
+      "maximumBootDriftM": 0,
+      "feetAtSeatM": [
+        [
+          -0.2081,
+          0,
+          -0.1219
+        ],
+        [
+          0.2468,
+          0.0042,
+          -0.1442
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,2025 @@
+{
+  "id": "basketball-pregame-intro",
+  "sport": "basketball",
+  "durationSeconds": 8.75,
+  "coordinateSystem": "meters; Y up; a yaw of zero faces negative Z",
+  "actors": [
+    {
+      "id": "home-1",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          -5.475,
+          8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.18,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            8
+          ],
+          "toXZ": [
+            -5.475,
+            8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.18,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            8
+          ],
+          "toXZ": [
+            -5.475,
+            3.6
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.10982,
+          "seconds": 2.31332,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            3.6
+          ],
+          "toXZ": [
+            -6.262,
+            -1.1
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.16591,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 4.42314,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -6.262,
+            -1.1
+          ],
+          "toXZ": [
+            -6.262,
+            -2.55
+          ],
+          "facingFrom": 0.16591,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "captain-ready",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 5.52162,
+          "seconds": 0.2,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -6.262,
+            -2.55
+          ],
+          "toXZ": [
+            -6.262,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "captain-acknowledgment",
+          "key": "basketball/celebrations/player/yI6FS",
+          "file": "animations/player/celebrations-part-01.glb",
+          "clip": "yI6FS",
+          "clock": 5.72162,
+          "seconds": 1.18,
+          "clipSeconds": [
+            0,
+            1.4
+          ],
+          "sourceFacing": -1.63239,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -6.262,
+            -2.55
+          ],
+          "toXZ": [
+            -6.262,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.90162,
+          "seconds": 1.84838,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -6.262,
+            -2.55
+          ],
+          "toXZ": [
+            -6.262,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "home-2",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          -4.125,
+          8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.26,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            8
+          ],
+          "toXZ": [
+            -4.125,
+            8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.26,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            8
+          ],
+          "toXZ": [
+            -4.125,
+            3.6
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.18982,
+          "seconds": 2.25218,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            3.6
+          ],
+          "toXZ": [
+            -5.331,
+            -0.88
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.26296,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 4.442,
+          "seconds": 1.26515,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.331,
+            -0.88
+          ],
+          "toXZ": [
+            -5.331,
+            -2.55
+          ],
+          "facingFrom": 0.26296,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "captain-ready",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 5.70715,
+          "seconds": 0.2,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.331,
+            -2.55
+          ],
+          "toXZ": [
+            -5.331,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "captain-acknowledgment",
+          "key": "basketball/celebrations/player/yI6FS",
+          "file": "animations/player/celebrations-part-01.glb",
+          "clip": "yI6FS",
+          "clock": 5.90715,
+          "seconds": 1.18,
+          "clipSeconds": [
+            0,
+            1.4
+          ],
+          "sourceFacing": -1.63239,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.331,
+            -2.55
+          ],
+          "toXZ": [
+            -5.331,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 7.08715,
+          "seconds": 1.66285,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.331,
+            -2.55
+          ],
+          "toXZ": [
+            -5.331,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "home-3",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          -5.475,
+          9.4
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.3,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            9.4
+          ],
+          "toXZ": [
+            -5.475,
+            9.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.3,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            9.4
+          ],
+          "toXZ": [
+            -5.475,
+            5
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.22982,
+          "seconds": 2.97095,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            5
+          ],
+          "toXZ": [
+            -4.4,
+            -1.025
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.17657,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 5.20077,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.4,
+            -1.025
+          ],
+          "toXZ": [
+            -4.4,
+            -2.475
+          ],
+          "facingFrom": -0.17657,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.29925,
+          "seconds": 2.45075,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.4,
+            -2.475
+          ],
+          "toXZ": [
+            -4.4,
+            -2.475
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "home-4",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          -4.125,
+          9.4
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.38,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            9.4
+          ],
+          "toXZ": [
+            -4.125,
+            9.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.38,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            9.4
+          ],
+          "toXZ": [
+            -4.125,
+            5
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.30982,
+          "seconds": 2.8359,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -4.125,
+            5
+          ],
+          "toXZ": [
+            -3.469,
+            -0.805
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.11253,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 5.14572,
+          "seconds": 1.26515,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -3.469,
+            -0.805
+          ],
+          "toXZ": [
+            -3.469,
+            -2.475
+          ],
+          "facingFrom": -0.11253,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.41087,
+          "seconds": 2.33913,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -3.469,
+            -2.475
+          ],
+          "toXZ": [
+            -3.469,
+            -2.475
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "home-5",
+      "team": "home",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          -5.475,
+          10.8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.42,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            10.8
+          ],
+          "toXZ": [
+            -5.475,
+            10.8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.42,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            10.8
+          ],
+          "toXZ": [
+            -5.475,
+            6.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.34982,
+          "seconds": 3.84227,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -5.475,
+            6.4
+          ],
+          "toXZ": [
+            -2.538,
+            -0.95
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.38015,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 6.19209,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -2.538,
+            -0.95
+          ],
+          "toXZ": [
+            -2.538,
+            -2.4
+          ],
+          "facingFrom": -0.38015,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 7.29057,
+          "seconds": 1.45943,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            -2.538,
+            -2.4
+          ],
+          "toXZ": [
+            -2.538,
+            -2.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "away-1",
+      "team": "away",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          4.125,
+          8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.18,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            8
+          ],
+          "toXZ": [
+            4.125,
+            8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.18,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            8
+          ],
+          "toXZ": [
+            4.125,
+            3.6
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.10982,
+          "seconds": 2.40811,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            3.6
+          ],
+          "toXZ": [
+            2.538,
+            -1.1
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.32564,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 4.51793,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            2.538,
+            -1.1
+          ],
+          "toXZ": [
+            2.538,
+            -2.55
+          ],
+          "facingFrom": 0.32564,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "captain-ready",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 5.61641,
+          "seconds": 0.2,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            2.538,
+            -2.55
+          ],
+          "toXZ": [
+            2.538,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "captain-acknowledgment",
+          "key": "basketball/celebrations/player/yI6FS",
+          "file": "animations/player/celebrations-part-01.glb",
+          "clip": "yI6FS",
+          "clock": 5.81641,
+          "seconds": 1.18,
+          "clipSeconds": [
+            0,
+            1.4
+          ],
+          "sourceFacing": -1.63239,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            2.538,
+            -2.55
+          ],
+          "toXZ": [
+            2.538,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.99641,
+          "seconds": 1.75359,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            2.538,
+            -2.55
+          ],
+          "toXZ": [
+            2.538,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "away-2",
+      "team": "away",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          5.475,
+          8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.26,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            8
+          ],
+          "toXZ": [
+            5.475,
+            8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.26,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            8
+          ],
+          "toXZ": [
+            5.475,
+            3.6
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.18982,
+          "seconds": 2.38282,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            3.6
+          ],
+          "toXZ": [
+            3.469,
+            -0.88
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.421,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 4.57264,
+          "seconds": 1.26515,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            3.469,
+            -0.88
+          ],
+          "toXZ": [
+            3.469,
+            -2.55
+          ],
+          "facingFrom": 0.421,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "captain-ready",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 5.83779,
+          "seconds": 0.2,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            3.469,
+            -2.55
+          ],
+          "toXZ": [
+            3.469,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        },
+        {
+          "cue": "captain-acknowledgment",
+          "key": "basketball/celebrations/player/yI6FS",
+          "file": "animations/player/celebrations-part-01.glb",
+          "clip": "yI6FS",
+          "clock": 6.03779,
+          "seconds": 1.18,
+          "clipSeconds": [
+            0,
+            1.4
+          ],
+          "sourceFacing": -1.63239,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            3.469,
+            -2.55
+          ],
+          "toXZ": [
+            3.469,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 7.21779,
+          "seconds": 1.53221,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            3.469,
+            -2.55
+          ],
+          "toXZ": [
+            3.469,
+            -2.55
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "away-3",
+      "team": "away",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          4.125,
+          9.4
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.3,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            9.4
+          ],
+          "toXZ": [
+            4.125,
+            9.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.3,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            9.4
+          ],
+          "toXZ": [
+            4.125,
+            5
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.22982,
+          "seconds": 2.9278,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            5
+          ],
+          "toXZ": [
+            4.4,
+            -1.025
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.04561,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 5.15762,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.4,
+            -1.025
+          ],
+          "toXZ": [
+            4.4,
+            -2.475
+          ],
+          "facingFrom": -0.04561,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.2561,
+          "seconds": 2.4939,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.4,
+            -2.475
+          ],
+          "toXZ": [
+            4.4,
+            -2.475
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "away-4",
+      "team": "away",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          5.475,
+          9.4
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.38,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            9.4
+          ],
+          "toXZ": [
+            5.475,
+            9.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.38,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            9.4
+          ],
+          "toXZ": [
+            5.475,
+            5
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.30982,
+          "seconds": 2.81883,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.475,
+            5
+          ],
+          "toXZ": [
+            5.331,
+            -0.805
+          ],
+          "facingFrom": 0,
+          "facingTo": 0.0248,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 5.12865,
+          "seconds": 1.26515,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.331,
+            -0.805
+          ],
+          "toXZ": [
+            5.331,
+            -2.475
+          ],
+          "facingFrom": 0.0248,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 6.3938,
+          "seconds": 2.3562,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            5.331,
+            -2.475
+          ],
+          "toXZ": [
+            5.331,
+            -2.475
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "away-5",
+      "team": "away",
+      "model": "models/player-high.glb",
+      "floorM": -0.0166,
+      "initial": {
+        "position": [
+          4.125,
+          10.8
+        ],
+        "facing": 0
+      },
+      "segments": [
+        {
+          "cue": "tunnel-hold",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 0,
+          "seconds": 0.42,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            10.8
+          ],
+          "toXZ": [
+            4.125,
+            10.8
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0,
+          "loop": true
+        },
+        {
+          "cue": "team-entrance",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 0.42,
+          "seconds": 1.92982,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            10.8
+          ],
+          "toXZ": [
+            4.125,
+            6.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.9785407725321887
+        },
+        {
+          "cue": "fan-into-lineup",
+          "key": "basketball/cutting/player/3LG1A4",
+          "file": "animations/player/cutting-part-02.glb",
+          "clip": "3LG1A4",
+          "clock": 2.34982,
+          "seconds": 3.71571,
+          "clipSeconds": [
+            0,
+            0.7
+          ],
+          "sourceFacing": -1.47014,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            4.125,
+            6.4
+          ],
+          "toXZ": [
+            6.262,
+            -0.95
+          ],
+          "facingFrom": 0,
+          "facingTo": -0.28295,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "loop": true,
+          "rate": 0.8841201716738197
+        },
+        {
+          "cue": "settle-in-lineup",
+          "key": "basketball/passing/player/4a7SSL",
+          "file": "animations/player/passing-part-03.glb",
+          "clip": "4a7SSL",
+          "clock": 6.06553,
+          "seconds": 1.09848,
+          "clipSeconds": [
+            0,
+            0.35
+          ],
+          "sourceFacing": -1.54513,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            6.262,
+            -0.95
+          ],
+          "toXZ": [
+            6.262,
+            -2.4
+          ],
+          "facingFrom": -0.28295,
+          "facingTo": 0,
+          "motion": "path",
+          "blendSeconds": 0.19,
+          "rate": 0.528
+        },
+        {
+          "cue": "lineup-reveal",
+          "key": "basketball/common/player/1BA9gh",
+          "file": "animations/player/common-part-01.glb",
+          "clip": "1BA9gh",
+          "clock": 7.16401,
+          "seconds": 1.58599,
+          "clipSeconds": [
+            0,
+            0.9
+          ],
+          "sourceFacing": -1.75403,
+          "sourcePelvisXZ": [
+            0,
+            0
+          ],
+          "fromXZ": [
+            6.262,
+            -2.4
+          ],
+          "toXZ": [
+            6.262,
+            -2.4
+          ],
+          "facingFrom": 0,
+          "facingTo": 0,
+          "motion": "hold",
+          "blendSeconds": 0.19,
+          "loop": true
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "seconds": 0,
+      "position": [
+        -6.3,
+        1.85,
+        5.7
+      ],
+      "lookAt": [
+        -4.95,
+        1.1,
+        9.4
+      ],
+      "fov": 41
+    },
+    {
+      "seconds": 2.28,
+      "position": [
+        -7.4,
+        2.5,
+        4.8
+      ],
+      "lookAt": [
+        -4.2,
+        1.24,
+        5.6
+      ],
+      "fov": 41
+    },
+    {
+      "seconds": 2.38,
+      "position": [
+        7.7,
+        2.75,
+        4.3
+      ],
+      "lookAt": [
+        4.45,
+        1.15,
+        6
+      ],
+      "fov": 41,
+      "cut": true
+    },
+    {
+      "seconds": 4.4,
+      "position": [
+        7.4,
+        4.2,
+        3.2
+      ],
+      "lookAt": [
+        4.25,
+        1.04,
+        4.3
+      ],
+      "fov": 42
+    },
+    {
+      "seconds": 4.5,
+      "position": [
+        12.5,
+        7.5,
+        8.2
+      ],
+      "lookAt": [
+        0,
+        1,
+        1.6
+      ],
+      "fov": 43,
+      "cut": true
+    },
+    {
+      "seconds": 8.75,
+      "position": [
+        9.5,
+        8.85,
+        10
+      ],
+      "lookAt": [
+        0,
+        0.9,
+        -1.5
+      ],
+      "fov": 40
+    }
+  ],
+  "beats": [
+    {
+      "seconds": 0,
+      "cue": "home-team-entrance"
+    },
+    {
+      "seconds": 2.38,
+      "cue": "away-team-entrance"
+    },
+    {
+      "seconds": 4.5,
+      "cue": "wide-reveal"
+    },
+    {
+      "seconds": 8.45,
+      "cue": "lineup-ready"
+    }
+  ],
+  "layout": "basketball-entrance",
+  "nominalPlayers": [
+    5,
+    5
+  ]
+}

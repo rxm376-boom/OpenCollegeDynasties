@@ -1,0 +1,7 @@
+# Optional Worker runtime secrets, for local emulation only.
+# Production: use `pnpm exec wrangler secret put NAME --config dist/server/wrangler.json`.
+# Web Push needs your own key pair and contact. Leave unset to disable reminders.
+# VAPID_PUBLIC_KEY=
+# VAPID_PRIVATE_KEY=
+# VAPID_SUBJECT=mailto:operator@example.com
+# Never enable TRUST_SITES_IDENTITY on a public self-hosted installation.
